@@ -192,19 +192,19 @@
   ],
   "design": {
     "farben": {
-      "nacht": "#07050b",
-      "tiefe": "#120d18",
-      "akzent": "#c78ae0",
-      "sand": "#cdb8a0",
-      "moos": "#6fae7a",
-      "ozean": "#4a74b8",
-      "glas": "rgba(18, 13, 24, .8)",
-      "glas-hell": "rgba(30, 22, 40, .86)",
-      "linie": "rgba(199, 138, 224, .16)",
-      "linie-hell": "rgba(210, 170, 230, .36)",
-      "text": "#f2eef6",
-      "leise": "#b2a6bf",
-      "aporia-page-tint": "#4a2a5a"
+      "nacht": "#07120f",
+      "tiefe": "#10231d",
+      "akzent": "#9bcbb7",
+      "sand": "#d9bd8f",
+      "moos": "#6e9a73",
+      "ozean": "#476e7a",
+      "glas": "rgba(10, 23, 19, .82)",
+      "glas-hell": "rgba(19, 38, 31, .88)",
+      "linie": "rgba(155, 203, 183, .18)",
+      "linie-hell": "rgba(202, 221, 193, .38)",
+      "text": "#eef4e9",
+      "leise": "#b3c5b7",
+      "aporia-page-tint": "#244d3b"
     }
   },
   "kapitel": {
@@ -215,8 +215,8 @@
       "abschnitte": [
         {
           "titel": "Kurzprofil",
-          "bild": true,
-          "bildtext": "Seyvar III – Welt der Organlandschaften",
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Seyvar III_ Das lebendige Tal-1.png",
+          "bildtext": "Seyvar III – lebende Täler und Organlandschaften",
           "text": [
             "Seyvar III ist der dritte Planet des Seyvar-Systems und umkreist den orangefarbenen Zwerg Seyvar in 0,88 AE Abstand – innerhalb der habitablen Zone. Er erhält rund 61 % der irdischen Einstrahlung; eine dichte, wärmespeichernde Atmosphäre von etwa 1,8 bar hält die mittlere Temperatur bei rund 13 °C.",
             "Mit 7.800 Kilometern Durchmesser und 0,3 Erdmassen ist der Planet klein, aber dank eines großen Metallkerns sehr dicht; die Schwerkraft beträgt 0,8 g. 57 % der Oberfläche sind Land auf vier Kontinenten, getrennt von flachen Schelfmeeren und Inselketten – ideale Bedingungen für interkontinentale biologische Verbindungsgewebe."
@@ -973,7 +973,9 @@
           "titel": "Biosphäre",
           "text": [
             "Seyvar III besitzt eine eigenständige kohlenstoffbasierte Biosphäre mit Pflanzen, Tieren, pilzartigen Zersetzern, Mikroben, aquatischen und unterirdischen Gemeinschaften, Symbionten und Parasiten. Energie gewinnt sie über Licht und chemische Stoffwechselwege."
-          ]
+          ],
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Seyvar3.png",
+          "bildtext": "Gebirgsbecken mit ausgedehnten biophäridischen Gewebeflächen"
         },
         {
           "titel": "Flora",
@@ -1029,7 +1031,9 @@
               "Lebensweise",
               "Überwiegend stationär"
             ]
-          ]
+          ],
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Zeremonielle Biophäriden im lebenden Tal-4.png",
+          "bildtext": "Kompakte Entwicklungsform vor einer bewohnten Organlandschaft"
         }
       ]
     },
@@ -1038,6 +1042,14 @@
       "icon": "▥",
       "intro": "Zivilisation von Seyvar III.",
       "abschnitte": [
+        {
+          "titel": "Biolumineszente Lagunenstadt",
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Biolumineszente Alien-Lagunenstadt-6.png",
+          "bildtext": "Eine Siedlung in einer geschützten Lagunenregion",
+          "text": [
+            "Regionale Siedlungen ergänzen die biologischen Strukturen der Biophäriden. Lebende Landschaften bleiben zugleich Lebensraum und Teil eines individuellen Organismus."
+          ]
+        },
         {
           "titel": "Zivilisation",
           "text": [
@@ -1131,9 +1143,54 @@
       "intro": "Medienarchiv von Seyvar III.",
       "abschnitte": [
         {
-          "titel": "Seyvar III aus dem All",
-          "bild": true,
-          "bildtext": "Seyvar III – Welt der Organlandschaften"
+          "titel": "Seyvar III – Lebendes Tal",
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Seyvar III_ Das lebendige Tal-1.png",
+          "bildtext": "Seyvar III – Lebendes Tal"
+        },
+        {
+          "titel": "Seyvar III bei Nacht",
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Biolumineszentes Seyvar III bei Nacht-4.png",
+          "bildtext": "Seyvar III bei Nacht"
+        },
+        {
+          "titel": "Lebende Kathedralen",
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Lebendige Kathedralen von Seyvar III-1.png",
+          "bildtext": "Lebende Kathedralen"
+        },
+        {
+          "titel": "Tal aus lebenden Membranen",
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Außerirdisches Tal aus lebenden Membranen-3.png",
+          "bildtext": "Tal aus lebenden Membranen"
+        },
+        {
+          "titel": "Biophäridische Organlandschaften",
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Biolumineszentes Tal der Biophäriden-3.png",
+          "bildtext": "Biophäridische Organlandschaften"
+        },
+        {
+          "titel": "Lagunenstadt",
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Biolumineszente Alien-Lagunenstadt-6.png",
+          "bildtext": "Lagunenstadt"
+        },
+        {
+          "titel": "Landschaft des Wissens",
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Biolumineszente Landschaft des Wissens-5.png",
+          "bildtext": "Landschaft des Wissens"
+        },
+        {
+          "titel": "Lebendige Kathedrale",
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Biophäriden_ Lebendige Kathedrale von Seyvar III-2.png",
+          "bildtext": "Lebendige Kathedrale"
+        },
+        {
+          "titel": "Kosmische Ansicht",
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Kosmische Landschaft eines lebenden Alienplaneten-2.png",
+          "bildtext": "Kosmische Ansicht"
+        },
+        {
+          "titel": "Zeremonie im lebenden Tal",
+          "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Zeremonielle Biophäriden im lebenden Tal-4.png",
+          "bildtext": "Zeremonie im lebenden Tal"
         }
       ]
     }

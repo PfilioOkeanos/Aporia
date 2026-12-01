@@ -240,7 +240,7 @@ ${BILDER.length ? `            <section class="${P}-panel ${P}-block ${P}-karuss
 
     // ---------- Routen, Übersichtskarte ----------
     routenSetzen(R0, S, AKTIV);
-    if (karte) karteAktualisieren(gruppe, karte, { R0, S, bild: BILDER[0]?.datei, werte });
+    if (karte) karteAktualisieren(gruppe, karte, { R0, S, bild: BILDER[0]?.datei, werte, karteDaten: cfg.karteDaten });
     return { NAME, seiten: SEITEN.length, info: infoDateien.length, kapitel: stand.reduce((n, [, x]) => n + x, 0), bilder: BILDER.length, klaenge: KLANG.reduce((n, k) => n + k.anzahl, 0), videos: videos.length };
 }
 
@@ -266,13 +266,20 @@ function fuelleWerte(werte, fakten) {
     });
 }
 // Übersichtskarte: Link setzen, Platzhalterbild durch eigenes Bild ersetzen, Werte aus dem Kurzprofil übernehmen
-function karteAktualisieren(gruppe, karte, { R0, S, bild, werte }) {
+function karteAktualisieren(gruppe, karte, { R0, S, bild, werte, karteDaten = {} }) {
     const f = path.join(ROOT, "inhalte/spezies", gruppe, GRUPPEN[gruppe].uebersicht);
     let t = fs.readFileSync(f, "utf8");
     let b = karte.block;
     const vonKarte = "inhalte/spezies/" + gruppe + "/" + GRUPPEN[gruppe].uebersicht;
     b = b.replace(/<a data-route="([^"]+)">Dossier öffnen/, (m, r) => `<a href="${rel(vonKarte, S + "/hauptseite/Spezies.html")}" data-route="${r}">Dossier öffnen`);
     if (bild && /Spezies_%C3%BCbersicht|Spezies_übersicht/.test((b.match(/<img src="([^"]+)"/) ?? [])[1] ?? "")) b = b.replace(/<img src="[^"]+"/, `<img src="${rel(vonKarte, bild)}"`);
+    if (karteDaten.welt) b = b.replace(/data-world="[^"]*"/, `data-world="${esc(karteDaten.welt)}"`);
+    if (karteDaten.habitat) b = b.replace(/data-habitat="[^"]*"/, `data-habitat="${esc(karteDaten.habitat)}"`);
+    if (karteDaten.untertitel) b = b.replace(/(<div class="species-card-copy"><p>)[\s\S]*?(<\/p>)/, `$1${esc(karteDaten.untertitel)}$2`);
+    for (const [feld, wert] of Object.entries(karteDaten.fakten ?? {})) {
+        const escapedFeld = feld.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        b = b.replace(new RegExp(`(<div><dt>${escapedFeld}<\\/dt><dd>)[^<]*(<\\/dd><\\/div>)`), `$1${esc(wert)}$2`);
+    }
     for (const [feld, wert] of werte) if (wert !== "Offen") b = b.replace(new RegExp(`<div><dt>${feld}</dt><dd>Offen</dd></div>`), () => `<div><dt>${feld}</dt><dd>${wert}</dd></div>`);
     if (b !== karte.block) { t = t.split(karte.block).join(b); fs.writeFileSync(f, t); }
 }

@@ -1,0 +1,68 @@
+/* Biophäriden: lebende Landschaften, feine Gewebestrukturen und warmes Zelllicht. */
+.biophariden.st-hauptseite .st-hero {
+    min-height: clamp(24rem, 42cqi, 38rem);
+    border-color: color-mix(in srgb, var(--st-linie-hell) 48%, transparent);
+    background: #07120f;
+}
+
+.biophariden.st-hauptseite .st-hero-bild {
+    width: 100% !important;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 48%;
+    opacity: .78;
+    mask-image: linear-gradient(90deg, #000 12%, #000 58%, transparent 100%);
+}
+
+.biophariden.st-hauptseite .st-hero-text {
+    max-width: 48rem;
+    padding: clamp(1.25rem, 4vw, 3.5rem);
+    background: linear-gradient(90deg, rgb(5 15 12 / 88%), rgb(5 15 12 / 62%) 72%, transparent);
+    border-left: 2px solid var(--st-violett);
+}
+
+.biophariden.st-hauptseite .st-unterzeile {
+    max-width: 36rem;
+    color: #d3e2d5;
+}
+
+.biophariden.st-hauptseite .st-thema {
+    min-height: clamp(15rem, 23cqi, 21rem);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.biophariden.st-hauptseite .st-thema-bild {
+    object-position: center;
+    filter: saturate(.88) contrast(1.05);
+}
+
+.biophariden.st-hauptseite .st-karussell-block {
+    border-color: color-mix(in srgb, var(--st-violett) 34%, transparent);
+}
+
+@container (max-width: 640px) {
+    .biophariden.st-hauptseite .st-hero {
+        min-height: 34rem;
+        align-items: end;
+    }
+
+    .biophariden.st-hauptseite .st-hero-bild {
+        width: 100% !important;
+        object-position: 53% center;
+        opacity: .64;
+        mask-image: linear-gradient(180deg, #000 4%, #000 47%, transparent 100%);
+    }
+
+    .biophariden.st-hauptseite .st-hero-text {
+        width: 100%;
+        padding: 1.25rem;
+        background: linear-gradient(0deg, rgb(5 15 12 / 96%), rgb(5 15 12 / 76%) 78%, transparent);
+        border-left: 0;
+        border-top: 2px solid var(--st-violett);
+    }
+
+    .biophariden.st-hauptseite .st-thema {
+        min-height: 16rem;
+    }
+}
