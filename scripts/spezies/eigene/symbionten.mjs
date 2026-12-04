@@ -119,9 +119,10 @@ B.medienSeite(B.S_.medien, { bilder: ALLE, klang: KLANG, modellRegion: "wirt", t
                 <a ${L("biologie")}>Wirtsverbindung</a>
                 <a ${L("forschung")}>Forschung</a>
             </nav>
-            <section class="${P}-panel ${P}-block ${P}-karussell-block" id="bildarchiv" aria-labelledby="bildarchiv-titel">
+            <!-- Bildarchiv nur auf der Medienseite (online im Repo Aporia-Medien) – hier nur der Verweis -->
+            <section class="${P}-panel ${P}-block ${P}-leiste" id="bildarchiv" aria-labelledby="bildarchiv-titel">
                 ${B.titel("Bildarchiv: Symbionten und ihre Wirte", BILDER.length + " Motive", "▣", "bildarchiv-titel")}
-                ${B.karussell(f, ALLE, { buehne: true, filter: true, autoplay: 7000, texte: TEXTE })}
+                <p class="${P}-archiv-hinweis"><span>Alle Bilder stehen in der Bildgalerie der Medienseite.</span><a class="${P}-mehr" ${L("medien")}>Zur Bildgalerie →</a></p>
             </section>
             ${B.dossierSteckbrief(s, { datei: "Allgemein/allgemein", steckbrief: ["Identifikation"], beschreibung: ["Grundbeschreibung"], mehr: "allgemeines" })}
             <!-- Themenbereiche entfallen: dieselben Ziele stehen in der Reiter-Leiste (zweite Leiste) -->

@@ -208,6 +208,11 @@ html:has(dialog.mm-zoom[open]) { overflow: hidden; }
 .mm-dossier-raster .mm-fakten > div { grid-template-columns: minmax(8rem, .7fr) minmax(0, 1.3fr); }
 @container (max-width: 820px) { .mm-dossier-raster { grid-template-columns: minmax(0, 1fr); } }
 
+/* Bildeinschub zwischen Kapiteln: visuelle Verstärkung, kein Archiv (Bildarchiv nur auf der Medienseite) */
+.mm-einschub { margin: 0; border-radius: 14px; overflow: hidden; border: 1px solid color-mix(in srgb, var(--mm-linie) 30%, transparent); background: #060404; }
+.mm-einschub img { display: block; width: 100%; max-height: min(58vh, 34rem); object-fit: cover; }
+.mm-archiv-hinweis { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: baseline; justify-content: space-between; }
+
 /* Karussell: Tafeln vollständig zeigen */
 .mm-karussell-block .mm-h2 { margin-bottom: .6rem !important; }
 .mm-dossier .karussell-bild img { object-fit: contain; background: #060404; }

@@ -223,9 +223,10 @@ ${RECHTE.map((r) => `                    <li>${esc(r)}</li>`).join("\n")}
                 </aside>
             </div>
             <!-- Themenbereiche entfallen: dieselben Ziele stehen in der Reiter-Leiste (zweite Leiste) -->
-            <section class="${P}-panel ${P}-block ${P}-karussell-block ${P}-abschnitt" id="bildarchiv" aria-labelledby="bildarchiv-titel">
+            <!-- Bildarchiv nur auf der Medienseite (online im Repo Aporia-Medien) – hier nur der Verweis -->
+            <section class="${P}-panel ${P}-block ${P}-leiste ${P}-abschnitt" id="bildarchiv" aria-labelledby="bildarchiv-titel">
                 ${B.titel("Bildarchiv", ALLE.length + " Motive", "▣", "bildarchiv-titel")}
-                ${B.karussell(f, ALLE, { buehne: true, filter: true, autoplay: 7000, texte: TEXTE })}
+                <p class="${P}-archiv-hinweis"><span>Alle Bilder stehen in der Bildgalerie der Medienseite.</span><a class="${P}-mehr" ${L("medien")}>Zur Bildgalerie →</a></p>
             </section>
             <div class="${P}-layout ${P}-layout--fuss">
                 <div class="${P}-inhalt">

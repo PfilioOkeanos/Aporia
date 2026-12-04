@@ -90,6 +90,8 @@ export function erstelle(cfg) {
     const bild = (b) => typeof b === "string" ? b : b.datei;
     const ROUTE = (s) => R0 + s.suffix;
     const S_ = Object.fromEntries(SEITEN.map((s) => [s.key, s]));
+    const gezeigt = new Set();   // Bilder, die außerhalb der Medienseite schon verwendet sind (kein Bild doppelt)
+    const kopfReserviert = new Set(SEITEN.map((s) => s.titelbild).filter((b) => b && !b.region).map(bild));
     // Gruppe für den Archivpfad (Standard: Biologische Spezies)
     const G = cfg.GRUPPE ?? { name: "Biologische Spezies", route: "spezies-biological", uebersicht: "inhalte/spezies/Biologische Spezies/Übersichtsseite biologische spezies/Uebersicht.html" };
 
@@ -240,6 +242,17 @@ ${links.map(([h, t, u, r = ""]) => `                        <li><a href="${h}" $
     }
     function reiterSeite(s, { jsZusatz = "" } = {}) {
         const k = kapitelVon(s);
+        // Bildarchiv nur auf der Medienseite: eine alte Galerie-Liste (s.galerie, eigene Bauskripte) wird zu höchstens
+        // zwei Einschüben; Bilder, die schon auf einer anderen Seite dieser Spezies stehen, werden übersprungen.
+        // Kopfbilder aller Seiten sind vorab reserviert; ein schon gezeigtes Kopfbild wird durch ein freies Bild der Galerie ersetzt
+        // (nur wenn die Spezies kein freies Bild mehr hat, bleibt das Kopfbild als Hintergrund doppelt).
+        const frei = (b) => b && !b.region && !kopfReserviert.has(bild(b)) && !gezeigt.has(bild(b));
+        if (s.titelbild && !s.titelbild.region && gezeigt.has(bild(s.titelbild))) s.titelbild = (s.galerie ?? []).find(frei) ?? s.titelbild;
+        if (s.titelbild && !s.titelbild.region) gezeigt.add(bild(s.titelbild));
+        if (!s.einschuebe && s.galerie?.length) {
+            s.einschuebe = [];
+            for (const b of s.galerie) { if (s.einschuebe.length >= 2) break; if (frei(b)) { s.einschuebe.push(b); gezeigt.add(bild(b)); } }
+        }
         // Bildeinschübe (s.einschuebe): gleichmäßig zwischen die Kapitel verteilt, nie vor dem ersten
         const einschub = (b) => `                    <figure class="${P}-einschub"><img src="${rel(s.file, bild(b))}" alt="${esc(b.titel)}" loading="lazy" decoding="async"></figure>`;
         const nachKapitel = new Map((s.einschuebe ?? []).map((b, j, a) => [Math.max(0, Math.round((j + 1) * k.length / (a.length + 1)) - 1), b]));
@@ -247,11 +260,10 @@ ${links.map(([h, t, u, r = ""]) => `                        <li><a href="${h}" $
             `            <div class="${P}-layout">
                 <div class="${P}-inhalt">
 ${k.map((x, i) => karte(x, i === 0 || (k.length <= 3)) + (nachKapitel.has(i) && i < k.length - 1 ? "\n" + einschub(nachKapitel.get(i)) : "")).join("\n")}
-                    ${s.galerie?.length ? galerie(s, s.galerie) : ""}
                     ${verknuepfungen(s)}
                     ${blaettern(s)}
                 </div>
-                ${sprung([...k, ...(s.galerie?.length ? [{ id: "galerie", nr: "▣", titel: "Bilder" }] : [])])}
+                ${sprung(k)}
             </div>
 ` + fuss();
         write(s.file, html);

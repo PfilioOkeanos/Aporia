@@ -217,3 +217,8 @@ html:has(dialog.pl-zoom[open]) { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
     .plasmoiden *, .plasmoiden *::before, .plasmoiden *::after { animation: none !important; transition: none !important; }
 }
+
+/* Bildeinschub zwischen Kapiteln: visuelle Verstärkung, kein Archiv (Bildarchiv nur auf der Medienseite) */
+.pl-einschub { margin: 0; border-radius: 14px; overflow: hidden; border: 1px solid var(--pl-linie); background: #04050c; }
+.pl-einschub img { display: block; width: 100%; max-height: min(58vh, 34rem); object-fit: cover; }
+.pl-archiv-hinweis { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: baseline; justify-content: space-between; color: var(--pl-leise); }

@@ -164,9 +164,10 @@ ${DATEN.map(([a, b]) => `                        <div><dt><span aria-hidden="tru
             </div>
             ${B.dossierSteckbrief(s, { datei: "Allgemein/Allgemeines", steckbrief: ["Steckbrief"], beschreibung: ["Grundbeschreibung"], mehr: "biologie" })}
             <!-- Themenbereiche entfallen: dieselben Ziele stehen in der Reiter-Leiste (zweite Leiste) -->
-            <section class="${P}-panel ${P}-block ${P}-karussell-block" id="bildarchiv" aria-labelledby="bildarchiv-titel">
+            <!-- Bildarchiv nur auf der Medienseite (online im Repo Aporia-Medien) – hier nur der Verweis -->
+            <section class="${P}-panel ${P}-block ${P}-leiste" id="bildarchiv" aria-labelledby="bildarchiv-titel">
                 ${B.titel("Bildarchiv", ALLE.length + " Bilder", "▣", "bildarchiv-titel")}
-                ${B.karussell(f, ALLE, { buehne: true, filter: true, autoplay: 7000, texte: { Designtafel: "Designvorlage der Spezies", Dossiertafeln: "Dossiertafel aus dem Bildarchiv", "Szenen & Porträts": "Szene aus dem Bildarchiv", "Charakterentwürfe": "Charakterentwurf aus dem Bildarchiv" } })}
+                <p class="${P}-archiv-hinweis"><span>Alle Bilder stehen in der Bildgalerie der Medienseite.</span><a class="${P}-mehr" ${L("medien")}>Zur Bildgalerie →</a></p>
             </section>
             <section class="${P}-panel ${P}-block ${P}-klangleiste" aria-labelledby="klang-titel">
                 ${B.titel("Klangarchiv", klangAnzahl + " Klänge", "♪", "klang-titel")}

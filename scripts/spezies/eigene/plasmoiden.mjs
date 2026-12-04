@@ -258,18 +258,27 @@ const daten = {};
 for (const s of SEITEN) if (s.quelle) daten[s.key] = kapitel(INFO + "/" + s.quelle);
 
 // ---------- Hauptreiter ----------
+// Bildarchiv nur auf der Medienseite: je Reiter höchstens zwei Einschübe aus s.galerie, kein Bild doppelt
+const gezeigt = new Set(SEITEN.map((s) => s.titelbild).filter((b) => b && !b.region).map((b) => b.datei));
+function einschuebe(s) {
+    const liste = [];
+    for (const b of s.galerie ?? []) { if (liste.length >= 2) break; if (b && !gezeigt.has(b.datei)) { liste.push(b); gezeigt.add(b.datei); } }
+    return liste;
+}
 function reiterSeite(s) {
     const k = daten[s.key];
+    const bilder = einschuebe(s);
+    const nach = new Map(bilder.map((b, j) => [Math.max(0, Math.round((j + 1) * k.length / (bilder.length + 1)) - 1), b]));
+    const einschub = (b) => `                    <figure class="pl-einschub"><img src="${rel(s.file, b.datei)}" alt="${esc(b.titel)}" loading="lazy" decoding="async"></figure>`;
     const html = kopf(s) + hero(s) + reiter(s) +
         `            <div class="pl-layout">
                 <div class="pl-inhalt">
-${k.map((x, i) => karte(x, i === 0)).join("\n")}
-                    ${galerie(s, s.galerie)}
+${k.map((x, i) => karte(x, i === 0) + (nach.has(i) && i < k.length - 1 ? "\n" + einschub(nach.get(i)) : "")).join("\n")}
                     ${verknuepfungen(s)}
                     ${quelle(s.quelle)}
                     ${blaettern(s)}
                 </div>
-                ${sprung([...k, { id: "galerie", nr: "▣", titel: "Bilder" }])}
+                ${sprung(k)}
             </div>
 ` + fuss();
     write(s.file, html);
@@ -420,9 +429,10 @@ ${varianten.map((v) => `                    ${klapp(esc(v.titel.replace(/^\d+(\.
                 </div>
                 <a class="pl-mehr" href="${P("entwicklung")}#${finde(en, "Genetische Variation").id}" data-route="${R("entwicklung")}" data-route-fragment="${finde(en, "Genetische Variation").id}">Zu den Varianten in der Entwicklung →</a>
             </section>
-            <section class="pl-panel pl-block pl-karussell-block" id="bildarchiv" aria-labelledby="bildarchiv-titel">
+            <!-- Bildarchiv nur auf der Medienseite (online im Repo Aporia-Medien) – hier nur der Verweis -->
+            <section class="pl-panel pl-block" id="bildarchiv" aria-labelledby="bildarchiv-titel">
                 ${titel("Bildarchiv", ALLE.length + " Bilder", "▣", "bildarchiv-titel")}
-                ${karussell(f, ALLE, { buehne: true, filter: true, autoplay: 7000, texte: { Designtafel: "Offizielle Designvorlage der Spezies", Konzepttafeln: "Konzepttafel aus dem Bildarchiv", "Piratenentwürfe": "Charakterentwurf aus dem Bildarchiv" } })}
+                <p class="pl-archiv-hinweis"><span>Alle Bilder stehen in der Bildgalerie der Medienseite.</span><a class="pl-mehr" href="${P("medien")}" data-route="${R("medien")}">Zur Bildgalerie →</a></p>
             </section>
             <!-- Themenbereiche entfallen: dieselben Ziele stehen in der Reiter-Leiste (zweite Leiste) -->
             <section class="pl-welt" aria-labelledby="welt-titel">

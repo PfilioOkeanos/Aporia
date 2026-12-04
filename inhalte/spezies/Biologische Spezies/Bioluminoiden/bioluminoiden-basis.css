@@ -208,6 +208,11 @@ html:has(dialog.bl-zoom[open]) { overflow: hidden; }
 .bl-dossier-raster .bl-fakten > div { grid-template-columns: minmax(8rem, .7fr) minmax(0, 1.3fr); }
 @container (max-width: 820px) { .bl-dossier-raster { grid-template-columns: minmax(0, 1fr); } }
 
+/* Bildeinschub zwischen Kapiteln: visuelle Verstärkung, kein Archiv (Bildarchiv nur auf der Medienseite) */
+.bl-einschub { margin: 0; border-radius: 14px; overflow: hidden; border: 1px solid color-mix(in srgb, var(--bl-linie) 30%, transparent); background: #04050a; }
+.bl-einschub img { display: block; width: 100%; max-height: min(58vh, 34rem); object-fit: cover; }
+.bl-archiv-hinweis { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: baseline; justify-content: space-between; }
+
 /* Karussell: Tafeln vollständig zeigen */
 .bl-karussell-block .bl-h2 { margin-bottom: .6rem !important; }
 .bl-dossier .karussell-bild img { object-fit: contain; background: #04050a; }
