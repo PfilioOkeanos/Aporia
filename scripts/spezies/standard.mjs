@@ -115,6 +115,9 @@ export function baueStandard(cfg) {
     const bildDateien = walk(path.join(ROOT, A)).filter((f) => /\.(png|jpe?g|webp)$/i.test(f)).map((f) => path.relative(ROOT, f).replace(/\\/g, "/")).sort((a, b) => a.localeCompare(b, "de", { numeric: true }));
     const kategorie = (d) => { const o = d.slice(A.length + 1).split("/")[0]; return /^design/i.test(o) ? "Designtafeln" : /gesamt/i.test(o) ? "Gesamtdarstellung" : o.includes(".") ? "Bildarchiv" : o.replace(/[_-]+/g, " ").replace(/^\w/, (c) => c.toUpperCase()); };
     const BILDER = bildDateien.map((d) => ({ datei: d, titel: path.posix.basename(d).replace(/\.\w+$/, "").replace(/[_]+/g, " ").replace(/\s*-\d+$/, "").replace(/\s+/g, " ").trim(), kategorie: kategorie(d) }));
+    // ohne Titelmotiv: Gesamtdarstellungen zuerst (Titelbild der Hauptseite und Bild der Übersichtskarte), keine Designblätter
+    const istGesamt = (x) => Number(/\/gesamtdarstellung\//i.test(x.datei) && !/design/i.test(x.datei.split("/").pop()));
+    if (!cfg.titelmotiv) BILDER.sort((a, b) => istGesamt(b) - istGesamt(a));
     if (cfg.titelmotiv) BILDER.sort((a, b) => Number(b.datei.endsWith("/" + cfg.titelmotiv)) - Number(a.datei.endsWith("/" + cfg.titelmotiv)));
     const KLANG = klaengeFinden(AUDIO);
     const videos = walk(path.join(ROOT, VIDEO)).filter((f) => /\.(mp4|webm|mov)$/i.test(f)).map((f) => ({ title: path.basename(f).replace(/\.\w+$/, "").replace(/[_]+/g, " "), src: "../../" + path.relative(ROOT, f).replace(/\\/g, "/") }));

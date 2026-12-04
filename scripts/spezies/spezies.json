@@ -75,10 +75,10 @@
         "medien": "gesamtdarstellung"
       }
     },
-    { "gruppe": "Gigantische Lebensformen", "ordner": "Gravanten" },
+    { "gruppe": "Gigantische Lebensformen", "ordner": "Gravanten", "karteDaten": { "welt": "Oris" } },
     { "gruppe": "Gigantische Lebensformen", "ordner": "hydronetzwerke", "name": "Hydronetzwerke" },
     { "gruppe": "Gigantische Lebensformen", "ordner": "Kontinentaliden" },
-    { "gruppe": "Gigantische Lebensformen", "ordner": "Kryotharen" },
+    { "gruppe": "Gigantische Lebensformen", "ordner": "Kryotharen", "karteDaten": { "welt": "Morvath III" } },
     { "gruppe": "Gigantische Lebensformen", "ordner": "Lithonetzwerke" },
     { "gruppe": "Gigantische Lebensformen", "ordner": "Megakolonien" },
     {
@@ -110,6 +110,7 @@
       "titelmotiv": "Pyrokariden_Gesamt_02_Waermeaufnahme.png",
       "hauptseitenStil": "pyrokariden-hauptseite.css",
       "einleitung": "Gesamtidentität",
+      "karteDaten": { "welt": "Thyrrae I" },
       "quellen": {
         "allgemeines": ["Allgemein/allgemein.md", "01_Speziesdaten/speziesdaten.md"],
         "entwicklung": ["02_Geschichte_Entwicklung/entwicklung.md"],
@@ -130,7 +131,38 @@
         "medien": "gesamtdarstellung"
       }
     },
-    { "gruppe": "Gigantische Lebensformen", "ordner": "Radikalen" },
+    {
+      "gruppe": "Gigantische Lebensformen", "ordner": "Radikalen",
+      "farbton": 272, "zweitton": 200,
+      "titelmotiv": "Radikalen_Urform_01_Versetzte-Kavernenringe.png",
+      "hauptseitenStil": "radikalen-hauptseite.css",
+      "einleitung": "Zusammenfassung der Speziesidentität",
+      "karteDaten": {
+        "welt": "Ossaryn",
+        "habitat": "Unterirdische Hohlräume, ausgedehnte Spaltensysteme und geschützte Oberflächenregionen",
+        "untertitel": "Die lebenden Anomalien. Anomal-biologische Makroorganismen, deren Körper sich mit Ringorganen, Membranen und Resonanzfeldern über kilometerweite Räume erstrecken.",
+        "fakten": { "Lebensraum": "Unterirdische Hohlräume, ausgedehnte Spaltensysteme und geschützte Oberflächenregionen" }
+      },
+      "quellen": {
+        "allgemeines": ["Allgemein/Allgemein.md", "01_Speziesdaten/speziesdaten.md"],
+        "entwicklung": ["02_Geschichte_Entwicklung/entwicklung.md"],
+        "geschichte": ["02_Geschichte_Entwicklung/geschichte.md"],
+        "heimatwelt": ["05_Heimatwelt/heimatwelt-referenz.md", "Sternensystem/Sternensystem.md"]
+      },
+      "bildordnerJeReiter": {
+        "allgemeines": "gesamtdarstellung/.",
+        "biologie": "biologie/anatomie",
+        "entwicklung": "entwicklungsstadien",
+        "heimatwelt": "Heimatplanet",
+        "gesellschaft": "gesamtdarstellung/Hochform",
+        "politik": "gesamtdarstellung/Hochform",
+        "geschichte": "entwicklungsstadien",
+        "gameplay": "gesamtdarstellung/Hochform",
+        "forschung": "Forschung",
+        "technologien": "Technologie",
+        "medien": "gesamtdarstellung"
+      }
+    },
     {
       "gruppe": "Gigantische Lebensformen", "ordner": "Schwarmarchen",
       "farbton": 212, "zweitton": 28,

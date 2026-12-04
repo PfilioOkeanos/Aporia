@@ -29,7 +29,9 @@ const MOTIVE = alle.filter((x) => /-\d+\.png$/.test(x)).sort((a, b) => nr(a) - n
 const dnr = (x) => (x.match(/design(A\d)/) ?? [0, ""])[1] + String((x.match(/\((\d+)\)/) ?? [0, 0])[1]).padStart(2, "0");
 const DESIGNS = alle.filter((x) => /designA\d/.test(x)).sort((a, b) => dnr(a).localeCompare(dnr(b))).map((x) => ({ datei: G + x, titel: `Entwurf ${/A2/.test(x) ? "A2" : "A3"} · ${Number((x.match(/\((\d+)\)/) ?? [0, 0])[1]) + 1}`, kategorie: "Designentwürfe" }));
 const REFS = alle.filter((x) => /\.jpe?g$/i.test(x)).map((x, i) => ({ datei: G + x, titel: `Stimmungsreferenz ${i + 1}`, kategorie: "Referenzen" }));
-const ALLE = [...MOTIVE, ...DESIGNS, ...REFS];
+// weitere Bilder ohne Nummer/Entwurfskennung (z. B. Übersichtstafeln) – nur auf der Medienseite
+const UEBERSICHTEN = alle.filter((x) => /\.(png|webp)$/i.test(x) && !/-\d+\.png$/.test(x) && !/designA\d/.test(x)).map((x) => ({ datei: G + x, titel: x.replace(/\.(png|webp)$/i, "").replace(/^Aporia_\s*/i, ""), kategorie: "Übersichten" }));
+const ALLE = [...MOTIVE, ...DESIGNS, ...UEBERSICHTEN, ...REFS];
 if (MOTIVE.length < 10 || DESIGNS.length < 10) throw new Error("Bilder fehlen");
 const M = (teil) => { const b = MOTIVE.find((x) => x.datei.includes(teil)); if (!b) throw new Error("Bild fehlt: " + teil); return b; };
 const HERO = M("Basaltwände"), D = (n) => DESIGNS[n];

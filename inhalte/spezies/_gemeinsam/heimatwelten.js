@@ -335,7 +335,7 @@ export const HEIMATWELTEN = {
         "welt": "Seyvar III",
         "ordner": "seyvar-iii",
         "dossier": "inhalte/himmelskoerper/planeten/details/seyvar-iii/hauptseite/index.html",
-        "bild": "assets/bilder/Himmelskörper/Gesteinsplaneten/seyvar-iii/hauptseite/kompakter-felsplanet-im-schwarzen-all-0c9f0b81c3.webp",
+        "bild": "assets/bilder/Alle Spezies+Übersicht/Gigantische Lebensformen/Biophäriden/Heimatplanet/Seyvar III_ Das lebendige Tal-1.png",
         "system": "nhalyss-stern",
         "systemName": "Seyvar-System",
         "stern": "Seyvar",

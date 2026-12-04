@@ -1,0 +1,89 @@
+/* Radikalen: schwebende Membranringe, Resonanzfelder und Kavernenlicht – Violett (Membran) und Kühlblau (Feld) wie im Speziesdossier.
+   Von Hand gepflegt, vom Spezies-Baukasten nur eingebunden (spezies.json → hauptseitenStil). */
+.radikalen.st-hauptseite {
+    --rk-membran: #b48cf0;
+    --rk-membran-hell: #e2d2ff;
+    --rk-feld: #6ec3f0;
+    --rk-grund: #07060d;
+    --rk-verlauf: linear-gradient(90deg, var(--rk-membran-hell), var(--rk-membran) 40%, var(--rk-feld));
+}
+
+/* Titel: Resonanzringe als feine Kreise über dem Kavernenbild */
+.radikalen.st-hauptseite .st-hero {
+    min-height: clamp(24rem, 42cqi, 38rem);
+    background:
+        radial-gradient(60% 80% at 78% 50%, rgb(180 140 240 / 22%), transparent 70%),
+        var(--rk-grund);
+    border-color: color-mix(in srgb, var(--rk-membran) 45%, transparent);
+    box-shadow: 0 0 70px -34px var(--rk-membran);
+}
+
+.radikalen.st-hauptseite .st-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        radial-gradient(circle at 76% 52%, transparent 0 18%, rgb(226 210 255 / 16%) 18.3% 18.6%, transparent 19%),
+        radial-gradient(circle at 76% 52%, transparent 0 29%, rgb(110 195 240 / 12%) 29.3% 29.6%, transparent 30%),
+        radial-gradient(circle at 76% 52%, transparent 0 41%, rgb(180 140 240 / 10%) 41.3% 41.6%, transparent 42%);
+    pointer-events: none;
+}
+
+.radikalen.st-hauptseite .st-hero::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 2px;
+    background: var(--rk-verlauf);
+    opacity: .8;
+    pointer-events: none;
+}
+
+.radikalen.st-hauptseite .st-hero-bild {
+    width: 100% !important;
+    object-position: center 50%;
+    filter: saturate(1.05);
+    mask-image: linear-gradient(90deg, transparent 6%, #000 48%);
+}
+
+.radikalen.st-hauptseite .st-hero-text {
+    max-width: 44rem;
+    padding: clamp(1.25rem, 4vw, 3.5rem);
+    background: linear-gradient(90deg, rgb(7 6 13 / 90%), rgb(7 6 13 / 66%) 68%, transparent);
+    border-left: 2px solid var(--rk-membran);
+}
+
+.radikalen.st-hauptseite .st-hero-text h1 {
+    color: var(--rk-membran-hell);
+    text-shadow: 0 0 30px rgb(180 140 240 / 45%);
+}
+
+/* Themenkarten wie durchscheinende Membranen */
+.radikalen.st-hauptseite .st-thema {
+    border-radius: 1.4rem;
+    overflow: hidden;
+    border-color: color-mix(in srgb, var(--rk-membran-hell) 20%, transparent);
+    background-image: linear-gradient(160deg, rgb(226 210 255 / 6%), transparent 45%);
+    transition: box-shadow .25s ease, border-color .25s ease;
+}
+
+.radikalen.st-hauptseite .st-thema:hover,
+.radikalen.st-hauptseite .st-thema:focus-within {
+    border-color: color-mix(in srgb, var(--rk-feld) 55%, transparent);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--rk-membran) 35%, transparent), 0 0 36px -14px var(--rk-feld);
+}
+
+.radikalen.st-hauptseite .st-archiv-hinweis {
+    border-image: var(--rk-verlauf) 1;
+}
+
+@container (max-width: 640px) {
+    .radikalen.st-hauptseite .st-hero { min-height: 32rem; align-items: end; }
+    .radikalen.st-hauptseite .st-hero-bild { object-position: 70% center; mask-image: linear-gradient(180deg, #000 35%, transparent 95%); }
+    .radikalen.st-hauptseite .st-hero-text { background: linear-gradient(0deg, rgb(7 6 13 / 94%) 55%, transparent); border-left: 0; border-top: 2px solid var(--rk-membran); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .radikalen.st-hauptseite .st-thema { transition: none; }
+}
