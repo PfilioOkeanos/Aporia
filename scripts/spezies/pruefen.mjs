@@ -65,7 +65,7 @@ for (const { g, s: art } of arten) {
                 if (n.length < 20) continue;
                 gesamt++;
                 // Kapitelnummer vor Überschriften („3.1 Titel“) darf auf der Seite getrennt stehen
-                const ohneNr = n.replace(/^(\d+(\.\d+)*\.?|[a-zäöü]{1,6}\d{0,3}\s+-)\s+/, "");
+                const ohneNr = n.replace(/^(\d+(\.\d+)*\.?(\s+-)?|[a-zäöü]{1,6}\d{0,3}\s+-)\s+/, "");   // „01 – Titel“: Nummer und Strich stehen getrennt vom Titel
                 if (!text.includes(n) && !text.includes(ohneNr) && !(imDossier && (dossierText.includes(n) || dossierText.includes(ohneNr) || dossier.abgedeckt.has(n)))) fehlend.push(rel + ": " + t.slice(0, 90));
             }
         }

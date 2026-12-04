@@ -77,6 +77,29 @@ export function baueBasis({ ordner, praefix, klasse, name, design, motto, farben
 .${p}-einschub img { display: block; width: 100%; max-height: min(58vh, 34rem); object-fit: cover; }
 .${p}-archiv-hinweis { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: baseline; justify-content: space-between; }
 
+/* Forschung/Technologien: Bild zum Eintrag (F01, T01 …) mit erklärender Legende */
+.${p}-nummer-bild { margin: .4rem 0 1.1rem; display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(14rem, 1fr); border-radius: 14px; overflow: hidden; border: 1px solid color-mix(in srgb, var(--${p}-linie) 35%, transparent); background: ${farben.zoombg}; scroll-margin-top: 9rem; }
+.${p}-nb-bild { position: relative; min-height: 14rem; }
+.${p}-nb-bild img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.${p}-nb-marke { position: absolute; left: .7rem; top: .7rem; padding: .2rem .55rem; border-radius: 999px; font: 700 .78rem/1.2 ui-monospace, monospace; letter-spacing: .06em; color: ${farben.bg}; background: var(--${p}-akzent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--${p}-akzent) 25%, transparent); }
+.${p}-nb-legende { display: grid; align-content: start; gap: .55rem; padding: 1rem 1.1rem; border-left: 1px solid color-mix(in srgb, var(--${p}-linie) 25%, transparent); background: linear-gradient(160deg, color-mix(in srgb, var(--${p}-akzent) 9%, transparent), transparent 60%); }
+.${p}-nb-kopf { display: flex; gap: .5rem; align-items: center; margin: 0; font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--${p}-leise); }
+.${p}-nb-code { padding: .1rem .45rem; border: 1px solid var(--${p}-akzent); border-radius: 6px; color: var(--${p}-akzent); font-family: ui-monospace, monospace; }
+.${p}-nb-legende > strong { font-size: 1.02rem; line-height: 1.3; }
+.${p}-nb-legende dl { display: grid; gap: .45rem; margin: 0; }
+.${p}-nb-legende dl > div { padding-left: .7rem; border-left: 2px solid color-mix(in srgb, var(--${p}-akzent) 55%, transparent); }
+.${p}-nb-legende dt { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--${p}-leise); }
+.${p}-nb-legende dd { margin: .1rem 0 0; font-size: .88rem; line-height: 1.45; }
+.${p}-nb-fluss { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: .4rem; margin-top: .2rem; padding: .5rem; border-radius: 10px; border: 1px dashed color-mix(in srgb, var(--${p}-akzent) 50%, transparent); color: inherit; text-decoration: none; font-size: .8rem; line-height: 1.3; }
+.${p}-nb-fluss span:last-child { text-align: right; }
+.${p}-nb-fluss b { color: var(--${p}-akzent); font-family: ui-monospace, monospace; }
+.${p}-nb-fluss i { font-style: normal; font-size: 1.2rem; color: var(--${p}-akzent); }
+.${p}-nb-fluss:hover { background: color-mix(in srgb, var(--${p}-akzent) 10%, transparent); }
+.${p}-text:has(> .${p}-nummer-bild) { max-width: none; }
+.${p}-text:has(> .${p}-nummer-bild) > :not(.${p}-nummer-bild) { max-width: 80ch; }
+@container (max-width: 760px) { .${p}-nummer-bild { grid-template-columns: minmax(0, 1fr); } .${p}-nb-bild { min-height: 0; aspect-ratio: 16 / 10; } .${p}-nb-legende { border-left: 0; border-top: 1px solid color-mix(in srgb, var(--${p}-linie) 25%, transparent); } }
+@media (max-width: 760px) { .${p}-nummer-bild { grid-template-columns: minmax(0, 1fr); } .${p}-nb-bild { min-height: 0; aspect-ratio: 16 / 10; } }
+
 /* Karussell: Tafeln vollständig zeigen */
 .${p}-karussell-block .${p}-h2 { margin-bottom: .6rem !important; }
 .${p}-dossier .karussell-bild img { object-fit: contain; background: ${farben.zoombg}; }

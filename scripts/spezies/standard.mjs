@@ -125,15 +125,34 @@ export function baueStandard(cfg) {
     // nur auf der Medienseite (sie liegt online im Repo Aporia-Medien).
     const benutzt = new Set(BILDER.length ? [BILDER[0].datei] : []);
     const nimm = (kandidaten) => { const b = kandidaten.find((x) => !benutzt.has(x.datei)); if (b) benutzt.add(b.datei); return b ?? null; };
+    // Bilder zu Forschungs- und Technologie-Einträgen: Code im Dateinamen (…_F01_…, …-t03-…). Je Code ein Bild, bevorzugt
+    // aus dem Bildordner des Reiters; diese Bilder stehen beim Eintrag und sind für Kopfbilder und Einschübe gesperrt.
+    const nummernBilder = { forschung: {}, technologien: {} };
+    for (const [key, buchstabe] of [["forschung", "F"], ["technologien", "T"]]) {
+        const ordner = cfg.bildordnerJeReiter?.[key];
+        const sortiert = [...BILDER].sort((a, b) => Number(!!ordner && b.datei.startsWith(A + "/" + ordner + "/")) - Number(!!ordner && a.datei.startsWith(A + "/" + ordner + "/")));
+        for (const b of sortiert) {
+            const m = path.posix.basename(b.datei).match(new RegExp(`(?:^|[^a-z0-9])${buchstabe}(\\d{2})(?![0-9])`, "i"));
+            const code = m && buchstabe + m[1];
+            if (code && !nummernBilder[key][code]) { nummernBilder[key][code] = b; benutzt.add(b.datei); }
+        }
+    }
     const SEITEN = [{ key: "hauptseite", suffix: "", label: "Übersicht", file: S + "/hauptseite/Spezies.html", icon: "◆" },
         ...AKTIV.map(([key, label, datei, icon, text]) => {
             const bildordner = cfg.bildordnerJeReiter?.[key];
-            const reiterbilder = bildordner ? BILDER.filter((b) => b.datei.startsWith(A + "/" + bildordner + "/")) : [];
+            // „Ordner“ = mit Unterordnern, „Ordner/.“ = nur die Bilder direkt in diesem Ordner
+            const nurDirekt = bildordner?.endsWith("/.");
+            const basis = A + "/" + (nurDirekt ? bildordner.slice(0, -2) : bildordner) + "/";
+            const reiterbilder = bildordner ? BILDER.filter((b) => b.datei.startsWith(basis) && (!nurDirekt || !b.datei.slice(basis.length).includes("/"))) : [];
             const kandidaten = reiterbilder.length ? reiterbilder : BILDER;
-            const titelbild = nimm(kandidaten);
-            const einschuebe = key === "medien" ? [] : [nimm(kandidaten), nimm(kandidaten)].filter(Boolean);
-            return { key, suffix: "-" + key, label, file: S + "/" + datei, icon, text, quellen: quellen[key], titelbild, einschuebe };
+            const nb = nummernBilder[key] && Object.keys(nummernBilder[key]).length ? nummernBilder[key] : null;
+            const titelbild = nimm(kandidaten) ?? (nb ? nimm(BILDER) : null);
+            const einschuebe = key === "medien" || nb ? [] : [nimm(kandidaten), nimm(kandidaten)].filter(Boolean);
+            return { key, suffix: "-" + key, label, file: S + "/" + datei, icon, text, quellen: quellen[key], titelbild, einschuebe, nummernBilder: nb };
         })];
+    // Forschung ↔ Technologien verweisen in der Legende aufeinander
+    const seiteVon = (k) => SEITEN.find((x) => x.key === k);
+    if (seiteVon("forschung") && seiteVon("technologien")) { seiteVon("forschung").gegenSeite = seiteVon("technologien"); seiteVon("technologien").gegenSeite = seiteVon("forschung"); }
     if (cfg.forschungszweige?.length) {
         const fs_ = SEITEN.find((s) => s.key === "forschung");
         fs_.design = [{ titel: "Forschungszweige im Weltenarchiv", quelle: cfg.forschungsquelle ?? "Info_material · " + NAME + " · Forschung", html: `<div class="${P}-zweige">${cfg.forschungszweige.map(([z, t]) => `<a href="${rel(fs_.file, FZ + "/" + z + "/index.html")}"><strong>${esc(t)}</strong><span>${esc(z.split("/")[1])}</span></a>`).join("")}</div>` }];

@@ -36,7 +36,7 @@ export function kapitel(datei, P) {
         const z = roh.trim();
         if (TITEL.test(z) || z === "---") { zu(); continue; }
         const h2 = z.match(KAP);
-        if (h2) { cur = { nr: h2[1] ?? h2[2] ?? "◇", titel: h2[3].replace(/\*\*/g, "").trim(), html: [] }; out.push(cur); zu(); continue; }
+        if (h2) { cur = { nr: h2[1] ?? h2[2] ?? "◇", titel: h2[3].replace(/\*\*/g, "").replace(/^[–—-]\s+/, "").trim(), html: [] }; out.push(cur); zu(); continue; }   // „## 01 – Titel“: Strich gehört zur Nummer
         if (!cur) { if (z) { cur = { nr: "◇", titel: "Steckbrief", html: [], vorspann: true }; out.push(cur); } else continue; }
         const ziel = cur.html;
         if (!z) { liste = ol = tabelle = null; continue; }
@@ -220,6 +220,8 @@ ${links.map(([h, t, u, r = ""]) => `                        <li><a href="${h}" $
             </header>
 `;
     }
+    // Quellenangabe: versteckte Dateinamen (.gitkeep) nur als Ordner zeigen
+    const quellName = (d) => d.replace(/\/\.[^/]*$/, "");
     // Info-Kapitel: Quelle als Dateiname oder { datei, nur: ["Titelanfang", …], hinweis } für eine Auswahl
     function infoKapitel(quellen) {
         return quellen.flatMap((q) => {
@@ -228,7 +230,7 @@ ${links.map(([h, t, u, r = ""]) => `                        <li><a href="${h}" $
             if (q.nur) liste = liste.filter((k) => q.nur.some((t) => k.titel.startsWith(t)));
             if (q.ohne) liste = liste.filter((k) => !q.ohne.some((t) => k.titel.startsWith(t)));
             if (q.kuerzel) liste = liste.filter((k) => q.kuerzel.some((p) => new RegExp(`^${p}\\d`).test(k.nr)));
-            return liste.map((k) => ({ ...k, html: k.html + `\n<p class="${P}-quelle">Quelle: Info_material · ${esc(NAME)} · ${esc(datei)}${q.hinweis ? " · " + esc(q.hinweis) : ""}</p>` }));
+            return liste.map((k) => ({ ...k, html: k.html + `\n<p class="${P}-quelle">Quelle: Info_material · ${esc(NAME)} · ${esc(quellName(datei))}${q.hinweis ? " · " + esc(q.hinweis) : ""}</p>` }));
         });
     }
     const eindeutig = (liste) => { const n = {}; return liste.map((k) => { n[k.id] = (n[k.id] ?? 0) + 1; return n[k.id] > 1 ? { ...k, id: k.id + "-" + n[k.id] } : k; }); };
@@ -240,8 +242,67 @@ ${links.map(([h, t, u, r = ""]) => `                        <li><a href="${h}" $
         if (!info.length) liste.push({ nr: "…", id: "noch-offen", titel: design.length ? "Weitere Inhalte" : s.label, html: `<p class="${P}-offen">Noch nicht ausgearbeitet.</p>${s.quellen?.length ? `\n<p class="${P}-quelle">Vorgesehene Infodateien (noch ohne Text): ${s.quellen.map((q) => esc(q)).join(" · ")}</p>` : ""}` });
         return liste;
     }
+    // ---------- Forschung und Technologien: Bild zu jedem Eintrag (F01 …, T01 …) mit erklärender Legende ----------
+    // s.nummernBilder = { F01: bild, … } (aus den Dateinamen), s.gegenSeite = Seite der Gegenstücke (Forschung ↔ Technologien).
+    // Einträge stehen als eigenes Kapitel („## F01 – …“) oder als Zwischentitel in einem Kapitel („### F01 – …“).
+    const codeAus = (l, n) => l.toUpperCase() + String(Number(n)).padStart(2, "0");
+    function nummernFigur(s, code, titel, inhalt) {
+        const b = s.nummernBilder?.[code];
+        if (!b) return "";
+        const text = (re) => ((inhalt.match(re) ?? [])[1] ?? "").replace(/<[^>]+>/g, "").trim();
+        const kat = text(/<dt>Kategorie<\/dt><dd>([\s\S]*?)<\/dd>/);
+        const istF = code[0] === "F";
+        const nachTitel = (namen) => text(new RegExp(`<h3>(?:${namen})[^<]*<\\/h3>\\s*<(?:ul>\\s*<li|p)>([\\s\\S]*?)<\\/(?:li|p)>`));
+        const imBild = nachTitel(istF ? "Forschungsgegenstand|Untersuchungsgegenstand|Ziel" : "Funktion|Zweck");
+        const ort = nachTitel(istF ? "Forschungsort|Ort" : "Bauform|Einsatzort");
+        const g = istF ? "T" : "F";
+        const ref = inhalt.replace(/<[^>]+>/g, " ").match(new RegExp(`\\b${g}(\\d{1,3})\\s+[–-]\\s+([^.;\\n]+?)(?=\\s{2,}|[.;]|$)`));
+        const gs = s.gegenSeite;
+        const fluss = ref && gs ? `<a class="${P}-nb-fluss" href="${rel(s.file, gs.file)}#nr-${codeAus(g, ref[1]).toLowerCase()}" data-route="${ROUTE(gs)}" data-route-fragment="nr-${codeAus(g, ref[1]).toLowerCase()}"><span><b>${code}</b> ${istF ? "Forschung" : "Technologie"}</span><i aria-hidden="true">${istF ? "→" : "←"}</i><span><b>${codeAus(g, ref[1])}</b> ${esc(ref[2].trim())}</span></a>` : "";
+        return `<figure class="${P}-nummer-bild" id="nr-${code.toLowerCase()}">
+<div class="${P}-nb-bild"><img src="${rel(s.file, bild(b))}" alt="${esc(code + " – " + titel)}" loading="lazy" decoding="async"><span class="${P}-nb-marke" aria-hidden="true">${code}</span></div>
+<figcaption class="${P}-nb-legende"><p class="${P}-nb-kopf"><span class="${P}-nb-code">${code}</span>${kat ? esc(kat) : istF ? "Forschung" : "Technologie"}</p><strong>${titel}</strong>${imBild || ort ? `<dl>${imBild ? `<div><dt>Im Bild</dt><dd>${esc(imBild)}</dd></div>` : ""}${ort ? `<div><dt>${istF ? "Forschungsort" : "Bauform"}</dt><dd>${esc(ort)}</dd></div>` : ""}</dl>` : ""}${fluss}</figcaption>
+</figure>`;
+    }
+    function mitNummernBildern(s, x) {
+        if (!s.nummernBilder) return x;
+        let html = x.html;
+        const m = String(x.nr).match(/^([FT])(\d{1,3})$/i);
+        if (m) {   // Bildtafel nach den Einleitungszeilen (Kicker), vor dem eigentlichen Text
+            const kicker = (html.match(new RegExp(`^(?:\\s*<p class="${P}-kicker">[\\s\\S]*?<\\/p>)+`)) ?? [""])[0];
+            html = kicker + "\n" + nummernFigur(s, codeAus(m[1], m[2]), esc(x.titel), html) + "\n" + html.slice(kicker.length);
+        }
+        html = html.replace(/<h3>([FT])(\d{1,3})\s+[–-]\s+([\s\S]*?)<\/h3>([\s\S]*?)(?=<h3>[FT]\d{1,3}\s+[–-]\s|$)/g, (all, l, n, titel, rest) => {
+            const fig = nummernFigur(s, codeAus(l, n), titel, rest);
+            return fig ? `<h3>${l}${n} – ${titel}</h3>\n${fig}${rest}` : all;
+        });
+        return { ...x, html };
+    }
+    // Einträge, die als Zwischentitel in einem Sammelkapitel stehen („### F01 – …“), werden zu eigenen Kapiteln:
+    // so stehen sie in der Kapitelliste und ihr Bild ist nicht in einem zugeklappten Sammelkapitel versteckt.
+    function eintraegeAlsKapitel(s, liste) {
+        if (!s.nummernBilder) return liste;
+        return liste.flatMap((x) => {
+            const teile = x.html.split(/(?=<h3>[FT]\d{1,3}\s+[–-]\s)/);
+            if (/^<h3>[FT]\d{1,3}\s+[–-]\s/.test(teile[0])) teile.unshift("");   // Kapitel beginnt direkt mit dem ersten Eintrag
+            if (teile.length < 3) return [x];
+            const [vor, ...eintraege] = teile;
+            const quelle = (x.html.match(new RegExp(`<p class="${P}-quelle">[\\s\\S]*?<\\/p>\\s*$`)) ?? [""])[0];
+            const kap = eintraege.map((t) => {
+                const m = t.match(/^<h3>([FT])(\d{1,3})\s+[–-]\s+([\s\S]*?)<\/h3>/);
+                const titel = m[3].replace(/<[^>]+>/g, "");
+                const rest = t.slice(m[0].length).replace(quelle, "");
+                return { nr: m[1] + m[2], titel, id: "k-" + slug(m[1] + m[2] + "-" + titel), html: rest + (quelle ? "\n" + quelle : "") };
+            });
+            const einleitung = vor.replace(/<p class="[^"]*-kicker">[\s\S]*?<\/p>/g, "").trim();
+            if (einleitung.replace(/<[^>]+>/g, "").trim()) return [{ ...x, html: vor + (quelle && !vor.includes(quelle) ? "\n" + quelle : "") }, ...kap];
+            // Sammelkapitel ohne eigenen Text: sein Titel bleibt als Einleitungszeile über dem ersten Eintrag stehen
+            kap[0].html = `<p class="${P}-kicker">${esc((x.nr === "◇" ? "" : x.nr + " – ") + x.titel)}</p>\n` + vor + kap[0].html;
+            return kap;
+        });
+    }
     function reiterSeite(s, { jsZusatz = "" } = {}) {
-        const k = kapitelVon(s);
+        const k = eindeutig(eintraegeAlsKapitel(s, kapitelVon(s))).map((x) => mitNummernBildern(s, x));
         // Bildarchiv nur auf der Medienseite: eine alte Galerie-Liste (s.galerie, eigene Bauskripte) wird zu höchstens
         // zwei Einschüben; Bilder, die schon auf einer anderen Seite dieser Spezies stehen, werden übersprungen.
         // Kopfbilder aller Seiten sind vorab reserviert; ein schon gezeigtes Kopfbild wird durch ein freies Bild der Galerie ersetzt
@@ -326,7 +387,7 @@ ${zusatz.map((k) => karte(k)).join("\n")}
                     <div class="${P}-text ${P}-text--frei">${sb.html}</div>
                     ${be ? `<details class="${P}-klapp" open><summary><strong>${esc(be.titel)}</strong><span class="${P}-chevron" aria-hidden="true"></span></summary><div class="${P}-klapp-inhalt">${be.html}</div></details>` : ""}
                 </div>
-                <p class="${P}-quelle">Quelle: Info_material · ${esc(NAME)} · ${esc(datei)} · <a href="${rel(s.file, S_[mehr].file)}" data-route="${ROUTE(S_[mehr])}">Mehr unter ${esc(S_[mehr].label)} →</a></p>
+                <p class="${P}-quelle">Quelle: Info_material · ${esc(NAME)} · ${esc(quellName(datei))} · <a href="${rel(s.file, S_[mehr].file)}" data-route="${ROUTE(S_[mehr])}">Mehr unter ${esc(S_[mehr].label)} →</a></p>
             </section>`;
     }
     return { ROUTE, S_, ausschnitt, dossierSteckbrief, kopf, fuss, pfad, reiter, titel, karte, sprung, karussell, galerie, verknuepfungen, blaettern, quelle, seitenDateien, hero, reiterSeite, medienSeite, kapitelVon };
