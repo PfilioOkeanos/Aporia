@@ -34,6 +34,19 @@ jobs:
           fetch-depth: 1
           lfs: false
 
+      # 3D-Modelle (FBX) liegen in Git LFS. Sie werden zwischengespeichert und nur neu geladen,
+      # wenn sich ein Modell ändert – das schont das LFS-Download-Kontingent von GitHub.
+      - name: LFS-Dateiliste
+        run: git lfs ls-files --long | cut -d' ' -f1 | sort > .lfs-dateien
+      - name: LFS-Zwischenspeicher
+        uses: actions/cache@v4
+        with:
+          path: .git/lfs
+          key: lfs-${{ hashFiles('.lfs-dateien') }}
+          restore-keys: lfs-
+      - name: LFS-Dateien laden (3D-Modelle)
+        run: git lfs pull
+
       - name: Node einrichten
         uses: actions/setup-node@v4
         with:

@@ -16,7 +16,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 const ZIEL = path.join(ROOT, "_site");
 const MAX_PX = 1400, QUALITAET = 70, GRENZE = 1000 * 1024 * 1024;
 const QUELLEN = ["index.html", "Menüs", "inhalte", "assets", "Info_material"];
-const AUSSCHLUSS = [/^assets\/Modelle(\/|$)/, /\.(zip|fbx|blend|psd)$/i, /(^|\/)\.gitkeep$/, /(^|\/)desktop\.ini$/i, /(^|\/)Thumbs\.db$/i];
+// 3D-Modelle (assets/Modelle, FBX über Git LFS) kommen mit – sie landen mit den Medienseiten in _medien/.
+// FBX außerhalb von assets/Modelle bleibt ausgeschlossen (Arbeitsdateien).
+const AUSSCHLUSS = [/^(?!assets\/Modelle\/).*\.fbx$/i, /\.(zip|blend|psd)$/i, /(^|\/)\.gitkeep$/, /(^|\/)desktop\.ini$/i, /(^|\/)Thumbs\.db$/i];
+const MAX_DATEI = 95 * 1024 * 1024;   // GitHub nimmt keine Dateien über 100 MB an
 const TEXT = /\.(html?|css|js|mjs|json|txt|md|svg|webmanifest)$/i;
 
 let sharp;
@@ -30,7 +33,14 @@ const relPfad = (p) => path.relative(ROOT, p).split(path.sep).join("/");
 // ---------- 1. Dateien sammeln ----------
 fs.rmSync(ZIEL, { recursive: true, force: true });
 const dateien = QUELLEN.flatMap((q) => { const p = path.join(ROOT, q); return fs.statSync(p, { throwIfNoEntry: false })?.isFile() ? [p] : walk(p); })
-    .map(relPfad).filter((r) => !AUSSCHLUSS.some((re) => re.test(r)));
+    .map(relPfad).filter((r) => !AUSSCHLUSS.some((re) => re.test(r))).filter((r) => {
+        const p = path.join(ROOT, ...r.split("/"));
+        const groesse = fs.statSync(p).size;
+        if (groesse > MAX_DATEI) { console.warn(`Hinweis: ausgelassen (über 95 MB, GitHub-Grenze 100 MB): ${r} – ${(groesse / 1048576).toFixed(0)} MB`); return false; }
+        // Git-LFS-Zeiger statt echter Datei (LFS nicht geladen): nicht veröffentlichen
+        if (groesse < 1024 && /^assets\/Modelle\//.test(r) && fs.readFileSync(p, "utf8").startsWith("version https://git-lfs")) { console.warn(`Hinweis: ausgelassen (nur LFS-Zeiger, „git lfs pull“ fehlt): ${r}`); return false; }
+        return true;
+    });
 console.log(`${dateien.length} Dateien werden übernommen`);
 
 const ziel = (r) => path.join(ZIEL, ...r.split("/"));

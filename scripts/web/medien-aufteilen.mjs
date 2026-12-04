@@ -10,7 +10,7 @@
 //
 // Was nach _medien/ wandert:
 //   - jede Spezies-Medienseite: inhalte/spezies/<Gruppe>/<Spezies>/**/Medien/<Datei> (HTML/CSS/JS)
-//   - alle Dateien unter assets/audio/ und assets/videos/
+//   - alle Dateien unter assets/audio/, assets/videos/ und assets/Modelle/ (3D, FBX über Git LFS)
 //   - jede Bilddatei unter assets/, die eine Medienseite verwendet (HTML/CSS)
 //   - Spezies-Bilder, die in inhalte/medien/medien.json eingetragen sind (Bildarchive der Medienseiten)
 // Verweise werden umgeschrieben: zeigt eine Datei auf etwas, das auf der anderen Seite liegt, wird der Verweis
@@ -21,7 +21,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const MEDIEN_SEITE = /^inhalte\/spezies\/.+\/Medien\/[^/]+$/i;
-const MEDIENORDNER = /^assets\/(audio|videos)\//i;
+const MEDIENORDNER = /^assets\/(audio|videos|Modelle)\//i;
 const SPEZIESBILDER = /^assets\/bilder\/Alle Spezies\+Übersicht\//i;
 const MEDIENDATEI = /\.(webp|png|jpe?g|gif|avif|svg|mp3|wav|ogg|m4a|flac|aac|mp4|webm|mov|m4v|glb|gltf|fbx|obj|usdz)$/i;
 const VERWEISBAR = /\.(html?|css|m?js|json|webp|png|jpe?g|gif|avif|svg|mp3|wav|ogg|m4a|flac|aac|mp4|webm|mov|m4v|glb|gltf|fbx|obj|usdz|vtt|txt|md)$/i;
