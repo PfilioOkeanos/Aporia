@@ -1,0 +1,201 @@
+/* Humanoide · Übersicht „Die Menschen von der Erde“
+   Aufbau nach dem Vorbild der Astralizes-Hauptseite: Bühne · Kapitelplan · Lesefluss ohne Kästen · Bildband · Durchgang.
+   Alle Texte stehen im normalen Fluss (keine Rahmenbilder, keine festen Seitenverhältnisse um Text).
+   Die Unterseiten nutzen weiter Spezies.css – diese Datei gilt nur für die Übersicht. */
+.hu {
+    --hu-nacht: #050b12; --hu-tief: #0a1622; --hu-tinte: #eef3f6; --hu-gold: #e3b878; --hu-cyan: #7fd8f0; --hu-leise: #93a6b3;
+    --hu-linie: #ffffff1a;
+    --hu-titelschrift: "Cinzel", "Trajan Pro", Georgia, serif;
+    --hu-serif: "EB Garamond", Georgia, serif;
+    --hu-grotesk: "Manrope", system-ui, sans-serif;
+    margin: 0; background: var(--hu-nacht); color: var(--hu-tinte); font-family: var(--hu-grotesk); font-weight: 300;
+}
+.hu * { box-sizing: border-box; }
+.hu-main { position: relative; min-width: 0; overflow-x: clip; }
+.hu a { color: inherit; }
+.hu h1, .hu h2, .hu h3 { margin: 0; font-weight: 400; }
+.hu [hidden] { display: none !important; }
+.hu :is(a, button):focus-visible { outline: 2px solid var(--hu-gold); outline-offset: 3px; }
+.hu .hu-kicker { margin: 0 0 .8rem; font: 500 .72rem/1.4 var(--hu-grotesk); letter-spacing: .3em; text-transform: uppercase; color: var(--hu-gold); }
+
+/* ---------- Kapitelplan (klebende zweite Leiste) ---------- */
+.hu-kapitelplan { position: sticky; top: var(--aporia-topbar-height, 78px); z-index: 40; display: flex; align-items: center; gap: 1rem; padding: .5rem clamp(1rem, 3vw, 2rem); background: color-mix(in srgb, var(--hu-nacht) 84%, transparent); backdrop-filter: blur(14px) saturate(1.4); border-bottom: 1px solid var(--hu-linie); }
+.hu-kapitelplan-titel { display: flex; align-items: center; gap: .6rem; text-decoration: none; font: 600 1.05rem/1 var(--hu-titelschrift); letter-spacing: .16em; text-transform: uppercase; white-space: nowrap; }
+.hu-kapitelplan-titel img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px #e3b87866, 0 0 18px #7fd8f055; }
+.hu-kapitelplan ol { display: flex; flex: 1 1 auto; min-width: 0; gap: .15rem; margin: 0; padding: 0; list-style: none; overflow-x: auto; scrollbar-width: thin; scrollbar-color: #e3b87855 transparent; }
+.hu-kapitelplan li a { position: relative; display: grid; justify-items: center; padding: .35rem .6rem; border-radius: .5rem; white-space: nowrap; text-decoration: none; overflow: hidden; isolation: isolate; }
+.hu-kapitelplan li a::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--kapitelbild) center/cover; opacity: 0; transition: opacity .35s; }
+.hu-kapitelplan li a:is(:hover, :focus-visible)::before { opacity: .5; }
+.hu-kapitelplan b { font: 600 .9rem/1 var(--hu-titelschrift); letter-spacing: .08em; }
+.hu-kapitelplan span { font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; color: var(--hu-leise); }
+.hu-kapitelplan li a:hover span { color: var(--hu-tinte); }
+
+/* ---------- Bühne ---------- */
+.hu-buehne { container-type: inline-size; position: relative; min-height: min(calc(100svh - var(--aporia-topbar-height, 78px) - 3.5rem), 64rem); display: grid; grid-template-rows: 1fr auto; place-items: center; overflow: hidden; isolation: isolate; text-align: center; }
+.hu-buehne-bild, .hu-film { position: absolute; inset: 0; z-index: -4; width: 100%; height: 100%; object-fit: cover; filter: brightness(.62) saturate(1.15); }
+.hu-film { z-index: -3; }
+.hu-reigen span { position: absolute; inset: -5%; z-index: -3; background: var(--bild) center/cover; opacity: 0; filter: brightness(.6) saturate(1.2); animation: hu-reigen 54s infinite; animation-delay: calc(var(--i) * 9s); }
+.hu-mit-film .hu-reigen { display: none; }
+@keyframes hu-reigen { 0% { opacity: 0; transform: scale(1.1); } 5%, 16% { opacity: 1; } 22%, 100% { opacity: 0; transform: scale(1); } }
+.hu-buehne::after { content: ""; position: absolute; inset: 0; z-index: -2; background: radial-gradient(ellipse at 50% 42%, #050b1255 0, #050b12cc 62%, var(--hu-nacht) 100%), linear-gradient(#0000 55%, var(--hu-nacht)); }
+.hu-licht { position: absolute; z-index: -1; left: var(--x, 50%); top: var(--y, 40%); width: 46vmin; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: radial-gradient(circle, #ffe2b333 0, #7fd8f014 45%, transparent 70%); mix-blend-mode: screen; opacity: 0; transition: opacity 1s, left .8s cubic-bezier(.2,.7,.2,1), top .8s cubic-bezier(.2,.7,.2,1); pointer-events: none; }
+.hu-aktiv .hu-licht { opacity: 1; }
+.hu-horizont { position: absolute; z-index: -1; left: -20%; right: -20%; bottom: -78vw; height: 90vw; border-radius: 50%; box-shadow: 0 -2px 0 #7fd8f0aa, 0 -10px 40px #7fd8f055, 0 -40px 120px #e3b87822; pointer-events: none; animation: hu-atmen 10s ease-in-out infinite; }
+.hu-buehne-mitte { width: min(100%, 60rem); padding: clamp(2rem, 6vh, 4rem) clamp(1rem, 4vw, 2rem) 2rem; }
+.hu-emblem { display: block; width: clamp(5.5rem, 12vw, 9rem); height: auto; aspect-ratio: 1; margin: 0 auto 1.4rem; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px #e3b87866, 0 0 50px #7fd8f055, 0 0 120px #e3b87833; animation: hu-atmen 9s ease-in-out infinite; }
+.hu-titel { font: 600 clamp(2rem, 10.5cqi, 8.5rem)/.95 var(--hu-titelschrift); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; background: linear-gradient(100deg, #f6e3c0 0%, var(--hu-gold) 30%, #fff8ec 50%, var(--hu-cyan) 75%, #f6e3c0 100%) 0 50%/220% auto; -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 0 32px #7fd8f044); animation: hu-schimmer 18s ease-in-out infinite alternate; }
+@keyframes hu-schimmer { to { background-position: 100% 50%; } }
+.hu-motto { margin: .9rem 0 1.3rem; font: italic 400 clamp(1.25rem, 3vw, 2.1rem)/1.2 var(--hu-serif); color: var(--hu-gold); }
+.hu-einleitung { max-width: 40rem; margin: 0 auto 2rem; font: 400 clamp(1.08rem, 1.8vw, 1.3rem)/1.6 var(--hu-serif); color: #dbe6ec; }
+.hu-aktionen { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; align-items: center; justify-content: center; }
+.hu-eintritt { display: inline-block; padding: .95rem 2.4rem; border: 1px solid var(--hu-gold); border-radius: 999px; background: #0007; text-decoration: none; font-size: .78rem; font-weight: 500; letter-spacing: .28em; text-transform: uppercase; transition: background .4s, color .4s; }
+.hu-eintritt:hover { background: var(--hu-gold); color: #000; }
+.hu-nebenweg { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--hu-cyan) !important; text-decoration: none; }
+.hu-film-knopf { margin-top: 1.2rem; padding: .45rem 1rem; border: 1px solid #ffffff40; border-radius: 999px; background: #0008; color: #fff; font: inherit; font-size: .75rem; cursor: pointer; }
+.hu-eckdaten { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem clamp(1.5rem, 5vw, 4rem); width: 100%; margin: 0; padding: 1.2rem clamp(1rem, 4vw, 3rem) 2rem; list-style: none; }
+.hu-eckdaten li { display: grid; gap: .2rem; justify-items: center; }
+.hu-eckdaten b { font: 500 clamp(1.05rem, 2vw, 1.4rem)/1.1 var(--hu-serif); }
+.hu-eckdaten span { font-size: .62rem; letter-spacing: .24em; text-transform: uppercase; color: var(--hu-leise); }
+
+/* ---------- Kapitelkacheln ---------- */
+.hu-plan { padding: clamp(3rem, 8vw, 6rem) clamp(1rem, 4vw, 4rem); }
+.hu-plan-kopf { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 2rem; margin-bottom: 1.4rem; }
+.hu-plan-satz { margin: 0; max-width: 34rem; font: italic 400 clamp(1.1rem, 2vw, 1.4rem)/1.4 var(--hu-serif); color: #cbd8df; }
+.hu-plan-raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); gap: 2px; }
+.hu-plan-kapitel { position: relative; display: grid; align-content: end; gap: .25rem; min-height: clamp(14rem, 28vw, 21rem); padding: 1.3rem; text-decoration: none; overflow: hidden; isolation: isolate; }
+.hu-plan-kapitel::before { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--kapitelbild) center/cover; filter: saturate(.35) brightness(.5); transition: filter .8s, transform 1.4s cubic-bezier(.2,.7,.2,1); }
+.hu-plan-kapitel::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(#0000 30%, #050b12e6); }
+.hu-plan-kapitel:is(:hover, :focus-visible)::before { filter: none; transform: scale(1.06); }
+.hu-plan-kapitel b { font: 400 clamp(2.4rem, 4vw, 3.4rem)/1 var(--hu-titelschrift); color: var(--hu-gold); }
+.hu-plan-kapitel strong { font: 500 clamp(1.2rem, 1.8vw, 1.5rem)/1.15 var(--hu-serif); overflow-wrap: break-word; hyphens: auto; }
+.hu-plan-kapitel span { font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--hu-cyan); }
+
+/* ---------- Lesefluss (ohne Kästen) ---------- */
+.hu-lesefluss { display: grid; gap: clamp(4rem, 10vw, 8rem); padding: clamp(2rem, 6vw, 5rem) 0; }
+.hu-abschnitt { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: clamp(1.5rem, 5vw, 5rem); width: min(100% - 2rem, 76rem); margin-inline: auto; }
+.hu-abschnitt--rechts { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.hu-abschnitt--rechts .hu-figur { order: 2; }
+.hu-text { min-width: 0; }
+.hu-text h2, .hu-maechte h2, .hu-heimat h2, .hu-zeit h2 { margin-bottom: 1.1rem; font: 400 clamp(1.9rem, 4.4vw, 3.4rem)/1.08 var(--hu-titelschrift); letter-spacing: .02em; overflow-wrap: break-word; hyphens: auto; }
+.hu-text p, .hu-maechte p, .hu-taxonomie p, .hu-zeit p { margin: 0 0 1rem; font: 400 clamp(1.1rem, 1.6vw, 1.3rem)/1.65 var(--hu-serif); color: #d6e1e7; }
+.hu-text .hu-lead { font-size: clamp(1.3rem, 2.2vw, 1.65rem); line-height: 1.45; color: var(--hu-tinte); }
+.hu-figur { margin: 0; min-width: 0; }
+.hu-werk { display: block; width: 100%; padding: 0; border: 0; background: #000; cursor: zoom-in; overflow: hidden; border-radius: 2px; }
+.hu-werk img { display: block; width: 100%; height: auto; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.hu-werk:is(:hover, :focus-visible) img { transform: scale(1.04); }
+.hu-figur .hu-werk { box-shadow: 0 30px 80px -30px #000, 0 0 0 1px var(--hu-linie); }
+.hu-figur .hu-werk img { aspect-ratio: 4 / 5; object-fit: cover; }
+.hu-weiter { display: inline-flex; gap: .5rem; align-items: center; margin-top: .6rem; padding-bottom: .2rem; border-bottom: 1px solid #e3b87866; text-decoration: none; font-size: .78rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--hu-gold) !important; transition: border-color .3s, gap .3s; }
+.hu-weiter:hover { border-color: var(--hu-gold); gap: .8rem; }
+
+/* Steckbriefzeilen: einfache Linien statt Kästen, Spalten passen sich der Breite an */
+.hu-fakten { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 0 2rem; margin: 1.4rem 0 1rem; }
+.hu-fakten div { display: grid; gap: .15rem; min-width: 0; padding: .75rem 0; border-top: 1px solid var(--hu-linie); }
+.hu-fakten dt { font-size: .66rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--hu-gold); }
+.hu-fakten dd { margin: 0; font: 400 1.12rem/1.35 var(--hu-serif); overflow-wrap: break-word; }
+
+.hu-merkmale { margin: 0; padding: 0; list-style: none; counter-reset: merkmal; }
+.hu-merkmale li { counter-increment: merkmal; display: grid; grid-template-columns: 3rem minmax(0, 1fr); align-items: baseline; padding: 1rem 0; border-top: 1px solid var(--hu-linie); font: 400 clamp(1.2rem, 2.2vw, 1.6rem)/1.35 var(--hu-serif); }
+.hu-merkmale li::before { content: counter(merkmal, upper-roman); font: 400 1rem/1 var(--hu-titelschrift); color: var(--hu-gold); }
+
+/* Taxonomie als absteigende Leiter */
+.hu-taxonomie { width: min(100% - 2rem, 76rem); margin-inline: auto; text-align: center; }
+.hu-taxonomie ol { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 0; margin: 0 0 1.4rem; padding: 0; list-style: none; }
+.hu-taxonomie li { display: grid; gap: .2rem; padding: 0 clamp(.7rem, 1.8vw, 1.5rem); }
+.hu-taxonomie li + li { border-left: 1px solid #e3b87855; }
+.hu-taxonomie li span { font-size: .62rem; letter-spacing: .22em; text-transform: uppercase; color: var(--hu-leise); }
+.hu-taxonomie li b { font: italic 400 clamp(1.05rem, 1.8vw, 1.35rem)/1.2 var(--hu-serif); }
+.hu-taxonomie li:last-child b { color: var(--hu-gold); }
+.hu-taxonomie p { max-width: 44rem; margin-inline: auto; }
+
+/* Großmächte */
+.hu-maechte { width: min(100% - 2rem, 76rem); margin-inline: auto; text-align: center; }
+.hu-maechte-kopf { max-width: 46rem; margin: 0 auto 2.5rem; }
+.hu-maechte ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 4vw, 4rem); margin: 0 0 2.5rem; padding: 0; list-style: none; }
+.hu-maechte li { display: grid; gap: .9rem; justify-items: center; min-width: 0; }
+.hu-maechte li img { width: min(100%, 13rem); aspect-ratio: 1; object-fit: cover; border-radius: 50%; -webkit-mask: radial-gradient(circle, #000 60%, transparent 71%); mask: radial-gradient(circle, #000 60%, transparent 71%); transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+.hu-maechte li:hover img { transform: scale(1.05) rotate(-2deg); }
+.hu-maechte li strong { font: 400 clamp(1rem, 2vw, 1.5rem)/1.2 var(--hu-titelschrift); letter-spacing: .08em; overflow-wrap: anywhere; }
+.hu-maechte .hu-randnotiz { max-width: 46rem; margin: 0 auto 1.2rem; font-size: 1.02rem; font-style: italic; color: var(--hu-leise); }
+
+/* Heimatwelt als bildschirmbreites Band */
+.hu-heimat { position: relative; display: grid; align-items: center; min-height: min(80vh, 46rem); padding: clamp(3rem, 8vw, 6rem) clamp(1rem, 6vw, 6rem); overflow: hidden; isolation: isolate; }
+.hu-heimat::before { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--bild) 70% 50%/cover; filter: brightness(.75) saturate(1.15); }
+.hu-heimat::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, var(--hu-nacht) 0, #050b12e0 32%, #050b1240 70%, #050b1200), linear-gradient(var(--hu-nacht), #0000 18% 82%, var(--hu-nacht)); }
+.hu-heimat-text { width: min(100%, 34rem); }
+.hu-heimat h2 { font-size: clamp(3rem, 9vw, 7rem); letter-spacing: .12em; text-transform: uppercase; }
+.hu-heimat .hu-fakten { grid-template-columns: minmax(0, 1fr); }
+.hu-heimat .hu-aktionen { justify-content: flex-start; }
+
+/* Zeitlinie */
+.hu-zeit { width: min(100% - 2rem, 76rem); margin-inline: auto; }
+.hu-zeit ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 2.5rem); margin: 1rem 0 2rem; padding: 0; list-style: none; position: relative; }
+.hu-zeit li { display: grid; gap: 1rem; align-content: start; min-width: 0; }
+.hu-zeit .hu-figur .hu-werk img { aspect-ratio: 4 / 3; }
+.hu-zeit li strong { display: block; margin-bottom: .3rem; padding-top: .8rem; border-top: 1px solid var(--hu-gold); font: 400 1.05rem/1.3 var(--hu-titelschrift); letter-spacing: .04em; color: var(--hu-gold); }
+
+/* ---------- Bildband ---------- */
+.hu-band { padding: clamp(2rem, 6vw, 4rem) 0 0; }
+.hu-band-kopf { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 2rem; padding: 0 clamp(1rem, 4vw, 4rem) 1rem; }
+.hu-band-fenster { overflow: hidden; -webkit-mask: linear-gradient(90deg, transparent, #000 8% 92%, transparent); mask: linear-gradient(90deg, transparent, #000 8% 92%, transparent); }
+.hu-band-zug { display: flex; gap: 1rem; width: max-content; animation: hu-band 160s linear infinite; }
+.hu-band-fenster:hover .hu-band-zug, .hu-band-fenster:focus-within .hu-band-zug { animation-play-state: paused; }
+.hu-band .hu-werk { width: auto; height: clamp(12rem, 26vw, 17rem); flex: none; }
+.hu-band .hu-werk img { width: auto; height: 100%; }
+@keyframes hu-band { to { transform: translateX(-50%); } }
+
+/* ---------- Durchgang zum ersten Kapitel ---------- */
+.hu-durchgang { position: relative; display: grid; align-content: center; justify-items: center; gap: .6rem; min-height: min(64vh, 36rem); margin-top: clamp(3rem, 8vw, 7rem); padding: 2rem 1rem; text-align: center; text-decoration: none; overflow: hidden; isolation: isolate; }
+.hu-durchgang::before { content: ""; position: absolute; inset: -5%; z-index: -2; background: var(--kapitelbild) center 30%/cover; filter: brightness(.5) saturate(1.1); transition: transform 8s ease-out, filter .8s; }
+.hu-durchgang::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(ellipse at center, transparent 0 25%, var(--hu-nacht) 85%); }
+.hu-durchgang:hover::before { transform: scale(1.07); filter: brightness(.75) saturate(1.3); }
+.hu-durchgang strong { font: 400 clamp(2.2rem, 7vw, 5.6rem)/1.05 var(--hu-titelschrift); overflow-wrap: break-word; }
+.hu-durchgang span:last-child { font-size: .75rem; letter-spacing: .3em; text-transform: uppercase; }
+
+/* ---------- Großansicht ---------- */
+.hu-gross { width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #000e; color: var(--hu-tinte); }
+.hu-gross::backdrop { background: #000c; backdrop-filter: blur(6px); }
+.hu-gross figure { display: grid; grid-template-rows: minmax(0, 1fr) auto; place-items: center; height: 100%; margin: 0; padding: 3.5rem 4rem 1.2rem; }
+.hu-gross img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.hu-gross figcaption { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; align-items: baseline; justify-content: center; padding-top: .8rem; }
+.hu-gross figcaption strong { font: 400 1.4rem/1.2 var(--hu-serif); }
+.hu-gross figcaption a { color: var(--hu-gold); font-size: .8rem; letter-spacing: .1em; }
+.hu-inv { font-size: .64rem; letter-spacing: .24em; color: var(--hu-gold); }
+.hu-zu, .hu-blaettern { position: absolute; width: 3rem; height: 3rem; border: 1px solid #ffffff30; border-radius: 50%; background: #0009; color: #fff; font-size: 1.4rem; cursor: pointer; }
+.hu-zu { top: 1rem; right: 1rem; }
+.hu-blaettern { top: 50%; transform: translateY(-50%); }
+.hu-blaettern[data-schritt="-1"] { left: 1rem; } .hu-blaettern[data-schritt="1"] { right: 1rem; }
+
+@keyframes hu-atmen { 50% { transform: scale(1.04); opacity: .85; } }
+
+/* ---------- Schmale Bildschirme ---------- */
+@media (max-width: 900px) {
+    .hu-zeit ol { grid-template-columns: minmax(0, 1fr); }
+    .hu-zeit li { grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); align-items: start; }
+    .hu-zeit li strong { padding-top: 0; border-top: 0; }
+}
+@media (max-width: 760px) {
+    .hu-kapitelplan-titel span { display: none; }
+    /* Bilder am Handy klein neben der Überschrift statt in voller Breite davor; der Text läuft darunter über die ganze Breite */
+    .hu-abschnitt, .hu-abschnitt--rechts { grid-template-columns: minmax(0, 1fr) minmax(0, 6rem); align-items: start; gap: 0 1rem; }
+    .hu-abschnitt .hu-text { display: contents; }
+    .hu-abschnitt .hu-text > * { grid-column: 1 / -1; }
+    .hu-abschnitt .hu-text > :is(.hu-kicker, h2) { grid-column: 1; }
+    .hu-abschnitt .hu-figur, .hu-abschnitt--rechts .hu-figur { order: 0; grid-column: 2; grid-row: 1 / span 2; margin-bottom: 1rem; }
+    .hu-text h2, .hu-maechte h2, .hu-heimat h2, .hu-zeit h2 { font-size: clamp(1.5rem, 7vw, 2.2rem); }
+    .hu-heimat h2 { font-size: clamp(2.6rem, 14vw, 4rem); }
+    .hu-abschnitt .hu-text > .hu-weiter { justify-self: start; }
+    .hu-maechte ul { gap: .8rem; }
+    .hu-heimat { min-height: 0; }
+    .hu-heimat::after { background: linear-gradient(var(--hu-nacht), #050b12d0 25% 75%, var(--hu-nacht)); }
+    .hu-gross figure { padding: 3.5rem .6rem 1rem; }
+    .hu-eckdaten { gap: .8rem 1.4rem; }
+}
+@media (max-width: 420px) {
+    .hu-zeit li { grid-template-columns: minmax(0, 6.5rem) minmax(0, 1fr); }
+    .hu-maechte ul { grid-template-columns: minmax(0, 1fr); }
+    .hu-maechte li img { width: 8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .hu *, .hu *::before, .hu *::after { animation-duration: .01s !important; animation-iteration-count: 1 !important; transition: none !important; }
+}
