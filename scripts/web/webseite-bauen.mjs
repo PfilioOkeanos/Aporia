@@ -1,4 +1,5 @@
-// Webfassung bauen · erzeugt _site/ für GitHub Pages (Aufruf: node scripts/web/webseite-bauen.mjs)
+// Webfassung bauen · erzeugt _site/ (Repo Aporia) und _medien/ (Repo Aporia-Medien) für GitHub Pages (Aufruf: node scripts/web/webseite-bauen.mjs)
+// Die Medienseiten der Spezies samt Bildern, Audio und Video kommen nach _medien/ – siehe medien-aufteilen.mjs.
 // Das Repo bleibt unverändert; _site enthält eine verkleinerte, veröffentlichbare Kopie:
 //   - PNG → WebP (max. 1.400 px, Transparenz bleibt), große JPG/WebP verkleinert
 //   - WAV → MP3 (ffmpeg; ohne ffmpeg bleiben die WAV-Dateien erhalten)
@@ -9,6 +10,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { medienAufteilen } from "./medien-aufteilen.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const ZIEL = path.join(ROOT, "_site");
@@ -122,23 +124,35 @@ console.log(`${geaendert} Textdateien mit umgeschriebenen Verweisen`);
 fs.writeFileSync(path.join(ZIEL, ".nojekyll"), "");
 fs.writeFileSync(path.join(ZIEL, "robots.txt"), "User-agent: *\nDisallow: /\n");
 
-// ---------- 5. Größe prüfen ----------
-const liste = walk(ZIEL);
-const groesse = liste.reduce((s, p) => s + fs.statSync(p).size, 0);
-const nachOrdner = {};
-for (const p of liste) { const k = relPfad(p).replace(/^_site\//, "").split("/").slice(0, 2).join("/"); nachOrdner[k] = (nachOrdner[k] ?? 0) + fs.statSync(p).size; }
-console.log(`Webfassung: ${liste.length} Dateien, ${(groesse / 1048576).toFixed(0)} MB`);
-for (const [k, v] of Object.entries(nachOrdner).sort((a, b) => b[1] - a[1]).slice(0, 8)) console.log(`  ${(v / 1048576).toFixed(0).padStart(5)} MB  ${k}`);
+// ---------- 4b. Medienseiten auf die zweite Seite (Repo Aporia-Medien) ----------
+// Ohne Aufteilung: MEDIEN_AUFTEILEN=nein node scripts/web/webseite-bauen.mjs
+const MEDIEN_ZIEL = path.join(ROOT, "_medien");
+const MEDIEN_BASIS = (process.env.MEDIEN_BASE ?? "/Aporia-Medien/").replace(/\/?$/, "/");
+const aufteilen = process.env.MEDIEN_AUFTEILEN !== "nein";
+if (aufteilen) medienAufteilen({ ziel: ZIEL, medienZiel: MEDIEN_ZIEL, basis: BASIS, medienBasis: MEDIEN_BASIS });
+else fs.rmSync(MEDIEN_ZIEL, { recursive: true, force: true });
 
-// ---------- 6. Verweise prüfen (exakte Schreibweise) ----------
-const vorhanden = new Set(liste.map((p) => path.relative(ZIEL, p).split(path.sep).join("/").normalize("NFC")));
-const ordner = new Set();
-for (const v of vorhanden) { const teile = v.split("/"); for (let n = 1; n < teile.length; n++) ordner.add(teile.slice(0, n).join("/")); }
+// ---------- 5. Größe prüfen ----------
+const SEITEN = [{ name: "Hauptseite (_site)", wurzel: ZIEL, basis: BASIS }, ...(aufteilen ? [{ name: "Medienseite (_medien)", wurzel: MEDIEN_ZIEL, basis: MEDIEN_BASIS }] : [])];
+for (const s of SEITEN) {
+    s.liste = walk(s.wurzel);
+    s.groesse = s.liste.reduce((n, p) => n + fs.statSync(p).size, 0);
+    s.vorhanden = new Set(s.liste.map((p) => path.relative(s.wurzel, p).split(path.sep).join("/").normalize("NFC")));
+    s.ordner = new Set();
+    for (const v of s.vorhanden) { const teile = v.split("/"); for (let n = 1; n < teile.length; n++) s.ordner.add(teile.slice(0, n).join("/")); }
+    const nachOrdner = {};
+    for (const p of s.liste) { const k = path.relative(s.wurzel, p).split(path.sep).join("/").split("/").slice(0, s.wurzel === ZIEL ? 2 : 4).join("/"); nachOrdner[k] = (nachOrdner[k] ?? 0) + fs.statSync(p).size; }
+    console.log(`${s.name}: ${s.liste.length} Dateien, ${(s.groesse / 1048576).toFixed(0)} MB`);
+    for (const [k, v] of Object.entries(nachOrdner).sort((a, b) => b[1] - a[1]).slice(0, 8)) console.log(`  ${(v / 1048576).toFixed(0).padStart(5)} MB  ${k}`);
+}
+
+// ---------- 6. Verweise prüfen (exakte Schreibweise, auch seitenübergreifend) ----------
 const muster = [/(?:href|src|poster|data-src)\s*=\s*"([^"]+)"/g, /url\(\s*['"]?([^'")]+)['"]?\s*\)/g, /(?:from|import)\s*\(?\s*["']([^"']+)["']/g];
 const defekt = new Map();
-for (const p of liste) {
+const gibt = (s, z) => s.vorhanden.has(z) || s.ordner.has(z.replace(/\/$/, ""));
+for (const s of SEITEN) for (const p of s.liste) {
     if (!/\.(html?|css|js)$/i.test(p)) continue;
-    const rel = path.relative(ZIEL, p).split(path.sep).join("/");
+    const rel = path.relative(s.wurzel, p).split(path.sep).join("/");
     if (rel.startsWith("_aporia/")) continue;   // Bibliotheken (three.js) nicht prüfen
     const text = fs.readFileSync(p, "utf8");
     for (const re of muster) for (const m of text.matchAll(re)) {
@@ -147,11 +161,14 @@ for (const p of liste) {
         if (/^three(\/|$)/.test(u)) continue;   // über die Import-Map aufgelöst
         u = u.split(/[?#]/)[0];
         if (!u) continue;
-        let ziel;
-        try { ziel = path.posix.normalize(path.posix.join(path.posix.dirname(rel), decodeURIComponent(u))).normalize("NFC"); } catch { continue; }
-        if (u.startsWith("/")) { try { ziel = decodeURIComponent(u.startsWith(BASIS) ? u.slice(BASIS.length) : u.slice(1)).normalize("NFC"); } catch { continue; } }
-        if (ziel.startsWith("..")) { defekt.set(rel + " → " + u, true); continue; }
-        if (!vorhanden.has(ziel) && !ordner.has(ziel.replace(/\/$/, ""))) defekt.set(rel + " → " + u, true);
+        let ziel, seite = s;
+        try {
+            if (u.startsWith("/")) {
+                seite = SEITEN.find((t) => u.startsWith(t.basis)) ?? s;
+                ziel = decodeURIComponent(u.startsWith(seite.basis) ? u.slice(seite.basis.length) : u.slice(1)).normalize("NFC");
+            } else ziel = path.posix.normalize(path.posix.join(path.posix.dirname(rel), decodeURIComponent(u))).normalize("NFC");
+        } catch { continue; }
+        if (ziel.startsWith("..") || !gibt(seite, ziel)) defekt.set(`${s === SEITEN[0] ? "" : "[Medien] "}${rel} → ${u}`, true);
     }
 }
 if (defekt.size) {
@@ -159,5 +176,7 @@ if (defekt.size) {
     for (const d of [...defekt.keys()].slice(0, 40)) console.warn("  " + d);
 } else console.log("Alle lokalen Verweise gefunden.");
 
-if (groesse > GRENZE) { console.error(`\nFEHLER: Webfassung ist ${(groesse / 1048576).toFixed(0)} MB groß – GitHub Pages erlaubt höchstens 1 GB.`); process.exit(1); }
-console.log("\nFertig: _site/ ist bereit für GitHub Pages.");
+let zuGross = false;
+for (const s of SEITEN) if (s.groesse > GRENZE) { zuGross = true; console.error(`\nFEHLER: ${s.name} ist ${(s.groesse / 1048576).toFixed(0)} MB groß – GitHub Pages erlaubt höchstens 1 GB.`); }
+if (zuGross) process.exit(1);
+console.log(`\nFertig: _site/ ist bereit für GitHub Pages${aufteilen ? ", _medien/ für das Repo Aporia-Medien" : ""}.`);

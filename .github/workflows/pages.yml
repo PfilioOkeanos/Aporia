@@ -49,10 +49,26 @@ jobs:
       - name: Webfassung bauen
         run: node scripts/web/webseite-bauen.mjs
 
+      # Medienseiten der Spezies samt Bildern/Audio/Video (_medien) → Repo Aporia-Medien (eigene Pages-Seite, eigenes 1-GB-Kontingent)
+      # Braucht das Secret MEDIEN_TOKEN: Fine-grained Token mit „Contents: Read and write“ nur für Aporia-Medien.
+      # Jeder Lauf ersetzt den Inhalt von Aporia-Medien vollständig (ein einzelner Commit, keine Altlasten).
+      - name: Medienseite ins Repo Aporia-Medien
+        env:
+          MEDIEN_TOKEN: ${{ secrets.MEDIEN_TOKEN }}
+        run: |
+          if [ -z "$MEDIEN_TOKEN" ]; then echo "::error::Secret MEDIEN_TOKEN fehlt (Settings → Secrets and variables → Actions)"; exit 1; fi
+          cd _medien
+          git init -q -b main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Medienseite aus Aporia@${GITHUB_SHA::7}"
+          git push --force -q "https://${GITHUB_ACTOR}:${MEDIEN_TOKEN}@github.com/${GITHUB_REPOSITORY_OWNER}/Aporia-Medien.git" main
+
       # Originale und Git-Daten werden nach dem Bauen nicht mehr gebraucht – Platz für das Upload-Paket
       - name: Aufräumen vor dem Hochladen
         run: |
-          rm -rf .git assets inhalte Info_material Menüs node_modules
+          rm -rf .git assets inhalte Info_material Menüs node_modules _medien
           df -h /
 
       - name: Pages-Artefakt hochladen
