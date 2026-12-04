@@ -1,0 +1,24 @@
+/* Biomechnoiden – Medienseite · erzeugt von scripts/spezies/eigene/biomechnoiden-medien.mjs */
+@import url("../../../../_gemeinsam/dossier-aufbau.css");
+.bm-medien { display: grid; gap: 1.2rem; margin-top: 1rem; }
+.bm-medien h2 { font-family: var(--bm-serif); letter-spacing: .06em; color: var(--bm-bone); margin: 0; }
+.bm-medien h2 small { font-family: inherit; font-size: .6em; color: var(--bm-muted); letter-spacing: .1em; margin-left: .5rem; }
+.bm-medien-filter { display: flex; flex-wrap: wrap; gap: .5rem; }
+.bm-medien-filter button { font: inherit; font-size: .85rem; padding: .4rem .85rem; border-radius: 999px; border: 1px solid var(--bm-line-hi); background: color-mix(in srgb, var(--bm-bg) 80%, var(--bm-rot) 6%); color: var(--bm-text); cursor: pointer; }
+.bm-medien-filter button[aria-pressed="true"] { background: color-mix(in srgb, var(--bm-rot) 30%, var(--bm-bg)); border-color: var(--bm-rot); box-shadow: 0 0 18px -6px var(--bm-rot-glut); }
+.bm-medien-gruppe { display: grid; gap: .6rem; padding: 1rem; border: 1px solid var(--bm-line); border-radius: 14px; background: linear-gradient(160deg, color-mix(in srgb, var(--bm-rot) 6%, transparent), transparent 40%), color-mix(in srgb, var(--bm-bg) 92%, #000); }
+.bm-medien-gruppe[hidden] { display: none; }
+.bm-medien-gruppe h3 { margin: 0; font-family: var(--bm-serif); color: var(--bm-rot-hell); letter-spacing: .08em; font-size: 1rem; text-transform: uppercase; }
+.bm-medien-gruppe p { margin: 0; color: var(--bm-muted); }
+.bm-medien-raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr)); gap: .6rem; }
+.bm-medien-kachel { padding: 0; border: 1px solid var(--bm-line); border-radius: 10px; overflow: hidden; background: #000; cursor: zoom-in; aspect-ratio: 4 / 3; transition: border-color .2s, box-shadow .2s; }
+.bm-medien-kachel img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bm-medien-kachel:hover, .bm-medien-kachel:focus-visible { border-color: var(--bm-rot); box-shadow: 0 0 22px -8px var(--bm-rot-glut); outline: none; }
+.bm-medien-zoom { width: min(96vw, 1400px); max-height: 94vh; padding: .8rem; border: 1px solid var(--bm-line-hi); border-radius: 14px; background: var(--bm-bg); color: var(--bm-text); }
+.bm-medien-zoom::backdrop { background: rgb(0 0 0 / 82%); }
+.bm-medien-zoom figure { margin: 0; display: grid; gap: .5rem; }
+.bm-medien-zoom img { max-width: 100%; max-height: 80vh; margin: auto; object-fit: contain; }
+.bm-medien-zoom figcaption { text-align: center; color: var(--bm-muted); font-size: .9rem; }
+.bm-medien-zoom-knoepfe { display: flex; justify-content: center; gap: .6rem; margin-top: .5rem; }
+.bm-medien-zoom-knoepfe button { font: inherit; min-width: 2.6rem; padding: .35rem .7rem; border-radius: 8px; border: 1px solid var(--bm-line-hi); background: transparent; color: var(--bm-text); cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .bm-medien-kachel { transition: none; } }

@@ -1,0 +1,155 @@
+/* Kryotharen – Branding auf allen Seiten: ein Tauchgang unter die Eiskruste.
+   Jeder Reiter ist eine Tauchstufe – je tiefer, desto dunkler das Wasser und desto stärker das Eigenleuchten.
+   Eisblau (Kruste), Leuchtcyan (Biolumineszenz), Irisviolett (Panzerschimmer) wie in den Speziesbildern.
+   Von Hand gepflegt, vom Spezies-Baukasten eingebunden (spezies.json → markenStil). */
+.kryotharen {
+    --kt-eis: #d8f4ff;
+    --kt-leucht: #5fd8ff;
+    --kt-iris: #a08cff;
+    --kt-grund: #020a14;
+    --kt-verlauf: linear-gradient(90deg, var(--kt-eis), var(--kt-leucht) 45%, var(--kt-iris));
+    --kt-stufe: 0;
+    --kt-zone: "Eisdecke";
+    --kt-wasser: #0a2a44;
+}
+
+/* Tauchstufen je Reiter (Reihenfolge der Reiterleiste) */
+.kryotharen.st-allgemeines { --kt-stufe: 1; --kt-zone: "Grenzschicht"; --kt-wasser: #0a2740; }
+.kryotharen.st-biologie { --kt-stufe: 2; --kt-zone: "Mittelwasser"; --kt-wasser: #09233b; }
+.kryotharen.st-entwicklung { --kt-stufe: 3; --kt-zone: "Brutkavernen"; --kt-wasser: #082036; }
+.kryotharen.st-heimatwelt { --kt-stufe: 4; --kt-zone: "Unter dem Eis von Morvath III"; --kt-wasser: #071d32; }
+.kryotharen.st-gesellschaft { --kt-stufe: 5; --kt-zone: "Strömungsstädte"; --kt-wasser: #061a2e; }
+.kryotharen.st-politik { --kt-stufe: 6; --kt-zone: "Druckzone"; --kt-wasser: #05172a; }
+.kryotharen.st-geschichte { --kt-stufe: 7; --kt-zone: "Resonanzarchive"; --kt-wasser: #051526; }
+.kryotharen.st-gameplay { --kt-stufe: 8; --kt-zone: "Tiefenstrom"; --kt-wasser: #041222; }
+.kryotharen.st-forschung { --kt-stufe: 9; --kt-zone: "Thermalgradienten"; --kt-wasser: #04101e; }
+.kryotharen.st-technologien { --kt-stufe: 10; --kt-zone: "Phasenschleusen"; --kt-wasser: #030e1b; }
+.kryotharen.st-medien { --kt-stufe: 11; --kt-zone: "Abyssal-Archiv"; --kt-wasser: #030c18; }
+
+/* Wasser: Licht von oben durch das Eis, nach unten Dunkelheit, dazu feiner Meeresschnee */
+body.kryotharen {
+    background:
+        radial-gradient(1px 1px at 12% 18%, rgb(216 244 255 / 35%), transparent 60%),
+        radial-gradient(1px 1px at 68% 42%, rgb(216 244 255 / 28%), transparent 60%),
+        radial-gradient(1.5px 1.5px at 38% 74%, rgb(95 216 255 / 30%), transparent 60%),
+        radial-gradient(1px 1px at 86% 88%, rgb(216 244 255 / 22%), transparent 60%),
+        linear-gradient(180deg, var(--kt-wasser), var(--kt-grund) 70%);
+    background-size: 340px 340px, 420px 420px, 520px 520px, 300px 300px, 100% 100%;
+    background-attachment: fixed;
+}
+
+/* Kopfbereich: Eiskante über dem Titelbild, Tiefenanzeige unten rechts */
+.kryotharen .st-hero {
+    border-color: color-mix(in srgb, var(--kt-eis) 30%, transparent);
+    box-shadow: 0 30px 80px -50px var(--kt-leucht), inset 0 1px 0 rgb(216 244 255 / 25%);
+}
+
+.kryotharen .st-dossier::before {
+    content: "";
+    display: block;
+    height: 16px;
+    margin: 0 14px -9px;
+    position: relative;
+    z-index: 1;
+    background: linear-gradient(180deg, rgb(216 244 255 / 60%), rgb(140 214 255 / 18%));
+    clip-path: polygon(0 0, 100% 0, 100% 45%, 96% 80%, 91% 35%, 86% 95%, 80% 45%, 74% 75%, 69% 30%, 62% 90%, 55% 40%, 49% 70%, 43% 25%, 37% 85%, 30% 45%, 24% 75%, 18% 30%, 12% 90%, 6% 40%, 0 70%);
+    filter: drop-shadow(0 0 6px rgb(95 216 255 / 50%));
+    pointer-events: none;
+}
+
+.kryotharen .st-hero::before {
+    content: "Tauchstufe " counter(kt-stufe, decimal-leading-zero) " · " var(--kt-zone);
+    counter-reset: kt-stufe var(--kt-stufe);
+    position: absolute;
+    right: clamp(.8rem, 2.4cqi, 1.6rem);
+    bottom: clamp(.7rem, 2cqi, 1.2rem);
+    z-index: 2;
+    padding: .35rem .8rem .35rem 1.6rem;
+    border: 1px solid rgb(95 216 255 / 45%);
+    border-radius: 999px;
+    background:
+        radial-gradient(circle at .8rem 50%, var(--kt-leucht) 0 3px, rgb(95 216 255 / 30%) 4px 6px, transparent 7px),
+        rgb(2 10 20 / 72%);
+    color: var(--kt-eis);
+    font-size: .74rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    pointer-events: none;
+}
+
+.kryotharen .st-hero-text h1 {
+    color: var(--kt-eis);
+    text-shadow: 0 0 28px rgb(95 216 255 / 45%);
+}
+
+.kryotharen .st-kicker { color: var(--kt-leucht); letter-spacing: .22em; }
+
+/* Reiterleiste als Tiefenlot: die Linie füllt sich mit jeder Stufe weiter */
+.kryotharen .st-reiter { position: relative; }
+
+.kryotharen .st-reiter::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: calc(var(--kt-stufe) / 11 * 100%);
+    background: var(--kt-verlauf);
+    box-shadow: 0 0 12px var(--kt-leucht);
+    pointer-events: none;
+}
+
+/* Kapitelkarten wie Eisplatten: matt, mit kristalliner Oberkante; geöffnet leuchtet die Kante */
+.kryotharen .st-karte,
+.kryotharen .st-panel {
+    border-color: rgb(216 244 255 / 16%);
+    background-image: linear-gradient(170deg, rgb(216 244 255 / 7%), transparent 38%);
+    backdrop-filter: blur(6px);
+}
+
+.kryotharen .st-karte { border-radius: 4px 18px 4px 18px; }
+
+.kryotharen .st-karte[open] {
+    border-left: 2px solid var(--kt-leucht);
+    box-shadow: -12px 0 30px -22px var(--kt-leucht);
+}
+
+.kryotharen .st-karte summary h2 { color: var(--kt-eis); }
+
+/* Kapitelnummern als Sonarimpuls */
+.kryotharen .st-karte .st-nr {
+    display: inline-grid;
+    place-items: center;
+    min-width: 2.1rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px solid rgb(95 216 255 / 60%);
+    color: var(--kt-eis);
+    background: radial-gradient(circle, rgb(95 216 255 / 22%), transparent 70%);
+    box-shadow: 0 0 0 4px rgb(95 216 255 / 8%), 0 0 0 8px rgb(95 216 255 / 4%);
+}
+
+.kryotharen .st-karte[open] .st-nr { animation: kt-sonar 3.2s ease-out infinite; }
+
+@keyframes kt-sonar {
+    0% { box-shadow: 0 0 0 0 rgb(95 216 255 / 45%), 0 0 0 0 rgb(95 216 255 / 25%); }
+    70% { box-shadow: 0 0 0 10px rgb(95 216 255 / 0%), 0 0 0 18px rgb(95 216 255 / 0%); }
+    100% { box-shadow: 0 0 0 0 rgb(95 216 255 / 0%), 0 0 0 0 rgb(95 216 255 / 0%); }
+}
+
+/* Bilder zwischen den Kapiteln: wie durch eine Eisscheibe gesehen */
+.kryotharen .st-einschub img,
+.kryotharen .st-nummer-bild img {
+    border: 1px solid rgb(216 244 255 / 22%);
+    box-shadow: 0 0 0 4px rgb(2 10 20 / 60%), 0 18px 50px -30px var(--kt-leucht);
+}
+
+.kryotharen .st-quelle { color: color-mix(in srgb, var(--kt-eis) 55%, transparent); }
+
+@media (prefers-reduced-motion: reduce) {
+    .kryotharen .st-karte[open] .st-nr { animation: none; }
+}
+
+@container (max-width: 640px) {
+    .kryotharen .st-hero::before { left: .8rem; right: auto; bottom: auto; top: .8rem; font-size: .66rem; }
+}

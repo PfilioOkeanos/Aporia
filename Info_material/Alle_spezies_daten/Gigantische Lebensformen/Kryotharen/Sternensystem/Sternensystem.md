@@ -1,8 +1,7 @@
-APORIA – STERNENSYSTEMDOSSIER
-MORVATH-SYSTEM
+# Morvath-System – Sternensystemdossier
 Erweiterung: Kryothanen
 
-01 – ALLGEMEINES
+## 01 – Allgemeines
 
 - Name: Morvath-System.
 - Sternenkarten-ID: gorvhan-stern.
@@ -16,7 +15,7 @@ Erweiterung: Kryothanen
 - Weitere Spezieszuordnungen bleiben möglich.
 - Bestehende astronomische Objekte und Namen bleiben erhalten.
 
-02 – ZENTRALSTERN MORVATH
+## 02 – Zentralstern Morvath
 
 - Sterntyp: Orangefarbener Hauptreihenzwerg.
 - Spektralklasse: K1 V.
@@ -57,7 +56,7 @@ Erweiterung: Kryothanen
 - Zwei bisher eingetragene natürliche Monde.
 - Bestehende Spezies- und Planetendaten bleiben erhalten.
 
-05 – MOND ASHUR
+## 05 – Mond Ashur
 
 - Zugehöriger Planet: Gorvhan.
 - Durchmesser: 1.800 km.
@@ -67,7 +66,7 @@ Erweiterung: Kryothanen
 - Steht in einer 4:1-Umlaufresonanz mit Krell.
 - Weitere biologische und zivilisatorische Eigenschaften bleiben offen.
 
-06 – MOND KRELL
+## 06 – Mond Krell
 
 - Zugehöriger Planet: Gorvhan.
 - Durchmesser: 840 km.
@@ -97,7 +96,7 @@ Erweiterung: Kryothanen
 - Biologisch produktive hydrothermale Regionen.
 - Eigenständige intelligente Tiefseezivilisation.
 
-08 – ERZGÜRTEL
+## 08 – Erzgürtel
 
 - Position: Zwischen Morvath III und Morvath IV.
 - Entfernung zum Zentralstern: 1,9–2,65 AE.
@@ -106,7 +105,7 @@ Erweiterung: Kryothanen
 - Mögliche Standorte für Bergbauanlagen und Forschungsstationen.
 - Einzelne Asteroiden bleiben für spätere Inhalte verfügbar.
 
-09 – RESONANZBROCKEN
+## 09 – Resonanzbrocken
 
 - Zugehörige Region: Erzgürtel.
 - Durchmesser: 44 km.
@@ -143,7 +142,7 @@ Erweiterung: Kryothanen
 - Weitere natürliche Monde können später ergänzt werden.
 - Keine bisher festgelegte intelligente Heimatspezies.
 
-12 – UELIRDON-KOMETENWOLKE
+## 12 – Uelirdon-Kometenwolke
 
 - Entfernung zum Zentralstern: 30–44 AE.
 - Weiträumige Ansammlung eisreicher Kleinkörper.
@@ -151,9 +150,9 @@ Erweiterung: Kryothanen
 - Potenzielles Forschungs- und Rohstoffgebiet.
 - Einzelne Kometen können später individuell ausgearbeitet werden.
 
-13 – INTELLIGENTE ZIVILISATIONEN
+## 13 – Intelligente Zivilisationen
 
-TECHNOIDEN
+### Technoiden
 
 - Heimatwelt: Gorvhan.
 - Lebensraum: Vulkanische und geothermale Regionen.
@@ -161,7 +160,7 @@ TECHNOIDEN
 - Spezialisierung auf mineralische Rohstoffe und geothermale Prozesse.
 - Bestehende politische Zuordnung: Protektorat.
 
-KRYOTHANEN
+### Kryothanen
 
 - Heimatwelt: Morvath III.
 - Lebensraum: Globale Ozeane unter kilometerdicken Eiskrusten.
@@ -170,7 +169,7 @@ KRYOTHANEN
 - Spezialisierung auf Akustik, thermische Energie und Hochdrucktechnik.
 - Fraktionszugehörigkeit: Noch nicht festgelegt.
 
-14 – INTERSPEZIESBEZIEHUNGEN
+## 14 – Interspeziesbeziehungen
 
 - Beide Spezies entwickelten sich unabhängig voneinander.
 - Keine gemeinsame evolutionäre Abstammung.
@@ -182,7 +181,7 @@ KRYOTHANEN
 - Erstkontakt, Handelsbeziehungen und gemeinsame Geschichte werden später festgelegt.
 - Eine automatische politische Vereinigung findet nicht statt.
 
-15 – WIRTSCHAFT UND INFRASTRUKTUR
+## 15 – Wirtschaft und Infrastruktur
 
 - Mineralische Ressourcen auf Gorvhan.
 - Aquatische und thermische Ressourcen auf Morvath III.
@@ -192,7 +191,7 @@ KRYOTHANEN
 - Unterschiedliche Umweltbedingungen erfordern spezialisierte Transporttechnik.
 - Konkrete Handelsrouten und Eigentumsverhältnisse bleiben offen.
 
-16 – SPIELINTEGRATION
+## 16 – Spielintegration
 
 - Zwei grundverschiedene intelligente Spezies innerhalb eines Systems.
 - Vulkanische Oberflächen- und Höhlenerkundung auf Gorvhan.

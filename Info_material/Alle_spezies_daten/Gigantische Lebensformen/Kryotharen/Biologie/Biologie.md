@@ -1,7 +1,6 @@
-SPEZIESDOSSIER – KRYOTHANEN
-02 – BIOLOGIE
+# Kryothanen – Biologie
 
-KÖRPERBAU
+## Körperbau
 
 - Der Hauptkörper besitzt eine gebogene, teilweise offene Silhouette.
 - Der Körper gliedert sich in mehrere beweglich verbundene Funktionssegmente.
@@ -14,7 +13,7 @@ KÖRPERBAU
 - Mineralisierte Faserstrukturen ersetzen ein massives starres Knochenskelett.
 - Körperregionen unterscheiden sich deutlich in Dichte, Härte und Beweglichkeit.
 
-FORTBEWEGUNG UND DRUCKANPASSUNG
+## Fortbewegung und Druckanpassung
 
 - Flüssigkeitsgefüllte Auftriebskammern mit regulierbarer Zusammensetzung unterstützen die Körperstabilisierung.
 - Gasgefüllte Organe sind aufgrund des Umgebungsdrucks weitgehend zurückgebildet.
@@ -23,7 +22,7 @@ FORTBEWEGUNG UND DRUCKANPASSUNG
 - Schnelle Richtungswechsel sind durch die Körpermasse stark begrenzt.
 - Spezialisierte Membranflächen nutzen natürliche Meeresströmungen zur Fortbewegung.
 
-SINNESORGANE
+## Sinnesorgane
 
 - Die Sinneskrone enthält zahlreiche akustische Rezeptorfelder.
 - Entfernungen und Objektformen werden durch biologische Echoortung erfasst.
@@ -33,7 +32,7 @@ SINNESORGANE
 - Lichtempfindliche Organe erkennen künstliche Lichtquellen und Biolumineszenz.
 - Die Wahrnehmung kombiniert sämtliche Sinnesinformationen zu einem räumlichen Gesamtbild.
 
-NERVENSYSTEM
+## Nervensystem
 
 - Ein zentraler neuronaler Komplex bildet das individuelle Bewusstsein.
 - Zusätzliche Nervenknoten koordinieren einzelne Körpersegmente.
@@ -41,7 +40,7 @@ NERVENSYSTEM
 - Lokale Reflexe können ohne Beteiligung des zentralen Denkorgans ablaufen.
 - Erinnerungen und Persönlichkeit bleiben an das jeweilige Individuum gebunden.
 
-STOFFWECHSEL UND ENERGIE
+## Stoffwechsel und Energie
 
 - Mehrere Kreislaufsysteme verteilen Nährstoffe und Stoffwechselprodukte.
 - Spezialisierte Austauschorgane entnehmen dem Wasser gelöste Stoffe.
@@ -51,7 +50,7 @@ STOFFWECHSEL UND ENERGIE
 - Thermische Gradienten unterstützen spezialisierte biologische Energieprozesse; Wärme allein ersetzt keine Nahrung.
 - Kryothanen können längere energiearme Ruhephasen durchlaufen.
 
-BIOLUMINESZENZ UND REGENERATION
+## Biolumineszenz und Regeneration
 
 - Leuchtorgane verlaufen als verzweigte Bahnen über den gesamten Körper.
 - Lichtmuster dienen der Kommunikation, Orientierung und Zustandsanzeige.

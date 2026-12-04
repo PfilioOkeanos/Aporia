@@ -1,5 +1,4 @@
-SPEZIESDOSSIER – KRYOTHANEN
-01 – ALLGEMEINES
+# Kryothanen – Allgemeines
 
 - Speziesname: Kryothanen.
 - Beiname: Die Eisweltriesen.

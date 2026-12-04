@@ -1,9 +1,8 @@
 # Kryotharen – Entwicklung
 
-SPEZIESDOSSIER – KRYOTHANEN
-03 – ENTWICKLUNG
+# Kryothanen – Entwicklung
 
-EVOLUTION
+## Evolution
 
 - Die evolutionären Vorfahren entstanden in lichtlosen aquatischen Ökosystemen.
 - Hydrothermale Regionen bildeten wichtige frühe Lebensräume.
@@ -12,7 +11,7 @@ EVOLUTION
 - Biolumineszenz entwickelte sich zu einem differenzierten Kommunikationssystem.
 - Die Ausbildung spezialisierter Greifglieder ermöglichte den Übergang zur Werkzeugnutzung.
 
-FORTPFLANZUNG
+## Fortpflanzung
 
 - Kryothanen besitzen zwei miteinander kompatible reproduktive Funktionen.
 - Die Fortpflanzung erfolgt durch kontrollierte Kombination genetischen Materials.
@@ -21,7 +20,7 @@ FORTPFLANZUNG
 - Brutkammern werden in thermisch stabilen Ozeanregionen eingerichtet.
 - Die Zahl gleichzeitig entstehender Nachkommen ist gering.
 
-LEBENSZYKLUS
+## Lebenszyklus
 
 - Jungtiere erreichen beim Verlassen der Schutzkapsel etwa 5–12 Meter Körperlänge.
 - Das frühe Wachstum erfolgt deutlich schneller als das spätere Wachstum.

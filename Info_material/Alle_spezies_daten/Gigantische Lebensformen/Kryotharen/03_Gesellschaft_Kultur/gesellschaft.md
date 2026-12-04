@@ -1,8 +1,7 @@
 # Kryotharen – Gesellschaft
-SPEZIESDOSSIER – KRYOTHANEN
-04 – GESELLSCHAFT
+# Kryothanen – Gesellschaft
 
-GESELLSCHAFTSSTRUKTUR
+## Gesellschaftsstruktur
 
 - Kryothanen bilden Gemeinschaften eigenständiger Persönlichkeiten.
 - Gemeinschaften entstehen bevorzugt in ressourcenreichen Ozeanregionen.
@@ -11,7 +10,7 @@ GESELLSCHAFTSSTRUKTUR
 - Nachwuchs wird durch Eltern und weitere freiwillige Betreuungspersonen begleitet.
 - Die große Körperlänge beeinflusst nicht automatisch den gesellschaftlichen Rang.
 
-SIEDLUNGEN
+## Siedlungen
 
 - Siedlungen bestehen aus weitläufigen dreidimensionalen Unterwasseranlagen.
 - Einzelne Siedlungsbereiche können sich über viele Kilometer erstrecken.
@@ -19,7 +18,7 @@ SIEDLUNGEN
 - Große Aufenthaltsbereiche besitzen keine geschlossenen Wände nach terrestrischem Vorbild.
 - Technische Anlagen werden an Felsformationen, Eiskrusten oder schwebenden Trägerstrukturen befestigt.
 
-KOMMUNIKATION
+## Kommunikation
 
 - Akustische Sprache kombiniert Frequenzen, Rhythmus, Dauer und Signalüberlagerung.
 - Individuelle Resonanzsignaturen ermöglichen die Wiedererkennung von Personen.
@@ -27,7 +26,7 @@ KOMMUNIKATION
 - Fernkommunikation erfolgt über natürliche und künstliche akustische Übertragungswege.
 - Empfindliche Regionen unterliegen Regeln zur Vermeidung störender Schallemissionen.
 
-KULTUR UND BILDUNG
+## Kultur und Bildung
 
 - Musik besteht aus räumlich angeordneten und mehrschichtigen Resonanzkompositionen.
 - Kunstwerke können gleichzeitig akustische, visuelle und strömungsbezogene Eigenschaften besitzen.

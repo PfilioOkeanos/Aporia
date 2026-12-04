@@ -426,7 +426,7 @@ Die folgenden Namen sind neue Entwurfsfestlegungen.
 ## 25 – Gameplay und Spielintegration
 
 - Besuch gigantischer pyrokaridischer Siedlungen.
-- Begegnungen mit aufrecht gehenden Organismen von bis zu 800 Metern Höhe.
+- Begegnungen mit aufrecht gehenden Organismen von bis zu 250 Metern Höhe.
 - Erkundung vulkanischer Landschaften.
 - Nutzung hitzebeständiger Spezialfahrzeuge.
 - Rohstoffabbau in mineralreichen Regionen.

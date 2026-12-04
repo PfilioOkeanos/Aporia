@@ -511,6 +511,7 @@ const routes = Object.freeze({
     "spezies-technological-2-geschichte": new URL("../../inhalte/spezies/Technologische%20Lebensformen/Biomechnoiden/Unterseiten/Geschichte/geschichte.html", import.meta.url).href,
     "spezies-technological-2-forschung": new URL("../../inhalte/spezies/Technologische%20Lebensformen/Biomechnoiden/Forschung/forschung.html", import.meta.url).href,
     "spezies-technological-2-gameplay": new URL("../../inhalte/spezies/Technologische%20Lebensformen/Biomechnoiden/Gameplay/gameplay.html", import.meta.url).href,
+    "spezies-technological-2-medien": new URL("../../inhalte/spezies/Technologische%20Lebensformen/Biomechnoiden/Unterseiten/Medien/medien.html", import.meta.url).href,
     "spezies-technological-3-technologien": new URL("../../inhalte/spezies/Technologische%20Lebensformen/Nanomorphen/Unterseiten/Technologien/technologien.html", import.meta.url).href,
     "spezies-technological-3": new URL("../../inhalte/spezies/Technologische%20Lebensformen/Nanomorphen/hauptseite/Spezies.html", import.meta.url).href,
     "spezies-technological-3-allgemeines": new URL("../../inhalte/spezies/Technologische%20Lebensformen/Nanomorphen/Unterseiten/Allgemeines/allgemeines.html", import.meta.url).href,

@@ -115,7 +115,8 @@ export function erstelle(cfg) {
 ${extraCss.map((c) => `    <link rel="stylesheet" href="${rel(f, c)}">\n`).join("")}    <link rel="stylesheet" href="${rel(f, "inhalte/spezies/_gemeinsam/bilder-karussell.css")}">
     <link rel="stylesheet" href="${rel(f, S + "/" + KLASSE + "-basis.css")}">
     <link rel="stylesheet" href="${base}.css">
-    <script type="module" src="${base}.js"></script>
+${cfg.MARKENSTIL ? `    <link rel="stylesheet" href="${rel(f, cfg.MARKENSTIL)}">
+` : ""}    <script type="module" src="${base}.js"></script>
 </head>
 <body class="${KLASSE} ${P}-${s.key}" data-page="${ROUTE(s)}" data-section="spezies">
     <div data-aporia-topbar></div>

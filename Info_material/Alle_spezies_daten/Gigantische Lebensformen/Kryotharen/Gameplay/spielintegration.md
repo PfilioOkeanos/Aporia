@@ -1,9 +1,8 @@
 # Kryotharen – Spielintegration
 
-SPEZIESDOSSIER – KRYOTHANEN
-08 – SPIELINTEGRATION
+# Kryothanen – Spielintegration
 
-BEGEGNUNGEN
+## Begegnungen
 
 - Kryothanen sind intelligente NPCs mit eigenständigen Persönlichkeiten.
 - Ihre enorme Körpergröße soll bereits aus großer Entfernung wahrnehmbar sein.
@@ -12,7 +11,7 @@ BEGEGNUNGEN
 - Kryothanen können mit kleineren intelligenten Spezies kommunizieren.
 - Spezialisierte Übersetzungsgeräte übertragen akustische Sprache in verständliche Dialoge.
 
-ERKUNDUNG
+## Erkundung
 
 - Subglaziale Ozeane bilden einen eigenständigen planetaren Erkundungstyp.
 - Der Zugang kann über vorhandene Bohrschächte, Forschungsstationen oder natürliche Öffnungen erfolgen.
@@ -22,7 +21,7 @@ ERKUNDUNG
 - Temperaturmessungen helfen beim Auffinden thermischer Regionen.
 - Unterwasserströmungen beeinflussen Navigation und Fahrzeugsteuerung.
 
-SIEDLUNGEN UND INTERAKTION
+## Siedlungen und Interaktion
 
 - Kryothanische Siedlungen besitzen wesentlich größere Dimensionen als humanoide Städte.
 - Spezielle Begegnungsstationen ermöglichen den Zugang für kleinere Spezies.
@@ -30,7 +29,7 @@ SIEDLUNGEN UND INTERAKTION
 - Einzelne Kryothanen können als Händler, Forscher, Diplomaten oder Auftraggeber auftreten.
 - Akustische Störungen können das Verhalten umliegender Individuen beeinflussen.
 
-MISSIONEN UND FORTSCHRITT
+## Missionen und Fortschritt
 
 - Missionen können die Reparatur beschädigter Resonanznetze umfassen.
 - Spieler können hydrothermale Regionen wissenschaftlich untersuchen.

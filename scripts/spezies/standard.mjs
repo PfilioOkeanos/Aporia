@@ -163,6 +163,8 @@ export function baueStandard(cfg) {
     const GRUPPE = { name: gruppe, route: G.route, uebersicht: `inhalte/spezies/${gruppe}/${G.uebersicht}` };
     const B = erstelle({
         S, INFO, A, NAME, KLASSE, P, R0, THEME: farben.bg, SEITEN, REGION: {}, GRUPPE,
+        // spezies.json „markenStil“: Branding-CSS (liegt in hauptseite/), das auf allen Seiten der Spezies eingebunden wird
+        MARKENSTIL: cfg.markenStil ? S + "/hauptseite/" + cfg.markenStil : null,
         BESCHREIBUNG: `${NAME} im APORIA-Weltenarchiv${karte?.text ? ": " + karte.text.replace(/<[^>]+>/g, "") : ""}.`,
         links: (f, S_, rel) => [
             [rel(f, S_.forschung.file), "Forschung", "Forschungsfelder zu den " + NAME, `data-route="${R0}-forschung"`],

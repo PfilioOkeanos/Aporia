@@ -12,7 +12,6 @@ const SEITEN = ROOT + "inhalte/spezies/Biologische Spezies/";
 const AUFTRAG = {
     "Technologische Lebensformen/Architektoiden": [["01_Speziesdaten/speziesdaten.md", "hauptseite/Spezies.html"], ["02_Geschichte_Entwicklung/entwicklung.md", "Unterseiten/Entwicklung/entwicklung.html"], ["02_Geschichte_Entwicklung/geschichte.md", "Unterseiten/Geschichte/geschichte.html"], ["03_Gesellschaft_Kultur/gesellschaft.md", "Unterseiten/Gesellschaft/gesellschaft.html"], ["04_Politik_Fraktionsbeziehungen/politik.md", "Unterseiten/Politik/politik.html"], ["05_Heimatwelt/heimatwelt-referenz.md", "Unterseiten/Heimatwelt/heimatwelt.html"], ["Gameplay/gameplay", "Gameplay/gameplay.html"], ["Forschung/Module", "Gameplay/gameplay.html"], ["medien/@medien", "Unterseiten/Medien/medien.html"]],
     "Technologische Lebensformen/Biomechnoiden": [["Gameplay/.gitkeep", "Gameplay/gameplay.html"]],
-    "Gigantische Lebensformen/Dendroarchen": [["Allgemeines/Allgemeines", "hauptseite/Spezies.html"], ["Gameplay/.gitkeep", "Gameplay/gameplay.html"]],
     "Mentale Spezies/MueMoiden": [["Allgemeines/Allgemeines", "hauptseite/Spezies.html"], ["Gameplay/.gitkeep", "Gameplay/gameplay.html"]],
     Thalassoiden: [["Forschung/.gitkeep", "Forschung/forschung.html"]],
     Aeromorphen: [["gesammteinformationen/protokoll", "Hauptseite_übersicht/Spezies.html"]],

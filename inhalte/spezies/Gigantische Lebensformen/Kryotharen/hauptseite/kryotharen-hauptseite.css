@@ -1,0 +1,55 @@
+/* Kryotharen – Hauptseite: Einstieg in den Tauchgang. Breites Panorama des Eisweltriesen, darüber die Eiskruste,
+   Lichtbahnen durch das Eis und der Hinweis auf die Tauchstufen (Reiter). Gemeinsames Branding: kryotharen-marke.css.
+   Von Hand gepflegt, vom Spezies-Baukasten eingebunden (spezies.json → hauptseitenStil). */
+.kryotharen.st-hauptseite .st-hero {
+    min-height: clamp(24rem, 40cqi, 36rem);
+    background:
+        radial-gradient(70% 90% at 50% 0%, rgb(95 216 255 / 20%), transparent 70%),
+        var(--kt-grund);
+}
+
+.kryotharen.st-hauptseite .st-hero-bild {
+    width: 100% !important;
+    object-position: center 65%;
+    filter: saturate(1.08) contrast(1.04);
+    mask-image: linear-gradient(90deg, transparent 4%, #000 42%);
+}
+
+/* Lichtbahnen, die schräg durch die Eisdecke fallen */
+.kryotharen.st-hauptseite .st-hero-text {
+    position: relative;
+    max-width: 44rem;
+    padding: clamp(1.5rem, 4.5vw, 3.8rem) clamp(1.25rem, 4vw, 3.5rem);
+    background:
+        repeating-linear-gradient(105deg, transparent 0 46px, rgb(216 244 255 / 4%) 46px 60px, transparent 60px 120px),
+        linear-gradient(90deg, rgb(2 10 20 / 92%), rgb(2 10 20 / 62%) 70%, transparent);
+    border-left: 2px solid var(--kt-leucht);
+}
+
+.kryotharen.st-hauptseite .st-hero-text h1 {
+    background: var(--kt-verlauf);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+    filter: drop-shadow(0 0 22px rgb(95 216 255 / 35%));
+}
+
+.kryotharen.st-hauptseite .st-hero-text::after {
+    content: "Die Reiter führen Stufe für Stufe tiefer unter das Eis ↓";
+    display: block;
+    margin-top: 1.2rem;
+    color: var(--kt-leucht);
+    font-size: .78rem;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+/* Kurzprofil und Dossier wie zwei Eisplatten mit leuchtender Bruchkante */
+.kryotharen.st-hauptseite .st-start > .st-panel {
+    border-radius: 4px 22px 4px 22px;
+    border-top: 1px solid rgb(216 244 255 / 40%);
+    box-shadow: 0 -1px 0 rgb(216 244 255 / 18%), 0 26px 60px -44px var(--kt-leucht);
+}
+
+.kryotharen.st-hauptseite .st-archiv-hinweis { border-image: var(--kt-verlauf) 1; }

@@ -1,10 +1,9 @@
 # Kryotharen – Heimatwelt und Lebensraum
 
-APORIA – HEIMATPLANETENDOSSIER
-MORVATH III
+# Morvath III – Heimatplanetendossier
 Heimatwelt der Kryothanen
 
-01 – ALLGEMEINES
+## 01 – Allgemeines
 
 - Planetenname: Morvath III.
 - Archiv-ID: AP-2107B3DA6E.
@@ -21,7 +20,7 @@ Heimatwelt der Kryothanen
 - Charakteristische Merkmale: Tiefsee, Hochdruck, Biolumineszenz und geothermale Aktivität.
 - Natürliche Monde: Bisher keine in der Sternenkarte eingetragen.
 
-02 – ASTRONOMIE
+## 02 – Astronomie
 
 - Zentralstern: Orangefarbener K1-V-Hauptreihenzwerg.
 - Mittlerer Sternenabstand: 1,30 AE.
@@ -35,7 +34,7 @@ Heimatwelt der Kryothanen
 - Sternenlicht erreicht die unterirdische Hauptbiosphäre nicht.
 - Die bestehende Umlaufbahn bleibt unverändert.
 
-03 – PHYSIKALISCHE EIGENSCHAFTEN
+## 03 – Physikalische Eigenschaften
 
 - Planetenradius: 7.600 km.
 - Planetendurchmesser: 15.200 km.
@@ -50,7 +49,7 @@ Heimatwelt der Kryothanen
 - Außerhalb des Wassers können ausgewachsene Kryothanen ihren Körper nicht selbstständig tragen.
 - Hohe Schwerkraft beeinflusst Druckgradienten, Strömungen und planetare Architektur.
 
-04 – PLANETARE STRUKTUR
+## 04 – Planetare Struktur
 
 - Metallreicher planetarer Kern.
 - Dichter mineralischer Gesteinsmantel.
@@ -67,7 +66,7 @@ Heimatwelt der Kryothanen
 - Das vollständige Erstarren der Ozeane wird durch interne Wärme und die isolierende Eiskruste verhindert.
 - Die genaue Wärmebilanz bleibt Gegenstand weiterer planetologischer Ausarbeitung.
 
-05 – GEOGRAFIE DER OBERFLÄCHE
+## 05 – Geografie der Oberfläche
 
 - Fast vollständig geschlossene globale Eislandschaft.
 - Gewaltige Gletscherformationen.
@@ -82,7 +81,7 @@ Heimatwelt der Kryothanen
 - Thermisch beeinflusste Spaltenregionen.
 - Kein dauerhaft offener globaler Oberflächenozean.
 
-06 – ATMOSPHÄRE
+## 06 – Atmosphäre
 
 - Vorgeschlagener mittlerer Oberflächendruck: 0,08 bar.
 - Atmosphärentyp: Dünne, kalte, nicht atembare Atmosphäre.
@@ -100,7 +99,7 @@ Heimatwelt der Kryothanen
 - Atmosphärischer Transport von Eisstaub und chemischen Verbindungen.
 - Die eigentliche aquatische Biosphäre ist von der Außenatmosphäre weitgehend getrennt.
 
-07 – KLIMA
+## 07 – Klima
 
 - Astronomische Gleichgewichtstemperatur: ungefähr -85 °C.
 - Vorgeschlagener typischer Oberflächentemperaturbereich: -140 bis -55 °C.
@@ -115,7 +114,7 @@ Heimatwelt der Kryothanen
 - Die Kryothanen meiden extreme lokale Austrittstemperaturen.
 - Die thermische Stabilität des Ozeans hängt überwiegend von planetaren Wärmeprozessen ab.
 
-08 – WOLKEN UND STÜRME
+## 08 – Wolken und Stürme
 
 - Dünne Eispartikelwolken über der Planetenoberfläche.
 - Regional aufsteigende Gas- und Wasserdampffahnen.
@@ -127,7 +126,7 @@ Heimatwelt der Kryothanen
 - Geologische Aktivität kann großräumige Druckwellen im Wasser verursachen.
 - Kryothanische Frühwarnsysteme überwachen diese Ereignisse.
 
-09 – GEWÄSSER
+## 09 – Gewässer
 
 - Wasserbedeckung unterhalb der Eiskruste: Nahezu global.
 - Hauptgewässer: Zusammenhängender subglazialer Weltozean.
@@ -144,7 +143,7 @@ Heimatwelt der Kryothanen
 - Untermeerische Salzbecken und mineralreiche Flüssigkeitsansammlungen.
 - Die Kryothanen benötigen keine offenen Wasserflächen an der Oberfläche.
 
-10 – GEOGRAFIE DES UNTERIRDISCHEN OZEANS
+## 10 – Geografie des unterirdischen Ozeans
 
 - Gewaltige untermeerische Gebirgsketten.
 - Kontinentgroße Tiefseebecken.
@@ -159,7 +158,7 @@ Heimatwelt der Kryothanen
 - Regionale Anhäufungen biolumineszenter Organismen.
 - Natürliche Schallkanäle zwischen unterschiedlichen Ozeanregionen.
 
-11 – GEOLOGIE
+## 11 – Geologie
 
 - Langfristig erhaltener innerer Wärmehaushalt.
 - Radioaktive Wärmeproduktion innerhalb mineralischer Gesteinsschichten.
@@ -174,7 +173,7 @@ Heimatwelt der Kryothanen
 - Kein zwingender Bedarf an einem großen Mond zur Aufrechterhaltung des Ozeans.
 - Besonders aktive Regionen bilden die wichtigsten natürlichen Energiezentren.
 
-12 – BIOSPHÄRE
+## 12 – Biosphäre
 
 - Die Hauptbiosphäre entwickelte sich unterhalb der Eiskruste.
 - Natürliche Photosynthese ist dort nicht möglich.
@@ -192,7 +191,7 @@ Heimatwelt der Kryothanen
 - Große Individuen sind vergleichsweise selten und besitzen einen langsamen Stoffwechsel.
 - Eine unbegrenzt dichte Population gigantischer Organismen ist nicht vorgesehen.
 
-13 – FLORA UND FAUNA
+## 13 – Flora und Fauna
 
 Vorgesehene nicht intelligente Lebensformgruppen:
 
@@ -214,7 +213,7 @@ Vorgesehene nicht intelligente Lebensformgruppen:
 Konkrete Tier- und Floraarten werden später im
 Flora-und-Fauna-Katalog eigenständig ausgearbeitet.
 
-14 – INTELLIGENTE SPEZIES
+## 14 – Intelligente Spezies
 
 - Einheimische intelligente Spezies: Kryothanen.
 - Speziesgruppe: Gigantische Lebensformen.
@@ -232,7 +231,7 @@ Flora-und-Fauna-Katalog eigenständig ausgearbeitet.
 - Ausschließlich an große aquatische Lebensräume angepasst.
 - Keine direkte evolutionäre Verbindung zu den Technoiden.
 
-15 – ZIVILISATION
+## 15 – Zivilisation
 
 - Eigenständige akustisch-thermische Hochzivilisation.
 - Entstehung innerhalb des subglazialen Ozeans.
@@ -252,7 +251,7 @@ Flora-und-Fauna-Katalog eigenständig ausgearbeitet.
 - Oberflächenanlagen werden überwiegend ferngesteuert betrieben.
 - Anzahl der Bewohner und Siedlungen noch nicht festgelegt.
 
-16 – KULTUR UND GESELLSCHAFT
+## 16 – Kultur und Gesellschaft
 
 - Eigenständige Persönlichkeiten und individuelle Lebensentscheidungen.
 - Regionale Gemeinschaften innerhalb großer Ozeanräume.
@@ -265,7 +264,7 @@ Flora-und-Fauna-Katalog eigenständig ausgearbeitet.
 - Körpergröße ist kein automatisches Merkmal gesellschaftlicher Überlegenheit.
 - Bildung und Forschung können sich über mehrere Jahrhunderte erstrecken.
 
-17 – GESCHICHTE
+## 17 – Geschichte
 
 - Frühe biologische Entwicklung in mineralreichen hydrothermalen Ozeanregionen.
 - Entstehung komplexer Nahrungsketten unterhalb des Eises.
@@ -282,7 +281,7 @@ Flora-und-Fauna-Katalog eigenständig ausgearbeitet.
 - Zeitpunkt eines möglichen Erstkontakts bleibt offen.
 - Absolute historische Jahreszahlen werden später festgelegt.
 
-18 – POLITIK UND FRAKTIONEN
+## 18 – Politik und Fraktionen
 
 - Regionale Selbstverwaltung kryothanischer Gemeinschaften.
 - Politische Zusammenarbeit über akustische Kommunikationsnetze.
@@ -295,7 +294,7 @@ Flora-und-Fauna-Katalog eigenständig ausgearbeitet.
 - Keine automatisch festgelegte gemeinsame Regierung des Sternensystems.
 - Fraktionszugehörigkeit der Kryothanen noch offen.
 
-19 – ROHSTOFFE
+## 19 – Rohstoffe
 
 - Wassereis.
 - Flüssiges Wasser.
@@ -314,7 +313,7 @@ Flora-und-Fauna-Katalog eigenständig ausgearbeitet.
 - Geothermale Energie als wichtige nutzbare Ressource.
 - Seltene APORIA-Rohstoffe werden später anhand des Rohstoffkatalogs zugeordnet.
 
-20 – ERFORSCHUNG
+## 20 – Erforschung
 
 - Kartierung des globalen subglazialen Ozeans.
 - Untersuchung der planetaren Wärmebilanz.
@@ -331,7 +330,7 @@ Flora-und-Fauna-Katalog eigenständig ausgearbeitet.
 - Erforschung der astronomischen Umgebung durch Oberflächenobservatorien.
 - Potenzielle gemeinsame Forschung mit den Technoiden.
 
-21 – PLANETARE BESONDERHEITEN
+## 21 – Planetare Besonderheiten
 
 - Nahezu globaler Ozean ohne natürliches Sternenlicht.
 - Kilometerdicke geschlossene Wassereiskruste.
@@ -346,43 +345,43 @@ Flora-und-Fauna-Katalog eigenständig ausgearbeitet.
 - Zwei vollkommen unterschiedliche planetare Umgebungen auf derselben Welt.
 - Ausgeprägter technologischer Gegensatz zur vulkanischen Nachbarwelt Gorvhan.
 
-22 – MÖGLICHE REGIONEN
+## 22 – Mögliche Regionen
 
-REGIONSTYP A – DIE EWIGEN EISFELDER
+### Regionstyp A – Die ewigen Eisfelder
 - Weitläufige gefrorene Oberflächenlandschaften.
 - Eisgebirge, Stürme und tiefe Spalten.
 
-REGIONSTYP B – DIE KRUSTENUNTERSEITE
+### Regionstyp B – Die Krustenunterseite
 - Herabhängende Eisformationen.
 - Kälteangepasste Organismen und technische Anlagen.
 
-REGIONSTYP C – DIE THERMALWÄLDER
+### Regionstyp C – Die Thermalwälder
 - Dichte Ansammlungen hydrothermaler Schlote.
 - Hohe biologische Produktivität.
 - Biolumineszente Organismenkolonien.
 
-REGIONSTYP D – DIE SCHWARZEN TIEFEN
+### Regionstyp D – Die schwarzen Tiefen
 - Großräumige dunkle Ozeanbecken.
 - Sehr geringe natürliche Beleuchtung.
 - Extreme Druckverhältnisse.
 
-REGIONSTYP E – DIE RESONANZGEBIRGE
+### Regionstyp E – Die Resonanzgebirge
 - Gewaltige untermeerische Mineralformationen.
 - Natürliche akustische Resonanzräume.
 
-REGIONSTYP F – DIE GIGANTENSTÄDTE
+### Regionstyp F – Die Gigantenstädte
 - Weiträumige kryothanische Siedlungsgebiete.
 - Thermische Energiezentren und akustische Kommunikationsanlagen.
 
-REGIONSTYP G – DIE BRUTMEERE
+### Regionstyp G – Die Brutmeere
 - Geschützte thermisch stabile Ozeanregionen.
 - Biologische und technische Aufzuchtanlagen.
 
-REGIONSTYP H – DIE OBERFLÄCHENSCHÄCHTE
+### Regionstyp H – Die Oberflächenschächte
 - Technische Zugänge durch die Eiskruste.
 - Verbindungen zwischen Ozean, Oberfläche und orbitaler Infrastruktur.
 
-23 – GAMEPLAY
+## 23 – Gameplay
 
 - Landung auf einer vollständig gefrorenen Planetenoberfläche.
 - Erkundung von Eisgebirgen und gewaltigen Bruchlandschaften.
@@ -404,9 +403,9 @@ REGIONSTYP H – DIE OBERFLÄCHENSCHÄCHTE
 - Regionale Auswirkungen von Rohstoffabbau und Energiegewinnung.
 - Schutz oder Veränderung biologisch empfindlicher Lebensräume.
 
-24 – DESIGNRICHTLINIEN
+## 24 – Designrichtlinien
 
-OBERFLÄCHE
+### Oberfläche
 
 - Weißes, silbernes und tiefblaues Wassereis.
 - Dunkle mineralische Einschlüsse.
@@ -415,7 +414,7 @@ OBERFLÄCHE
 - Schwaches orangefarbenes Sternenlicht.
 - Weitläufige und lebensfeindliche Landschaften.
 
-UNTERIRDISCHER OZEAN
+### Unterirdischer Ozean
 
 - Dunkelblaue bis nahezu schwarze Wassermassen.
 - Lokal türkisfarbene biolumineszente Beleuchtung.
@@ -424,7 +423,7 @@ UNTERIRDISCHER OZEAN
 - Schwebende biologische Partikel.
 - Große mineralische und organische Strukturen.
 
-ZIVILISATION
+### Zivilisation
 
 - Offene, druckangepasste Megastrukturen.
 - Große Resonanzplatten und akustische Sender.
