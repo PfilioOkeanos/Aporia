@@ -36,7 +36,7 @@ const REITER = [
 export const TECHNIK_REITER = REITER.find(([k]) => k === "technologien");
 // Zuordnung einer Info-Datei zu einem Reiter (Pfad relativ zum Speziesordner, Kleinschreibung)
 function reiterFuer(p) {
-    if (/fragen templates|template/.test(p)) return null;
+    if (/fragen templates|template|fragenprotokoll/.test(p)) return null;   // Fragenprotokolle sind Arbeitsgrundlage, kein Seiteninhalt
     if (/(^|\/)medien\//.test(p)) return "medien";
     if (/(^|\/)forschung\//.test(p)) return "forschung";
     if (/gameplay|spielintegration/.test(p)) return "gameplay";
@@ -196,7 +196,15 @@ export function baueStandard(cfg) {
         const punkte = (allg.find((k) => k !== steck && /<li>/.test(k.html))?.html.match(/<li>[\s\S]*?<\/li>/g) ?? []).slice(0, 3).map((x) => x.replace(/<\/?li>/g, ""));
         return punkte.length ? `<p>${punkte.join(" ")}</p>` : "";
     };
-    const intro = (beschr?.html.match(/<p>[\s\S]*?<\/p>/g) ?? []).slice(0, 2).join("") || ausListe() || `<p>Dieses Dossier ist noch nicht ausgearbeitet.</p>`;
+    // spezies.json „einleitung“: Titel des Kapitels, das die Spezies zusammenfasst (Absätze oder die ersten drei Punkte)
+    const einl = cfg.einleitung && allg.find((k) => k.titel.includes(cfg.einleitung));
+    const ausEinleitung = () => {
+        if (!einl) return "";
+        const abs = (einl.html.match(/<p>[\s\S]*?<\/p>/g) ?? []).slice(0, 2).join("");
+        const punkte = (einl.html.match(/<li>[\s\S]*?<\/li>/g) ?? []).slice(0, 3).map((x) => x.replace(/<\/?li>/g, ""));
+        return abs || (punkte.length ? `<p>${punkte.join(" ")}</p>` : "");
+    };
+    const intro = ausEinleitung() || (beschr?.html.match(/<p>[\s\S]*?<\/p>/g) ?? []).slice(0, 2).join("") || ausListe() || `<p>Dieses Dossier ist noch nicht ausgearbeitet.</p>`;
     const unterzeile = karte?.text?.replace(/<[^>]+>/g, "") || gruppe;
     const stand = AKTIV.map(([k, label]) => [label, alleKap(k).length]);
     const mitText = stand.filter(([, n]) => n).length;

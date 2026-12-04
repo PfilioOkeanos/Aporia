@@ -41,7 +41,7 @@ for (const { g, s: art } of arten) {
     const dossierText = dossier ? zuText(walk(ROOT + dossier.basis).filter((f) => f.endsWith(".html")).map((f) => fs.readFileSync(f, "utf8")).join("\n")) : "";
     const fehlend = [];
     let gesamt = 0;
-    for (const f of walk(INFO + art)) {
+    for (const f of walk(INFO + art).filter((x) => !/fragenprotokoll|fragen templates/i.test(x))) {   // Fragenprotokolle stehen nicht auf den Seiten
         const rel = path.relative(INFO + art, f).replace(/\\/g, "/");
         // an Kopfzeilen klebende Abschnittsüberschriften („… · Titan01 – …“) wie die Storys-Seiten getrennt prüfen
         const zeilen = fs.readFileSync(f, "utf8").split(/\r?\n/).flatMap((l) => { const m = l.match(/^(.*·.*[^\d\s–-])(\d{1,2}(?: –|\.) [A-ZÄÖÜ].*)$/); return m ? [m[1], m[2]] : [l]; });

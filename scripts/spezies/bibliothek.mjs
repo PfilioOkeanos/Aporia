@@ -248,12 +248,16 @@ ${links.map(([h, t, u, r = ""]) => `                        <li><a href="${h}" $
     const codeAus = (l, n) => l.toUpperCase() + String(Number(n)).padStart(2, "0");
     function nummernFigur(s, code, titel, inhalt) {
         const b = s.nummernBilder?.[code];
-        if (!b) return "";
+        if (!b || (s.nummernGezeigt ??= new Set()).has(code)) return "";   // jedes Bild nur einmal je Seite (beim ersten, ausführlichen Eintrag)
+        s.nummernGezeigt.add(code);
         const text = (re) => ((inhalt.match(re) ?? [])[1] ?? "").replace(/<[^>]+>/g, "").trim();
-        const kat = text(/<dt>Kategorie<\/dt><dd>([\s\S]*?)<\/dd>/);
+        const kat = text(/<dt>(?:Forschungs|Technologie)?[Kk]ategorie<\/dt><dd>([\s\S]*?)<\/dd>/).replace(/\.$/, "");
         const istF = code[0] === "F";
-        const nachTitel = (namen) => text(new RegExp(`<h3>(?:${namen})[^<]*<\\/h3>\\s*<(?:ul>\\s*<li|p)>([\\s\\S]*?)<\\/(?:li|p)>`));
-        const imBild = nachTitel(istF ? "Forschungsgegenstand|Untersuchungsgegenstand|Ziel" : "Funktion|Zweck");
+        // Zwischentitel mit optionalem Vorsatz („Vorgeschlagener Forschungsort“), danach der erste Absatz oder Listenpunkt
+        const nachTitel = (namen) => text(new RegExp(`<h3>(?:[^<]*?\\s)?(?:${namen})[^<]*<\\/h3>\\s*<(?:ul>\\s*<li|p)>([\\s\\S]*?)<\\/(?:li|p)>`));
+        // Zeigt das Bild ein Forschungsgerät („### Forschungsgerät F03-R01 – Name“), erklärt die Legende das Gerät
+        const geraet = istF && inhalt.match(/<h3>Forschungsger(?:ä|&auml;)t\s+[^<]*?[–-]\s+([^<]+)<\/h3>/);
+        const imBild = geraet ? [geraet[1].trim(), nachTitel("Forschungsger(?:ä|&auml;)t")].filter(Boolean).join(": ") : nachTitel(istF ? "Forschungsgegenstand|Untersuchungsgegenstand|Ziel" : "Funktion|Zweck");
         const ort = nachTitel(istF ? "Forschungsort|Ort" : "Bauform|Einsatzort");
         const g = istF ? "T" : "F";
         const ref = inhalt.replace(/<[^>]+>/g, " ").match(new RegExp(`\\b${g}(\\d{1,3})\\s+[–-]\\s+([^.;\\n]+?)(?=\\s{2,}|[.;]|$)`));
@@ -282,10 +286,13 @@ ${links.map(([h, t, u, r = ""]) => `                        <li><a href="${h}" $
     // so stehen sie in der Kapitelliste und ihr Bild ist nicht in einem zugeklappten Sammelkapitel versteckt.
     function eintraegeAlsKapitel(s, liste) {
         if (!s.nummernBilder) return liste;
+        const eigene = new Set(liste.map((x) => String(x.nr).toUpperCase()).filter((n) => /^[FT]\d+$/.test(n)));
         return liste.flatMap((x) => {
             const teile = x.html.split(/(?=<h3>[FT]\d{1,3}\s+[–-]\s)/);
             if (/^<h3>[FT]\d{1,3}\s+[–-]\s/.test(teile[0])) teile.unshift("");   // Kapitel beginnt direkt mit dem ersten Eintrag
             if (teile.length < 3) return [x];
+            // Übersichten, deren Einträge schon eigene Kapitel haben (Zusammenfassung am Dossierende), bleiben zusammen
+            if (teile.slice(1).some((t) => eigene.has((t.match(/^<h3>([FT]\d{1,3})/) ?? [])[1]?.toUpperCase()))) return [x];
             const [vor, ...eintraege] = teile;
             const quelle = (x.html.match(new RegExp(`<p class="${P}-quelle">[\\s\\S]*?<\\/p>\\s*$`)) ?? [""])[0];
             const kap = eintraege.map((t) => {

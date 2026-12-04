@@ -278,7 +278,7 @@ Die folgenden Namen sind neue Entwurfsfestlegungen.
 
 - Alternative Bezeichnung: Vulkanriesen.
 - Obergruppe: Gigantische Lebensformen.
-- Körperhöhe: 250–800 Meter.
+- Körperhöhe: 80 Meter.
 - Aufrechter zweibeiniger Gang.
 - Vier manipulierende Arme.
 - Mineralisch-biologische Tragstrukturen.

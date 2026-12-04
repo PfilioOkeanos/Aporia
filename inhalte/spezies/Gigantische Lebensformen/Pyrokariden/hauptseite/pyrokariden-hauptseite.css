@@ -1,0 +1,101 @@
+/* Pyrokariden: Basalt, Keramikplatten und Glutadern – Wärmeverteilung (Glut) und Kühlung (Blau) wie im Designblatt.
+   Von Hand gepflegt, vom Spezies-Baukasten nur eingebunden (spezies.json → hauptseitenStil). */
+.pyrokariden.st-hauptseite {
+    --pk-glut: #f08a3c;
+    --pk-glut-hell: #ffc27a;
+    --pk-keramik: #e6dccb;
+    --pk-basalt: #0d0806;
+    --pk-kuehl: #5fb4ec;
+    --pk-verlauf: linear-gradient(90deg, var(--pk-glut-hell), var(--pk-glut) 45%, #8a5a8c 72%, var(--pk-kuehl));
+}
+
+/* Titel: Glut von unten, Keramik-Riss-Struktur darüber */
+.pyrokariden.st-hauptseite .st-hero {
+    min-height: clamp(24rem, 42cqi, 38rem);
+    background:
+        radial-gradient(120% 70% at 30% 115%, rgb(240 138 60 / 34%), transparent 60%),
+        var(--pk-basalt);
+    border-color: color-mix(in srgb, var(--pk-glut) 45%, transparent);
+    box-shadow: inset 0 -1px 0 rgb(255 194 122 / 25%), 0 0 60px -30px var(--pk-glut);
+}
+
+.pyrokariden.st-hauptseite .st-hero::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 3px;
+    background: var(--pk-verlauf);
+    opacity: .85;
+    pointer-events: none;
+}
+
+.pyrokariden.st-hauptseite .st-hero-bild {
+    width: 100% !important;
+    object-position: center 6%;
+    filter: saturate(1.05) contrast(1.06);
+    mask-image: linear-gradient(90deg, transparent 4%, #000 46%);
+}
+
+.pyrokariden.st-hauptseite .st-hero-text {
+    max-width: 44rem;
+    padding: clamp(1.25rem, 4vw, 3.5rem);
+    background: linear-gradient(90deg, rgb(13 8 6 / 92%), rgb(13 8 6 / 70%) 68%, transparent);
+    border-left: 2px solid var(--pk-glut);
+}
+
+.pyrokariden.st-hauptseite .st-hero-text h1 {
+    color: var(--pk-keramik);
+    text-shadow: 0 0 28px rgb(240 138 60 / 45%);
+}
+
+.pyrokariden.st-hauptseite .st-unterzeile {
+    max-width: 36rem;
+    color: #eadfce;
+}
+
+/* Themenkarten wie Keramikplatten mit glühender Fuge */
+.pyrokariden.st-hauptseite .st-thema {
+    border-radius: 1rem 1rem 1rem .25rem;
+    overflow: hidden;
+    border-color: color-mix(in srgb, var(--pk-keramik) 22%, transparent);
+    box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--pk-glut) 55%, transparent);
+    transition: box-shadow .25s ease, border-color .25s ease;
+}
+
+.pyrokariden.st-hauptseite .st-thema:hover,
+.pyrokariden.st-hauptseite .st-thema:focus-within {
+    border-color: color-mix(in srgb, var(--pk-glut) 60%, transparent);
+    box-shadow: inset 0 -3px 0 var(--pk-glut), 0 0 34px -14px var(--pk-glut);
+}
+
+.pyrokariden.st-hauptseite .st-thema-bild {
+    object-position: center;
+    filter: saturate(.95) contrast(1.06);
+}
+
+/* Bildarchiv-Hinweis mit Wärme-Kühl-Verlauf */
+.pyrokariden.st-hauptseite .st-archiv-hinweis {
+    border-image: var(--pk-verlauf) 1;
+}
+
+@container (max-width: 640px) {
+    .pyrokariden.st-hauptseite .st-hero {
+        min-height: 34rem;
+        align-items: end;
+    }
+
+    .pyrokariden.st-hauptseite .st-hero-bild {
+        object-position: 55% 25%;
+        mask-image: linear-gradient(180deg, #000 30%, transparent 92%);
+    }
+
+    .pyrokariden.st-hauptseite .st-hero-text {
+        background: linear-gradient(0deg, rgb(13 8 6 / 94%) 55%, transparent);
+        border-left: 0;
+        border-top: 2px solid var(--pk-glut);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pyrokariden.st-hauptseite .st-thema { transition: none; }
+}

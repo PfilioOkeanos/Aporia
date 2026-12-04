@@ -56,7 +56,7 @@
 - Heimatwelt der Pyrokariden.
 - Bedeutender Standort geothermischer Energiegewinnung.
 - Produktionsstandort hochtemperaturbeständiger Werkstoffe.
-- Gigantische natürliche Einzelorganismen mit Körperhöhen von 250–800 Metern.
+- Gigantische natürliche Einzelorganismen mit Körperhöhen von 80 Metern.
 - Eigenständige thermobiologische Biosphäre.
 
 ## 05 – Thyrrae II
@@ -176,7 +176,7 @@
 
 - Heimatwelt: Thyrrae I.
 - Gigantische thermobiologische Lebensform.
-- Körperhöhe: 250–800 Meter.
+- Körperhöhe: 80 Meter.
 - Aufrechter zweibeiniger Gang.
 - Vier manipulierende Arme.
 - Biologische Nutzung geothermischer Energie.
