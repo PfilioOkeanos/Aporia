@@ -72,6 +72,11 @@ export function baueBasis({ ordner, praefix, klasse, name, design, motto, farben
 .${p}-dossier-raster .${p}-fakten > div { grid-template-columns: minmax(8rem, .7fr) minmax(0, 1.3fr); }
 @container (max-width: 820px) { .${p}-dossier-raster { grid-template-columns: minmax(0, 1fr); } }
 
+/* Bildeinschub zwischen Kapiteln: visuelle Verstärkung, kein Archiv (Bildarchiv nur auf der Medienseite) */
+.${p}-einschub { margin: 0; border-radius: 14px; overflow: hidden; border: 1px solid color-mix(in srgb, var(--${p}-linie) 30%, transparent); background: ${farben.zoombg}; }
+.${p}-einschub img { display: block; width: 100%; max-height: min(58vh, 34rem); object-fit: cover; }
+.${p}-archiv-hinweis { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: baseline; justify-content: space-between; }
+
 /* Karussell: Tafeln vollständig zeigen */
 .${p}-karussell-block .${p}-h2 { margin-bottom: .6rem !important; }
 .${p}-dossier .karussell-bild img { object-fit: contain; background: ${farben.zoombg}; }

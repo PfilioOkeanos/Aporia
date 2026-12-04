@@ -19,7 +19,7 @@ Erzeugt die Dossierseiten der Spezies aus dem, was im Projekt liegt. Wer Texte, 
 | Inhalt | Ordner | Verwendung |
 |---|---|---|
 | Infotexte | `Info_material/Alle_spezies_daten/<Gruppe>/<Spezies>/` | automatisch den Reitern zugeordnet (Ordnernamen wie `Biologie`, `02_Geschichte_Entwicklung/geschichte.md`, `Gameplay`, `Forschung`, `Medien`) |
-| Bilder | `assets/bilder/Alle Spezies+Übersicht/<Gruppe>/<Spezies>/` | Kopfbilder, Themenkacheln, Bildkarussell (Unterordner = Filterkategorie) |
+| Bilder | `assets/bilder/Alle Spezies+Übersicht/<Gruppe>/<Spezies>/` | Gestaltung: je Seite ein Kopfbild und höchstens zwei Einschübe zwischen den Kapiteln, jedes Bild nur einmal (`bildordnerJeReiter` wählt den Ordner je Reiter). **Bildarchiv/Karussell nur auf der Medienseite** (Unterordner = Filterkategorie) – die Medienseiten liegen online im Repo Aporia-Medien, Bildarchive auf anderen Seiten würden die Trennung aushebeln. |
 | Klänge | `assets/audio/Alle Spezies+Übersicht/<Gruppe>/<Spezies>/<Kategorie>/` | Eintrag in `inhalte/medien/medien.json` → Klangarchiv auf der Medienseite |
 | Videos | `assets/videos/Alle Spezies+Übersicht/<Gruppe>/<Spezies>/` | Eintrag in `medien.json` → Videoplayer |
 | Kurzprofil | Karte auf der Übersichtsseite der Gruppe | Untertitel, Steckbriefwerte, Route |

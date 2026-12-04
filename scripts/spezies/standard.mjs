@@ -120,13 +120,19 @@ export function baueStandard(cfg) {
     const videos = walk(path.join(ROOT, VIDEO)).filter((f) => /\.(mp4|webm|mov)$/i.test(f)).map((f) => ({ title: path.basename(f).replace(/\.\w+$/, "").replace(/[_]+/g, " "), src: "../../" + path.relative(ROOT, f).replace(/\\/g, "/") }));
     if (KLANG.length || videos.length) medienSetzen(KLASSE, { videos: { animationen: { items: [] }, videos: { items: videos } }, audio: Object.fromEntries(KLANG.map((k) => [k.schluessel, { items: k.items }])) });
 
-    const bildNr = (i) => BILDER.length ? BILDER[i % BILDER.length] : null;
+    // Bilder als Gestaltung, nicht als Archiv: Hauptseite und Reiter bekommen ein Kopfbild und höchstens zwei
+    // Einschübe zwischen den Kapiteln; jedes Bild erscheint dort nur einmal. Das vollständige Bildarchiv steht
+    // nur auf der Medienseite (sie liegt online im Repo Aporia-Medien).
+    const benutzt = new Set(BILDER.length ? [BILDER[0].datei] : []);
+    const nimm = (kandidaten) => { const b = kandidaten.find((x) => !benutzt.has(x.datei)); if (b) benutzt.add(b.datei); return b ?? null; };
     const SEITEN = [{ key: "hauptseite", suffix: "", label: "Übersicht", file: S + "/hauptseite/Spezies.html", icon: "◆" },
-        ...AKTIV.map(([key, label, datei, icon, text], i) => {
+        ...AKTIV.map(([key, label, datei, icon, text]) => {
             const bildordner = cfg.bildordnerJeReiter?.[key];
             const reiterbilder = bildordner ? BILDER.filter((b) => b.datei.startsWith(A + "/" + bildordner + "/")) : [];
-            const galerie = reiterbilder.length ? reiterbilder : Array.from({ length: Math.min(6, BILDER.length) }, (_, j) => bildNr(i + j));
-            return { key, suffix: "-" + key, label, file: S + "/" + datei, icon, text, quellen: quellen[key], titelbild: reiterbilder[0] ?? bildNr(i + 1), galerie };
+            const kandidaten = reiterbilder.length ? reiterbilder : BILDER;
+            const titelbild = nimm(kandidaten);
+            const einschuebe = key === "medien" ? [] : [nimm(kandidaten), nimm(kandidaten)].filter(Boolean);
+            return { key, suffix: "-" + key, label, file: S + "/" + datei, icon, text, quellen: quellen[key], titelbild, einschuebe };
         })];
     if (cfg.forschungszweige?.length) {
         const fs_ = SEITEN.find((s) => s.key === "forschung");
@@ -212,9 +218,9 @@ export function baueStandard(cfg) {
             </div>
             ${steck ? B.dossierSteckbrief(s, { datei: steck.datei, steckbrief: [steck.titel], beschreibung: beschr && beschr.datei === steck.datei ? [beschr.titel] : null, mehr: "allgemeines" }) : ""}
             <!-- Themenbereiche entfallen: dieselben Ziele stehen in der Reiter-Leiste (zweite Leiste) -->
-${BILDER.length ? `            <section class="${P}-panel ${P}-block ${P}-karussell-block" id="bildarchiv" aria-labelledby="bildarchiv-titel">
+${BILDER.length ? `            <section class="${P}-panel ${P}-block ${P}-leiste" aria-labelledby="bildarchiv-titel">
                 ${B.titel("Bildarchiv", BILDER.length + " Bilder", "▣", "bildarchiv-titel")}
-                ${B.karussell(f, BILDER, { buehne: true, filter: true, autoplay: 7000 })}
+                <p class="${P}-archiv-hinweis"><span>Alle Bilder der ${esc(NAME)} stehen in der Bildgalerie der Medienseite.</span><a class="${P}-mehr" ${L("medien")}>Zur Bildgalerie →</a></p>
             </section>\n` : ""}${KLANG.length ? `            <section class="${P}-panel ${P}-block ${P}-leiste" aria-labelledby="klang-titel">
                 ${B.titel("Klangarchiv", KLANG.reduce((n, k) => n + k.anzahl, 0) + " Klänge", "♪", "klang-titel")}
                 <div class="${P}-chips">${KLANG.map((k) => `<a href="${rel(f, S_.medien.file)}#klang-${k.schluessel}" data-route="${R0}-medien" data-route-fragment="klang-${k.schluessel}">${esc(k.name)} <b>${k.anzahl}</b></a>`).join("")}</div>

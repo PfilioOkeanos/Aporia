@@ -240,10 +240,13 @@ ${links.map(([h, t, u, r = ""]) => `                        <li><a href="${h}" $
     }
     function reiterSeite(s, { jsZusatz = "" } = {}) {
         const k = kapitelVon(s);
+        // Bildeinschübe (s.einschuebe): gleichmäßig zwischen die Kapitel verteilt, nie vor dem ersten
+        const einschub = (b) => `                    <figure class="${P}-einschub"><img src="${rel(s.file, bild(b))}" alt="${esc(b.titel)}" loading="lazy" decoding="async"></figure>`;
+        const nachKapitel = new Map((s.einschuebe ?? []).map((b, j, a) => [Math.max(0, Math.round((j + 1) * k.length / (a.length + 1)) - 1), b]));
         const html = kopf(s) + hero(s) + reiter(s) +
             `            <div class="${P}-layout">
                 <div class="${P}-inhalt">
-${k.map((x, i) => karte(x, i === 0 || (k.length <= 3))).join("\n")}
+${k.map((x, i) => karte(x, i === 0 || (k.length <= 3)) + (nachKapitel.has(i) && i < k.length - 1 ? "\n" + einschub(nachKapitel.get(i)) : "")).join("\n")}
                     ${s.galerie?.length ? galerie(s, s.galerie) : ""}
                     ${verknuepfungen(s)}
                     ${blaettern(s)}
