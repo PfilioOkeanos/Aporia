@@ -607,6 +607,8 @@ const routes = Object.freeze({
     "spezies-technological-10-medien": new URL("../../inhalte/spezies/Technologische%20Lebensformen/Hybriden/Unterseiten/Medien/medien.html", import.meta.url).href,
     "spezies-gigantic-1-technologien": new URL("../../inhalte/spezies/Gigantische%20Lebensformen/Dendroarchen/Unterseiten/Technologien/technologien.html", import.meta.url).href,
     "spezies-gigantic-1": new URL("../../inhalte/spezies/Gigantische%20Lebensformen/Dendroarchen/hauptseite/Spezies.html", import.meta.url).href,
+    "spezies-gigantic-1-allgemeines": new URL("../../inhalte/spezies/Gigantische%20Lebensformen/Dendroarchen/Unterseiten/Allgemeines/allgemeines.html", import.meta.url).href,
+    "spezies-gigantic-1-forschung": new URL("../../inhalte/spezies/Gigantische%20Lebensformen/Dendroarchen/Forschung/forschung.html", import.meta.url).href,
     "spezies-gigantic-1-biologie": new URL("../../inhalte/spezies/Gigantische%20Lebensformen/Dendroarchen/Unterseiten/Biologie/biologie.html", import.meta.url).href,
     "spezies-gigantic-1-entwicklung": new URL("../../inhalte/spezies/Gigantische%20Lebensformen/Dendroarchen/Unterseiten/Entwicklung/entwicklung.html", import.meta.url).href,
     "spezies-gigantic-1-heimatwelt": new URL("../../inhalte/spezies/Gigantische%20Lebensformen/Dendroarchen/Unterseiten/Heimatwelt/heimatwelt.html", import.meta.url).href,

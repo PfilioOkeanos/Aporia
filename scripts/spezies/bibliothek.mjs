@@ -13,7 +13,8 @@ export const read = (f) => fs.readFileSync(path.join(ROOT, f), "utf8").replace(/
 export const write = (f, c) => { fs.mkdirSync(path.dirname(path.join(ROOT, f)), { recursive: true }); fs.writeFileSync(path.join(ROOT, f), c); };
 export const exists = (f) => fs.existsSync(path.join(ROOT, f));
 export const slug = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-export const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+// Markdown-Links [Text](Ziel) zeigen auf Info-Dateien, nicht auf Seiten: nur der Text bleibt stehen
+export const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1");
 export const fakten = (paare, P) => `<dl class="${P}-fakten">${paare.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl>`;
 
 // ---------- Markdown: Kapitelebene automatisch (## Kapitel; oder ### Kapitel, wenn ## nur der Dateititel ist) ----------

@@ -72,7 +72,7 @@ function karteLesen(gruppe, ordner) {
     const datei = path.join(ROOT, "inhalte/spezies", gruppe, GRUPPEN[gruppe].uebersicht);
     if (!fs.existsSync(datei)) return null;
     const t = fs.readFileSync(datei, "utf8");
-    for (const m of t.matchAll(/<section class="species-category"[\s\S]*?<\/section>/g)) {
+    for (const m of t.matchAll(/<section class="species-category[" ][\s\S]*?<\/section>/g)) {   // auch mit Zusatzklasse (species-category--name)
         const name = (m[0].match(/<h2>([^<]+)<\/h2>/) ?? [])[1];
         if (!name || name.toLowerCase().replace(/\s+/g, "") !== ordner.toLowerCase().replace(/\s+/g, "")) continue;
         return {
@@ -160,12 +160,18 @@ export function baueStandard(cfg) {
     const s = SEITEN[0], f = s.file, S_ = B.S_;
     const L = (k) => `href="${rel(f, S_[k].file)}" data-route="${B.ROUTE(S_[k])}"`;
     const alleKap = (k) => (quellen[k] ?? []).flatMap((q) => { const d = typeof q === "string" ? q : q.datei; return kapitel(INFO + "/" + d, P).map((x) => ({ ...x, datei: d })); });
-    const allg = alleKap("allgemeines");
+    // „Weitere Kapitel“ (Linkliste zu den anderen Info-Dateien) gehört nicht auf die Hauptseite
+    const allg = alleKap("allgemeines").filter((k) => !/^weitere kapitel$/i.test(k.titel));
     const steck = allg.find((k) => /<dl\b/.test(k.html));
     const beschr = allg.find((k) => k !== steck && /<p>/.test(k.html));
     const weitere = allg.filter((k) => k !== steck && k !== beschr).slice(0, 4);
     const forschung = alleKap("forschung").slice(0, 24);
-    const intro = (beschr?.html.match(/<p>[\s\S]*?<\/p>/g) ?? []).slice(0, 2).join("") || `<p>Dieses Dossier ist noch nicht ausgearbeitet.</p>`;
+    // Einleitung: die ersten Absätze; besteht das Infomaterial nur aus Listen, die ersten drei Punkte des ersten Kapitels
+    const ausListe = () => {
+        const punkte = (allg.find((k) => k !== steck && /<li>/.test(k.html))?.html.match(/<li>[\s\S]*?<\/li>/g) ?? []).slice(0, 3).map((x) => x.replace(/<\/?li>/g, ""));
+        return punkte.length ? `<p>${punkte.join(" ")}</p>` : "";
+    };
+    const intro = (beschr?.html.match(/<p>[\s\S]*?<\/p>/g) ?? []).slice(0, 2).join("") || ausListe() || `<p>Dieses Dossier ist noch nicht ausgearbeitet.</p>`;
     const unterzeile = karte?.text?.replace(/<[^>]+>/g, "") || gruppe;
     const stand = AKTIV.map(([k, label]) => [label, alleKap(k).length]);
     const mitText = stand.filter(([, n]) => n).length;

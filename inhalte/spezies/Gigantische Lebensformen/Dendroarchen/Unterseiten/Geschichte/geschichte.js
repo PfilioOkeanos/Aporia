@@ -1,3 +1,2 @@
-// Dendroarchen – Geschichte
-// Gemeinsame Funktionen (Topbar, Sidebar, Routen, Kapitelleiste, Karten) kommen aus der Basis.
+// Dendroarchen – Geschichte · erzeugt vom Spezies-Baukasten (scripts/spezies) – Änderungen dort vornehmen
 import "../../dendroarchen-basis.js";

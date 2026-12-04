@@ -1,1 +1,213 @@
-# Fraktionsbeziehungen
+# Schwarmarchen: Fraktionsbeziehungen (Entwurf)
+
+## Eigenständigkeit und Quellenstand
+- Die Schwarmarchen haben keine festgelegte Zugehörigkeit zu einer der fünf großen Fraktionen.
+- Ixar III ist im vorhandenen Dossier die belebte Heimatwelt der Schwarmarchen.
+- Kyreth mit den Elektrozoiden und Ixar III mit den Schwarmarchen sind im Ixar-System als Heimatwelten eigenständiger technologischer Zivilisationen verzeichnet.
+- Die gemeinsame Sonne schafft keine gemeinsame Regierung und keinen gemeinsamen Vertrag.
+- Lokale Gemeinschaften können unterschiedliche auswärtige Kontakte pflegen.
+- Ein Kontakt ihrer Nachbarn darf nicht ohne Mandat als Kontakt der ganzen Spezies ausgegeben werden.
+- Fraktionsgespräche sind in diesem Entwurf Möglichkeiten, keine historischen Ereignisse.
+- Hilfe in einem Notfall kann unabhängig von einer offiziellen Mitgliedschaft stattfinden.
+- Eine Vertragsoption wird nicht aus der Beteiligung an einem Treffen abgeleitet.
+- Verkehr über eine gemeinsame Route schafft keine territoriale Hoheit über ihre Nutzer.
+- Technische Kompatibilität erzeugt keine politische Loyalität.
+- Eine Handelslizenz ist kein Anspruch auf einen Wohn- oder Rückzugsbereich.
+- Persönliche Einwilligung und behördliche Zugangserlaubnis werden getrennt eingeholt.
+- Eine verbundene Arbeitsgruppe ist kein eigenständiger diplomatischer Akteur.
+- Verschiedene Schwarmarchen in derselben Zone bleiben getrennte Ansprechpartner.
+- Ein neutraler Kontaktort ist nicht automatisch ein exklusiver Besitz einer Fraktion.
+- Ein Auftrag an eine Außenvertretung berechtigt nicht zu einer Einsicht in persönliche Erinnerungen.
+- Die Zulassung zur Beobachtung einer Route umfasst keinen Zugang zu privaten Signalnetzen.
+- Alle genannten Verfahren brauchen eine Entscheidung der tatsächlich zuständigen Gemeinschaft.
+- Der Entwurf fügt der Sternenkarte keine Hoheitsgebiete, Allianzen oder geschlossenen Verträge hinzu.
+
+## Elektrozoiden als Nachbarn im Ixar-System
+- Ein möglicher erster Austausch mit Elektrozoiden betrifft unabhängige Messungen an einer Störgrenze.
+- Die Elektrozoiden könnten örtliche elektrostatische Bedingungen messen, während Schwarmarchen die tatsächlichen Ablöse- und Rückwege prüfen. Keine Seite braucht dazu die interne Verständigung der anderen.
+- Ein abgestimmter Übergabepunkt für neutrale Prüfgeräte könnte den direkten Kontakt mit Körpergruppen vermeiden.
+- Bei einem Messfehler werden Zeitbasis und Gerätezuordnung geprüft, bevor Verantwortung unterstellt wird.
+- Denkbar ist ein gemeinsames Verfahren für kurzfristige Umleitungen in der Systemlogistik.
+- Ein Leihgerät wird mit auswechselbaren Anschlussmodulen attraktiver, weil keine Seite ihr Grundsystem ändern muss.
+- Arbeit an Störungen darf nicht mit dem Öffnen persönlicher Erinnerungsspeicher verbunden werden.
+- Kalibrierteams könnten Messwerte einer gemeinsamen Strecke vergleichen, ohne Wohnbereiche kartieren zu müssen.
+- Ein Pilotvorhaben kann auf eine einzelne Übergabestation beschränkt und nach Auswertung beendet werden.
+- Eine neutrale Anzeige könnte getrennte Betreiber, Messzeiten und Fehlergrenzen sichtbar machen.
+- Die Nachbarschaft begründet weder Ansprüche auf Ressourcen noch auf eine dauerhafte Flugroute.
+- Eine technische Vorführung der Elektrozoiden könnte auf einen getrennten Standort mit sicherem Besucherabstand begrenzt bleiben.
+- Nach einem Vorfall sollten Personen auf beiden Seiten ihre Aussagen in eigenen Kanälen abgeben können.
+- Transportcontainer könnten mit gekennzeichneten Gegenstellen statt mit durchgehender Überwachung weitergereicht werden.
+- Ein Vorschlag für gegenseitige Übung muss zivile Reisende und Beobachtungsberechtigte auseinanderhalten.
+- Erkenntnisse über ein lokales Gewitter oder einen Technikfehler begründen keine militärische Bewertung einer ganzen Welt.
+- Denkbar ist eine begrenzte Ersatzteilbörse, die keine lebenden Teilorganismen umfasst.
+- Vereinbarungen mit Elektrozoiden bleiben bis zur gesonderten Bestätigung Vorschläge und keine bestehende Allianz.
+
+## Konföderation: Zugang und Verfahrensschutz
+- Die Konföderation ist ein dezentraler Bund selbstbestimmter Welten; ein passender Kontaktvorschlag ist die Erprobung verständlicher Personenvertretung an einem neutralen Schalter.
+- Ein möglicher Verfahrensversuch der Konföderation erfasst eine Person an zwei Aufnahmestellen, ohne zwei Zugangskarten zu zwei Stimmen zu machen.
+- Eine gemeinsam lesbare Beschwerdeübersicht könnte Entscheidung und Einspruch trennen.
+- Neutrale Besucherregeln wären getrennt von einer politischen Aufnahme zu formulieren.
+- Ein gemeinsam besuchter Markt kann barrierearme Zugänge testen, ohne alle Betreiber zu vereinheitlichen.
+- Denkbar ist ein Zeitfenster für Streckenübergaben mit offenem Ausweichweg für Nichtteilnehmende.
+- Ein Protokoll zur Nummernvergabe könnte verhindern, dass mehrere Kontaktpunkte als mehrere Stimmen gezählt werden.
+- Eine Vermittlung zwischen Regionen braucht ein offenes Mandat und die freiwillige Teilnahme beider Seiten.
+- Auskunftshilfe darf keine Fraktionsstimme in einer lokalen Versammlung erzeugen.
+- Bei gemeinsamem Publikumsverkehr ließen sich Hinweise für abgestufte Sicht- und Signalbereiche testen.
+- Ein Pilotprojekt kann den rechtzeitigen Widerruf einer konkreten Besuchsfreigabe erproben.
+- Ein befristeter Schutzdialog legt nicht fest, dass dieselbe Regel auf allen Welten gelten muss.
+- Im Entwurf kann eine Beschwerde auch ohne dauerhafte Speicherung privater Aufenthaltsdaten eingereicht werden.
+- Besuche mit mehreren Körpergruppen verlangen keinen Nachweis eines einheitlichen optischen Erscheinungsbilds.
+- Ein öffentliches Formblatt könnte Nutzungsrecht, Einwilligung und Leistungszusage getrennt aufführen.
+- Eine Regelung für Wiederaufnahme nach einem Technikfehler darf Ausfälle nicht als Verzicht behandeln.
+- Ein von der Konföderation unterstütztes Verfahren bleibt widerrufbar und schafft keine Beitrittspflicht.
+- Noch nicht bestätigt sind gemeinsames Recht, ein Schutzabkommen oder Vertretungsrechte der Konföderation auf Ixar III.
+
+## Konsortium: Handel, Leistung und Abhängigkeit
+- Mit dem wirtschaftlich geprägten Konsortium wären einzelne Aufträge für austauschbare Anschlussmodule denkbar.
+- Ein Vertrag mit dem Konsortium kann Wartebuchten und feste Rückwegzeiten enthalten. Er macht Körpergruppen nicht zu übertragbaren Arbeitskräften oder Mietgerät.
+- Ein Ersatzteilgeschäft kann offene Maße vorsehen, damit nicht nur ein Anbieter liefern darf.
+- Bei einer Lagerlizenz bleiben privat genutzte Rückzugsflächen ausgenommen.
+- Eine Rechnung kann eine gemeinsam genutzte Anlage betreffen, ohne die Nutzer als Personal des Betriebs zu behandeln.
+- Eine Wartungsklausel sollte technische Einsicht auf die tatsächlich betreute Anlage begrenzen.
+- Ein Anbieterwechsel ist erst praktisch möglich, wenn Ersatzanschlüsse und Auftragshistorie unabhängig verfügbar sind.
+- Ein gemeinsamer Pilotmarkt könnte bestätigte und noch nicht geprüfte Bauteile sichtbar trennen.
+- Denkbar ist eine enge Testbestellung für Verpackung, die keine Versorgungskontrolle für den Betrieb nach sich zieht.
+- Anbieter sollten Lieferausfälle dokumentieren können, ohne eine Landkarte der Körperbereiche zu verlangen.
+- Ein Notfallrabatt darf weder Pflichtmitgliedschaft noch exklusives Wegerecht erzwingen.
+- Unterschriebene Annahmen von Teillieferungen sind von Zustimmung zu Zusatzleistungen zu trennen.
+- Eine Abnahme könnte Barrierefreiheit für unterschiedliche Gruppengrößen und Rückgabefristen getrennt bewerten.
+- Kapazitätsmeldungen genügen für viele Transporte; vollständige Personenprofile sind dafür nicht notwendig.
+- Befristete Werkflächen dürfen nicht unbemerkt in einen dauerhaften territorialen Anspruch übergehen.
+- Lieferdaten und zivile Verhaltensdaten bleiben in einem Handelsentwurf getrennt.
+- Ein Vertragsfehler begründet keine pauschale Sperre anderer Haushalte oder Gemeinden.
+- Das Konsortium erhält durch diese Vorschläge weder bestätigte Exklusivrechte noch die Kontrolle über eine Wirtschaft von Ixar III.
+
+## Protektorat: Hilfe, Sicherheit und Aufsicht
+- Für das durch Gilden organisierte Protektorat wäre eine befristete, zivil ausgerichtete Evakuierungsübung ein möglicher erster Auftrag.
+- Bei Hilfe des Protektorats darf ein Team die Rückspur offen halten und Teile bergen; die wiedergewonnene Zusammenarbeit beurteilt es damit noch nicht.
+- Ein Notfallfahrplan muss festlegen, wann die beauftragte Unterstützung wieder endet.
+- Ein Hilfsangebot kann getrennt von einem Schutzvertrag oder einer politischen Zuordnung angenommen werden.
+- Externe Einsatzkräfte brauchen ein lokales Zugangsmandat und eine erreichbare Aufsicht.
+- Eine Evakuierungsroute darf nicht zur dauerhaften Kontrollzone werden.
+- Einsatzkräfte könnten auf separate Kontaktstellen für medizinische Hilfe und Gefahrenabwehr verwiesen werden.
+- Bei Ausfall des Hauptwegs lässt sich ein erreichbarer, bereits freigegebener Ersatzweg prüfen.
+- Über die Nutzung von Hilfskapazität entscheidet die Gemeinde, nicht allein der externe Betreiber.
+- Eine Beobachtung von Gefahrenstellen soll nicht routinemäßig an private Körperdaten gekoppelt werden.
+- Schutzmaterial kann als Leihgabe mit klarer Rückgabezeit angeboten werden.
+- Ein Einsatzbrief kann Notfälle beschreiben, ohne unbeteiligte Einwohner als Risiko zu markieren.
+- Ein Übungsentwurf kann den Wechsel der Leitstelle erproben, ohne echte Zwangsmaßnahmen auszulösen.
+- Weisungen des Schutzteams sollten unabhängig überprüfbar sein.
+- Zeitweise Evakuierungshilfe gibt keinen Zugriff auf politische Personenregister.
+- Gemeinsame Sicherheitsabsprachen brauchen eine definierte Auskunftsstelle für Beschwerden.
+- Ein verhältnismäßiger Einsatz schützt die betroffenen Personen statt fremde Besitzansprüche durchzusetzen.
+- Im Rückblick muss nachvollziehbar sein, welche Aufgaben abgeschlossen und welche Dauerrechte ausdrücklich ausgeschlossen waren.
+- Die Anwesenheit von Fachleuten des Protektorats begründet keinen Regierungsanspruch.
+- Kein offizielles Schutzmandat oder Einsatzrecht auf Ixar III ist in diesem Entwurf als bestehend gesetzt.
+
+## Synaptorat: Schnittstellen und vertrauliche Kommunikation
+- Die politische Netzwerkordnung des Synaptorats unterscheidet sich vom Körper eines einzelnen Schwarmarchen; ein begrenzter technischer Kontakt wäre ein freiwilliger Test öffentlicher Signalübersetzung.
+- Bei einer Begegnung mit dem Synaptorat bestätigt nur der Schwarmarch selbst eine Absprache. Eine örtlich antwortende Gruppe ist kein zweiter Verhandlungspartner.
+- Die Teilnehmer können verschiedene Verzögerungen über getrennte Teststrecken vergleichen.
+- Eine technische Rückmeldung bestätigt nur die Zustellung, nicht das Verständnis oder die Zustimmung.
+- Ein Test mit einer Gruppe läuft nicht automatisch auf anderen Körperbereichen derselben Person.
+- Ein eigener Ersatzkanal verhindert, dass die Teilnahme ein Monopol für externe Betreiber schafft.
+- Eine simulierte Partition könnte falsche Doppeleinträge im Übungsregister sichtbar machen.
+- Die isolierte Übungsstrecke bleibt von Versorgung und privaten Relais getrennt.
+- Zeitlich beschränkte Messungen benötigen keine unbefristete Vorratsspeicherung.
+- Eine widerrufene Freigabe beendet sowohl die Übertragung als auch die daraus abgeleiteten Zugänge.
+- Ein Vorschlag für Ausfallprotokolle kann Identität und Geräteträger getrennt erfassen.
+- Zugriffe durch Wartungspersonal werden auf technische Fehlerdaten beschränkt.
+- Ein öffentliches Konformitätsmerkmal könnte zeigen, dass der Test keine persönliche Herkunft offenlegt.
+- Ergebnisse dürfen Aussagen über Messgenauigkeit treffen, nicht über die politische Reife der Teilnehmer.
+- Ein abgebrochener Versuch unterbricht weder die rechtliche Vertretung noch andere Kommunikationswege.
+- Die Teilnahme an einer Schnittstellenprobe ist keine Zustimmung zu dauerhafter Netzwerkaufsicht.
+- Der Einsatz fremder Geräte braucht eine Möglichkeit für unabhängige Prüfung und Austausch.
+- Eine technische Kooperation mit dem Synaptorat ist weder politische Anerkennung eines Gesamtbewusstseins noch ein Beitritt.
+
+## Ätherwanderer: Transit, Begegnung und Orientierung
+- Mit den unabhängigen Reisenden und Gemeinschaften der Ätherwanderer wäre ein freiwilliger Austausch freigegebener Orientierungspunkte denkbar.
+- Ätherwanderer könnten offene Aufenthaltsnischen vermitteln, die langsame Rückkehr erlauben. Daraus entsteht kein Anspruch auf eine Einladung zu privaten Kontaktgruppen.
+- Begegnungspunkte lassen sich auf sichere Stationen beschränken, ohne ganze Gewässer zu öffnen.
+- Ein Entwurf für zeitlich geteilte Anlegestellen hilft, zu dichte Überlagerung zu vermeiden.
+- Ein Gast kann die Orientierungshilfe nutzen, ohne an der Neuplanung des Gastgeberwegs mitzuwirken.
+- Ein Rettungshinweis soll freie und nicht freigegebene Passagen klar unterscheiden.
+- Ein gemeinsam genutztes Wegsignal gibt keine Verfügung über die Nutzer des Korridors.
+- Hilfe bei einer Reisegruppe kann an der nächsten sicheren Station enden.
+- Die Weitergabe alter Wegnotizen darf nicht als aktueller Zutrittsnachweis gelten.
+- Ein mobiler Kontaktpunkt bekommt eine überprüfbare Funkkennung statt eine dauerhafte Kontrollbefugnis.
+- Denkbar ist eine Vorführung austauschbarer Orientierungstafeln auf neutralem Gelände.
+- Der Betrieb eines Übergabepunkts soll keine dauerhafte Einquartierung erfordern.
+- Besucher können unter verschiedenen Bedingungen zu verschiedenen Flächen zugelassen werden.
+- In einem Austauschprojekt darf eine Nichtteilnahme nicht zur Sperre handlungsunabhängiger Routen führen.
+- Rückmeldungen zu gefährlichen Orten lassen sich anonym sammeln, wenn die praktische Prüfung dennoch möglich bleibt.
+- Denkbar ist ein Protokoll für zurückgegebene Karten mit sichtbar verfallenen Nutzungsfreigaben.
+- Zeitweilige Begleitung berechtigt nicht zur Verfolgung der Reise nach dem Ende des vereinbarten Abschnitts.
+- Ein neutraler Reisepunkt bleibt für mehrere zugelassene Gruppen offen.
+- Die Nutzung eines Wegzeichens drückt keine politische Loyalität gegenüber den Ätherwanderern aus.
+- Aus diesen Möglichkeiten ergibt sich keine bestehende Reiseallianz oder garantierte Bevorzugung.
+
+## Zutritt zu Körperschnittstellen und neutralen Zonen
+- Ortsrecht, persönliche Zustimmung und technische Anschlussfreigabe sind drei getrennte Ebenen.
+- Der Veranstalter eines Treffens entscheidet nicht stellvertretend über Körperkontakte.
+- Mehrere Schwarmarchen können in einer Begegnungszone zugleich erreichbar sein.
+- Eine vorübergehend eingerichtete körperliche Arbeitsformation ist keine Botschaftsfläche.
+- Eine erlaubte Beobachtungsdistanz ist kein Recht auf spätere Annäherung.
+- Die Bezeichnung eines offenen Kontaktpunkts sollte nicht verraten, wo die übrigen Körperbereiche liegen.
+- Öffentliche Signale und private Nebengespräche können verschiedene Endpunkte benutzen.
+- Erteilte Rechte müssen auch dann verständlich bleiben, wenn die Person ihre Form verändert.
+- Besucherpläne brauchen sichtbare Grenzen für Wege, Messgeräte und Aufzeichnungen.
+- Ein gewechselter Gastgeber bleibt eine andere Person, auch wenn dieselbe Anlage genutzt wird.
+- Eine doppelt erscheinende Zutrittsfreigabe darf bei übereinstimmender Identität nicht als zweimalige Vergabe zählen.
+- Begleitung durch Personal ist kein Ersatz für die Einwilligung des Gegenübers.
+- Ein neutraler Raum kann Anreise ermöglichen und dennoch vertrauliche Nischen schützen.
+- Ablaufdaten für Ausweise sollen im gemeinsam lesbaren Zeitformat erscheinen.
+- Private Erinnerungen werden nicht als Identitätsbeleg für einen gewöhnlichen Besuch verlangt.
+- Ein vergessenes Gerät darf nicht über eine offene Verbindung in private Bereiche zurückverfolgt werden.
+- Ein abgebrochenes Treffen beendet anschließende Aufzeichnungen, sofern diese nicht eigens gestattet sind.
+- Zugangsbeschränkungen sollen die nicht betroffenen Räume offen lassen.
+- Unklare Zugehörigkeit erlaubt keinen Rückgriff auf alte Freigaben eines vor der Trennung erfassten Verbands.
+- Ein unregelmäßiger Signalrhythmus allein ändert den berechtigten Status eines Besuchers nicht.
+
+## Partitionen und verhältnismäßige Unterstützung
+- Bei einer Partition bleibt der Status der getrennten Körperbereiche zunächst eine offene Frage.
+- Nothilfe beginnt mit sicherer Unterbringung und einer freien Rückspur. Niemand muss dazu den Status des getrennten Körperbereichs endgültig entscheiden.
+- Ein Rettungsteam sollte mit getrennten Ansprechpartnern arbeiten können, ohne neue Personen zu behaupten.
+- Ein wiederhergestelltes Relais erfordert keine automatische Wiedervereinigung aller getrennten Bereiche.
+- Eine abgegrenzte Körpergruppe kann unterstützt werden, ohne ihr Material als Gegenleistung zu verlangen.
+- Die Prüfung des Gesundheitszustands hat einen anderen Zweck als die Verhandlung eines Wegerechts.
+- Hilfsgüter lassen sich an einer neutralen Schnittstelle übergeben, ohne weitere Zugänge zu öffnen.
+- Zunächst wird geprüft, ob ein Ausfall wenige Dienste betrifft oder eine ganze Verbindung.
+- Hilfe sollte die aktuell gefährdete Aufgabe sichern, bevor zusätzliche Systeme angeschlossen werden.
+- Ein Hilfsvertrag darf seine Wirkung nicht automatisch auf benachbarte Regionen ausdehnen.
+- Eine gemeinsame Einsatzleitung benötigt nur die für die Koordination nötigen Lageinformationen.
+- Erinnerungsinhalte werden nicht als allgemeines Pfand für externe Hilfe behandelt.
+- Ausfallsichere Geräte sollen auch nach Ende des Projekts ohne Sonderbindung abbaubar bleiben.
+- Dokumentierte Etappenziele erleichtern es, überflüssige Maßnahmen zu beenden.
+- Bei gelöstem Notfall wird der vorläufige Zugang geschlossen oder für einen klar anderen Zweck neu beantragt.
+- Anrainer müssen nicht dieselben Einschränkungen tragen wie eine unmittelbar gefährdete Formation.
+- Nothelfer können eine sichere Rückfahrt organisieren, ohne persönliche Zielorte in dauerhaft öffentliche Karten aufzunehmen.
+- Die Wahl des Hilfspartners verpflichtet keine unbeteiligte Gemeinde zu demselben Verfahren.
+- Ein widersprüchliches Signal wird als Prüfbedarf dokumentiert, nicht als Ablehnung aller Hilfe.
+- Wer bereits Hilfe geleistet hat, erhält daraus keine Sonderstellung bei der späteren Anerkennung einer Person.
+
+## Neutrale Verhandlung, Umsetzung und offene Entscheidungen
+- Als erster Schritt eignen sich kleine Tests mit geklärtem Ort und festgelegtem Ende.
+- Neue Pflichten werden getrennt von bereits bestehender Versorgung verhandelt.
+- Beteiligte Regionen bestimmen ihre Verhandlungsvertreter nach eigenen Verfahren.
+- Eine gemischte Beobachtungsgruppe kann praktische Folgen beschreiben, ohne den Beschluss zu fassen.
+- Für Alternativrouten sollten möglichst mehrere lokale Betreiber berücksichtigt werden.
+- Ein abgewickelter Test kann technisch erfolgreich und politisch dennoch nicht gewünscht sein.
+- Protokolle sollen Widerruf, Ablauf und Rückgabe getrennt sichtbar machen.
+- Dritte können fachlich helfen, ohne Einblick in alle Bedingungen einer vertraulichen Beziehung zu erhalten.
+- Ein Konflikt um eine Messung braucht eine andere Lösung als ein Streit um dauerhaftes Zutrittsrecht.
+- Eine neutrale Prüfstelle darf keine eigene Stimme in der betroffenen Gemeinschaft erhalten.
+- Eine vertagte Entscheidung wird in Karten und Beispielen nicht als bereits geltende Zone dargestellt.
+- Gespräche über Angebot und Nachfrage werden von Motiven für einen möglichen Beitritt getrennt.
+- Rechte mit mehreren Beteiligten sollen die Zustimmung jeder betroffenen Person separat erfassen.
+- Ein Versuchsprojekt kann auf einen Werkstoff, eine Route oder eine Schnittstelle beschränkt bleiben.
+- Ein öffentliches Pilotprotokoll sollte fortbestehende offene Fragen klar nennen.
+- Bei widersprüchlichen Erwartungen gilt eine klar gekennzeichnete Nichtentscheidung statt informeller Zusagen.
+- Die lokale Entscheidung über Ausdehnung und Dauer ist getrennt von allgemeinen Fraktionspositionen festzuhalten.
+- Vorschläge werden nach Nutzen, Rückbaubarkeit, Datenschutz und politischer Eigenständigkeit bewertet.
+- Für alle sechs Kontaktgruppen bleibt offen, welche einzelnen Ideen die beteiligten Gemeinschaften tatsächlich wählen würden.
+- Es gibt in diesem Entwurf keine Datierung, Grenzänderung, unterzeichnete Vereinbarung oder verpflichtende Fraktionsbindung.
