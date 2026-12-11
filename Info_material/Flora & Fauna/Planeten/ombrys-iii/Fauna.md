@@ -1,0 +1,230 @@
+# Ombrys III · Fauna (Artvorschläge)
+
+**Status:** Entwurf. Die planetaren Angaben bleiben unverändert; Größen und Artmerkmale sind Vorschläge.
+
+Etwa −85 °C und 0,32 bar N₂/O₂ an der Oberfläche; 10–35 °C und 0,35–0,48 bar in Lebensräumen der Tiefe. Dunkelheit erzwingt andere Energiequellen als Sonnenlicht.
+
+[Weltenarchiv](../../../../inhalte/himmelskoerper/planeten/details/ombrys-iii/hauptseite/index.html) · [Heimatweltdossier](../../../Alle_spezies_daten/Gigantische%20Lebensformen/Subterranen/05_Heimatwelt/heimatwelt-referenz.md)
+
+## OMB-FA01 · Deckenkehre
+
+- **Größe und Nische:** 27–58 cm | feuchte Deckenpassagen über unterirdischen Seen.
+- **Körperbau:** Ein breiter gebogener Körper sitzt zwischen zwei getrennten Muskel-Saugfeldern, seitlich kleine Tastfelder.
+- **Ökologische Rolle und Grenze:** Sammelt schwache Beläge kopfüber. Wechselt nur dort zur Nachbarfläche, wo ein zweiter Halt erreichbar ist.
+
+## Bildzuordnung
+
+- [Design öffnen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA01_deckenkehre.webp): Deckenkehre.
+
+
+## OMB-FA02 · Uferwinker
+
+- **Größe und Nische:** 31–58 cm | überflutete Kanten in Lüftungsnähe warmer Höhlenseen.
+- **Körperbau:** Ein langer rauchfarbener Rumpf stützt sich auf zwei kurze breite hintere Kontaktpads; vorn hängt eine milchige Tastfahne.
+- **Ökologische Rolle und Grenze:** Erkundet Grenzräume zwischen Wasser und Luft. Sauerstoffarme dunkle Becken bleiben unpassierbar.
+- [Einzelbild Uferwinker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA02_uferwinker.webp)
+
+
+## OMB-FA03 · Sinterlatscher
+
+- **Größe und Nische:** 14–32 cm | feuchte aber nicht überstaute Sinterterrassen.
+- **Körperbau:** Ein ockerfarbener hochgewölbter Leib steht auf drei flachen, nach außen gerichteten Doppelsohlen.
+- **Ökologische Rolle und Grenze:** Hält auf rutschigem Sinter und weidet Beläge am Rand ab. Trockene Kanten trennt er nur in kurzen Schritten.
+- [Einzelbild Sinterlatscher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA03_sinterlatscher.webp)
+
+
+## OMB-FA04 · Stromblende
+
+- **Größe und Nische:** 18–42 cm | unterirdische Flüsse nahe geeigneter Sauerstoffzufuhr.
+- **Körperbau:** Ein dünnes dunkelblaues V liegt quer zum Wasser; die gesamte innere Körperkante trägt weiche filtrierende Lamellen.
+- **Ökologische Rolle und Grenze:** Nutzt Nahrung, die über der Strömungsgrenze hängenbleibt. Im stehenden See fehlt der Art der Nachschub.
+- [Einzelbild Stromblende](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA04_stromblende.webp)
+
+
+## OMB-FA05 · Wärmefalter
+
+- **Größe und Nische:** 8–23 cm | Risse in feuchtem Fels über hydrothermalen Kammern.
+- **Körperbau:** Ein gedrungener rosabrauner Rumpf hält seitlich an zwei ungleich langen Hautbögen, die sich über Risse umlegen.
+- **Ökologische Rolle und Grenze:** Erreicht kleine Tiere in mehreren Spaltenebenen. Wenn der Fels austrocknet, verlieren die Bögen Halt.
+- [Einzelbild Wärmefalter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA05_waermefalter.webp)
+
+
+## OMB-FA06 · Seesackläufer
+
+- **Größe und Nische:** 12–39 cm | sauerstoffhaltige Flachbereiche unterirdischer Seen.
+- **Körperbau:** Ein violettgrauer fast rechteckiger Filtersack steht auf mehreren kurzen, ungleichen Bauchpolstern; eine seitliche Klappe ist offen.
+- **Ökologische Rolle und Grenze:** Sammelt organische Reste an geschützten Steinen. Setzt bei stärkerem Strömungsdruck um.
+- [Einzelbild Seesackläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA06_seesacklaeufer.webp)
+
+## OMB-FA07 · Sinternieter
+
+- **Größe und Nische:** 11–23 cm | trockener wirkende Inseln in feuchten Sinterterrassen nahe einer bewetterten Höhlenpassage.
+- **Körperbau und Fortbewegung:** Aus einer aufrechten gebogenen Stütze schiebt sich ein kurzer seitlicher Stößel. Unten wechseln zwei versetzte Kranzfüße zwischen Haften und Drehen.
+- **Nahrung, ökologische Rolle und Grenze:** Hebelt die abgestorbenen Randknoten des Sinterseils ab. Auf glattem oder ganz trockenem Stein findet der Kranz keinen Halt.
+
+[Einzelbild: Sinternieter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA07_sinternieter.webp)
+
+## OMB-FA08 · Geröllstricker
+
+- **Größe und Nische:** 30–69 cm Länge | von kühlem Sickerwasser durchströmtes Geröll in den Tiefen.
+- **Körperbau und Fortbewegung:** Der kurze samtige Leib bleibt in einer unregelmäßigen Kuhle zwischen Steinen. Zwei sehr lange, gezähnte Zugbänder tasten getrennte Spalten ab und ziehen den Leib über das Geröll.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt lose Körner der Tiefengrütze und lässt kompakte Kolonien stehen. Tiefe Schlammlagen verstopfen die Zähne der Bänder.
+
+[Einzelbild: Geröllstricker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA08_geroellstricker.webp)
+
+## OMB-FA09 · Blasenfresser
+
+- **Größe und Nische:** 16–35 cm | belüftete Höhlenseen an der Einmündung eines Wasserfalls.
+- **Körperbau und Fortbewegung:** Die senkrechte, durchscheinende Faltensäule lenkt über am unteren Ende abwechselnd anschwellende Gewebekeile. Seitlich öffnet sich eine einzige längliche Sammeltasche.
+- **Nahrung, ökologische Rolle und Grenze:** Sie streift organischen Schaum an der Wasseroberfläche ab, nicht die Gasblasen selbst. Im ruhigen Tiefenwasser fehlt dieses Futter.
+
+[Einzelbild: Blasenfresser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA09_blasenfresser.webp)
+
+## OMB-FA10 · Schotterzither
+
+- **Größe und Nische:** 0,45–0,9 m Spannweite | winddurchzogene Kiesbänke in warmen Höhlen mit Luftaustausch.
+- **Körperbau und Fortbewegung:** Fünf ungleich lange steife Borsten ragen aus einem niedrigen ovalen Leib schräg nach vorn. Ein einzelner rückwärtiger Muskelfuß zieht sich erst zusammen und stößt den Leib dann ruckweise vor.
+- **Nahrung, ökologische Rolle und Grenze:** Ortungsborsten melden Schritte kleiner Beutetiere im Kies. In starkem Luftzug überlagern die eigenen Vibrationen diese Signale.
+
+[Einzelbild: Schotterzither](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA10_schotterzither.webp)
+
+## OMB-FA11 · Quellschieberling
+
+- **Größe und Nische:** 7–19 cm | flache Zonen mäßig warmer Mineralquellen, am Rand des Quellkerben-Bewuchses.
+- **Körperbau und Fortbewegung:** Zwischen drei kurzen ungleich großen dunkelgrünen Körperknäufen schiebt sich eine weiße flache Bauchzunge auf der Quellfläche vor. Die Knäufe folgen in fester Reihenfolge.
+- **Nahrung, ökologische Rolle und Grenze:** Nimmt gelöste Randstücke des Quellkerben-Bewuchses auf. Starker Wasserstoß reißt die dünne Bauchzunge vom Untergrund.
+
+[Einzelbild: Quellschieberling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA11_quellschieberling.webp)
+
+
+## OMB-FA12 · Sinterkantenkieler
+
+- **Größe und Nische:** 15–33 cm | langsam überrieselte, geneigte Höhlenrinnen mit Sinterseil.
+- **Körperbau und Fortbewegung:** Der flache Leib biegt sich zu einer breiten, an beiden Ecken deutlich geknickten fliederfarbenen U-Form. An der Außenseite arbeitet statt einzelner Füße ein durchgehender, ausstülpbarer gelber Kriechsaum. In der Mitte zwischen den U-Armen bleibt blanker Fels sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst dünnen Abrieb, den Wasser aus den hellen Quernähten des Sinterseils trägt. In steilen Rinnen hebt der Wasserstoß den Saum ab.
+
+[Einzelbild: 
+Sinterkantenkieler
+](
+../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA12_sinterkantenkieler.webp
+)
+
+## OMB-FA13 · Quellseitentrompe
+
+- **Größe und Nische:** 11–23 cm | mäßig warme mineralische Becken mit Quellkerben.
+- **Körperbau und Fortbewegung:** Ein kurzer gedrungener Keil aus ockerfarbenem Gewebe kippt beim Gehen nach vorn. An seiner Breitseite steht ein einzelnes großes ovales Fangmaul aus blauem, weit ausgestelltem Knorpel zur Seite. Unter dem Heck schieben zwei getrennte schwarze Bauchpolster abwechselnd nach.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst winzige Weidetiere an den unter Wasser liegenden Rändern der Quellkerben. In tiefem Sediment verliert der geteilte Fuß den Felskontakt.
+
+[Einzelbild: 
+Quellseitentrompe
+](
+../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA13_quellseitentrompe.webp
+)
+
+## OMB-FA14 · Hohlknotentaster
+
+- **Größe und Nische:** 25–42 cm | feuchte freiliegende Kontaktkanten wasserführender Felsschichten.
+- **Körperbau und Fortbewegung:** Drei türkisgraue, sechseckige Gewebeknoten sind über kurze schwarze Ringgelenke schräg versetzt verbunden. Der jeweils vordere Knoten setzt einen keilförmigen Muskel aus seinem Ende vor; die beiden anderen stützen quer. In Ruhe liegen alle Muskelflächen dicht in den Knoten.
+- **Nahrung, ökologische Rolle und Grenze:** Liest zwischen den Aderknoten angeschwemmte tote Kleintiere auf. In spröden Schichtfugen lösen sich die Keile beim Abstoßen.
+
+[Einzelbild: 
+Hohlknotentaster
+](
+../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA14_hohlknotentaster.webp
+)
+
+## OMB-FA15 · Beckenschlingenruderer
+
+- **Größe und Nische:** 0,85–1,35 m | belüftete Randmulden der unterirdischen Seen neben Bodenglocken.
+- **Körperbau und Fortbewegung:** Zwei dicke, dunkelbraune Muskelbänder verlaufen der Länge nach an einem durchscheinenden, blassroten Hohlrücken. Beide Bänder ragen hinten weit als parallele geschlossene, geäderte Schlingen über den Rücken hinaus. Abwechselnde Schlingenstöße halten den Körper flach über Sediment.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet kleine Fresser ab, die an offenen Sedimentmulden Nahrung finden. In engen Spalten verhaken sich die Schlingen.
+
+[Einzelbild: 
+Beckenschlingenruderer
+](
+../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA15_beckenschlingenruderer.webp
+)
+
+## OMB-FA16 · Filznestzieher
+
+- **Größe und Nische:** 7–15 cm | Unterseiten poröser Höhlenplatten mit Sickerfilz.
+- **Körperbau und Fortbewegung:** Der schmale ockergraue Leib trägt vorn eine buschige rosafarbene Bürste, hinten eine einzige große runde, blaugraue und flexible Haftmanschette. Er tastet mit der Bürste mehrere Poren ab, während die ganze Manschette in Bahnen unter der Decke nachrückt.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt ausgewaschene Faserenden und die daran haftenden Mikroorganismen. Auf blankem kompaktem Stein fehlt ihm eine durchströmte Nahrungsquelle.
+
+[Einzelbild: 
+Filznestzieher
+](
+../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA16_filznestzieher.webp
+)
+
+
+## OMB-FA17 · Uferstoßzieher
+
+- **Größe und Nische:** 0,65–1,1 m | flache ruhige Buchten des Unteren Meers mit sauerstoffhaltigem Wasser.
+- **Körperbau und Fortbewegung:** Ein gedrungener stromlinienförmiger Leib besitzt drei übereinanderliegende, nach hinten schlagende Querruder. Eine breite ventrale Raspelfläche säumt die abgerundete Stirn.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet flache mikrobiell bewachsene Felsen ab. In flachen Geröllspalten stoßen die Ruder an.
+- [Einzelbild: Uferstoßzieher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA17_uferstosszieher.webp)
+
+## OMB-FA18 · Klammermaul
+
+- **Größe und Nische:** 21–38 cm | trockenerer Fels über regelmäßig überspülten Uferlinien in den Übergangshöhlen.
+- **Körperbau und Fortbewegung:** Ein hoher ziegelroter Rücken auf zwei Paaren schräger Gelenkbeine. Das Vorderende bildet zwei gegenläufige flache Backen mit einer schmalen waagerechten Futterspalte.
+- **Nahrung, ökologische Rolle und Grenze:** Sortiert nahrhafte Überreste aus trockenfallendem Pflanzenantrieb. Glatt abgelagerter Schlick bietet den Füßen keinen Halt.
+- [Einzelbild: Klammermaul](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA18_klammermaul.webp)
+
+## OMB-FA19 · Geröllschatten
+
+- **Größe und Nische:** 4–9 cm | feuchtes Zwischenraumgeröll nahe bewetterten Höhlenrändern.
+- **Körperbau und Fortbewegung:** Der sehr dünne cremefarbene Körper bildet ein langes, leicht gewelltes Band. Zwei seitliche Reihen winziger biegsamer Kerbstifte drücken nacheinander gegen beide Felsspaltenwände.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt Kleinstfutter in engen Geröllwegen und kann nur dort zügig vorankommen, wo beide Seiten Halt geben.
+- [Einzelbild: Geröllschatten](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA19_geroellschatten.webp)
+
+## OMB-FA20 · Dampfsaitenspringer
+
+- **Größe und Nische:** 9–18 cm | beschlagene, durchlüftete Steinbänke neben den Glühenden Tiefen.
+- **Körperbau und Fortbewegung:** Ein steiler kupferbrauner Vorderkörper stützt sich auf zwei kurze Spreizklauen. Hinten klappt ein langer, einzelner blauschwarzer Federhebel wie ein Gelenkbogen unter den Leib.
+- **Nahrung, ökologische Rolle und Grenze:** Springt über schmale dampfende Rinnen und fängt dort kleine Weidetiere. Hohe Feuchtigkeit mildert keine Belastung durch heiße Austrittsgase; meidet den Strahl.
+- [Einzelbild: Dampfsaitenspringer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA20_dampfsaitenspringer.webp)
+
+## OMB-FA21 · Seidenkokonsammler
+
+- **Größe und Nische:** 28–47 cm | windstille trockene Nischen im warmen, belüfteten Höhlenraum neben Faserbewuchs.
+- **Körperbau und Fortbewegung:** Ein niedrig liegender dunkelbrauner gepolsterter Doppelleib hängt zwischen zwei halbmondförmigen gehärteten Seitenbügeln, die gegeneinander schaukeln und versetzt greifen. Vorn sitzt eine kleine Fraßlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt aufgegebene organische Gehäuse und lockere Fasern zur Nahrung. Lebende Faserzonen werden überwiegend gemieden; in losem Kies greifen die Bügel nicht.
+- [Einzelbild: Seidenkokonsammler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA21_seidenkokonsammler.webp)
+
+
+## OMB-FA22 · Spurlinsenwanderer
+
+- **Größe und Nische:** 32–47 cm | schwach geneigte Wände an belüfteten Tiefenflüssen.
+- **Körperbau und Fortbewegung:** Eine hochkant stehende graublaue Muskellinse läuft auf zwei diagonal gegenüberliegenden elastischen Keilfüßen vor und zurück; auf der sichtbaren Breitseite liegt ein violettes, fein verästeltes Leitfeld.
+- **Nahrung, ökologische Rolle und Grenze:** Findet lebende Kleintiere anhand ihrer Spur aus Vibrationen im dünnen Wasserfilm, erbeutet sie erst auf feuchtem Fels. Nasser Schlamm dämpft diese Spuren.
+- [Einzelbild: Spurlinsenwanderer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA22_spurlinsenwanderer.webp)
+
+## OMB-FA23 · Blindgurtfährte
+
+- **Größe und Nische:** 13–27 cm | nasser Fuß von Sickerwänden in den Verlorenen Korridoren.
+- **Körperbau und Fortbewegung:** Ein länglicher cremefarbener Körper ruht in einer breiten, schuppenlosen dunklen Sohlenbahn, die vor und hinter ihm frei übersteht. Ein kurzer weißer Fühlerbart sitzt ausschließlich an einem Ende.
+- **Nahrung, ökologische Rolle und Grenze:** Die Bahn wölbt sich von innen nach außen und rollt den Leib über verrottende Matten. Frisst dort weiches Detritusgewebe, kann sich nicht über trockene Felslücken spannen.
+- [Einzelbild: Blindgurtfährte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA23_blindgurtfaehrte.webp)
+
+## OMB-FA24 · Drehtaschenlauerer
+
+- **Größe und Nische:** 0,46–0,82 m | flach überströmte Kiesrinnen in wasserreichen Kammern.
+- **Körperbau und Fortbewegung:** Ein flacher stumpfer Rumpf ruht auf vier auseinanderstrebenden flaschenförmigen Stützorganen. Oben sitzt ein seitlich drehbarer, tütenförmiger einzelner Futteransatz aus milchigem Gewebe.
+- **Nahrung, ökologische Rolle und Grenze:** Klappt den Ansatz in absinkende Nahrungspakete an Rinnenausläufen und verdaut die weiche Fraktion. Kann den Futteransatz bei Dauerströmung nicht halten.
+- [Einzelbild: Drehtaschenlauerer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA24_drehtaschenlauerer.webp)
+
+## OMB-FA25 · Röhrenfensterwächter
+
+- **Größe und Nische:** 12–24 cm | Lufttaschen alter Lavaröhren mit mineralischem Kondensat und kleinen Fadenkolonien.
+- **Körperbau und Fortbewegung:** Ein porzellanfarbener Ringkörper hakt sich mit drei kurzen, ungleichen Klauen an die Kante. Im freien Zentrum hängt nur ein einziges blassblaues membranöses Ballonorgan von oben hinein.
+- **Nahrung, ökologische Rolle und Grenze:** Tastet mit der Membran nach Wirbeln, die vorbeilaufende Kleinsttiere in der feuchten Luft erzeugen, und greift dann mit der vorderen Klaue. Im schnellen Zug verlieren Wirbel ihre erkennbare Form.
+- [Einzelbild: Röhrenfensterwächter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA25_roehrenfensterwaechter.webp)
+
+## OMB-FA26 · Leerschalenwieger
+
+- **Größe und Nische:** 0,85–1,3 m | ruhige Ränder unterirdischer Seen auf einem groben, leicht abfallenden Kiesgrund.
+- **Körperbau und Fortbewegung:** Ein einziger fleischiger, seitlich schief gebogener Leib steht auf einem dicken, senkrechten, ausscherbaren Muskelfuß. Gegenüber dem überhängenden Vorderende besitzt das Hinterende einen fast bodennahen, breiten Gegengewichtswulst.
+- **Nahrung, ökologische Rolle und Grenze:** Wiegt sich um den Muskelfuß und schiebt lose leere Hülsen mit dem überhängenden Vorderende beiseite, um vermoderndes Gewebe darunter zu fressen. In Sand sinkt der Fuß ein.
+- [Einzelbild: Leerschalenwieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA26_leerschalenwieger.webp)
