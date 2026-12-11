@@ -64,7 +64,9 @@ try {
             knopf.append(bild);
         } else knopf.append(el("span", KATEGORIEN.find(([k]) => k === art.kategorie)?.[1] ?? "✦", "arten-ohne-bild"));
         const text = el("span", "", "arten-karte-text");
-        text.append(el("strong", art.name), el("em", art.wissenschaftlich ?? ""), el("small", [art.gruppe, ...(art.lebensraum ?? [])].join(" · ")));
+        // APORIA-Arten: Größe und Nische aus dem Dossier statt wissenschaftlichem Namen
+        if (art.aporia) text.append(el("strong", art.name), el("em", [art.groesse, art.nische].filter(Boolean).join(" · ")), el("small", `${art.id} · ${planeten.get(art.planeten?.[0])?.name ?? ""}`));
+        else text.append(el("strong", art.name), el("em", art.wissenschaftlich ?? ""), el("small", [art.gruppe, ...(art.lebensraum ?? [])].join(" · ")));
         knopf.append(text);
         if (art.gefaehrdung && !/^Nicht gefährdet/.test(art.gefaehrdung)) knopf.append(el("span", art.gefaehrdung, "arten-iucn"));
         knopf.addEventListener("click", () => oeffnen(art));
@@ -78,7 +80,7 @@ try {
             (!felder.gruppe.value || art.gruppe === felder.gruppe.value) &&
             (!felder.lebensraum.value || art.lebensraum?.includes(felder.lebensraum.value)) &&
             (!felder.gefaehrdung.value || art.gefaehrdung === felder.gefaehrdung.value) &&
-            (!q || normal(art.name + " " + (art.wissenschaftlich ?? "")).includes(q));
+            (!q || normal([art.name, art.wissenschaftlich, art.id, art.nische].filter(Boolean).join(" ")).includes(q));
     }
 
     function adresse() {
@@ -117,9 +119,55 @@ try {
         adresse();
     }
 
-    function oeffnen(art) {
+    // APORIA-Art: Steckbrief genau wie im Dossier (Info_material/Flora & Fauna/Planeten/<welt>/Flora|Fauna.md)
+    function oeffnenAporia(art) {
         const bild = dialog.querySelector(".arten-detail-bild");
         bild.hidden = !art.bildUrl;
+        bild.classList.toggle("arten-detail-bild--sammel", Boolean(art.bild?.hinweis));
+        if (art.bildUrl) {
+            bild.querySelector("img").src = art.bildUrl;
+            bild.querySelector("img").alt = art.name;
+            bild.querySelector("figcaption").textContent = ["Bild: APORIA-Bildarchiv", art.bild.hinweis && `Sammelbild: ${art.bild.hinweis}`].filter(Boolean).join(" · ");
+        }
+        const planet = planeten.get(art.planeten?.[0]);
+        $("#arten-dialog-kategorie").textContent = [art.kategorie, planet?.name].filter(Boolean).join(" · ");
+        $("#arten-dialog-name").textContent = art.name;
+        $("#arten-dialog-wiss").textContent = art.id + (art.wissenschaftlich ? ` · ${art.wissenschaftlich}` : "");
+        $("#arten-dialog-text").textContent = art.text || "Noch nicht ausgearbeitet";
+        const fakten = $("#arten-dialog-fakten");
+        fakten.replaceChildren();
+        const zeile = (dt, inhalt) => {
+            const wert = el("dd");
+            wert.append(inhalt);
+            const reihe = el("div");
+            reihe.append(el("dt", dt), wert);
+            fakten.append(reihe);
+        };
+        for (const [bezeichnung, text] of art.dossier ?? []) zeile(bezeichnung, text);
+        if (art.welt) zeile(`Umwelt auf ${planet?.name ?? "der Welt"}`, art.welt);
+        const vorkommen = document.createDocumentFragment();
+        (art.planeten ?? []).forEach((slug, i) => {
+            const p = planeten.get(slug);
+            if (i) vorkommen.append(", ");
+            const a = el("a", p?.name ?? slug);
+            a.href = p?.href ?? "#";
+            vorkommen.append(a);
+        });
+        zeile("Vorkommen", vorkommen);
+        zeile("Status", art.status ?? "Entwurf");
+        const quelle = $("#arten-dialog-quelle");
+        quelle.replaceChildren(`Quelle: APORIA-Dossier ${art.kategorie === "Pflanzen" ? "Flora" : "Fauna"} · ${planet?.name ?? ""} (${art.quelle?.datei ?? ""})`);
+        dialog.showModal();
+        const url = new URL(location.href);
+        url.searchParams.set("art", art.id);
+        history.replaceState(null, "", url);
+    }
+
+    function oeffnen(art) {
+        if (art.aporia) return oeffnenAporia(art);
+        const bild = dialog.querySelector(".arten-detail-bild");
+        bild.hidden = !art.bildUrl;
+        bild.classList.remove("arten-detail-bild--sammel");
         if (art.bildUrl) {
             bild.querySelector("img").src = art.bildUrl;
             bild.querySelector("img").alt = art.name;

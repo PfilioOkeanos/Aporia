@@ -84,6 +84,13 @@ ${GRUPPEN.map((g) => { const l = daten.kapitel.filter((x) => x.gruppe === g); re
     }).join("\n");
     const leer = !k.abschnitte?.length ? `                    <section class="earth-panel pd-g-abschnitt"><h2>${esc(k.titel)}</h2><div class="pd-g-inhalt"><p>Noch nicht ausgearbeitet.</p></div></section>` : "";
     const status = daten.status ? `<p class="pd-status">${esc(daten.status)}</p>` : "";
+    // Flora & Fauna: Widget „Leben & Rohstoffe“ im Kapitel Biosphäre – gleiche Vorlage wie im Erde-Kapitel (erde-leben-panel),
+    // Daten aus inhalte/Flora & Fauna/daten/ (scripts/flora/flora-importieren.mjs trägt lebenSlug in die Inhaltsdatei ein)
+    const leben = daten.lebenSlug && k.titel === "Biosphäre";
+    const lebenPanel = leben ? `
+                    <section class="earth-panel erde-leben-panel" aria-label="Flora, Fauna und Rohstoffe von ${esc(daten.name)}">
+                        <div class="planet-leben" data-planet-leben="${esc(daten.lebenSlug)}" data-planet-leben-vorschau="12"><p>Flora, Fauna und Rohstoffe werden geladen …</p></div>
+                    </section>` : "";
     const quellen = (daten.quellen ?? []).map((q) => `<a href="${rel(q.href)}">${esc(q.titel)}</a>`).join(" ");
 
     return `<!doctype html>
@@ -99,9 +106,11 @@ ${GRUPPEN.map((g) => { const l = daten.kapitel.filter((x) => x.gruppe === g); re
     <link rel="stylesheet" href="${rel("Menüs/Side_bar/Side_bar.css")}">
     <link rel="stylesheet" href="${rel(KERN + "/erde.css")}">
     <link rel="stylesheet" href="${rel(GEM + "/planetendossier.css")}">
-    <link rel="stylesheet" href="${rel(FARBEN)}">
+    <link rel="stylesheet" href="${rel(FARBEN)}">${leben ? `
+    <link rel="stylesheet" href="${rel("inhalte/Flora & Fauna/Katalog/planet-leben.css")}">` : ""}
     <script type="module" src="${rel(GEM + "/dossier-kapitel.js")}"></script>
-    <script type="module" src="${rel(GEM + "/planetendossier.js")}"></script>
+    <script type="module" src="${rel(GEM + "/planetendossier.js")}"></script>${leben ? `
+    <script type="module" src="${rel("inhalte/Flora & Fauna/Katalog/planet-leben.js")}"></script>` : ""}
 </head>
 <body class="earth-page planetendossier pd-kapitel pd-gebaut" data-page="${KOERPER.art}" data-section="himmelskoerper" data-custom-dossier>
     <div data-aporia-topbar></div>
@@ -131,7 +140,7 @@ ${daten.kapitel.map((x) => `                    <a data-sidebar-tab href="${rel(
                 </nav>
                 <div class="nature-layout">
                     ${status}
-${abschnitte}${leer}
+${abschnitte}${leer}${lebenPanel}
                 </div>
             </div>
             <footer class="earth-sources">${quellen}</footer>

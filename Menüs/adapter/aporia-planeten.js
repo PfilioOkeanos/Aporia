@@ -9,9 +9,16 @@ import { loadCelestialCatalog } from "./aporia-celestial.js";
 const kurznamen = Object.freeze({
     "erde-im-sternenmeer": "Erde",
 });
+// Katalog-Slugs, deren Dossier in einem anderen Ordner liegt
+const dossierOrdner = Object.freeze({
+    "erde-im-sternenmeer": "erde",
+});
+// Monde mit Flora & Fauna: Dossier unter himmelskoerper/monde/ statt planeten/
+const monde = new Set(["oris", "rhaum", "titan"]);
 
 export function getPlanetDossierUrl(planet) {
-    return new URL("details/" + encodeURIComponent(planet) + "/hauptseite/index.html", getAporiaRoute("planeten")).href;
+    const art = monde.has(planet) ? "monde" : "planeten";
+    return new URL("details/" + encodeURIComponent(dossierOrdner[planet] ?? planet) + "/hauptseite/index.html", getAporiaRoute(art)).href;
 }
 
 /** Link in den Artenkatalog (Flora & Fauna), optional gefiltert: { planet, kategorie, art, gruppe, lebensraum }. */
@@ -30,7 +37,7 @@ export function getRohstoffKatalogUrl(planet) {
 
 let verzeichnis;
 async function ladeVerzeichnis() {
-    const karten = await loadCelestialCatalog("planeten").catch(() => []);
+    const karten = (await Promise.all(["planeten", "monde"].map((art) => loadCelestialCatalog(art).catch(() => [])))).flat();
     const map = new Map();
     for (const karte of karten) {
         const ordner = decodeURIComponent(new URL(karte.href).pathname).match(/\/details\/([^/]+)\/hauptseite\//)?.[1];
@@ -39,11 +46,14 @@ async function ladeVerzeichnis() {
     return map;
 }
 
+// Rückfall, wenn eine Welt (noch) nicht im Bildarchiv steht: „ixar-iii“ → „Ixar III“
+const lesbar = (slug) => String(slug).split("-").map((t) => /^[ivx]+$/i.test(t) ? t.toUpperCase() : t.charAt(0).toUpperCase() + t.slice(1)).join(" ");
+
 /** Liefert { slug, name, href } für einen Planeten-Ordnernamen. */
 export async function getPlanetInfo(planet) {
     verzeichnis ??= ladeVerzeichnis();
     const namen = await verzeichnis;
-    return { slug: planet, name: kurznamen[planet] ?? namen.get(planet) ?? planet, href: getPlanetDossierUrl(planet) };
+    return { slug: planet, name: kurznamen[planet] ?? namen.get(planet) ?? lesbar(planet), href: getPlanetDossierUrl(planet) };
 }
 
 /** Liefert die Infos zu mehreren Planeten in derselben Reihenfolge. */
