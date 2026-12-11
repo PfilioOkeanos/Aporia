@@ -919,6 +919,14 @@ for (const category of contentCategories) {
     }
 }
 contentRoutes.set("inhalte", contentRoutes.get(contentCategories[0].route));
+// Pflanzen, Tiere und Pilze führen in den Artenkatalog (alle Welten, inkl. der APORIA-Dossiers),
+// nicht in die allgemeine Medienliste.
+for (const [folder, kategorie] of [["Pflanzen", "Pflanzen"], ["Tiere", "Tiere"], ["Pilze", "Pilze"]]) {
+    contentRoutes.set("inhalt-flora-und-fauna-" + contentSlug(folder), new URL(
+        "../../inhalte/Flora%20%26%20Fauna/Katalog/katalog.html?kategorie=" + encodeURIComponent(kategorie),
+        import.meta.url
+    ).href);
+}
 
 export function getAporiaRoute(route) {
     const key = String(route ?? "").trim();
