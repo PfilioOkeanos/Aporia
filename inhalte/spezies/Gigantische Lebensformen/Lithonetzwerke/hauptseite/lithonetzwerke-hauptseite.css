@@ -1,0 +1,51 @@
+/* Lithonetzwerke – Hauptseite: freigelegte Körperader im Gestein, Titel wie in Gestein geschnitten,
+   darunter eine Gesteinsschichtung mit Ader. Gemeinsames Branding: lithonetzwerke-marke.css.
+   Von Hand gepflegt, vom Spezies-Baukasten eingebunden (spezies.json → hauptseitenStil). */
+.lithonetzwerke.st-hauptseite .st-hero {
+    min-height: clamp(24rem, 40cqi, 36rem);
+}
+
+.lithonetzwerke.st-hauptseite .st-hero-bild {
+    width: 100% !important;
+    object-position: center 50%;
+    filter: contrast(1.05);
+    mask-image: linear-gradient(90deg, transparent 3%, #000 42%);
+}
+
+.lithonetzwerke.st-hauptseite .st-hero-text {
+    max-width: 44rem;
+    padding: clamp(1.5rem, 4.5vw, 3.6rem) clamp(1.25rem, 4vw, 3.4rem);
+    background: linear-gradient(90deg, rgb(10 10 12 / 93%), rgb(10 10 12 / 66%) 70%, transparent);
+    border-left: 3px solid var(--ln-kupfer);
+}
+
+.lithonetzwerke.st-hauptseite .st-hero-text h1 {
+    background: linear-gradient(180deg, #f6ecdf 0 55%, var(--ln-bernstein) 56%, var(--ln-kupfer));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+    filter: drop-shadow(0 2px 0 #000) drop-shadow(0 0 18px rgb(232 166 60 / 25%));
+}
+
+/* Gesteinsschichtung mit einer Ader, die zum Kristallknoten führt */
+.lithonetzwerke.st-hauptseite .st-hero-text::after {
+    content: "";
+    display: block;
+    width: min(20rem, 70%);
+    height: 14px;
+    margin-top: 1.3rem;
+    background:
+        radial-gradient(circle at calc(100% - 7px) 50%, var(--ln-kristall-hell) 0 2px, var(--ln-kristall) 3px 5px, transparent 6px),
+        linear-gradient(90deg, var(--ln-kupfer), var(--ln-bernstein) calc(100% - 14px), transparent calc(100% - 13px)) 0 50% / 100% 2px no-repeat,
+        var(--ln-schichten);
+    background-size: auto, 100% 2px, 100% 14px;
+}
+
+.lithonetzwerke.st-hauptseite .st-start > .st-panel {
+    border-radius: 2px;
+    clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+    border-top: 2px solid color-mix(in srgb, var(--ln-kupfer) 60%, transparent);
+}
+
+.lithonetzwerke.st-hauptseite .st-archiv-hinweis { border-image: var(--ln-ader) 1; }

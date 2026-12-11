@@ -546,3 +546,7 @@ Die Hybridtechnologie erweitert:
 - Siedlungsbau.
 - Regenerative Materialtechnik.
 - Interspezielle Zusammenarbeit.
+
+## Forschung und Gerätezuordnung
+
+Die [Zuordnung im Forschungsdossier](../Forschung/.gitkeep#zuordnung-zum-technologiedossier) erklärt neun dort benutzte Arbeitsbegriffe und ihren Bezug zu den vorhandenen Geräten. Die Nummern 01 bis 20 bleiben unverändert.

@@ -3,7 +3,7 @@
 ## 1. Allgemeines
 - Sternensystem: Orelis
 - Zentralstern: Orelis
-- Sternklasse: K4V – orangefarbener Hauptreihenstern
+- Sternklasse: K1 V – orangefarbener Hauptreihenstern; wie im [Orelis-Systemdossier der Echonoiden](../../../Mentale%20Spezies/Echonoiden/Sternensystem/SternenSystem.md).
 - Sternmasse: ca. 0,80 Sonnenmassen
 - Leuchtkraft: ca. 0,42 Sonnenleuchtkräfte
 - Anzahl Hauptplaneten: 6
@@ -33,7 +33,7 @@ Seine geringere Leuchtkraft gegenüber der Sonne führt dazu, dass weiter außen
 
 Koras befindet sich mit 1,18 AE außerhalb der gemäßigten Region des bisherigen Systemmodells.
 
-Für Koras ergibt sich bei 0,80 Sonnenmassen eine Umlaufdauer von ungefähr 523 Erdtagen.
+Für Koras gelten in der Sternenkarte ca. 523,5 Erdtage und 5.400 km Radius. Die Umlaufbahn bleibt unverändert. Die Abgrenzung zu älteren Modellwerten steht im [Heimatweltdossier](../05_Heimatwelt/heimatwelt-referenz.md).
 
 Die inneren Planeten, einschließlich Veyruna, besitzen kürzere Umlaufzeiten.
 

@@ -239,3 +239,21 @@ Für die spätere detaillierte Planetensimulation bleiben insbesondere folgende 
 - vollständige biologische Artenvielfalt
 
 Diese Bereiche sind ergänzende wissenschaftliche Ausarbeitungen und keine Widersprüche zum gegenwärtigen Planetenmodell.
+
+### 17. Regionale Ausarbeitung des bestehenden Modells
+
+- An den Mirael-Bögen, gezeitenabhängigen Spalten und offenen Küsten dieselben Orte bei zwei Wasserständen betrachten: Was bleibt begehbar, wie ändern sich die Ausbreitungswege der Schwingungen?
+- Hochland, Küstenebene und Meeresbecken getrennt beschreiben. Wind, Wasserströmung und Gestein erzeugen jeweils andere Schwingungsbilder; keine überall gleich laute Umwelt darstellen.
+- Bei Flora und Fauna zwischen festem Untergrund, Wasser und Luft als Medium unterscheiden. Nicht jede Art besitzt die gleiche Sensorik wie die Echonoiden.
+- Diese Arbeitsgrundlage ersetzt keine numerisch validierte Klima-, Gezeiten- oder Artenkarte.
+
+### 18. Kartenentwürfe für Temperatur, Strömung und Gezeiten
+
+| Region | Kartenansatz | Spiel- und Prüfhinweis |
+| --- | --- | --- |
+| Mirael-Bögen | Drei Ebenen: windzugewandte Außenseite, geschützter Durchlass, Höhle. Jeweils relative Erwärmung und Strömung getrennt markieren. | Bei Flut kann ein Wasserschallweg durch die Höhle besser nutzbar sein, obwohl der landseitige Zugang verschwindet. |
+| Ihsarek-Spalten | Querschnitt von freiem Fels, stehendem Wasser und bewegtem Oberflächenwasser. | Derselbe Reiz wird je Untergrund anders wahrgenommen. Seismische und wassergetragene Signale nicht zu einer Messung verschmelzen. |
+| Norrat-Becken | Oberflächenströmung und Tiefenströmung als getrennte Ebenen; Küstenübergänge und mögliche Schichtgrenzen markieren. | Oberflächenrichtung nicht ungeprüft auf Tiefenwasser übernehmen. Der Spieler kann eine Beobachtung in zwei Tiefen vergleichen. |
+
+- Erst pro Region Normalstand und erhöhten Wasserstand abbilden. Absolute Temperaturwerte, Gezeitenhub und Richtung permanenter Strömungen erst nach einer Prüfung des Gesamtmodells festlegen.
+- Das sind Kartierungsentwürfe auf Basis vorhandener Regionen; es wurden keine Planetenparameter geändert und keine Simulationsergebnisse erzeugt.

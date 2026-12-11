@@ -26,3 +26,8 @@ Daher bestehen keine bestätigten interstellaren diplomatischen Abkommen oder B�
 Die Reaktionen der Waldfeen auf einen möglichen Erstkontakt sind noch nicht definiert.
 
 Wie einzelne Gemeinschaften auf außerirdische Besucher, neue Technologien oder politische Angebote reagieren würden, bleibt Teil der weiteren Ausarbeitung.
+
+## Grenze des aktuellen Fraktionsstands
+
+- Das vorhandene Dossier unterscheidet Beziehungen zwischen Gemeinschaften und bislang nicht bestätigte Kontakte nach außen.
+- Eine spätere Reaktion auf einen Erstkontakt muss je Gemeinschaft behandelt werden. Drei geeignete Ausgangsfragen sind Zutritt, ökologische Verantwortung und die Weitergabe von Wissen. Hieraus folgt weder gegenwärtige Kenntnis einer Großmacht noch ein bestehendes Bündnis.

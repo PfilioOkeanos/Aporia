@@ -15,8 +15,8 @@
 - Fortbewegung: Biologische Auftriebskontrolle und Strömungsnavigation
 - Ernährungsform: Atmosphärische Filtration, biologische Nahrung und chemische Energiegewinnung
 - Sozialstruktur: Einzelindividuen, Familienverbände und atmosphärische Gemeinschaften
-- Heimatwelt: Noch nicht zugeordnet
-- Sternensystem: Noch nicht zugeordnet
+- Heimatwelt: [Saelith III](../05_Heimatwelt/heimatwelt-referenz.md) (Karten-ID `osselyr-saelith-iii`)
+- Sternensystem: [Osselyr-System](../Sternensystem/Sternensytstem.md), Zentralstern Saelith. Nicht mit dem Gesteinsplaneten Osselyr der Floranoiden verwechseln.
 - Fraktionszugehörigkeit: Noch nicht festgelegt
 
 ## Speziesidentität

@@ -80,3 +80,9 @@ Mögliche Interessengebiete:
 - Ätherwanderer: Untersuchung langfristiger Bewusstseins- und Wahrnehmungsformen.
 
 Die Hydronetzwerke müssen keiner gemeinsamen interstellaren Fraktion angehören.
+
+## Zusammenarbeit im Celeun-System
+
+- Die Hydronetzwerke von Celeun III und die Thalassoiden von Vessarin sind eigenständige, unabhängig entstandene Spezies. Ein Mandat über ein Gewässer auf Celeun III überträgt keine Zuständigkeit auf Vessarin.
+- **Arbeitsmodell für gemeinsame Vorhaben:** Zuerst wird festgelegt, welche rein physikalischen Messdaten ausgetauscht werden. Für Daten lebender Organe, Eingriffe in Gewässer und biologische Proben gelten getrennte Freigaben.
+- Gemeinsame Umweltbeobachtung und Wassertechnik sind naheliegende Projekte. Ein bestätigter Erstkontakt, benannte Verträge oder eine gemeinsame Regierung folgen daraus nicht.

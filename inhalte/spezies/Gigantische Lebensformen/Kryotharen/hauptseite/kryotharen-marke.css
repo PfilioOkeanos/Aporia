@@ -104,7 +104,6 @@ body.kryotharen {
 .kryotharen .st-panel {
     border-color: rgb(216 244 255 / 16%);
     background-image: linear-gradient(170deg, rgb(216 244 255 / 7%), transparent 38%);
-    backdrop-filter: blur(6px);
 }
 
 .kryotharen .st-karte { border-radius: 4px 18px 4px 18px; }
@@ -145,6 +144,10 @@ body.kryotharen {
 }
 
 .kryotharen .st-quelle { color: color-mix(in srgb, var(--kt-eis) 55%, transparent); }
+
+/* „Animationen aus“ der Seite (Menüs/adapter/aporia-bewegung.js setzt data-bewegung) */
+[data-bewegung="aus"] .kryotharen .st-karte[open] .st-nr,
+.kryotharen[data-bewegung="aus"] .st-karte[open] .st-nr { animation: none; }
 
 @media (prefers-reduced-motion: reduce) {
     .kryotharen .st-karte[open] .st-nr { animation: none; }

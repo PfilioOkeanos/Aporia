@@ -140,3 +140,20 @@ Das Archiv unterstützt unabhängig arbeitende Forscher, ohne ein gemeinsames Be
 
 ## Zentrale Technologieidentität
 Die Technologie der Solitiden soll jedem Individuum ermöglichen, über Jahrhunderte sicher, unabhängig und selbstbestimmt zu existieren.
+
+## Forschungsbezug der Technologien
+
+Thematische Einordnung anhand des [Forschungsdossiers](../Forschung/Forschungsdossier.md), keine neue Erfindungschronologie.
+
+| Technologie | Forschungsbezug |
+| --- | --- |
+| T01–T04 | Substratmedizin, Langzeitstabilität und kognitive Isolation: Versorgung und physische Trennung der Denkräume. |
+| T05–T06 | Autonome Robotik und Forschung mit anderen Spezies: materielle Mobilität und Verständigung. |
+| T07–T09 | Informationsspeicherung und Substratmedizin: technisches Archiv, Diagnose und Stabilisierung bleiben getrennte Aufgaben. |
+| T10–T11 | Autonome Robotik: Inspektion, Wartung und Bedienung verteilter Maschinen ohne gemeinsames Bewusstsein. |
+| T12–T13 | Iskara-Planetologie und Substratmedizin: Umweltenergie und Versorgung des Denkraums während auswärtiger Arbeit. |
+| T14–T15 | Informationsspeicherung und Archivpflege: Vertragsüberlieferung und Wiederherstellung historischer Speicher. |
+| T16 | Kognitive Isolation und räumliche Trennung: Sicherheitsinfrastruktur bleibt vom Denkraum getrennt. |
+| T17 | Kognitive Erweiterung nur bei erhaltener Kontinuität des individuellen Denkraums. |
+| T18 | Astronomie und Forschungsprogramm im Teryn-System: mobiler Beobachtungsbetrieb mit optionaler Denkkammer. |
+| T19–T21 | Langzeitstabilität, Substratmedizin, Robotik und Informationsspeicherung: Substratreparatur, Anlagenwartung und Langzeitarchiv. |

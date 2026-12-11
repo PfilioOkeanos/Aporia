@@ -1,96 +1,246 @@
-# Entwicklung
-# GEOMORPHEN – ENTWICKLUNG
+# APORIA – Geomorphen
+# Entwicklung V2.0
 
-### 3.1 Kosmische Abstammung
+**Entwicklungsidentität:** Kosmische Materieentstehung und individuelle Landschaftsbildung
+**Status:** Erweiterter Entwicklungsentwurf
 
-Der Ursprung der Geomorphen liegt in Sternentstehungsgebieten.
+Die Entwicklungsstufen beschreiben eine mögliche individuelle Entstehung, keine nachgewiesene biologische Abstammungsfolge.
 
-Dort kann unter außergewöhnlichen, bislang unbekannten physikalischen Bedingungen ein besonderes Element entstehen, das komplexe Materiestrukturen mit einer eigenen inneren Ordnung bildet.
+---
 
-Solche Strukturen können aus den Sternentstehungsgebieten hinausgeschleudert werden und unterschiedliche Planeten erreichen.
+# Bereich A – Ursprung
 
-Die Geomorphen bilden keine bekannte biologische Abstammungslinie gewöhnlicher planetarer Organismen.
+## 01 – Kosmische Entstehungsbedingungen
 
-### 3.2 Entstehung des Lebens
+- Ursprung in Sternentstehungsgebieten.
+- Seltene außergewöhnliche physikalische Voraussetzungen.
+- Entstehung eines bislang nicht vollständig verstandenen besonderen Elements.
+- Ausbildung komplexer innerer Materieordnung.
+- Mögliche Beeinflussung durch Experimente der Ätherwanderer.
+- Keine bekannte organische Vorgängerspezies.
 
-Ein Geomorph gilt als eigenständiger Organismus, sobald das besondere Ausgangsmaterial selbstständig seine außergewöhnlichen physikalischen Vorgänge erzeugt.
+## 02 – Physikalische Informationsmuster
 
-Das vollständige Bewusstsein und der spätere Landschaftskörper müssen zu diesem Zeitpunkt noch nicht ausgebildet sein.
+- Komplexe innere Materieordnung.
+- Funktional teilweise mit Erbinformation vergleichbar.
+- Keine nachgewiesene DNA.
+- Keine bekannte klassische genetische Vererbung.
+- Veränderung physikalischer Informationszustände während der Entwicklung.
+- Unbekannte Aktivierungsbedingungen.
 
-Welche Bedingungen diesen Übergang auslösen, ist unbekannt.
+---
 
-### 3.3 Planetare Frühentwicklung
+# Bereich B – Zehn vorgeschlagene Entwicklungsstadien
 
-Nach der Ankunft geeigneten Ausgangsmaterials kann tief in den Gesteinsschichten eines Planeten die Entwicklung eines Kokons beginnen.
+## E01 – Kosmische Ursprungssubstanz
 
-Natürliche tektonische Bewegungen fördern dessen Ausbreitung und Umformung.
+- Entstehung innerhalb eines Sternentstehungsgebiets.
+- Besondere Materialbindungen.
+- Noch kein bestätigter selbstständiger Organismus.
+- Modellierungsreferenz: kleine exotische Materieformation zwischen gewöhnlichen kosmischen Partikeln.
 
-Die Entwicklung kann Hunderttausende bis Millionen Jahre dauern. Ihre Dauer hängt stark von ungewöhnlichen physikalischen Bedingungen ab.
+## E02 – Geordneter Materieverbund
 
-Normalerweise entsteht höchstens ein Geomorph auf einem Planeten.
+- Zunehmend zusammenhängende physikalische Informationsmuster.
+- Erste ungewöhnliche lokale Wechselwirkungen.
+- Stabilisierung bestimmter Materieanordnungen.
+- Kein nachgewiesenes Bewusstsein.
 
-### 3.4 Bildung der Landschaft
+## E03 – Selbstaktiver Ursprungskörper
 
-Der Organismus entwickelt eine ausgedehnte kristalline Grundstruktur.
+- Selbstständige Erzeugung eigener außergewöhnlicher physikalischer Vorgänge.
+- Übergang zu einem eigenständigen Organismus nach bestehender Definition.
+- Noch kein vollständig ausgebildeter Landschaftskörper.
+- Größe und Dauer unbekannt.
 
-Seine sichtbare Körperoberfläche bildet schließlich Landschaften. Natürliche Ablagerungen und geologische Prozesse wirken dabei mit der eigenen Körperentwicklung zusammen.
+## E04 – Kosmischer Ausbreitungskörper
 
-Mehrschichtige Sedimente werden bevorzugt, weil Geomorphen deren Materialeigenschaften als angenehm empfinden.
+- Bewegung beziehungsweise Transport aus dem ursprünglichen Sternentstehungsgebiet.
+- Überleben geeigneter kosmischer Bedingungen.
+- Potenzielle Ankunft auf einem Himmelskörper.
+- Noch keine festgelegte planetare Ruheumgebung.
 
-Sie bilden eine Art Schlafdecke, unter der der Organismus ruhen kann.
+## E05 – Planetarer Ansiedlungskörper
 
-### 3.5 Erbinformation
+- Ansiedlung innerhalb geeigneter Gesteinsschichten.
+- Erste Integration äußerer Materialien.
+- Beginn der Kokonbildung.
+- Wechselwirkung mit natürlicher Tektonik.
+- Noch begrenzte geografische Ausdehnung.
 
-Obwohl sich Geomorphen nicht eigenständig vermehren, besitzen sie komplexe physikalische Informationsmuster, die funktional mit Erbinformation vergleichbar sein können.
+## E06 – Kristalliner Funktionsverbund
 
-Diese Muster sind keine nachgewiesene DNA und müssen nicht den biologischen Vererbungsregeln organischer Lebensformen entsprechen.
+- Ausbau vernetzter innerer Materiestrukturen.
+- Zunehmende Differenzierung funktionaler Bereiche.
+- Vergrößerung des schützenden Kokons.
+- Ausbildung komplexerer lokaler Eigenbedingungen.
 
-Ihre Struktur und Eigenschaften entstehen im Zusammenhang mit dem besonderen Ursprungselement.
+Die zeitliche Reihenfolge der inneren Bewusstseinsentwicklung bleibt hypothetisch.
 
-### 3.6 Individuelle Variation
+## E07 – Bewusstseinsentwicklung
 
-Individuen unterscheiden sich durch Erfahrungen und Veränderungen, die sie im Verlauf ihrer langen Existenz durchlaufen.
+- Ausbildung beziehungsweise Stabilisierung des konzentrierten Bewusstseinsbereichs.
+- Entwicklung einer eigenständigen Persönlichkeit.
+- Potenzielle Ausbildung der Verbindung zur anderen Existenzdimension.
+- Beginn einer komplexeren individuellen Wahrnehmung.
 
-Äußere Körperformen werden zusätzlich durch planetare Umweltbedingungen, Tektonik und verfügbare Materialien geprägt.
+Der exakte Zeitpunkt der Dimensionsverbindung ist unbekannt.
 
-Trotz dieser Unterschiede besitzen Geomorphen eine vergleichbare biologische Grundstruktur.
+## E08 – Landschaftsbildung
 
-### 3.7 Genregulation und Informationssteuerung
+- Ausdehnung aktiver Körperstrukturen.
+- Umformung und Integration geeigneter geologischer Bereiche.
+- Überlagerung durch natürliche Sedimente.
+- Entstehung großräumiger Oberflächenformen.
+- Entwicklung bevorzugter Ruhebedingungen.
 
-Ein mit gewöhnlicher Genregulation vergleichbarer Prozess ist noch nicht vollständig erforscht.
+## E09 – Reifer Landschaftsorganismus
 
-Bekannt ist, dass innere Informationsmuster und physikalische Zustände an der Steuerung ihrer Lebensfunktionen beteiligt sind.
+- Ausdehnung über Dutzende bis Hunderte Kilometer oder mehr.
+- Vollständig entwickeltes individuelles Bewusstsein.
+- Langfristige Schlafphasen.
+- Ausgeprägte lokale physikalische Eigenbedingungen.
+- Möglichkeit zur bewussten körperlichen Handlung.
+- Unabhängige Ökosysteme auf dem äußeren Landschaftskörper.
 
-Wie diese Informationen aktiviert, verändert und über langfristige Entwicklungsphasen erhalten werden, bleibt Gegenstand der Forschung.
+## E10 – Langfristig entwickelter Geomorph
 
-### 3.8 Langfristige Anpassung
+- Individuelle Veränderungen über außergewöhnlich lange Zeiträume.
+- Anpassung innerer physikalischer Zustände.
+- Komplexere Erfahrungen innerhalb und außerhalb der anderen Dimension.
+- Veränderung der bevorzugten Körperumgebung.
+- Möglicher Wechsel des planetaren Lebensraums.
 
-Geomorphen können ihre eigenen physikalischen Bedingungen verändern und erweitern.
+E10 bezeichnet keine automatisch mächtigere Evolutionsform.
 
-Dadurch passen sie sich über sehr lange Zeiträume an unterschiedliche Umgebungen an.
+Alter allein bestimmt weder Intelligenz noch physikalische Fähigkeiten.
 
-Ihre Körperausdehnung ist nicht vollkommen unveränderlich.
+---
 
-Fehlen die bevorzugten Materialien, können sie ihre Umgebung verlassen und geeignetere Regionen aufsuchen.
+# Bereich C – Entwicklungsdauer
 
-### 3.9 Fortpflanzung und Neuentstehung
+## 03 – Planetare Entwicklungszeiträume
 
-Geomorphen vermehren sich nicht selbst und erzeugen keine gewöhnlichen biologischen Nachkommen.
+- Aufbau ausgedehnter Landschaftskörper kann Hunderttausende bis Millionen Jahre dauern.
+- Geschwindigkeit abhängig von lokalen geologischen Bedingungen.
+- Einfluss natürlicher Tektonik.
+- Einfluss verfügbarer Materialien.
+- Abhängigkeit von unbekannten exotischen physikalischen Zuständen.
+- Keine verbindliche feste Dauer jedes Entwicklungsstadiums.
 
-Neue Individuen entstehen gelegentlich unter geeigneten Bedingungen in Verbindung mit Sternentstehungsgebieten und der weiteren Entwicklung des dort entstandenen Materials.
+## 04 – Individuelle Variation
 
-Daneben können Ätherwanderer durch gezielte Eingriffe in Sternentstehungsgebiete die Entstehung beeinflussen.
+- Unterschiedliche Ursprungserfahrungen.
+- Unterschiedliche planetare Umgebungen.
+- Unterschiedliche Sediment- und Gesteinsbedingungen.
+- Unterschiedliche persönliche ästhetische Vorlieben.
+- Unterschiedliche innere Materieordnung.
+- Individuell verschiedene Erfahrungen im Dimensionsleben.
 
-### 3.10 Künstlich beeinflusste Varianten
+---
 
-Die Ätherwanderer experimentieren mit außergewöhnlichen physikalischen Technologien.
+# Bereich D – Landschaftsformen
 
-Ihre Eingriffe können Bedingungen beeinflussen, unter denen neues Ausgangsmaterial beziehungsweise neue Geomorphen entstehen.
+## 05 – Acht vorgeschlagene regionale Erscheinungsvarianten
 
-Ob daraus dauerhaft unterscheidbare künstliche Varianten hervorgehen, ist nicht festgelegt.
+- VA01 – Gebirgskokon: mächtige gefaltete Gesteinsüberlagerungen.
+- VA02 – Wüstenkokon: trockene sedimentreiche Ebenen.
+- VA03 – Küstenkokon: Klippen, Inseln und Küstenlandschaften.
+- VA04 – Unterwasserkokon: tief unter Gewässern liegende Landschaftsstruktur.
+- VA05 – Eiskokon: mineralischer Körper unter Eis und Sediment.
+- VA06 – Schluchtenkokon: teilweise freigelegte innere Strukturen.
+- VA07 – Waldkokon: dicht bewachsene natürliche Oberfläche.
+- VA08 – Atmosphärenloser Kokon: weitgehend vegetationsfreie mineralische Überlagerung.
 
-### 3.11 Wissenschaftliche Einordnung
+Die Varianten sind Umwelt- und Körpererscheinungen, keine eigenständigen Spezies.
 
-Eine gewöhnliche evolutionäre Abstammungsfolge, reproduktive Vererbung und natürliche Selektion über Generationen sind bisher nicht nachgewiesen.
+---
 
-Die Entwicklung der Geomorphen muss deshalb anhand ihrer kosmischen Entstehung, individuellen Veränderung und physikalischen Informationsstrukturen erforscht werden.
+# Bereich E – Individuelle Zustandswechsel
+
+## 06 – Sieben wiederkehrende Existenzphasen
+
+- EP01 – Ansiedlung.
+- EP02 – Aufbau und Anpassung des Kokons.
+- EP03 – Langfristiger Dimensionsschlaf.
+- EP04 – Erwachen und äußere Wahrnehmung.
+- EP05 – Bewusste Landschaftsveränderung.
+- EP06 – Aufgabe des bisherigen Standorts und kosmische Reise.
+- EP07 – Erneute Ansiedlung.
+
+Diese Phasen können sich innerhalb des Lebens desselben Individuums wiederholen.
+
+## 07 – Übergang zur kosmischen Reiseform
+
+- Teilweise Lösung von der bisherigen planetaren Umgebung.
+- Zurücklassen nicht benötigter äußerer Materie.
+- Veränderung der inneren und äußeren Körperform.
+- Aufrechterhaltung der persönlichen Identität.
+- Nutzung eigener außergewöhnlicher physikalischer Fähigkeiten.
+- Keine Geburt eines neuen Organismus.
+
+## 08 – Erneute planetare Ansiedlung
+
+- Auswahl eines geeigneten Himmelskörpers.
+- Integration vorhandener Gesteinsstrukturen.
+- Nutzung geeigneter alter Körperbestandteile.
+- Langfristiger Kokonaufbau.
+- Entwicklung neuer Landschaftsformen.
+- Rückkehr zum bevorzugten Schlafzustand.
+
+---
+
+# Bereich F – Künstlich beeinflusste Entstehung
+
+## 09 – Ätherwanderer
+
+- Können durch außergewöhnliche Experimente Sternentstehungsgebiete beeinflussen.
+- Können dadurch die Bedingungen für neues Geomorphen-Ausgangsmaterial verändern.
+- Tatsächliche technische Verfahren unbekannt.
+- Keine bestätigte industrielle Massenproduktion.
+- Keine festgelegten künstlichen Unterarten.
+- Keine automatische politische Kontrolle über neu entstandene Individuen.
+
+Eine Technologie zur Herstellung intelligenter Geomorphen wird nicht allgemein freigeschaltet.
+
+---
+
+# Bereich G – Höhere Erscheinungsformen
+
+## 10 – Vier unterschiedliche visuelle Identitäten
+
+- EF01 – Planetarer Landschaftskörper.
+- EF02 – Freigelegter aktiver exotischer Organismus.
+- EF03 – Kosmische Reiseform.
+- EF04 – Betrachterabhängige Erscheinung des Bewusstseins.
+
+EF04 gehört zur vorgesehenen besonderen Dimensionsgeschichte.
+
+Die menschenähnliche Erscheinung darf nicht als gewöhnliche humanoide Evolution dargestellt werden.
+
+Ihre tatsächliche Gestalt hängt gemäß bisherigem Dossier vom jeweiligen Betrachter ab.
+
+---
+
+# Bereich H – Entwicklungsbezogene Bildproduktion
+
+- EVO01–EVO10: zehn Stadien der individuellen kosmischen Entwicklung.
+- VAR01–VAR08: acht planetare Erscheinungsvarianten.
+- FORM01–FORM04: vier unterschiedliche Existenz- und Erscheinungsformen.
+- DETAIL01: Querschnitt der Kokonbildung.
+- DETAIL02: Aufbau des inneren Materienetzwerks.
+- DETAIL03: Entwicklung des Bewusstseinsbereichs.
+- DETAIL04: Verlassen einer ehemaligen planetaren Landschaft.
+
+Die Bilder sollen die zunehmende funktionale Komplexität zeigen, nicht ausschließlich eine Vergrößerung derselben Kristallform.
+
+## 11 – Offene Festlegungen
+
+- Exakter Übergang zum Leben.
+- Zeitpunkt der Bewusstseinsbildung.
+- Zeitpunkt der Dimensionsverbindung.
+- Größen der frühen Entwicklungsstadien.
+- Entstehungshäufigkeit.
+- Künstlich beeinflusste Varianten.
+- Maximale Lebensdauer.
+- Konkrete physikalische Entwicklungsvorgänge.

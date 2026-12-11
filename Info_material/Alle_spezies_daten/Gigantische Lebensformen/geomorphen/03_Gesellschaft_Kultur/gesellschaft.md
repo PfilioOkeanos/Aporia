@@ -1,76 +1,242 @@
-# Gesellschaft
-# GEOMORPHEN – GESELLSCHAFT
+# APORIA – Geomorphen
+# Gesellschaft V2.0
 
-### 5.1 Soziale Grundstruktur
+**Gesellschaftliche Kernidentität:** Seltene persönliche Beziehungen zwischen kosmisch getrennten Einzelwesen
+**Status:** Erweiterter Gesellschaftsentwurf
 
-Für Geomorphen sind keine dauerhaften gesellschaftlichen Institutionen, Städte oder organisierten Gemeinschaften festgelegt.
+---
 
-Ihre Lebensweise ist überwiegend individuell.
+# Bereich A – Soziale Grundorganisation
 
-Da gewöhnlich höchstens ein Geomorph auf einem Planeten entsteht, gehört regelmäßiges Zusammenleben mehrerer Individuen nicht zu ihrem bekannten Alltag.
+## 01 – Individuelle Existenz
 
-### 5.2 Gegenseitige Wahrnehmung
+- Überwiegend alleinlebende intelligente Individuen.
+- Keine bestätigten dauerhaften geomorphischen Gemeinschaften.
+- Keine eigenen gewöhnlichen Städte.
+- Keine bekannte gemeinsame Wirtschaftsordnung.
+- Keine bekannte Kastenstruktur.
+- Keine bestätigte soziale Hierarchie.
+- Gewöhnlich höchstens ein Geomorph auf einem Planeten.
+- Sehr seltene Begegnungen zwischen Artgenossen.
 
-Geomorphen können andere Angehörige ihrer Spezies bei räumlicher Nähe oder unter bestimmten kosmischen Bedingungen erkennen.
+## 02 – Persönliche Bedürfnisse
 
-Eine dauerhafte Kommunikation zwischen Individuen ist nicht bekannt.
+- Bevorzugte Ruhebedingungen.
+- Ausgedehntes Dimensionsleben.
+- Eigene ästhetische Erfahrungen.
+- Persönliche körperliche Selbstbestimmung.
+- Freiheit zur Standortwahl.
+- Gegebenenfalls freiwillige Beziehungen zu anderen Persönlichkeiten.
 
-### 5.3 Kommunikation
+Die Spezies besitzt keinen bestätigten biologischen Zwang zu dauerhaften sozialen Kontakten.
 
-Geomorphen kommunizieren ausgesprochen selten.
+## 03 – Familienstruktur
 
-Ihre bekannten Ausdrucksmöglichkeiten bestehen hauptsächlich in der Veränderung, Verlagerung oder im Wachstum ihrer Körperstrukturen.
+- Keine eigenständige biologische Fortpflanzung.
+- Keine gewöhnlichen genetischen Eltern-Nachkommen-Beziehungen.
+- Keine festgelegte familiäre Gesellschaftsordnung.
+- Potenzielle freiwillige persönliche Bindungen.
+- Begegnungen zwischen unterschiedlich alten Individuen möglich.
 
-Im Wachzustand können sie außerdem gezielt bestimmte physikalische Bedingungen verändern und dadurch auf andere Lebewesen reagieren.
+Es wird keine Familienstruktur allein anhand menschlicher Vorstellungen ergänzt.
 
-### 5.4 Individuelles Verhalten
+---
 
-Das Leben der Geomorphen ist stark durch ihre Vorliebe für Ruhe und Träume geprägt.
+# Bereich B – Beziehungen zwischen Geomorphen
 
-Sie verbringen den Großteil ihrer physischen Existenz schlafend.
+## 04 – Gegenseitige Wahrnehmung
 
-Langsame Bewegungen werden nicht ausschließlich durch körperliche Grenzen bestimmt. Sie entsprechen auch einer ästhetischen Vorliebe der Spezies.
+- Erkennung anderer Individuen unter geeigneten räumlichen oder kosmischen Bedingungen.
+- Mögliche Wahrnehmung charakteristischer physikalischer Zustände.
+- Keine bestätigte dauerhafte universelle Kommunikation.
+- Keine gemeinsame kollektive Persönlichkeit.
+- Keine automatisch bekannte Position aller Artgenossen.
 
-### 5.5 Bewusstsein und Traumleben
+## 05 – Sechs mögliche Begegnungsformen
 
-Während des Schlafes erleben Geomorphen ein anderes Leben in einer anderen Dimension.
+### SG01 – Zufällige kosmische Begegnung
 
-Jedes Individuum besucht dort unbekannte Orte und erlebt eigene Erfahrungen.
+Zwei reisende Individuen nehmen einander unter geeigneten Bedingungen wahr.
 
-Die dortigen Vorgänge sind gewöhnlichen Lebewesen weitgehend unverständlich.
+### SG02 – Vorübergehende planetare Nähe
 
-Welche gesellschaftlichen oder kulturellen Beziehungen innerhalb dieser anderen Existenzdimension bestehen, ist nicht festgelegt.
+Ein reisender Geomorph nähert sich einer bereits bewohnten Welt.
 
-### 5.6 Verhältnis zu anderen Lebensformen
+Eine dauerhafte Ansiedlung mehrerer Individuen ist keine gewöhnliche Lebensweise.
 
-Geomorphen wissen grundsätzlich, dass andere Lebewesen auf ihrem Körper existieren können.
+### SG03 – Gemeinsame Beobachtung
 
-Im Wachzustand versuchen sie, größere bewohnte Regionen nach Möglichkeit nicht zu gefährden.
+Zwei Individuen reagieren auf dasselbe außergewöhnliche kosmische Ereignis.
 
-Ihre Aufmerksamkeit richtet sich überwiegend auf große Gemeinschaften, Lebensräume und Siedlungsstrukturen.
+### SG04 – Persönliche Wiederbegegnung
 
-### 5.7 Bewohnende Zivilisationen
+Zwei bereits miteinander vertraute Individuen erkennen sich nach langer Trennung wieder.
 
-Auf einem Geomorphen können sich unabhängige Gesellschaften anderer Spezies bilden.
+### SG05 – Konflikt um Ruhebedingungen
 
-Deren Geschichte, Politik und Kultur sind grundsätzlich nicht Bestandteil einer eigenen geomorphischen Gesellschaft.
+Unterschiedliche persönliche Interessen führen zur Ablehnung einer näheren Begegnung oder zur Suche nach einem anderen Standort.
 
-Viele dieser Zivilisationen wissen nichts von ihrem lebenden Untergrund.
+### SG06 – Freiwillige kooperative Handlung
 
-### 5.8 Religion und Verehrung
+Zwei Individuen stimmen unter geeigneten Umständen ihr Verhalten aufeinander ab.
 
-Bewohner können außergewöhnliche Landschaftsformationen, Gebirge oder Regionen verehren und als göttlich betrachten.
+Eine solche Kooperation setzt keine vollständige geistige oder körperliche Verschmelzung voraus.
 
-Solche Vorstellungen können entstehen, ohne dass die tatsächliche Existenz des Geomorphen erkannt wird.
+Alle sechs Formen sind mögliche Story- und Verhaltensentwürfe.
 
-Nach einer wissenschaftlichen Entdeckung sind neue religiöse, kulturelle und gesellschaftliche Entwicklungen möglich.
+---
 
-### 5.9 Besonderer Bewusstseinskontakt
+# Bereich C – Kommunikation
 
-Eine außergewöhnliche Form des direkten Kontakts mit einem Geomorphen ist für eine einmalige besondere Storyhandlung vorgesehen.
+## 06 – Seltene natürliche Ausdrucksmöglichkeiten
 
-Dabei kann das tief liegende Bewusstsein eine menschenähnliche Erscheinung annehmen, deren Gestalt vom jeweiligen Betrachter abhängt.
+- Gezielte Veränderungen von Körperstrukturen.
+- Langsame Landschaftsbewegungen.
+- Veränderungen ausgewählter physikalischer Bedingungen.
+- Mögliche absichtliche räumliche Signalmuster.
+- Wiederholte Reaktionen auf zuvor vereinbarte äußere Ereignisse.
 
-Diese Form ist nicht mit der äußeren Körpergestalt des Geomorphen gleichzusetzen.
+Keine universelle Sprache ist bestätigt.
 
-Die Begegnung und ihre Bedingungen bleiben einer gesonderten späteren Ausarbeitung vorbehalten.
+## 07 – Voraussetzungen einer Verständigung
+
+- Ausreichende äußere Aufmerksamkeit des Geomorphen.
+- Freiwillige Bereitschaft zur Interaktion.
+- Unterscheidung zufälliger und absichtlicher Reaktionen.
+- Geeignete Beobachtungsverfahren.
+- Gegenseitig überprüfbare Signale.
+- Respekt gegenüber einem Abbruch der Interaktion.
+
+## 08 – Vier vorgeschlagene Kontaktstufen
+
+- KS01 – Existenz des anderen Lebewesens bemerkt.
+- KS02 – Wiederholbare gegenseitige Aufmerksamkeit.
+- KS03 – Einzelne absichtliche Signale verstanden.
+- KS04 – Individuell entwickelte Verständigung.
+
+Die Kontaktstufen sind keine automatische Freischaltung persönlicher Freundschaft.
+
+---
+
+# Bereich D – Andere intelligente Spezies
+
+## 09 – Wahrnehmung kleinerer Lebensformen
+
+- Große Gemeinschaften und Siedlungen stehen eher im Mittelpunkt der Wahrnehmung.
+- Einzelne kleine Lebewesen können zunächst unbemerkt bleiben.
+- Bewusste Aufmerksamkeit kann auf ausgewählte Personen gerichtet werden.
+- Unterschiedliche Individuen können unterschiedliche Einstellungen entwickeln.
+- Keine automatische Feindseligkeit gegenüber Bewohnern.
+- Keine universelle Schutzverpflichtung.
+
+## 10 – Mögliche Beziehungsformen
+
+- Unbemerkte Koexistenz.
+- Gegenseitige Wahrnehmung ohne Kommunikation.
+- Freiwillige wissenschaftliche Zusammenarbeit.
+- Persönliche Neugier.
+- Freundschaft.
+- Ablehnung weiterer Kontakte.
+- Konflikt um körperliche oder räumliche Veränderungen.
+
+Eine wissenschaftlich bedeutende Entdeckung begründet nicht automatisch eine persönliche Beziehung.
+
+## 11 – Unterschiedliche Zeitmaßstäbe
+
+- Eine kurze menschliche Lebenszeit kann gegenüber geomorphischen Ruhephasen äußerst gering sein.
+- Langfristige persönliche Bindungen können durch Schlafphasen unterbrochen werden.
+- Ein Geomorph kann nach dem Erwachen eine vollständig veränderte Zivilisation vorfinden.
+- Persönliche Erinnerungen sind nicht automatisch aktuell.
+- Fremde Bewohner können frühere Vereinbarungen unterschiedlich interpretieren.
+
+---
+
+# Bereich E – Bewohnergesellschaften
+
+## 12 – Eigenständige Zivilisationen
+
+- Bewohner besitzen eigene Familien.
+- Eigene Berufe.
+- Eigene Technologien.
+- Eigene Religionen.
+- Eigene politische Institutionen.
+- Eigene historische Identität.
+
+Diese Eigenschaften dürfen nicht als geomorphische Gesellschaftsdaten übernommen werden.
+
+## 13 – Gesellschaftliche Veränderungen nach der Entdeckung
+
+- Wissenschaftliche Neubewertung des Lebensraums.
+- Persönliche Verunsicherung.
+- Religiöse Auseinandersetzungen.
+- Entwicklung neuer Sicherheitsvorstellungen.
+- Veränderung bisheriger wirtschaftlicher Nutzungsmodelle.
+- Freiwillige Annäherung an das intelligente Individuum.
+- Mögliche politische Konflikte.
+
+---
+
+# Bereich F – Die andere Existenzdimension
+
+## 14 – Gesellschaftlicher Wissensstand
+
+- Individuelle Erfahrungen während des Schlafes sind bestätigt.
+- Art und Anzahl weiterer dort existierender Wesen sind unbekannt.
+- Mögliche Freundschaften oder andere Beziehungen bleiben offen.
+- Keine verbindliche Beschreibung dortiger Siedlungen.
+- Keine festgelegte Gesellschaftsordnung.
+- Keine allgemeine technische Zugriffsmöglichkeit.
+- Keine Vorwegnahme der einmaligen besonderen Story.
+
+---
+
+# Bereich G – Persönlicher Bewusstseinskontakt
+
+## 15 – Außergewöhnliche Begegnung
+
+- Besondere persönliche Beziehung kann eine außergewöhnliche gemeinsame Reise ermöglichen.
+- Die Entscheidung liegt beim Geomorphen.
+- Das Bewusstsein kann eine vom Betrachter abhängige menschenähnliche Erscheinung annehmen.
+- Diese Erscheinung ist nicht der gewöhnliche materielle Körper.
+- Die Begegnung wird gesondert geschrieben.
+- Keine allgemeine oder wiederholt farmbare Gameplay-Funktion.
+
+## 16 – Beziehung zum Spieler
+
+Vorgeschlagene qualitative Beziehungsmerkmale:
+
+- Wahrgenommen oder nicht wahrgenommen.
+- Bekanntheit.
+- Vertrauen in das Verhalten.
+- Respekt vor persönlichen Grenzen.
+- Bereitschaft zur freiwilligen Kommunikation.
+- Persönliche Verbundenheit.
+
+Kein sichtbarer allgemeiner Freundschaftsbalken soll die besondere Beziehung vollständig ersetzen.
+
+---
+
+# Bereich H – Emotionale Gesellschaftsgeschichten
+
+- GS-Q01 – Als du zuletzt wach warst: Ein Geomorph findet eine ihm vertraute Bewohnergesellschaft nicht mehr in ihrer früheren Form vor.
+- GS-Q02 – Ein kleines Wesen: Der Spieler wird erstmals als einzelne Persönlichkeit wahrgenommen.
+- GS-Q03 – Ich möchte wieder schlafen: Ein Individuum bittet darum, nach einer freiwilligen Begegnung wieder in Ruhe gelassen zu werden.
+- GS-Q04 – Ein Freund aus einer vergangenen Welt: Historische Hinweise erinnern einen Geomorphen an eine frühere persönliche Beziehung.
+- GS-Q05 – Die Bewohner meiner Landschaft: Ein erwachtes Individuum versucht, eine ihm zunächst unbekannte Zivilisation zu verstehen.
+- GS-Q06 – Die lange Trennung: Eine Bewohnergemeinschaft muss mit dem möglichen Standortwechsel eines vertrauten Geomorphen umgehen.
+- GS-Q07 – Nicht jede Antwort ist ein Wort: Der Spieler entwickelt eine persönliche verständliche Signalform mit einem freiwillig kooperierenden Individuum.
+- GS-Q08 – Jenseits des bekannten Lebens: Platzhalter für die gesondert auszuarbeitende besondere Bewusstseinsreise.
+
+---
+
+# Bereich I – Gesellschaftliche Grenzen
+
+- Keine künstlich ergänzte gewöhnliche Zivilisation.
+- Keine erzwungene regelmäßige Fortpflanzung.
+- Keine universelle Sprache ohne Forschung.
+- Keine automatisch soziale Natur aller Geomorphen.
+- Keine festgelegte Gesellschaft innerhalb der anderen Dimension.
+- Keine Übernahme der Kultur unabhängiger Bewohner.
+- Keine garantierte persönliche Beziehung durch wissenschaftlichen Fortschritt.
+
+Die gesellschaftliche Besonderheit besteht gerade darin, dass eine echte persönliche Begegnung trotz außergewöhnlicher räumlicher und zeitlicher Unterschiede möglich werden kann.

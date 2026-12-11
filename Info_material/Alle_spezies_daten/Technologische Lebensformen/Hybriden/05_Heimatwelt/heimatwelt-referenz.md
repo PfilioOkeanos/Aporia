@@ -1,6 +1,12 @@
 # Heimatwelt-Referenz
 # HYBRIDEN – HEIMATWELT
 
+## Lesestand: Systemdaten und Ortsentwürfe
+
+- Das [Ilaren-Systemdossier](../../../Mentale%20Spezies/Kollektiden/Sternensystem/Sternensystem.md#planet-2--vosan) führt Vosan als heißen Gesteinsplaneten mit ausgedehnten trockenen Landschaften, 0,31 AE Abstand und rund 71 Erdtagen Umlaufzeit. Diese vorhandenen Werte bleiben unverändert.
+- Das trockene, stark bestrahlte Grundprofil ist für den Projektabgleich maßgeblich; ein global gemäßigtes Klimamodell wird nicht übernommen. Die Angaben zu Atmosphäre, großflächigen Feuchtgebieten und flachen Binnenmeeren sind **Orts- und Umweltentwürfe, keine bestätigten globalen Planetendaten**.
+- Nahtschluchten, Zweifarbige Sümpfe, Mineralterrassen, Kontaktküsten und Tiefe Übergangshöhlen bleiben als Bild- und Spielentwürfe erhalten. Feuchte Standorte lassen sich erst verorten, wenn Wasserhaushalt und Atmosphäre abgeglichen sind. Aus den vorhandenen Angaben folgt weder, dass es diese Orte gibt, noch dass sie ausgeschlossen sind.
+
 ## 1. Allgemeine Daten
 
 - Heimatplanet: Vosan
@@ -10,17 +16,15 @@
 - Planetentyp: Gesteinsplanet
 - Heimat intelligenter Spezies: Hybriden
 - Weitere bekannte intelligente Spezies im System: Kollektiden auf Khaluun
-- Umwelt: Unterschiedliche Ökosysteme und mineralreiche Landschaften
+- Umwelt: Trockene, mineralreiche Gesteinswelt; genaue regionale Biosphäre offen.
 - Entstehungsort der Hybriden: Technologische Forschungsstätten auf Vosan
 
 ## 2. Astronomische Eigenschaften
 
 - Gesteinsplanet mit fester Oberfläche.
-- Gravitation ungefähr im erdähnlichen Bereich.
-- Umlauf um den orangefarbenen Zentralstern Ilaren.
-- Ausreichende Einstrahlung für langfristig stabile flüssige Wasservorkommen bei passender Atmosphäre.
-- Atmosphärische Abschirmung ermöglicht komplexe Oberflächenökosysteme.
-- Exakte Umlaufdistanz, Masse, Radius, Tages- und Jahreslänge: Aus dem bestehenden Planetendossier abzugleichen.
+- [Karten- und Archivstand](../../../../../inhalte/himmelskoerper/planeten/details/vosan/hauptseite/index.html): Radius 6.500 km, Abstand 0,31 AE, Umlaufzeit 71,4 Erdtage; Gleichgewichtstemperatur im Archiv rund 59 °C. Letztere ist keine gemessene regionale Oberflächentemperatur.
+- Aus der Umlaufbahn allein folgen weder dauerhaft offene Binnenmeere noch eine dichte oder atembare Atmosphäre.
+- Tageslänge, Gaszusammensetzung und regionaler Wasserhaushalt bleiben offen.
 
 ## 3. Atmosphäre
 
@@ -36,14 +40,9 @@ Die genaue Gaszusammensetzung wird mit dem vorhandenen Vosan-Dossier abgestimmt.
 
 ## 4. Klima
 
-- Überwiegend gemäßigtes Klima.
-- Kühlere Hochlandregionen.
-- Feuchte Küstengebiete.
-- Vulkanisch beeinflusste Mikroklimazonen.
-- Temperaturschwankungen zwischen Kontinenten.
-- Regelmäßige Niederschläge in geeigneten Regionen.
-- Unterschiedliche Jahreszeiten abhängig von Achsneigung und Umlaufbahn.
-- Keine weltweit identischen Lebensbedingungen.
+- **Bestand:** Ausgedehnte trockene Landschaften und starke Temperaturschwankungen. Regionale tektonische Restaktivität ist möglich, aber keine Grundlage für ein global feuchtes Klima.
+- **Ortsentwürfe:** Kühlere Hochlagen oder geothermische Mikroklimata bleiben mögliche Motive. Feuchte Küsten, Niederschlagsgebiete und ausgedehnte Binnengewässer sind nicht belegt.
+- Bei der Ausarbeitung erst trockene Außenregion, abgeschirmte Siedlung und experimentelle Nasskammer auseinanderhalten. Letztere wäre gebaute Infrastruktur, kein Nachweis natürlicher Sümpfe.
 
 ## 5. Geografie
 

@@ -459,3 +459,11 @@ Celeun III ist ein wasserreicher, kühlgemäßigter Gesteinsplanet mit außergew
 Seine Flüsse, Seen und unterirdischen Wasserkorridore ermöglichten die evolutionäre Entstehung der Hydronetzwerke.
 
 Der Planet unterscheidet sich durch seine hydrologisch vernetzten Landschaften grundlegend von klassischen Ozeanplaneten und stellt innerhalb des APORIA-Universums einen eigenständigen planetaren Lebensraum dar.
+
+## Ablauf des Klima- und Gewässerabgleichs
+
+- **Normalstand:** Oberflächenabfluss, Grundwasser und unterirdische Korridore getrennt kartieren. Physische Wasserverbindungen sind nicht immer für die Art biologisch nutzbar.
+- **Dürre-Szenario:** Flache Verbindungen verlieren zuerst ihre Funktion; tiefere Korridore bleiben mögliche Umwege. Getrennt nachweisen, ob ein Organ nur schwer erreichbar oder tatsächlich vom Signalnetz abgetrennt ist.
+- **Hochwasser-Szenario:** Neu verbundene Becken erweitern die Reichweite einer Strömung. Mehr Reichweite ist nicht automatisch zuverlässigere Verständigung, wenn sich Strömungsgeräusch und Laufzeiten ändern.
+- **Vergleichsgrößen:** Wasserstand, Dauer einer Unterbrechung, alternative Verbindung und Verzögerung bis zum nächsten besiedelten Organfeld. Nicht besiedelte Vergleichsabschnitte zuerst prüfen.
+- Der Testplan präzisiert das vorhandene Modell. Flächenanteile, Niederschläge und planetare Parameter bleiben unverändert; eine numerische Bestätigung steht noch aus.

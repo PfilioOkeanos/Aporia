@@ -3,8 +3,8 @@
 **Speziesname:** Hydronetzwerke
 **Speziesgruppe:** Gigantische Lebensformen
 **Lebensform:** Biologische, hydrologisch vernetzte Organismen
-**Heimatwelt:** Noch nicht festgelegt
-**Sternensystem:** Noch nicht festgelegt
+**Heimatwelt:** [Celeun III](../05_Heimatwelt/heimatwelt-referenz.md)
+**Sternensystem:** [Celeun-System](../Sternensystem/sternensytem.md)
 
 ## Grundlegende Eigenschaften
 

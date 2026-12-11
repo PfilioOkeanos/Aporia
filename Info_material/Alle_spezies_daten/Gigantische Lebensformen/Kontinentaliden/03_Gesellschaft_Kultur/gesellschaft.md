@@ -1,168 +1,323 @@
-# Gesellschaft
-# Gesellschaft – Kontinetaliden
+# APORIA – Kontinentaliden
+# Gesellschaft V2.0
 
-### Gesellschaftsstruktur
+**Gesellschaftliche Kernidentität:** Koexistenz innerhalb biologisch durchzogener Landschaften
+**Heimatwelt:** TRAPPIST-1d
+**Status:** Erweiterter Dossierentwurf
 
-Aufgrund ihrer enormen Körpergröße und langen Lebensdauer bilden Kontinetaliden keine dicht bevölkerten Gesellschaften.
+---
 
-Ein bewohnter Kontinent kann mehrere jüngere Individuen oder wenige ausgewachsene Kontinetaliden beherbergen. Besonders große Individuen können den überwiegenden Teil einer Landmasse als Körpergebiet nutzen.
+# Bereich A – Gesellschaftsstruktur
 
-Ihre Gesellschaft besteht überwiegend aus langfristigen Beziehungen zwischen geografisch voneinander getrennten Einzelwesen.
+## 01 – Grundorganisation
 
-### Soziale Beziehungen
+- Geografisch verteilte intelligente Einzelwesen.
+- Geringe Bevölkerungsdichte erwachsener Individuen.
+- Langfristige Nachbarschaftsbeziehungen.
+- Eigenständige persönliche Lebensgestaltung.
+- Freiwillige Kooperation.
+- Keine biologische Kastenordnung.
+- Keine verpflichtende gemeinsame Weltanschauung.
+- Keine konventionellen Städte für gigantische erwachsene Individuen.
+- Technische Einrichtungen und Besuchersiedlungen möglich.
 
-- Langfristige Partnerschaften.
-- Gegenseitige Unterstützung bei Ressourcenmangel.
-- Austausch historischer Informationen.
-- Gemeinsame Beobachtung langfristiger Umweltentwicklungen.
-- Kooperation bei Naturkatastrophen.
-- Unterstützung jüngerer Individuen.
-- Individuell ausgeprägte Freundschaften und Rivalitäten.
-- Beziehungen, die mehrere Jahrtausende bestehen können.
+## 02 – Gesellschaftliche Bedeutung der Körpergröße
 
-Kontinetaliden benötigen keinen dauerhaften sozialen Kontakt. Längere Kommunikationspausen sind ein natürlicher Bestandteil ihrer Beziehungen.
+- Körpergröße erzeugt keine automatische Herrschaft.
+- Junge Individuen benötigen besondere Entwicklungsräume.
+- Alte Individuen können über außergewöhnliche historische Erfahrungen verfügen.
+- Persönliche Rechte bleiben unabhängig von Alter und Ausdehnung.
+- Regionale Körperorgane sind keine zusätzlichen gesellschaftlichen Personen.
 
-### Kommunikation
+## 03 – Sechs Gemeinschaftsformen
 
-Die natürliche Kommunikation erfolgt über:
+### SG01 – Landschaftsnachbarschaften
 
-- Mechanische Bodenschwingungen.
-- Niederfrequente akustische Signale.
-- Chemische Informationsstoffe.
-- Elektrochemische Kontaktstrukturen.
-- Kontrollierte Veränderungen biologischer Lichtmuster.
-- Direkte Berührung spezialisierter Kommunikationsorgane.
+- Mehrere Individuen mit benachbarten Körpergebieten.
+- Gemeinsame Umweltbeobachtung.
+- Langfristige territoriale Vereinbarungen.
 
-Bei direkten Körperkontakten können komplexe Informationen ausgetauscht werden.
+### SG02 – Klimafunktionsgemeinschaften
 
-Ohne direkte Verbindung nutzen Kontinetaliden regionale Kommunikationsorgane oder technische Vermittlungssysteme.
+- Zusammenarbeit von Individuen mit unterschiedlichen regionalen Ressourcenvorteilen.
+- Vertraglicher Austausch von Wasser, Energie und Nährstoffen.
+- Keine notwendige körperliche Verschmelzung.
 
-### Sprache
+### SG03 – Entwicklungsverbände
 
-Ihre natürliche Sprache besteht nicht ausschließlich aus einer linearen Abfolge einzelner Signale.
+- Unterstützung junger Kontinentaliden.
+- Schutz geeigneter Wachstumsflächen.
+- Wissensvermittlung.
 
-Sie kombiniert:
+### SG04 – Ökosystempartnerschaften
 
-- Signalrhythmen.
-- Intensitätsveränderungen.
-- Räumliche Anordnung.
-- Mehrere gleichzeitig übertragene Informationskanäle.
-- Zeitliche Wiederholungen.
-- Geografische und sensorische Zusammenhänge.
+- Gemeinsame Nutzung einer Landschaft durch Kontinentaliden und andere Lebensformen.
+- Ökologische Rücksichtnahme.
+- Freiwillige Versorgung und Schutzleistungen.
 
-Ein Gedanke kann mehrere regionale Beobachtungen gleichzeitig enthalten.
+### SG05 – Historische Wissensgemeinschaften
 
-Die Übersetzung in die Sprache kleinerer Spezies erfordert eine zeitliche und inhaltliche Zusammenfassung.
+- Langfristiger Austausch persönlicher Erfahrungen.
+- Rekonstruktion historischer Umweltzustände.
+- Wissenschaftliche Zusammenarbeit.
 
-### Zeitwahrnehmung
+### SG06 – Maßstabsübergreifende Gemeinschaften
 
-Kontinetaliden nehmen kurze Ereignisse innerhalb einzelner Körperregionen wahr, betrachten diese jedoch häufig im Zusammenhang langfristiger Entwicklungen.
+- Kontinentaliden und kleinere intelligente Spezies.
+- Gemeinsame technische Infrastruktur.
+- Geeignete lokale Kontaktstationen.
+- Eigenständige gesellschaftliche Rechte aller Beteiligten.
 
-- Tage gelten als kurze Beobachtungszeiträume.
-- Jahre ermöglichen erste Bewertungen größerer Veränderungen.
-- Jahrzehnte dienen der langfristigen Planung.
-- Jahrhunderte bilden natürliche Zeiträume gesellschaftlicher Entwicklung.
+---
+
+# Bereich B – Familie und persönliche Beziehungen
+
+## 04 – Fortpflanzung und Familie
+
+- Genetischer Austausch kompatibler Individuen.
+- Seltene Fortpflanzungsereignisse.
+- Langfristige Vorbereitung geeigneter Keimregionen.
+- Unterschiedliche persönliche Partnerschaften.
+- Keine notwendige lebenslange Paarbindung.
+- Eltern können geografisch weit voneinander entfernt leben.
+- Betreuung durch mehrere freiwillige Bezugspersonen möglich.
+
+## 05 – Nachwuchsbetreuung
+
+- Auswahl geeigneter unbesetzter Wachstumsflächen.
+- Schutz vor schädlicher Konkurrenz und Umweltkatastrophen.
+- Unterstützung der regionalen Versorgung.
+- Vermittlung natürlicher Gefahren.
+- Entwicklung eigenständiger Kommunikationsfähigkeiten.
+- Schutz persönlicher Entscheidungen des heranwachsenden Individuums.
+
+Nachkommen übernehmen weder die Persönlichkeit noch territoriale Ansprüche ihrer Eltern automatisch.
+
+## 06 – Freundschaft und Partnerschaft
+
+- Beziehungen über Jahrtausende möglich.
+- Lange natürliche Kommunikationspausen.
+- Gemeinsame Beobachtung langfristiger Landschaftsveränderungen.
+- Gegenseitige Hilfe bei regionalen Versorgungskrisen.
+- Austausch persönlicher Erinnerungen.
+- Konflikte, Trennungen und neue Beziehungen möglich.
+
+## 07 – Zeitwahrnehmung
+
+- Tage können kurze Beobachtungsintervalle sein.
+- Jahre ermöglichen die Bewertung größerer Veränderungen.
+- Jahrzehnte dienen langfristiger Planung.
+- Jahrhunderte können gesellschaftliche Entwicklungsphasen umfassen.
 - Jahrtausende können Bestandteil persönlicher Erinnerungen sein.
 
-Dies bedeutet nicht, dass Kontinetaliden grundsätzlich langsam reagieren. Unmittelbare Gefahren können regional sehr schnell erkannt werden.
+Lokale Gefahren können dennoch innerhalb von Sekunden wahrgenommen werden.
 
-### Erziehung und Wissensvermittlung
+---
 
-Junge Individuen erhalten Informationen über:
+# Bereich C – Kommunikation und soziale Anwesenheit
 
-- Geeignete Wachstumsgebiete.
-- Gefährliche Umweltbedingungen.
-- Historische Ereignisse.
-- Biologische Ressourcen.
-- Kommunikation mit anderen Spezies.
-- Territoriale Vereinbarungen.
-- Risiken bestimmter Entwicklungsstrategien.
+## 08 – Regionale Begegnungen
 
-Die Wissensvermittlung erfolgt durch Kommunikation und biologische Lernprozesse, nicht durch vollständige Übertragung fremder Erinnerungen.
+- Ein Individuum kann über mehrere geografisch getrennte Interaktionsorgane verfügen.
+- Lokale Gespräche betreffen zunächst lokal verfügbare Informationen.
+- Überregionale Angelegenheiten können zusätzliche Abstimmung benötigen.
+- Gesprächspartner müssen nicht jedes Mal sämtliche Körperregionen kontaktieren.
+- Unterschiedliche Begegnungsorte gehören weiterhin derselben Persönlichkeit.
 
-### Kultur
+## 09 – Gesellschaftliche Kommunikation
 
-Ihre Kultur ist eng mit geografischen Veränderungen und langfristigen biologischen Prozessen verbunden.
+- Mechanische Bodenschwingungen.
+- Akustische Signalfolgen.
+- Chemische Informationsstoffe.
+- Elektrochemische Kontaktorgane.
+- Biolumineszente Muster.
+- Technisch vermittelte Übersetzung.
 
-Kulturelle Ausdrucksformen umfassen:
+Komplexe räumliche Informationen können mehrere gleichzeitig beschriebene Ereignisse umfassen.
 
-- Gezielte Gestaltung oberirdischer Körperstrukturen.
-- Großräumige biologische Lichtmuster.
-- Mehrstimmige Bodenschwingungskompositionen.
-- Über Jahrhunderte entwickelte Gewebemuster.
-- Biologische Dokumentation historischer Landschaftszustände.
-- Gestaltung langfristiger Wachstumsformen.
-- Austausch komplexer räumlicher Erzählungen.
+## 10 – Verlässliche Zusagen
 
-Ein kulturelles Werk kann mehrere Kilometer umfassen und Jahrzehnte oder Jahrhunderte zur vollständigen Entwicklung benötigen.
+- Unterscheidung lokaler Reaktion und langfristiger gesamtorganismischer Entscheidung.
+- Kennzeichnung bereits bekannter persönlicher Entscheidungen.
+- Nachvollziehbare Bestätigung folgenreicher Vereinbarungen.
+- Zeitweise Delegation bestimmter Aufgaben an regionale Interaktionsorgane.
+- Technische Unterstützung der Kommunikation.
 
-### Werte und Weltvorstellungen
+Dies erzeugt keine Mehrfachpersönlichkeit.
 
-Häufig verbreitete Werte sind:
+---
 
-- Erhaltung der eigenen biologischen Kontinuität.
-- Unabhängigkeit regionaler Körperfunktionen.
-- Schutz langfristig benötigter Ressourcen.
-- Verlässlichkeit langfristiger Vereinbarungen.
-- Bewahrung persönlicher Erinnerungen.
-- Anpassungsfähigkeit.
-- Respekt vor körperlichen Grenzen anderer Individuen.
+# Bereich D – Zusammenleben mit anderen Lebensformen
 
-Diese Werte sind nicht universell. Kontinetaliden können territorial, eigennützig, kooperativ, neugierig oder ausgesprochen zurückgezogen sein.
+## 11 – Gemeinsame Landschaften
 
-### Beziehungen zu kleineren Lebensformen
+- Eigenständige Wälder zwischen Körperstrukturen.
+- Natürliche Flüsse und Seen.
+- Unabhängige Tierpopulationen.
+- Andere intelligente Bewohner.
+- Technische Besucherstationen.
+- Biologische und technische Nutzungsvereinbarungen.
 
-Viele Kontinetaliden leben in unmittelbarer Nachbarschaft zu kleineren Organismen und intelligenten Spezies.
+Das Leben innerhalb des geografischen Körpergebiets ist nicht automatisch eine symbiotische oder untergeordnete Beziehung.
 
-Mögliche Beziehungen umfassen:
+## 12 – Ökologische Nachbarschaft
 
 - Gegenseitige Duldung.
-- Symbiotische Zusammenarbeit.
-- Handel mit Ressourcen.
-- Wissenschaftlichen Austausch.
-- Schutzvereinbarungen.
-- Territorialkonflikte.
-- Konkurrenz um Wasser und Nährstoffe.
-- Nutzung biologischer Dienstleistungen.
+- Nutzung gemeinsamer Ressourcen.
+- Freiwillige Schutzleistungen.
+- Biologische Dienstleistungen.
+- Konflikte um Wasser und Flächen.
+- Schutz eigenständiger Lebensräume.
+- Wissenschaftlicher Austausch.
 
-Kleinere Spezies werden nicht automatisch als gleichwertige Gesprächspartner erkannt. Historische Erfahrungen und geeignete Kommunikationsmöglichkeiten beeinflussen ihre Wahrnehmung erheblich.
+## 13 – Gesellschaftliche Konflikte mit kleineren Spezies
 
-### Wirtschaft
+- Ungeeignete Wahrnehmung kleinerer Individuen.
+- Missverständnisse aufgrund unterschiedlicher Zeitskalen.
+- Beschädigung organischer Körperstrukturen durch Bauarbeiten.
+- Unzulässige biologische Probenentnahme.
+- Nutzung natürlicher Zwischenräume.
+- Unterschiedliche Vorstellungen von Eigentum und Lebensraum.
 
-Kontinetaliden benötigen keine konventionelle Wirtschaft für ihren täglichen Stoffwechsel.
+Historische Erfahrungen beeinflussen, ob ein Kontinentalid anderen Spezies offen, gleichgültig oder ablehnend begegnet.
 
-Der Austausch mit anderen Individuen und Spezies kann jedoch folgende Güter umfassen:
+---
 
-- Wasser.
-- Mineralien.
-- Biologische Nährstoffe.
-- Genetisches Material.
-- Historische Informationen.
-- Umweltmessdaten.
-- Medizinische Unterstützung.
-- Technische Infrastruktur.
-- Zugang zu bestimmten Ressourcenregionen.
+# Bereich E – Bildung und Berufe
 
-Ihre wirtschaftlichen Vereinbarungen können Zeiträume von mehreren Jahrhunderten umfassen.
+## 14 – Wissensvermittlung
 
-### Konflikte
+- Geeignete Wachstumsstrategien.
+- Regionale Ressourcenbilanzen.
+- Biologische Selbstversorgung.
+- Umweltgeschichte.
+- Kommunikation.
+- Territoriale Vereinbarungen.
+- Wissenschaftliche Untersuchung.
+- Umgang mit kleineren Lebensformen.
 
-Konflikte entstehen insbesondere durch:
+Wissen wird erlernt und kommuniziert, nicht als vollständiger Erinnerungsbestand vererbt.
 
-- Überschneidung von Wachstumsgebieten.
-- Konkurrenz um Wasserreserven.
-- Unterbrechung biologischer Verbindungsstrukturen.
-- Ausbreitung von Krankheiten.
-- Unterschiedliche Interessen gegenüber kleineren Spezies.
-- Unzulässige Eingriffe in fremde Nervengewebe.
-- Missachtung territorialer Vereinbarungen.
+## 15 – Fünfzehn vorgeschlagene Tätigkeitsprofile
 
-Kontinetaliden können konkurrierende Körperregionen durch Wachstumsbarrieren und defensive chemische Reaktionen zurückdrängen.
+- BER01 – Organflächen-Kapazitätsplaner.
+- BER02 – Klimafunktions-Biologe.
+- BER03 – Regionaler Ressourcenbilanzierer.
+- BER04 – Ökologischer Entnahmeprüfer.
+- BER05 – Gewebeflächen-Umbaubegleiter.
+- BER06 – Wasserreserve-Spezialist.
+- BER07 – Lichtmembran-Funktionsforscher.
+- BER08 – Nachtseiten-Stoffwechseltechniker.
+- BER09 – Entwicklungsflächen-Betreuer.
+- BER10 – Organfeld-Regenerationsmediziner.
+- BER11 – Körperflächen-Grenzvermesser.
+- BER12 – Maßstabsübergreifender Begegnungstechniker.
+- BER13 – Landschaftsfunktions-Künstler.
+- BER14 – Ökologische Langzeitvertragsprüfer.
+- BER15 – Interplanetarer Ansiedlungsökologe.
 
-### Umgang mit dem Tod
+Die Tätigkeiten sind nicht zwingend einzelnen Körperregionen oder Individuen zugeordnet.
 
-Der Verlust eines anderen Kontinetaliden wird häufig als Verlust eines einzigartigen historischen Wissensbestandes wahrgenommen.
+---
 
-Überlebende Individuen können Erinnerungen an Verstorbene über Jahrtausende bewahren.
+# Bereich F – Gesellschaftliche Infrastruktur
 
-Das ehemalige Körpergebiet eines Verstorbenen entwickelt sich langfristig zu einem besonderen Ökosystem, dessen biologische Überreste von anderen Organismen genutzt werden können.
+## 16 – Zwölf Einrichtungstypen
+
+- GE01 – Regionale biologische Kommunikationsstation.
+- GE02 – Klimafunktions-Planungszentrum.
+- GE03 – Grundwasser-Verteilerstation.
+- GE04 – Organfeld-Regenerationszentrum.
+- GE05 – Geschützte Entwicklungslandschaft.
+- GE06 – Ökologische Langzeitbeobachtungsstation.
+- GE07 – Mehrspezies-Begegnungshaus.
+- GE08 – Automatisierte Fertigungsanlage.
+- GE09 – Regionale Wissens- und Erinnerungsbibliothek.
+- GE10 – Funktionsflächen-Ausbildungsfeld.
+- GE11 – Gemeinschaftliche Ressourcenaustauschstation.
+- GE12 – Interplanetare Landungs- und Kontaktstation.
+
+Die Gebäude sind technische Einrichtungen innerhalb geeigneter Landschaften und nicht automatisch lebende Körperorgane.
+
+---
+
+# Bereich G – Wirtschaft
+
+## 17 – Wirtschaftliche Grundlagen
+
+- Austausch von Wasser und geeigneten Nährstoffen.
+- Handel mit genehmigt gewonnenen organischen Werkstoffen.
+- Bereitstellung regionaler Umweltmessdaten.
+- Medizinische Dienstleistungen.
+- Technische Wartung.
+- Langfristige Versorgungspartnerschaften.
+- Wissenschaftliche Zusammenarbeit.
+- Zugang zu vereinbarten Ressourcenregionen.
+
+## 18 – Langzeitvereinbarungen
+
+- Laufzeiten über Jahrzehnte oder Jahrhunderte möglich.
+- Regelmäßige Überprüfung tatsächlicher Kapazitäten.
+- Anpassung an ökologische Veränderungen.
+- Schutz berechtigter Interessen späterer Bewohner.
+- Möglichkeiten der Neuverhandlung.
+- Keine automatisch ewigen Verpflichtungen.
+
+## 19 – Gesellschaftliche Ungleichheit
+
+- Unterschiedliche regionale Wasserverfügbarkeit.
+- Ungleicher Zugang zu geeigneten Entwicklungsflächen.
+- Abhängigkeit von benachbarter Versorgung.
+- Unterschiedlich entwickelte technische Schnittstellen.
+- Kontrolle wichtiger Verkehrs- und Ressourcenregionen.
+- Wirtschaftliche Konflikte zwischen langlebigen und kurzlebigen Vertragspartnern.
+
+---
+
+# Bereich H – Gesellschaftliche Storys
+
+## 20 – Acht emotionale Storygrundlagen
+
+### GS-Q01 – Die Landschaft meines Kindes
+
+Ein Elternindividuum möchte die Entwicklung seines Nachkommens unterstützen, ohne ihm den eigenen Lebensweg vorzuschreiben.
+
+### GS-Q02 – Der kleine Nachbar
+
+Eine kleine intelligente Gemeinschaft lebt zwischen den Körperstrukturen eines Kontinentaliden. Gegenseitige Missverständnisse gefährden ihre bisherige Beziehung.
+
+### GS-Q03 – Ein Versprechen über tausend Jahre
+
+Ein altes Versorgungsabkommen ist unter den heutigen Umweltbedingungen nicht mehr sinnvoll erfüllbar.
+
+### GS-Q04 – Die Region, die verstummte
+
+Ein Kontinentalid verliert den Zugang zu einem persönlich wichtigen Körperabschnitt.
+
+### GS-Q05 – Wasser für beide
+
+Eine junge Persönlichkeit und ihre ältere Nachbarin benötigen dieselbe begrenzte Wasserressource.
+
+### GS-Q06 – Eine gemeinsame Werkstatt
+
+Ein Kontinentalid und mehrere kleinere Wesen wollen zusammen technische Gegenstände herstellen.
+
+### GS-Q07 – Das Ende eines langen Lebens
+
+Ein sterbendes Individuum möchte seine gesellschaftlichen Angelegenheiten und persönliche Erinnerungen ordnen.
+
+### GS-Q08 – Das neue Ökosystem
+
+Ehemalige Körperflächen entwickeln sich zu einem Lebensraum anderer Organismen, während die Nachbarn um einen Verstorbenen trauern.
+
+---
+
+# Bereich I – Gesellschaftliche Gesamtidentität
+
+Kontinentalidische Gesellschaft entsteht aus langfristiger geografischer Nachbarschaft, unterschiedlichen regionalen Ressourcen und der Koexistenz eigenständiger Lebensformen innerhalb gemeinsamer Landschaften.
+
+Sie bildet keine Gemeinschaft miteinander verschmolzener Persönlichkeiten.
+
+Regionale Körperfunktionen, politische Gemeinschaften und unabhängige Ökosysteme bleiben voneinander unterscheidbar.
+
+Bevölkerungszahlen, konkrete Namen, gesellschaftliche Institutionen und historische Beziehungen müssen später regional festgelegt werden.

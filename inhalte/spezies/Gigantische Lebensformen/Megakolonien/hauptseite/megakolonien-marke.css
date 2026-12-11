@@ -1,0 +1,124 @@
+/* Megakolonien – Branding auf allen Seiten: das Mehrspender-Gewebemosaik.
+   Viele Erbauer, ein lebendes Bauwerk: Kanten aus Mosaikstreifen in den Hauptfarben des Dossiers
+   (Perlmuttweiß, dunkles Violett, Blaugrau, gedämpftes Kupfer), funktional asymmetrische Formen,
+   türkisfarbene Flüssigkeitskanäle und goldene Signale als Akzente (Allgemeines · 28 Visuelle Gesamtidentität).
+   Von Hand gepflegt, vom Spezies-Baukasten eingebunden (spezies.json → markenStil). */
+.megakolonien {
+    --mk-perlmutt: #efe6f3;
+    --mk-violett: #7a4aa6;
+    --mk-violett-hell: #c9a8ea;
+    --mk-blaugrau: #7f93a8;
+    --mk-kupfer: #c17d52;
+    --mk-tuerkis: #4fd6c8;
+    --mk-gold: #e9c46a;
+    --mk-grund: #0e0a12;
+    --mk-mosaik: linear-gradient(90deg,
+        var(--mk-perlmutt) 0 18%, var(--mk-violett) 18% 41%, var(--mk-blaugrau) 41% 57%,
+        var(--mk-kupfer) 57% 74%, var(--mk-violett-hell) 74% 88%, var(--mk-blaugrau) 88%);
+    --mk-mosaik-senkrecht: linear-gradient(180deg,
+        var(--mk-perlmutt) 0 14%, var(--mk-violett) 14% 37%, var(--mk-kupfer) 37% 52%,
+        var(--mk-blaugrau) 52% 71%, var(--mk-violett-hell) 71% 86%, var(--mk-kupfer) 86%);
+}
+
+/* Grund: dunkles Kammergewebe mit perlmuttartigem Schimmer */
+body.megakolonien {
+    background:
+        radial-gradient(60rem 40rem at 85% -10%, rgb(201 168 234 / 10%), transparent 70%),
+        radial-gradient(50rem 30rem at -10% 110%, rgb(193 125 82 / 8%), transparent 70%),
+        var(--mk-grund);
+    background-attachment: fixed;
+}
+
+/* Kopfbild: asymmetrische Gewebekanten, unten ein Mosaikstreifen aus vielen Spendern */
+.megakolonien .st-hero {
+    border-radius: 26px 8px 30px 12px;
+    border-color: color-mix(in srgb, var(--mk-perlmutt) 22%, transparent);
+    box-shadow: 0 30px 70px -48px var(--mk-violett-hell);
+}
+
+.megakolonien .st-hero::before {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 5px;
+    z-index: 2;
+    background: var(--mk-mosaik);
+    opacity: .9;
+    pointer-events: none;
+}
+
+.megakolonien .st-hero-text h1 {
+    color: var(--mk-perlmutt);
+    text-shadow: 0 0 26px rgb(201 168 234 / 40%);
+}
+
+.megakolonien .st-kicker { color: var(--mk-gold); letter-spacing: .2em; }
+
+/* Reiterleiste: jeder Reiter ist ein eigenes Gewebestück, der aktive leuchtet golden */
+.megakolonien .st-reiter a { border-radius: 14px 5px 14px 5px; }
+.megakolonien .st-reiter a:nth-child(4n + 1) { border-bottom: 2px solid color-mix(in srgb, var(--mk-perlmutt) 55%, transparent); }
+.megakolonien .st-reiter a:nth-child(4n + 2) { border-bottom: 2px solid color-mix(in srgb, var(--mk-violett-hell) 60%, transparent); }
+.megakolonien .st-reiter a:nth-child(4n + 3) { border-bottom: 2px solid color-mix(in srgb, var(--mk-blaugrau) 70%, transparent); }
+.megakolonien .st-reiter a:nth-child(4n + 4) { border-bottom: 2px solid color-mix(in srgb, var(--mk-kupfer) 70%, transparent); }
+
+.megakolonien .st-reiter a[aria-current="page"] {
+    border-color: var(--mk-gold);
+    box-shadow: 0 0 18px -6px var(--mk-gold);
+}
+
+/* Kapitel: Gewebeplatten mit Mosaiknaht links; geöffnet fließt der türkisfarbene Kanal */
+.megakolonien .st-karte {
+    position: relative;
+    border-radius: 6px 22px 10px 26px;
+    border-color: color-mix(in srgb, var(--mk-perlmutt) 14%, transparent);
+    background-image: linear-gradient(160deg, rgb(239 230 243 / 6%), transparent 40%);
+    overflow: hidden;
+}
+
+.megakolonien .st-karte::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 4px;
+    background: var(--mk-mosaik-senkrecht);
+    opacity: .75;
+    pointer-events: none;
+}
+
+.megakolonien .st-karte[open]::before {
+    background: linear-gradient(180deg, var(--mk-tuerkis), color-mix(in srgb, var(--mk-tuerkis) 25%, transparent));
+    box-shadow: 0 0 16px var(--mk-tuerkis);
+    opacity: 1;
+}
+
+.megakolonien .st-karte summary h2 { color: var(--mk-perlmutt); }
+
+/* Kapitelnummern als dreilappige Gewebezellen */
+.megakolonien .st-karte .st-nr {
+    display: inline-grid;
+    place-items: center;
+    min-width: 2.3rem;
+    aspect-ratio: 1;
+    border-radius: 58% 42% 55% 45% / 46% 58% 42% 54%;
+    border: 1px solid color-mix(in srgb, var(--mk-perlmutt) 50%, transparent);
+    background:
+        radial-gradient(circle at 30% 30%, rgb(239 230 243 / 35%), transparent 55%),
+        linear-gradient(135deg, color-mix(in srgb, var(--mk-violett) 70%, transparent), color-mix(in srgb, var(--mk-kupfer) 45%, transparent));
+    color: var(--mk-perlmutt);
+}
+
+.megakolonien .st-karte[open] .st-nr { box-shadow: 0 0 0 3px rgb(233 196 106 / 22%), 0 0 18px -4px var(--mk-gold); }
+
+/* Kapitelliste rechts: ein Flüssigkeitskanal verbindet die Einträge */
+.megakolonien .st-sprung { border-radius: 8px 20px 8px 20px; }
+.megakolonien .st-sprung a { border-left: 2px solid color-mix(in srgb, var(--mk-tuerkis) 40%, transparent); padding-left: .55rem; }
+
+/* Bilder: perlmuttgefasst mit ungleichen Ecken */
+.megakolonien .st-einschub img,
+.megakolonien .st-nummer-bild img {
+    border-radius: 18px 6px 22px 8px;
+    border: 1px solid color-mix(in srgb, var(--mk-perlmutt) 25%, transparent);
+    box-shadow: 0 0 0 4px rgb(14 10 18 / 70%), 0 0 0 5px color-mix(in srgb, var(--mk-kupfer) 35%, transparent);
+}
+
+.megakolonien .st-quelle { color: color-mix(in srgb, var(--mk-perlmutt) 50%, transparent); }

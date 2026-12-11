@@ -179,3 +179,7 @@ Kometenkerne wie Nemor werden auf flüchtige Stoffe, Staub, organische Vorläufe
 3. Materialien und Energieversorgung für jahrhundertelange Missionen verbessern.
 4. Alle benannten Planeten, Monde und Kleinkörper des Teryn-Systems mit vergleichbaren Messstandards erfassen.
 5. Sicherheits- und Schutzverfahren für Forschung mit anderen Spezies weiterentwickeln.
+
+## Bezug zum Technologiekatalog
+
+Die [Zuordnung T01 bis T21](../technologien/Technologien.md#forschungsbezug-der-technologien) verbindet vorhandene Forschungsfelder mit den dokumentierten Geräten. Sie legt keine historischen Erfindungsdaten fest.

@@ -9,8 +9,8 @@
 - Organisationsform: Eigenständige Individuen und freiwillige Gemeinschaften
 - Fortpflanzung: Technische Neugründung individueller Kernverbünde
 - Ursprung: Historisch nicht eindeutig geklärt
-- Heimatwelt: Noch nicht festgelegt
-- Sternensystem: Noch nicht festgelegt
+- Heimatwelt: [Koras IV](../05_Heimatwelt/heimatwelt-referenz.md), Karten-ID `veyruna-koras`.
+- Sternensystem: [Orelis-System](../Sternensystem/Sternensysem.md); die Echonoiden leben im selben System auf Veyruna.
 - Fraktionszugehörigkeit: Individuell unterschiedlich; noch keine verbindliche Zuordnung
 
 ## 2. Grundbeschreibung

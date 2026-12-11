@@ -120,3 +120,10 @@ Konkrete historische Kontaktzeitpunkte bleiben für die spätere APORIA-Chronolo
 Die Entstehung der Hybriden markiert den Übergang von der technischen Verbindung unterschiedlicher lebender Systeme zur Schaffung einer neuen, eigenständigen Lebensform.
 
 Ihre Geschichte ist besonders von der Frage geprägt, wann aus einer technologischen Konstruktion ein selbstständiges Individuum mit eigenen Rechten entsteht.
+
+## Relative Chronologie der Frühzeit
+
+- **Forschungsphase:** Auf Vosan entstehen die frühen Verbünde. Die spätere Speziesgeschichte beginnt nicht automatisch schon mit dem ersten Versuch.
+- **Erste Eigenregulation:** Das Nahtorgan ermöglicht gemeinsame Regulation. Der Übergang vom betreuten Verbund zum selbstständigen Individuum wirft die Frage auf, wer über Versorgung und Eingriffe entscheiden darf.
+- **Eigenständige Generationen:** Fortpflanzung über Nahtkeime löst den Fortbestand der Spezies von ihren ursprünglichen Forschungsstätten. Danach werden Siedlungen und Schutzregeln aus eigener Entscheidung aufgebaut.
+- **Unbelegte Eckdaten:** Namen und Zugehörigkeit der Erschaffer, der genaue Standort der ersten Anlage sowie absolute Jahreszahlen bleiben offen. Die Reihenfolge ersetzt keine Datierung.

@@ -1,90 +1,216 @@
-# Geschichte
-# GEOMORPHEN – GESCHICHTE
+# APORIA – Geomorphen
+# Geschichte V2.0
 
-### 7.1 Frühester bekannter Ursprung
+**Historische Kernidentität:** Kosmische Existenzgeschichte verborgener intelligenter Landschaften
+**Status:** Erweiterter Geschichtsentwurf
 
-Die Geschichte der Geomorphen beginnt in Sternentstehungsgebieten.
+Die bisherige historische Grundfolge bleibt erhalten. Neue Ereignisse werden als mögliche individuelle Geschichten behandelt und nicht automatisch sämtlichen Geomorphen zugeschrieben.
 
-Unter außergewöhnlichen physikalischen Bedingungen entstehen dort komplexe Strukturen eines besonderen Elements.
+---
 
-Der exakte Zeitpunkt ihrer erstmaligen Entstehung ist unbekannt.
+# Bereich A – Historische Grundlagen
 
-### 7.2 Kosmische Verteilung
+## 01 – Zeitliche Einordnung
 
-Teile des besonderen Materials werden aus ihren Entstehungsgebieten hinausgeschleudert.
+- Unbekannter Zeitpunkt der erstmaligen Entstehung.
+- Keine bestätigte gemeinsame historische Zeitrechnung.
+- Individuelle Lebensgeschichten können mehrere planetare Entwicklungszeitalter umfassen.
+- Geomorphen können älter als ihre gegenwärtigen Aufenthaltswelten sein.
+- Sehr lange Schlafphasen erschweren die Rekonstruktion persönlicher Geschichte.
+- Erlebnisse in der anderen Dimension können nicht automatisch einer Zeitfolge in APORIA zugeordnet werden.
 
-Einige erreichen Planeten, auf denen sie unter geeigneten Bedingungen ihre weitere Entwicklung beginnen können.
+## 02 – Historische Quellen
 
-Die genauen kosmischen Verteilungswege sind noch nicht vollständig erforscht.
+- Kosmische Materiespuren.
+- Geologische Veränderungen.
+- Ungewöhnliche ehemalige Landschaftsstrukturen.
+- Inaktive geomorphische Materiefragmente.
+- Historische Messdaten anderer Zivilisationen.
+- Persönliche Aussagen erwachter Geomorphen.
+- Überlieferungen ehemaliger Bewohner.
+- Mögliche Erkenntnisse der Ätherwanderer.
 
-### 7.3 Erste planetare Entwicklung
+Keine dieser Quellen ermöglicht allein die vollständige Rekonstruktion der Geschichte eines Individuums.
 
-Im Inneren geeigneter Planeten entwickeln sich über Hunderttausende bis Millionen Jahre ausgedehnte Kristallstrukturen und Landschaftskörper.
+---
 
-Natürliche tektonische Vorgänge tragen zur weiteren Entwicklung bei.
+# Bereich B – Zwölf historische Entwicklungsepochen
 
-Die gewaltigen Körper werden schließlich zu Bestandteilen der planetaren Landschaft.
+## G01 – Entstehung der besonderen Materie
 
-### 7.4 Zeitalter des Schlafes
+- Seltene physikalische Prozesse innerhalb von Sternentstehungsgebieten.
+- Ausbildung besonderer Materiestrukturen.
+- Unbekannte Entstehungsvoraussetzungen.
+- Kein bestätigter erster Geomorph.
 
-Geomorphen verbringen außerordentlich lange Zeiträume im Schlaf.
+## G02 – Kosmische Verteilung
 
-Währenddessen verändern sich ihre Landschaften durch Erosion, Sedimentablagerungen, tektonische Vorgänge und die Entwicklung natürlicher Ökosysteme.
+- Ausgangsmaterial verlässt seine Entstehungsregion.
+- Transport durch kosmische Vorgänge.
+- Ankunft auf unterschiedlichen Himmelskörpern.
+- Unbekannte ursprüngliche Verbreitungswege.
 
-Auf ihren Körpern können zahlreiche Generationen anderer Lebewesen entstehen und vergehen.
+## G03 – Entstehung der ersten Organismen
 
-### 7.5 Entwicklung von Zivilisationen
+- Selbstständig erzeugte exotische physikalische Zustände.
+- Entwicklung geordneter innerer Funktionsstrukturen.
+- Beginn individueller Lebensgeschichten.
+- Zeitpunkt der ersten Bewusstseinsbildung unbekannt.
 
-Intelligente Spezies können sich auf geomorphischen Landschaften ansiedeln.
+## G04 – Zeitalter der planetaren Kokons
 
-Sie errichten Städte, Verkehrswege und andere Bauwerke.
+- Ansiedlung innerhalb planetarer Gesteinsschichten.
+- Ausbreitung der inneren Materienetzwerke.
+- Integration geeigneter geologischer Strukturen.
+- Entwicklung bevorzugter Sedimentbedeckungen.
+- Langfristige Ausbildung individueller Landschaftskörper.
 
-Die Existenz des eigentlichen Organismus bleibt dabei häufig unbekannt.
+## G05 – Zeitalter des langen Schlafes
 
-### 7.6 Unerklärliche historische Ereignisse
+- Ausgedehnte Ruhephasen.
+- Eigenständige Erlebnisse in der anderen Dimension.
+- Natürliche Erosion und Sedimentablagerung.
+- Veränderung der äußeren Landschaft.
+- Kaum unmittelbare Interaktion mit kleinen Lebewesen.
 
-Seltene Bewegungen und Veränderungen der inneren Physik können ungewöhnliche geologische Ereignisse auslösen.
+## G06 – Entstehung bewohnter Körperlandschaften
 
-Solche Vorgänge können als Erdbeben, Landschaftsveränderungen oder außergewöhnliche Naturphänomene in den historischen Überlieferungen anderer Spezies erscheinen.
+- Entwicklung natürlicher Ökosysteme.
+- Besiedlung durch Tiere und Pflanzen.
+- Entstehung intelligenter Zivilisationen auf geeigneten Welten.
+- Errichtung von Städten und Verkehrswegen durch unabhängige Bewohner.
 
-Welche konkreten historischen Ereignisse tatsächlich auf Geomorphen zurückgehen, ist noch nicht festgelegt.
+Diese Zivilisationen gehören nicht automatisch zur Geomorphen-Spezies.
 
-### 7.7 Kosmische Ereignisse
+## G07 – Zeitalter unerklärlicher Naturereignisse
 
-Außergewöhnliche Vorgänge wie Supernovae können einen Geomorphen aus seiner Ruhe holen.
+- Seltene Veränderungen des Landschaftskörpers.
+- Ungewöhnliche Gravitationsbeobachtungen.
+- Geologische Anomalien.
+- Entstehung historischer Überlieferungen.
+- Mögliche religiöse Verehrung außergewöhnlicher Landschaften.
 
-Unter besonderen Bedingungen kann er seinen Standort verlassen und sogar ins Weltall aufbrechen.
+Nicht jedes ungewöhnliche Naturereignis geht auf einen Geomorphen zurück.
 
-### 7.8 Zerstörung von Planeten
+## G08 – Kosmisch ausgelöstes Erwachen
 
-Geomorphen können die Zerstörung eines Planeten überleben.
+- Wahrnehmung außergewöhnlicher kosmischer Ereignisse.
+- Reaktion auf bestimmte Supernovae.
+- Zeitweiliges Ende langer Schlafphasen.
+- Bewusste Untersuchung der Umgebung.
+- Möglicher Standortwechsel.
 
-Der bisherige Kokon zerbricht, während das eigentliche Wesen weiterexistiert.
+## G09 – Verlust früherer Welten
 
-Die frei werdende Energie kann seine Weiterreise ermöglichen.
+- Zerstörung einzelner planetarer Lebensräume.
+- Zerbrechen äußerer Kokonstrukturen.
+- Überleben des eigentlichen Geomorphen grundsätzlich möglich.
+- Übergang zu einer kosmischen Existenzform.
+- Verlust bisheriger Landschaften und dortiger Lebensgemeinschaften.
 
-Nach der Ansiedlung auf einem anderen Himmelskörper kann ein neuer Landschaftskörper entstehen.
+Die Anzahl tatsächlich zerstörter Geomorphen-Welten ist unbekannt.
 
-### 7.9 Einflussnahme der Ätherwanderer
+## G10 – Kosmische Wanderungen
 
-Ätherwanderer können durch außergewöhnliche Experimente in Sternentstehungsgebieten auf die Entstehung neuer Geomorphen einwirken.
+- Langfristige Reisen durch das Weltall.
+- Veränderung der Körperform.
+- Suche nach geeigneten neuen Ruhebedingungen.
+- Erneute Ansiedlung.
+- Aufbau neuer Landschaftskörper.
 
-Sie werden von den Geomorphen gefürchtet.
+## G11 – Begegnungen mit den Ätherwanderern
 
-Ob historische Begegnungen bereits Auswirkungen auf bestimmte bekannte Welten hatten, bleibt offen.
+- Wahrnehmung außergewöhnlicher Raumzeitwirkungen.
+- Furcht vor Ätherwanderern.
+- Mögliche Vermeidung direkter Begegnungen.
+- Einfluss ihrer Experimente auf Sternentstehungsgebiete.
+- Möglichkeit der Zerstörung einzelner Geomorphen.
 
-### 7.10 Beginn der wissenschaftlichen Entdeckung
+Konkrete historische Begegnungen und Motive bleiben offen.
 
-Die meisten Zivilisationen kennen Geomorphen nicht als eigenständige Lebensformen.
+## G12 – Beginn der wissenschaftlichen Entdeckung
 
-Ihre Entdeckung soll nicht ausschließlich ein Ereignis der Vergangenheit sein.
+- Andere Zivilisationen untersuchen ungewöhnliche physikalische Ereignisse.
+- Messungen liefern zunächst widersprüchliche Ergebnisse.
+- Einzelne Regionen werden als mögliche exotische Organismen untersucht.
+- Der Spieler kann selbst zur entscheidenden Erkenntnis beitragen.
+- Öffentliche Anerkennung, gesellschaftliche Konflikte und weitere Forschung können daraus entstehen.
 
-Der Spieler kann selbst an den entscheidenden Forschungen beteiligt sein und neue Erkenntnisse gewinnen.
+G12 ist teilweise Bestandteil der zukünftigen Spielgeschichte.
 
-Diese Entdeckungen können später Bestandteil von Forschungsarchiven, historischen Aufzeichnungen, Nachrichten und kulturellen Werken werden.
+---
 
-### 7.11 Offene historische Fragen
+# Bereich C – Mögliche historische Einzelereignisse
 
-Unbekannt bleiben insbesondere das Alter der ältesten Geomorphen, der genaue Ort ihrer erstmaligen Entstehung, die Anzahl existierender Individuen und die Geschichte früher Kontakte mit anderen Spezies.
+- HE01 – Der erste selbstaktive Materiekörper: hypothetischer Übergang zum Leben.
+- HE02 – Der erste planetare Kokon eines Individuums.
+- HE03 – Die erste langfristig bewohnte Körperlandschaft.
+- HE04 – Ein unerwartet erwachtes Gebirge.
+- HE05 – Die Landschaft, die ihren bisherigen Standort verließ.
+- HE06 – Ein aus einer zerstörten Welt entkommener Geomorph.
+- HE07 – Die erneute Ansiedlung nach einer kosmischen Reise.
+- HE08 – Eine historische Begegnung mit Ätherwanderern.
+- HE09 – Die erste wissenschaftlich reproduzierbare Feldanomalie einer Expedition.
+- HE10 – Der erste bestätigte persönliche Dialog einer untersuchenden Zivilisation mit einem Geomorphen.
 
-Diese offenen Bereiche bleiben bewusst für die zukünftige Entwicklung der Welt von APORIA erhalten.
+Die Ereignisse sind keine bereits bestätigte chronologische Liste.
+
+---
+
+# Bereich D – Historische Erkundungsorte
+
+- HO01 – Verlassene ehemalige Kokonlandschaft.
+- HO02 – Mineralisierte inaktive Körperfragmente.
+- HO03 – Historisch verlagerte Gebirgskette.
+- HO04 – Über Jahrtausende bewohnte ruhende Landschaft.
+- HO05 – Natürliche Höhle mit außergewöhnlichen physikalischen Restwirkungen.
+- HO06 – Alte Beobachtungsstation mit widersprüchlichen Gravitationsmessungen.
+- HO07 – Siedlungsruinen an einer veränderten Landschaftsgrenze.
+- HO08 – Kosmisches Trümmerfeld eines ehemaligen Kokons.
+- HO09 – Aktives seltenes Sternentstehungsgebiet als potenzieller Forschungsort.
+- HO10 – Neu entstehende planetare Kokonregion.
+
+Konkrete Planeten und historische Daten werden im Welt- und Storyprojekt festgelegt.
+
+---
+
+# Bereich E – Historische Story-Ketten
+
+## HG-Q01 – Das Gebirge aus der Überlieferung
+
+Historische Aufzeichnungen beschreiben eine Landschaftsveränderung, die sich mit gewöhnlicher Geologie allein nicht überzeugend erklären lässt.
+
+## HG-Q02 – Die Stadt auf dem schlafenden Wesen
+
+Der Spieler entdeckt, dass mehrere Generationen einer unabhängigen Zivilisation unwissentlich auf demselben Geomorphen gelebt haben.
+
+## HG-Q03 – Überreste einer anderen Welt
+
+Ein inaktives Materiefragment wird untersucht. Seine ungewöhnlichen Eigenschaften geben Hinweise auf eine frühere Körperlandschaft.
+
+## HG-Q04 – Der Zeuge ohne Jahreszahl
+
+Ein erwachter Geomorph erinnert sich an eine frühere planetare Umgebung. Eine eindeutige historische Einordnung ist zunächst nicht möglich.
+
+## HG-Q05 – Als der Himmel sich veränderte
+
+Historische Messdaten und ungewöhnliche Landschaftsreaktionen werden mit einem vergangenen kosmischen Ereignis verglichen.
+
+## HG-Q06 – Eine Entdeckung, die Geschichte schreibt
+
+Der Spieler liefert mehrere unabhängige wissenschaftliche Belege für die Existenz eines Geomorphen und erlebt die öffentlichen Reaktionen.
+
+---
+
+# Bereich F – Historische Grenzen
+
+- Kein festgelegter erster Geomorph.
+- Keine bekannten Herrscherdynastien.
+- Keine bestätigte gemeinsame politische Geschichte.
+- Keine regulären technologischen Zeitalter einer geomorphischen Zivilisation.
+- Keine universelle Abstammungslinie.
+- Keine bestätigte Geschichte der anderen Dimension.
+- Keine festgelegte Anzahl vergangener Planetenwechsel.
+- Keine Vorwegnahme der besonderen Bewusstseinsreise.
+
+Die Geomorphen bewahren ihren Charakter als außergewöhnliche, seltene und noch nicht vollständig verstandene kosmische Lebensformen.

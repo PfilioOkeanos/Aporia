@@ -127,6 +127,8 @@ Die unterschiedlich schnellen Umlaufbewegungen beider Monde ermöglichen wiederk
 
 ### 8. Planet IV – Koras
 
+Koras IV ist die Heimat der [Protokoliden](../../../Technologische%20Lebensformen/Protokoliden/05_Heimatwelt/heimatwelt-referenz.md). Der gemeinsame Stern bedeutet nicht, dass die Echonoiden Koras besiedelt haben oder der Ablauf des Erstkontakts bereits feststeht.
+
 Koras ist eine kalte felsige Welt mit bedeutenden Eisvorkommen.
 
 Die geringe Sternstrahlung begünstigt niedrige Oberflächentemperaturen.

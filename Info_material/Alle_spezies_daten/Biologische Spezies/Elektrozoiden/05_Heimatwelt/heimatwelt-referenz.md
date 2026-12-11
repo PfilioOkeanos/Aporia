@@ -3,16 +3,14 @@
 
 ## H01 – Planetare Stammdaten
 
-- Heimatplanet: Name offen
-- Planetentyp: Terrestrisch
-- Sternsystem: Offen
-- Planetengröße: Offen
-- Gravitation: Offen
-- Tageslänge: Offen
-- Jahreslänge: Offen
-- Mondsystem: Offen
-- Atmosphärenzusammensetzung: Offen
-- Oberflächenwasseranteil: Offen
+- Heimatplanet: [Kyreth](../../../../../inhalte/himmelskoerper/planeten/details/kyreth/hauptseite/index.html), Karten-ID `kyreth-planet`.
+- Planetentyp: feuchtwarmer Gesteinsplanet; Zentralstern Ixar (G9 V); Abstand 0,83 AE.
+- Radius 6.600 km, Masse rund 1,2 Erdmassen, Oberflächengravitation rund 1,12 g.
+- Rotation ca. 21 Stunden; Umlaufzeit rund 291 Erdtage.
+- Monde: Ressa und Ulm.
+- Atmosphäre: ca. 1,2 bar; vorwiegend Stickstoff (76,5 %) und Sauerstoff (21 %). Anteile von Wasserdampf und lokalen Wetterlagen nicht mit globalen Mittelwerten verwechseln.
+- Wasserbedeckung rund 52 %; globaler Temperaturmittelwert des Archivmodells ca. 17 °C.
+- Kyreth ist nicht Ixar III, die Heimat der Schwarmarchen im selben System.
 
 ## H02 – Evolutionsraum
 
@@ -107,4 +105,11 @@ Auf Planeten mit stark abweichenden Bodenverhältnissen können technische Konta
 
 ## H13 – Offene planetare Festlegungen
 
-Genaue Klimazonen, Kontinente, Meere, Atmosphärenwerte, Gravitation, Vegetation und regionale Fauna werden erst nach Festlegung des Heimatplaneten verbindlich bestimmt.
+Die Grunddaten sind bereits im Archiv vorhanden. Offen bleiben lokale Saisonkarten, Arteninventar und die genaue Lage der nachstehenden Landschaftsentwürfe.
+
+## Drei Landschaften für die regionale Ausarbeitung
+
+- **Flutwechsel-Ebenen, Ortsentwurf:** Feuchte feinkörnige Sedimente bilden zeitweise zusammenhängende Kontaktflächen. Bei Rückgang des Wassers zerfallen sie in einzelne erreichbare Signalinseln. Landwege und Kommunikationswege decken sich nicht immer.
+- **Trockene Mineralrücken, Ortsentwurf:** Einzelne gute Leiter zwischen isolierenden Abschnitten machen Übergänge für Elektrozoiden auffällig. Das ist eine Materialgrenze, kein überall sichtbares Leuchten.
+- **Gewitterkanten, Ortsentwurf:** Vor einem Sturm kann die Hintergrundaktivität feine Signale verdecken. Wiederholte Beobachtung bei normalem Wetter trennt die Bedeutung eines Ortsreizes von Störungen.
+- Zur Kartierung Bodenfeuchtigkeit und Leitfähigkeit getrennt eintragen; feucht bedeutet nicht in jedem Gestein leitfähig. Die Gebiete begründen keine aquatische Entwicklungsphase.

@@ -11,7 +11,7 @@ Unterhalb der Oberfläche befinden sich weitläufige natürliche Höhlensysteme 
 
 Die Bedingungen des Planeten ermöglichten die natürliche Entstehung einer mineralisch-biologischen Lebensform.
 
-Der endgültige Name des Heimatplaneten wurde noch nicht festgelegt.
+Der Planet heißt [Gorvhan](../../../../../inhalte/himmelskoerper/planeten/details/gorvhan/hauptseite/index.html) (Karten-ID `gorvhan-planet`). Er umkreist Morvath (K1 V) bei 0,62 AE. Karten- und Archivgrundlage: 5.400 km Radius, ca. 0,56 Erdmassen, ca. 0,78 g, 9,5 Stunden Rotation und 193 Erdtage Umlaufzeit; die Monde sind Ashur und Krell. Gorvhan und Morvath III, die Heimat der Kryotharen, sind unterschiedliche Planeten.
 
 ## Geologischer Aufbau
 
@@ -38,7 +38,7 @@ Einerseits existieren dichte, stark von vulkanischen Gasen geprägte atmosphäri
 
 Andererseits kommen dünne, sauerstoffarme Bedingungen vor.
 
-Die genaue räumliche oder zeitliche Verteilung dieser unterschiedlichen Verhältnisse ist noch nicht bestimmt.
+Das Archiv nennt rund 1,8 bar als Mittelwert, bis etwa 3 bar in Becken und rund 0,4 bar auf Plateaus. Diese Höhen- und Regionalunterschiede erklären dichte und dünne Zonen; die genaue zeitliche Verteilung bleibt offen.
 
 Technoiden können aufgrund ihrer besonderen Stoffwechselprozesse auch unter sauerstoffarmen Bedingungen leben.
 

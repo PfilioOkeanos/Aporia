@@ -14,15 +14,19 @@
 
 Bereits aus dem Systementwurf:
 - Entfernung vom Stern: 1,18 AE
-- Zentralstern: K4V
+- Zentralstern: Orelis (K1 V)
 - Sternmasse: 0,80 Sonnenmassen
 - Sternleuchtkraft: 0,42 Sonnenleuchtkräfte
 
-Neue physikalische Arbeitswerte:
-- Planetenmasse: 0,79 Erdmassen
-- Radius: 0,90 Erdradien
-- Schwerkraft: ca. 9,57 m/s²
-- Umlaufzeit: ca. 523 Erdtage
+Bestehende [Karten- und Archivwerte](../../../../../inhalte/himmelskoerper/planeten/details/koras/hauptseite/index.html):
+- Durchmesser: 10.800 km; Radius: 5.400 km.
+- Masse: ca. 0,55 Erdmassen; Oberflächengravitation: ca. 0,77 g (7,55 m/s²).
+- Umlaufzeit: ca. 523,5 Erdtage.
+- Gleichgewichtstemperatur: ca. −95 °C; nicht mit einer modellierten mittleren Oberflächentemperatur gleichsetzen.
+
+Ältere Entwurfswerte (0,79 Erdmassen, 0,90 Erdradien, 9,57 m/s²) sind nicht die aktiven Kartenwerte.
+
+Weitere Modellannahmen, noch nicht als Kartenwerte bestätigt:
 - Tageslänge: ca. 30,6 Stunden
 - Durchschnittliche Oberflächentemperatur: Modellwert ca. −72 °C
 - Atmosphäre: Dünn, überwiegend Stickstoff mit Kohlendioxid und Spurengasen
@@ -30,7 +34,7 @@ Neue physikalische Arbeitswerte:
 - Flüssiges Oberflächenwasser: Unter normalen Bedingungen kaum beständig
 - Wassereis: In Polarregionen und geschützten Lagerstätten
 
-Die neuen Werte sind erste Modellannahmen und können später an das Planetendossier angepasst werden.
+Rotation, Atmosphäre, Druck und tatsächliche mittlere Oberflächentemperatur bleiben als Modellannahmen gekennzeichnet. Die Kartenidentität und Bahn werden dadurch nicht geändert.
 
 ## 3. Geografie
 

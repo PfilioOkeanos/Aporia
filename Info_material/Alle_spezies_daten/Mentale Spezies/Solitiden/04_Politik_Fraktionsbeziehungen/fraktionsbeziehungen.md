@@ -19,6 +19,18 @@ Das Protektorat ist für Sicherheitsabkommen, Krisenplanung und den Schutz gefä
 
 Sicherheitsmaßnahmen müssen zwischen dem Schutz eines Individuums und unzulässiger Kontrolle unterscheiden. Eine technische Sicherung darf nicht ohne rechtmäßige Grundlage zur dauerhaften Fernsteuerung oder Abschottung eines Solitiden führen.
 
+## Synaptorat
+
+Beide Seiten interessieren sich für Bewusstsein und Informationsverarbeitung. Untersucht werden können freigegebene Messreihen und inaktive Vergleichsproben. Daraus entsteht kein Recht, ein aktives Denksubstrat direkt auszulesen oder zu verändern.
+
+Ein Projekt endet oder wird neu verhandelt, wenn es direkten Zugang zum zusammenhängenden Denkraum erfordert. Die Zustimmung zu Wartung oder Transport ersetzt keine Zustimmung zur Untersuchung. Siehe [Politik: Verhältnis zum Synaptorat](politik.md#11-verhältnis-zum-synaptorat).
+
+## Ätherwanderer
+
+Ein möglicher Austausch liegt bei der Langzeitbeobachtung ungewöhnlicher Phänomene und der Erschließung sehr alter Aufzeichnungen. Solitiden können Umweltmessungen und rekonstruierte Archivdaten bereitstellen, ohne ihr eigenes Gedächtnis als Beobachtungsinstrument auszuliefern.
+
+Deutungen werden als Hypothesen dokumentiert. Eine gemeinsame Expedition belegt kein Bündnis.
+
 ## 5. Forschung und Austausch
 Speziesübergreifende Projekte werden über begrenzte Datensätze, klar definierte Forschungsfragen und kontrollierte Zugriffsrechte organisiert. Biologische Partner können etwa Nervensysteme, Bindungsmechanismen und kollektive Kognition untersuchen; Solitiden stellen dafür nur die vertraglich freigegebenen Messdaten und Verfahren bereit.
 

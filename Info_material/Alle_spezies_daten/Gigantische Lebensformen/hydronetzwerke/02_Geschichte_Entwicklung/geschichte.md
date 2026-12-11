@@ -81,3 +81,9 @@ Besonders umfangreich sind Aufzeichnungen über:
 - Entstehung und Verlust bedeutender Individuen.
 
 Konkrete Jahreszahlen und historische Persönlichkeiten sind noch nicht festgelegt.
+
+## Übergänge zur systemweiten Zusammenarbeit
+
+- Die Verbindung zuvor isolierter Gewässersysteme machte überregionale Zusammenarbeit möglich, bevor Fragen interplanetarer Vertretung auftraten.
+- Die gemeinsame Geschichte mit den Thalassoiden beginnt nicht mit gemeinsamer Abstammung: Vessarin und Celeun III entwickelten ihre intelligenten Spezies unabhängig.
+- Als Einstieg in die spätere Chronik eignet sich der Übergang vom Austausch unpersönlicher Messdaten zu offiziellen Mandaten. Wer den ersten Kontakt herstellte, wann er stattfand und welche Abkommen daraus entstanden, ist nicht dokumentiert.

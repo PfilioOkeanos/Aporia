@@ -20,5 +20,6 @@
 - **Zivilisationsform:** Dezentrale unterirdische Zivilisation mit spezialisierten Versorgungseinrichtungen.
 - **Technologischer Schwerpunkt:** Geotechnik, Strukturstabilisierung, seismische Sensorik und Informationsspeicherung.
 - **Besonderheit:** Individuen können geologische Veränderungen über Jahrtausende beobachten und miteinander vergleichen.
-- **Heimatplanet:** Noch nicht zugeordnet.
+- **Heimatplanet:** [Ombrys III](../05_Heimatwelt/heimatwelt-referenz.md), Karten-ID `mypzla-ombrys-iii`.
+- **Sternensystem:** [Ombrys-System](../Sternensystem/Sternensystem.md). Die bewohnten Höhlen liegen tief unter der Oberfläche; Ombrys III ist nicht Mypzla.
 - **Fraktionszugehörigkeit:** Noch nicht festgelegt.

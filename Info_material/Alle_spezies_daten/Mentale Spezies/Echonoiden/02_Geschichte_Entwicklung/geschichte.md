@@ -179,3 +179,9 @@ Bestimmte Schriften existieren nur in beschädigter Form.
 Historische Forschung untersucht insbesondere verlorene Küstenstädte, frühe Sprachfamilien und die Entstehung der ersten überregionalen Institutionen.
 
 Die Echonoiden besitzen damit eine vielschichtige Zivilisationsgeschichte mit eigenständigen Konflikten, Fortschritten und ungelösten Rätseln.
+
+### 16. Systemnachbarschaft und Erstkontakt
+
+- Ein Kontakt zwischen Echonoiden und Protokoliden wäre intrasystemisch, nicht der erste interstellare Kontakt. Veyruna und Koras IV gehören beide zu Orelis.
+- Fundsignale, wechselseitige Verständigung und politisch bestätigte Begegnung sind getrennte historische Meilensteine.
+- Begegnungsort, beteiligte Delegationen, Zeit und Reihenfolge bleiben offen. [Systemreferenz](../Sternensystem/SternenSystem.md#8-planet-iv--koras)

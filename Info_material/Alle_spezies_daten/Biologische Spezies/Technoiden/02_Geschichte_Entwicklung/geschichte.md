@@ -119,4 +119,4 @@ Die bisherige Entwicklung der Technoiden wird durch mehrere wiederkehrende Theme
 - Das rätselhafte dimensionale Erinnerungsfeld.
 - Die freiwillige und friedliche Zusammenarbeit mit anderen Spezies.
 
-Historische Jahreszahlen, die genaue Abfolge einzelner außerweltlicher Kontakte und der Name der ursprünglichen Heimatwelt bleiben offen.
+Historische Jahreszahlen und die genaue Abfolge außerweltlicher Kontakte bleiben offen. Die ursprüngliche Heimatwelt ist [Gorvhan](../05_Heimatwelt/heimatwelt-referenz.md).
