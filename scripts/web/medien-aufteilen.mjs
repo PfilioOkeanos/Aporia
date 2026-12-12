@@ -14,7 +14,7 @@
 //   - jede Bilddatei unter assets/, die eine Medienseite verwendet (HTML/CSS)
 //   - Spezies-Bilder, die in inhalte/medien/medien.json eingetragen sind (Bildarchive der Medienseiten)
 // Zusatzseiten (Liste „zusatz“, festgelegt in webseite-bauen.mjs) nehmen reine Dateiordner ab, z. B.
-//   https://pfiliookeanos.github.io/aporia_sounds/   ← alle Audiodateien unter assets/ (_sounds/)
+//   https://pfiliookeanos.github.io/Aporia_Sounds/   ← alle Audiodateien unter assets/ (_sounds/)
 //   …/<Flora-Repo>/ und …/<Himmelskörper-Repo>/     ← Bilder unter assets/bilder/Flora & Fauna/ bzw. Himmelskörper/
 // Eine Zusatzseite nimmt ihre Dateien von der Hauptseite und von der Medienseite.
 // Verweise werden umgeschrieben: zeigt eine Datei auf etwas, das auf der anderen Seite liegt, wird der Verweis

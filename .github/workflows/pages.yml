@@ -84,7 +84,7 @@ jobs:
           git push --force -q "https://${GITHUB_ACTOR}:${MEDIEN_TOKEN}@github.com/${GITHUB_REPOSITORY_OWNER}/Aporia-Medien.git" main
 
       # Zusatzseiten → eigene Repos (je eigene Pages-Seite, eigenes 1-GB-Kontingent). Repo-Namen setzt der Build (SOUNDS_REPO …).
-      #   _sounds  → aporia_sounds          (Secret SOUNDS_TOKEN)  alle Audiodateien
+      #   _sounds  → Aporia_Sounds          (Secret SOUNDS_TOKEN)  alle Audiodateien
       #   _flora   → aporia_flora           (Secret FLORA_TOKEN)   Bilder unter assets/bilder/Flora & Fauna/
       #   _himmel  → aporia_himmelskoerper  (Secret HIMMEL_TOKEN)  Bilder unter assets/bilder/Himmelskörper/
       # Je ein Fine-grained Token mit „Contents: Read and write“ nur für das jeweilige Repo.

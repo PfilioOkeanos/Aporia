@@ -149,7 +149,7 @@ const MEDIEN_BASIS = (process.env.MEDIEN_BASE ?? "/Aporia-Medien/").replace(/\/?
 // Der Workflow (.github/workflows/pages.yml) schiebt jeden Ordner mit dem passenden Secret ins Repo.
 const aufteilen = process.env.MEDIEN_AUFTEILEN !== "nein";
 const ZUSATZ = [
-    { kennung: "SOUNDS", name: "Sounds-Seite", ordner: "_sounds", repo: "aporia_sounds", kurz: "[Sounds] ", inhalt: "alle Sounds und die Musik (Audiodateien unter assets/)",
+    { kennung: "SOUNDS", name: "Sounds-Seite", ordner: "_sounds", repo: "Aporia_Sounds", kurz: "[Sounds] ", inhalt: "alle Sounds und die Musik (Audiodateien unter assets/)",
       nimmt: (r) => r.startsWith("assets/") && AUDIO.test(r) },
     { kennung: "FLORA", name: "Flora-&-Fauna-Seite", ordner: "_flora", repo: "aporia_flora", kurz: "[Flora] ", inhalt: "die Bilder von Flora & Fauna (assets/bilder/Flora & Fauna/)",
       nimmt: (r) => r.startsWith("assets/bilder/Flora & Fauna/") },
