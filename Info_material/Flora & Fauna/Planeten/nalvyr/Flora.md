@@ -167,3 +167,39 @@
 - **Körperbau und Wuchs:** Kräftiger schneeweißer Stamm mit hellgrauen Schuppen und kräftigen Bodenwurzeln und einer einzigen flach gegabelten Krone. Von beiden Zinken stehen lange einzelne dunkelgrüne, drahtartige Assimilationsborsten in alle Richtungen ab.
 - **Ökologische Rolle und Grenze:** Die Borsten stoßen bei Wind locker aneinander, sodass Schnee leicht herabrieselt. Über der Schneelinie fehlt eine ausreichend lange Wachstumsphase.
 - [Einzelbild: Frostwimperholz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL21_frostwimperholz.webp)
+
+
+## NAL-FL22 · Elarin-Schlitzkragen
+
+- **Größe und Nische:** 28–52 cm | nasse Feinsedimentinseln im Elarin-Delta.
+- **Körperbau und Wuchs:** Ein geteilter Wurzelfuß trägt einen dicken, einseitig gerollten Blattkragen. Senkrechte, tiefe Schlitze reichen von oben bis nahe an den Wurzelhals, ohne ihn zu trennen.
+- **Ökologische Rolle und Grenze:** Wildform. Die Schlitze lassen nach kurzer Überflutung Wasser schnell ablaufen; im Schwall quer durch die Pflanze brechen ihre freien Lappen.
+- [Einzelbild: Elarin-Schlitzkragen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL22_elarin_schlitzkragen.webp)
+
+## NAL-FL23 · Dovar-Schotterschale
+
+- **Größe und Nische:** 16–33 cm | trockene windgeschützte Steininseln im Dovar-Hochland.
+- **Körperbau und Wuchs:** Eine bauchige, rauhe Wurzelplatte wuchtet eine niedrige, hinten doppelt gekerbte Schale über den Schotter. Nur der senkrechte Innenrand bildet dunkelgrüne kleine Blattkissen.
+- **Ökologische Rolle und Grenze:** Wildform. Die bodennahe Schale sammelt windverfrachteten Staub und kurze Niederschläge. Nach anhaltendem Überstau fault der untere Rand.
+- [Einzelbild: Dovar-Schotterschale](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL23_dovar_schotterschale.webp)
+
+## NAL-FL24 · Kethrin-Ascheklammer
+
+- **Größe und Nische:** 23–44 cm | fester erkalteter Basalt mit kleiner Ascheauflage.
+- **Körperbau und Wuchs:** Ein dicker Haftkeil greift von der Seite in eine dunkle Felsfuge. Zwei gegenläufig geknickte, massive Gerüstspitzen tragen kleine matte Lichtflecken nur in ihren Innenwinkeln.
+- **Ökologische Rolle und Grenze:** Wildform. Hält an verschatteten Fugen feine Asche für Jungwuchs fest. Auf frisch abgelagerter lockerer Asche haftet der Keil nicht.
+- [Einzelbild: Kethrin-Ascheklammer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL24_kethrin_ascheklammer.webp)
+
+## NAL-FL25 · Velar-Stufenpergament
+
+- **Größe und Nische:** 40–81 cm | lichte, feuchte Lücken im Velar-Waldgürtel.
+- **Körperbau und Wuchs:** Ein kurzer schräger Stamm trägt an seinen gegenüberliegenden Enden zwei unterschiedlich hoch liegende stumpfe Faserplatten. Die obere Platte endet mit einem frei schwingenden gefalteten Saum.
+- **Ökologische Rolle und Grenze:** Wildform. Je nach Windlast klappt der weiche Saum abwärts und lenkt Tropfen aus dem Wurzelbereich. In dauerhaftem Schatten wächst keine zweite Platte nach.
+- [Einzelbild: Velar-Stufenpergament](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL25_velar_stufenpergament.webp)
+
+## NAL-FL26 · Sarn-Rinnenknolle
+
+- **Größe und Nische:** 14–32 cm | lockere erhöhte Ackererde am Sarn.
+- **Körperbau und Wuchs:** Eine geöffnete, violette Wurzelknolle verzweigt sich in kurze Hakenwurzeln. Aus ihrer längs verlaufenden offenen Rinne wachsen drei flache, eng liegende Assimilationszungen.
+- **Ökologische Rolle und Grenze:** Lore-Entwurf: mögliche Narethi-Kulturpflanze. Die Speicherknolle wäre abschnittsweise nutzbar; verbliebenes Wurzelgewebe kann unter guten Bedingungen neu austreiben. Ohne lockeren Boden bleiben die Hakenwurzeln kurz.
+- [Einzelbild: Sarn-Rinnenknolle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL26_sarn_rinnenknolle.webp)

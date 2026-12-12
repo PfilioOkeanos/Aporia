@@ -179,3 +179,37 @@ Etwa 15 °C, 1,06 bar, N₂/O₂, ca. 65 % Ozean; nebelreiche Gezeitenräume und
 - [Einzelbild: Quellrippenmolke](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/karynth/Flora/KAR-FL21_quellrippenmolke.webp)
 
 
+## KAR-FL22 · Theryss-Lippenfrost
+
+- **Größe und Nische:** 13–30 cm; besonnte Geröllstufen im Windschatten der Kalten Kämme.
+- **Körperbau und Wuchs:** Ein flach verwurzelter, niedriger Bogen trägt auf der Außenseite mehrere fächerförmige samtige Blattlippen; einzelne blassgrüne Glasknospen sind in den bogeninneren Nischen vor Wind geschützt.
+- **Ökologische Rolle und Grenze:** Hält Frostwechsel aus, solange der Untergrund taut. Dauerhaft geschlossene Schneeauflagen ersticken die Blattlippen.
+- [Einzelbild: Theryss-Lippenfrost](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/karynth/Flora/KAR-FL22_theryss_lippenfrost.webp)
+
+## KAR-FL23 · Salzkaul-Rückenfuge
+
+- **Größe und Nische:** 25–49 cm; festes Brackwasserkiesbett in den flachen Kanälen der Ursprungsbecken.
+- **Körperbau und Wuchs:** Ein braunes, bohnenförmig aufgewölbtes Rhizom sitzt quer auf einer Basis aus seitlich frei sichtbaren hellen Wurzeln. Eine lange Rückenfuge gibt bei Flut mehrere quer eingekerbte, grüne Blattplättchen frei, die sich unabhängig seitwärts neigen.
+- **Ökologische Rolle und Grenze:** Bei Überstau stehen die Plättchen einzeln in der Strömung. Auf tiefem mobilem Schluff kann das Rhizom nicht wurzeln.
+- [Einzelbild: Salzkaul-Rückenfuge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/karynth/Flora/KAR-FL23_salzkaul_rueckenfuge.webp)
+
+## KAR-FL24 · Wandelkronen-Federsaum
+
+- **Größe und Nische:** 35–70 cm; helle Astgabeln der mittleren Wandelwaldschicht auf Oryndhal.
+- **Körperbau und Wuchs:** Ein schwarzer Haftknopf trägt einen einzigen hohlen Schaft, der sich oberhalb des Ansatzes seitlich ruckartig abknickt. Eine breite wachsiggrüne Blattfahne spannt sich waagerecht hinter dem Knick, und an ihrer linken Kante sitzen viele einzelne federnde dünne Blattbögen.
+- **Ökologische Rolle und Grenze:** Die Federbögen fangen kurze Nebelstöße und leiten Tröpfchen in Richtung des Haftknopfs. An windexponierten Astspitzen brechen ihre dünnen Ansätze.
+- [Einzelbild: Wandelkronen-Federsaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/karynth/Flora/KAR-FL24_wandelkronen_federsaum.webp)
+
+## KAR-FL25 · Riffglas-Schultermantel
+
+- **Größe und Nische:** 17–33 cm; schräg beleuchtete marine Kalkhänge vor Theryss, knapp unter der Brandungszone.
+- **Körperbau und Wuchs:** Eine rote flache Wurzelplatte verbindet zwei unterschiedlich hohe fest verwachsene Schultern. Grüne durchscheinende gebogene Schürzen stehen in versetzten Höhen ab und lassen zwischen den beiden Sprossachsen einen schmalen Zickzackspalt frei.
+- **Ökologische Rolle und Grenze:** Die gegenläufigen Schürzen geben in der Dünung nach. In ständig schattigen Tiefen reicht das Licht für die Pflanze nicht aus.
+- [Einzelbild: Riffglas-Schultermantel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/karynth/Flora/KAR-FL25_riffglas_schultermantel.webp)
+
+## KAR-FL26 · Kalkschacht-Keilbrut
+
+- **Größe und Nische:** 11–23 cm; diffuse Lichtzone am kalkigen Zugang einer höher liegenden Tiefenkammer, oberhalb des Wasserlaufs.
+- **Körperbau und Wuchs:** Ein flach eingewachsener violettgrauer Wurzelknopf bildet aufrecht ein einziges Paar grobporiger, fast waagerecht nach außen weisender stumpfer Keile. In einer tiefen geraden Furche zwischen ihnen steht ein einzelnes senkrechtes junges Blatt auf einem kurzen Stiel.
+- **Ökologische Rolle und Grenze:** Die porigen Keile reichen ins Streulicht, während der junge Trieb im Windschatten wächst. Im lichtlosen Höhlenbereich kein Nachwuchs.
+- [Einzelbild: Kalkschacht-Keilbrut](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/karynth/Flora/KAR-FL26_kalkschacht_keilbrut.webp)

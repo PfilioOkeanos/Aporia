@@ -171,3 +171,39 @@
 - **Körperbau und Wuchs:** Ein senkrechter fleischiger Rückengrat öffnet sich in vier knieförmige, seitlich bauchig ausladende Röhren. Die Röhrenmündungen stehen auf gleicher Höhe und werden je von einem groben rötlichen Borstensaum umgeben.
 - **Ökologische Rolle und Grenze:** Wildform. Die Röhren halten kurzzeitig eingeschlossene Luft und verzögern so den Ausfall tiefer liegender Wachstumszonen. Bei langem Vollstau reicht der Vorrat nicht.
 - [Einzelbild: Hohlbürstenstock](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Flora/KYR-FL22_hohlbuerstenstock.webp)
+
+
+## KYR-FL23 · Schieferwende-Spaltschuh
+
+- **Größe und Nische:** 22–38 cm | trockene Seitenschulter eines Mineralrückens mit kurzen Regenpulsen.
+- **Körperbau und Wuchs:** Ein breites bodennahes Rhizom sitzt quer auf einer Schieferkante. Nur eine Seite trägt einen einzelnen niedrigen, tief eingekerbten Blattkeil aus trockenem Korkgewebe mit zwei kräftigen Zinken. Im Ausschnitt dazwischen liegt eine rosa weichere Keimhaut.
+- **Ökologische Rolle und Grenze:** Die Bodenkeimhaut bleibt bei kurzen Schauern feucht, trocknet auf dauerhaft freien Graten aber aus.
+- [Einzelbild: Schieferwende-Spaltschuh](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Flora/KYR-FL23_schieferwende_spaltschuh.webp)
+
+## KYR-FL24 · Rinnenhaut-Tonfädeln
+
+- **Größe und Nische:** 11–23 cm | feinkörnige Übergangsinsel der Flutwechsel-Ebenen, die zwischen zwei Überflutungen abtrocknet.
+- **Körperbau und Wuchs:** Ein dunkler flacher Rundling trägt nur am Innenrand eine einzelne hellviolette, glatte Geweberöhre. Sie führt über den schlammigen Rand einer keilförmigen Lücke und endet in einer klar sichtbaren gefransten Spitze.
+- **Ökologische Rolle und Grenze:** Einziehendes Wasser kann über die freiliegende weiche Spitze aufgenommen werden. Dauerüberflutung lässt den Rand faulen.
+- [Einzelbild: Rinnenhaut-Tonfädeln](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Flora/KYR-FL24_rinnenhaut_tonfaedeln.webp)
+
+## KYR-FL25 · Gewitterrand-Faserflachzunge
+
+- **Größe und Nische:** 45–88 cm | hellere Gewitterkante auf festem feuchtem Hangschutt, oberhalb der Flut.
+- **Körperbau und Wuchs:** Aus zwei ausladenden Wurzelstöcken wächst ein einziges niedriges Blattblech schräg talwärts. Das Blatt ist am freien Ende in zwei stark ungleiche Laschen geteilt, die sich überkreuzen. Nur die kürzere Lasche endet mit breiten offen sichtbaren Faserstreifen.
+- **Ökologische Rolle und Grenze:** Bei Wind bleiben die Streifen beweglich, ohne den Stamm umzulegen. Eine unbeschädigte Basis ist für den Wiederaustrieb nötig.
+- [Einzelbild: Gewitterrand-Faserflachzunge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Flora/KYR-FL25_gewitterrand_faserflachzunge.webp)
+
+## KYR-FL26 · Keimflügel-Randwaage
+
+- **Größe und Nische:** 24–50 cm | bewässerte, aber nicht dauerhaft überstaute Hochbeete; vorgeschlagene Kulturform der Elektrozoiden.
+- **Körperbau und Wuchs:** Ein schmaler aufrechter fleischiger Blattrücken steht auf einem rötlichen verzweigten Haftfuß. An nur einer Seite wächst ein großer waagerechter korkiger Flügel mit zwei ausgehöhlten, ovalen Keimtaschen.
+- **Ökologische Rolle und Grenze:** Taschen schützen Saat während kurzer Schauer und erlauben die Ernte bei Trockenheit. Dieser Kulturvorschlag benötigt feuchtes, gut entwässertes Substrat.
+- [Einzelbild: Keimflügel-Randwaage](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Flora/KYR-FL26_keimfluegel_randwaage.webp)
+
+## KYR-FL27 · Böschungs-Regenfenster
+
+- **Größe und Nische:** 8–19 cm | schattige mineralische Böschung am Rand regelmäßig befeuchteter Uferflächen.
+- **Körperbau und Wuchs:** Eine einzelne senkrecht haftende matte blaugraue Pflanze besitzt einen breiten Körper mit zwei offenen eckigen Durchbrüchen nur an seiner oberen Hälfte. Die untere breite Haftkante bildet eine kurze dehnbare Konsole aus fleischigem Gewebe.
+- **Ökologische Rolle und Grenze:** Kurzzeitiger Tau tropft durch die Fenster zum unteren Sammelgewebe. Ein stärkerer Abfluss reißt die offene obere Hälfte aus.
+- [Einzelbild: Böschungs-Regenfenster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Flora/KYR-FL27_boeschungs_regenfenster.webp)

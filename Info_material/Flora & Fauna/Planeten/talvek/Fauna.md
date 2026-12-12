@@ -229,3 +229,39 @@ Stoffnahtgreifer
 - **Körperbau und Fortbewegung:** Flacher dunkelgrüner, rauer Rumpf mit breitem, stumpfem Vorderrand und einem schmalen, seitlich eingerollten Ende. Drei fingerkuppengroße weiße, weich schimmernde Tastknöpfe sitzen an der steilen Stirnseite.
 - **Nahrung, ökologische Rolle und Grenze:** Erfasst kleinste Erhebungen im Kalk und sammelt an den Kanten Oberflächenfilme. Weiche Ablagerungen verschmieren den Kontrast; dann zieht er sich in die steinige Randzone zurück.
 - [Einzelbild: Grundperlentaster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA27_grundperlentaster.webp)
+
+
+## TAL-FA28 · Solevorsprung-Bügelzupfer
+
+- **Größe und Nische:** 19–38 cm | raue überhängende Eisenplatten knapp oberhalb einer geothermisch mäßig erwärmten Sole.
+- **Körperbau und Fortbewegung:** Ein kurzer breiter Körper mit drei kräftigen Greiffüßen, deren breite Enden an getrennten Felskanten haften. Vorn führt ein einzelner dicker elastischer Bügel seitlich um zwei kleine polierte Sinnesflecken; unter dem Bügel sitzt eine dreieckige Zupflippe.
+- **Nahrung, ökologische Rolle und Grenze:** Hebelt lockere Beläge ab. Bei glattem Salz ohne tastbare Grate findet er keinen sicheren Tritt.
+- [Einzelbild: Solevorsprung-Bügelzupfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA28_solevorsprung_buegelzupfer.webp)
+
+## TAL-FA29 · Sohlfluss-Keilkaucher
+
+- **Größe und Nische:** 0,25–0,48 m | vollständig geflutete schmale Solemischader mit festem, fein geripptem Boden.
+- **Körperbau und Fortbewegung:** Ein flacher trapezförmiger Leib trägt zwei sichtbar voneinander getrennte muskulöse Druckkiele, die am Boden in Längsrichtung anliegen. Aus der dunklen Stirn ragt links ein heller Sinnesfleck. Unter ihm setzt die breite, schräg auslaufende Kauplatte an.
+- **Nahrung, ökologische Rolle und Grenze:** Drückt die Kiele abwechselnd in Bodenrippen und schiebt die breite Platte unter lockere Nahrungsschichten. In weichem Sediment fehlt der Halt.
+- [Einzelbild: Sohlfluss-Keilkaucher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA29_sohlfluss_keilkaucher.webp)
+
+## TAL-FA30 · Solekammer-Lotklapper
+
+- **Größe und Nische:** 7–16 cm | ruhende Sole in einer vollständig gefluteten tiefen Seitenkammer.
+- **Körperbau und Fortbewegung:** Ein aufrecht treibender, weicher Körper hat oberhalb einer flachen breiten Schubmembran einen einzigen rauen schmalen Doppelknick am Rücken. Unter kleinen vorderen Sinnespunkten öffnen und schließen zwei Quetschplatten an der Unterseite.
+- **Nahrung, ökologische Rolle und Grenze:** Die Quetschplatten sammeln treibende Flocken bei langsamer Drift. Starke Strömung überfordert die niedrige Schubmembran.
+- [Einzelbild: Solekammer-Lotklapper](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA30_solekammer_lotklapper.webp)
+
+## TAL-FA31 · Rotsinter-Backenspanner
+
+- **Größe und Nische:** 14–29 cm | rötliches poröses Sediment an einem seitlichen tiefen Austritt.
+- **Körperbau und Fortbewegung:** Zwei massive, ungleich geformte Backen sitzen seitlich vor einem länglichen, leicht gewölbten, körnig matten Rumpf; je eine kleine dunkle Linse liegt oberhalb der Backen. Vier schmale, deutlich gegliederte Lastfüße stemmen den Leib gegen das Sediment. Zwischen den Backen kommt eine helle breit gekerbte Fressplatte zum Vorschein.
+- **Nahrung, ökologische Rolle und Grenze:** Hält lockere Krustenstücke zwischen den Backen fest und bricht Beläge ab. Dichte harte Platten lassen sich so nicht lösen.
+- [Einzelbild: Rotsinter-Backenspanner](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA31_rotsinter_backenspanner.webp)
+
+## TAL-FA32 · Kammerwand-Ringkauer
+
+- **Größe und Nische:** 36–62 cm | horizontaler Steinsims oberhalb des Reservoirs in einer mäßig warmen Reaktionskammer.
+- **Körperbau und Fortbewegung:** Ein schmaler Körper verlängert sich an der Stirn zu einem hochgestellten rauen, seitlich offenen Gewebering; die Öffnung liegt nicht im Körper. Ein weiches ovales Greifmaul arbeitet tief am unteren Innenrand. Zwei breite längliche Fußpolster hintereinander tragen und ziehen den abgeflachten Rumpf.
+- **Nahrung, ökologische Rolle und Grenze:** Der Ring stabilisiert das vorsichtige Zupfen an feuchten Wandbelägen und schützt das Greifmaul vor scharfen Poren; trockene Wände werden gemieden.
+- [Einzelbild: Kammerwand-Ringkauer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA32_kammerwand_ringkauer.webp)

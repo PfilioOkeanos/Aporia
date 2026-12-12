@@ -208,3 +208,39 @@ Kleiner Mond Nalvyrs mit 0,14 g; Archiv etwa 6 °C, 0,8 bar N₂/O₂. Lange Ste
 - **Körperbau und Fortbewegung:** Der dunkle Rumpf ist der Länge nach hohl gefaltet. Aus der Öffnung wachsen zwei fachwerkartig gestützte, langgliedrige seitliche Gehstelzen; an der Vorderseite sitzen eine rotbraune Rundmundkante und eine einzelne querliegende Reihe winziger grauer Stirnaugen. Zwei kleine Fußfinger am Heck bremsen beim Abstieg.
 - **Nahrung, ökologische Rolle und Grenze:** Wildform. Streift dünne Reste von Salzkrusten freiliegender Mineralstufen ab und frisst die darin eingeschlossenen Mikroorganismen. Über feuchten lockeren Untergrund rutschen die langen Stelzen.
 - [Einzelbild: Bruchrandschlinger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA26_bruchrandschlinger.webp)
+
+
+## ORI-FA27 · Wanderfeld-Schneidsohle
+
+- **Größe und Nische:** 0,65–1,05 m | kompakte weiche Ränder der Ewigen Wanderfelder.
+- **Körperbau und Fortbewegung:** Ein sandbrauner schräg liegender Muskelkörper läuft auf vier geknickten Gewichtsfüßen. Vorn hebt sich ein kurzer Stirnsteg mit zwei schmalen Augen; eine breite gezackte Unterlippe setzt getrennt darunter an.
+- **Nahrung, ökologische Rolle und Grenze:** Streift junge Triebe ab. Meidet die belastete Mitte großer Wanderrouten und tiefe Bodensenken.
+- [Einzelbild: Wanderfeld-Schneidsohle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA27_wanderfeld_schneidsohle.webp)
+
+## ORI-FA28 · Nebelterrassen-Flaumgreifer
+
+- **Größe und Nische:** 0,27–0,46 m | trockene, kühle Nischen oberhalb der feuchtesten Nebelterrassen.
+- **Körperbau und Fortbewegung:** Ein kleiner schildförmiger Leib trägt einen weichen hellen Halsbesatz. Zwei lange abgewinkelte Arme greifen tief vor dem Körper; zwei kurze hintere Sohlen stützen ihn. Zwei seitliche Augen liegen oberhalb eines flachen, kurzen Quermauls.
+- **Nahrung, ökologische Rolle und Grenze:** Nimmt lockere Samenkammern aus geschützten Pflanzentaschen. Bei dichtem Nebelniederschlag zieht es sich zurück.
+- [Einzelbild: Nebelterrassen-Flaumgreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA28_nebelterrassen_flaumgreifer.webp)
+
+## ORI-FA29 · Spiegelgrund-Maulrechen
+
+- **Größe und Nische:** 0,39–0,69 m | flach überströmte Grundbänke des Spiegelbeckens.
+- **Körperbau und Fortbewegung:** Ein rötlicher breiter Leib sitzt über zwei kräftigen seitlichen Schubfortsätzen, die ihn am Grund abstützen. Ein dünner türkisfarbener Rechensaum setzt an der Unterlippe an und liegt knapp über dem Sediment.
+- **Nahrung, ökologische Rolle und Grenze:** Das Tier siebt kleine Nahrungsteilchen aus oberflächlichem Sediment und bleibt dabei in Ufernähe. Tiefer Schlamm verstopft den Rechensaum.
+- [Einzelbild: Spiegelgrund-Maulrechen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA29_spiegelgrund_maulrechen.webp)
+
+## ORI-FA30 · Knochenfeld-Spannrippe
+
+- **Größe und Nische:** 0,55–0,91 m | geschützte Zwischenräume in den Alten Knochenfeldern.
+- **Körperbau und Fortbewegung:** Ein länglicher schieferblauer Leib trägt eine grünliche seitliche Knorpelrippe, die bis zum Hinterende reicht. Gegliederte schlanke Stützbeine verankern ihn. Ein einzelnes schräges Sehfeld liegt an der Vorderseite über der weichen Fraßlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt organische Beläge auf verwitterten Knochen, ohne das feste Substrat abzutragen. Es meidet offene Flächen ohne Deckung.
+- [Einzelbild: Knochenfeld-Spannrippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA30_knochenfeld_spannrippe.webp)
+
+## ORI-FA31 · Bruchrand-Quertruder
+
+- **Größe und Nische:** 0,72–1,18 m | kühle luftfeuchte Ausgänge der Tiefenbrüche.
+- **Körperbau und Fortbewegung:** Ein matter dunkelvioletter Leib besitzt zwei auffällig ungleiche seitlich angewachsene Schwungmembranen und eine stumpfe aufrechte Vorderpartie. Die breite Sensorfront liegt oberhalb der kleinen runden Fanglippe.
+- **Nahrung, ökologische Rolle und Grenze:** Gleitet in der geringen Schwerkraft über kurze Spalten und landet hangaufwärts. Tiefe, heiße Schlotkammern bleiben unbesiedelt.
+- [Einzelbild: Bruchrand-Quertruder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA31_bruchrand_quertruder.webp)

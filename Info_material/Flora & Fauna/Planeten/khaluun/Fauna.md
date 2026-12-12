@@ -208,3 +208,39 @@ Etwa 14 °C, 1,1 bar N₂/O₂, 61 % Wasser, aktive Tektonik und wandernde Delta
 - **Körperbau und Fortbewegung:** Ein kurzer flacher dunkler Leib trägt am Hinterende zwei lose gewickelte violette Sprungbänder, deren freiliegende Enden getrennt unter den Körper schlagen. Drei flache kleine Haftfüße am Vorderrand bremsen die Landung.
 - **Nahrung, ökologische Rolle und Grenze:** Weidet feine Beläge an mineralfeuchten Nischen ab und springt nur wenige Körperlängen. Auf glattem nassem Fels kann sie nicht sicher bremsen.
 - [Einzelbild: Quarzsprunglaus](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA26_quarzsprunglaus.webp)
+
+
+## KHL-FA27 · Ufersamt-Drehlippe
+
+- **Größe und Nische:** 12–20 cm; trockene, kühlere Nischen der Nebelwälder oberhalb der Wasserlinie.
+- **Körperbau und Fortbewegung:** Ein kompakter hochkant ovaler Rumpf trägt einen weichen warmgrauen Samtbesatz an den Flanken; der Rücken bleibt glatt. Unten sitzen vier kleine gekrümmte Hakenfüße. Drei winzige dunkle Augen liegen keilförmig über einer stumpfen, seitlich verschiebbaren Lippe.
+- **Nahrung, ökologische Rolle und Grenze:** Liest winzige Wirbellose aus grober Borke und verzieht sich bei Wassereinbruch. Dauernde Nässe macht die wärmehaltenden Fasern unwirksam.
+- [Einzelbild: Ufersamt-Drehlippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA27_ufersamt_drehlippe.webp)
+
+## KHL-FA28 · Flutrinne-Paddelkragen
+
+- **Größe und Nische:** 32–52 cm; fast stehendes Wasser in verlassenen Rinnen der Wanderdeltas.
+- **Körperbau und Fortbewegung:** Der schwarzgrüne Körper besteht aus einem breiten Vorderteil und einem schmalen Schwanz. Zwei weit auseinanderliegende breite fleischige Kragenplatten verlaufen vom Kopf schräg seitlich nach hinten; hinten sitzt eine einzige schmale Schwanzflosse. Unter den Kopfkanten stehen die beiden Augen seitlich ab.
+- **Nahrung, ökologische Rolle und Grenze:** Schlägt mit den beiden Kragenplatten unabhängig und kehrt so zwischen Wurzelvorsprüngen. Frisst kleine weiche Wassertiere; schnelle Flutströme meidet er.
+- [Einzelbild: Flutrinne-Paddelkragen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA28_flutrinne_paddelkragen.webp)
+
+## KHL-FA29 · Basalt-Winkelkinn
+
+- **Größe und Nische:** 19–28 cm; trockene obere Seiten heller Felsfugen der Basaltstufen.
+- **Körperbau und Fortbewegung:** Ein kurzer glatter Körper bildet nach hinten eine nahezu senkrechte, metallisch graue Fläche. Seitlich stehen drei unterschiedlich geknickte Knorpelschuhe ab. An der vorderen unteren Kante sitzt ein tief sitzendes kalkhelles Kinn mit einem kleinen runden Sehfeld je Seite.
+- **Nahrung, ökologische Rolle und Grenze:** Stemmt sich mit den Schuhen ab und schabt über der alten Felskante grüne Beläge ab. Feiner nasser Lehm lässt die Griffe abrutschen.
+- [Einzelbild: Basalt-Winkelkinn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA29_basalt_winkelkinn.webp)
+
+## KHL-FA30 · Wandergrund-Bartwalze
+
+- **Größe und Nische:** 40–62 cm; feuchter Rand hinter dem Hochwassergürtel der Großen Terrassenbecken.
+- **Körperbau und Fortbewegung:** Unter dem niedrigen stumpfen roten Körper sitzt ein einzelner dicker, quer stehender Rollmuskel. Kurze Seitenfüße stützen den Leib, und zwei Rückenfinger greifen beim Kippen nach vorn. Ein flaches Stirngesicht besitzt zwei bernsteinfarbene Augen mit dunklen Tastborsten am Mundsaum.
+- **Nahrung, ökologische Rolle und Grenze:** Rollt mit dem Bauchmuskel über nasses Pflanzenmaterial und frisst, was hängen bleibt. In tiefgründigem Schluff sinkt der Rollmuskel ein.
+- [Einzelbild: Wandergrund-Bartwalze](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA30_wandergrund_bartwalze.webp)
+
+## KHL-FA31 · Trockenstufe-Saumschleifer
+
+- **Größe und Nische:** 28–47 cm; feste Krusten der Inneren Trockenbecken.
+- **Körperbau und Fortbewegung:** Der flache schräg viereckige Rumpf läuft vorn in ein schmaleres Keilgesicht mit zwei dunklen Augen. Ein Paar langer gegliederter Außenfüße sitzt ausschließlich vorne; hinten läuft das Tier auf einem breiten fein gezahnten Muskelwulst.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt mit den langen Füßen trockene Randplatten an. Frisst abgefallene Samen darunter. In dauerfeuchten Becken fehlt die feste Kante als Hebelauflage.
+- [Einzelbild: Trockenstufe-Saumschleifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA31_trockenstufe_saumschleifer.webp)

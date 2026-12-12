@@ -178,3 +178,39 @@ Etwa −65 °C global; 1,25 bar N₂/O₂, 0,6 % CO₂ im Archiv. Natürliche Bi
 - **Körperbau und Wuchs:** Ein einzelner aufrechthängender violettbrauner Gewebeschlauch knickt in mittlerer Höhe zum Fels. Aus der Außenseite des Knicks sprießt ein breiter, kurzer, grüner Bürstenkörper; am Boden stehen keine weiteren Stämme.
 - **Ökologische Rolle und Grenze:** Der Bürstenkörper hält oberhalb des Bodens einen Feuchtfilm und nutzt Streulicht im Windschatten. Ansätze in trockener Zugluft halten sich nicht.
 - [Einzelbild: Fellsaumknie](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL21_fellsaumknie.webp)
+
+
+## KAV-FL22 · Serrix-Frostspange
+
+- **Größe und Nische:** 9–17 cm; geschützte sonnennahe Felskanten am Serrix-Hochland, keine offene Kältewüste.
+- **Körperbau und Wuchs:** Ein einzelnes, quergestelltes dunkelgrünes Blatt ist zu einer offenen weiten Klammer gebogen. Die zwei Enden sitzen mit rauen Wurzelkissen auf derselben Felskante; nur die dünne Mitte bleibt frei.
+- **Ökologische Rolle und Grenze:** Bei geringem Schneefall bleibt das elastische Mittelstück über dem Boden im Licht. Länger versiegelndes Eis unterbricht das Wachstum.
+- [Einzelbild: Serrix-Frostspange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL22_serrix_frostspange.webp)
+
+## KAV-FL23 · Orelth-Unterspiegel
+
+- **Größe und Nische:** 14–22 cm; lichtdurchlässige Eissäume des Orelth-Beckens.
+- **Körperbau und Wuchs:** Ein Standfuß verankert einen langen geraden Stiel am Grund. An seinem oberen Ende stehen vier schräg nach innen geneigte gelbgrüne Schalenblätter wie ein offener Kranz.
+- **Ökologische Rolle und Grenze:** Nutzt Restlicht unter dünnem Eis. Im dunklen Beckeninneren kommen die Schalenblätter nicht auf.
+- [Einzelbild: Orelth-Unterspiegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL23_orelth_unterspiegel.webp)
+
+## KAV-FL24 · Kelvras-Quellzange
+
+- **Größe und Nische:** 18–35 cm; mäßig warme, helle Randterrassen am Kelvras-Quellbruch.
+- **Körperbau und Wuchs:** Drei rote Holzwurzeln tragen eine flache gepunktete Rosette. Zwei gegenüberliegende Zangenblätter wachsen aus der Rosette und rollen sich bei stärkeren Spritzern seitlich ein.
+- **Ökologische Rolle und Grenze:** Die Pflanze wirkt, als griffe sie nach Tropfen. Das seitliche Einrollen hält Spritzwasser von jungem Gewebe in der Rosette fern. Die hohen Temperaturen direkt am Quellaustritt schädigen die Blätter.
+- [Einzelbild: Kelvras-Quellzange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL24_kelvras_quellzange.webp)
+
+## KAV-FL25 · Rhekal-Krustennaht
+
+- **Größe und Nische:** 12–24 cm; sickerfeuchte dunkle Seitenwände im Rhekal-Tiefenbogen.
+- **Körperbau und Wuchs:** Eine weiße faserige Kante läuft schräg über die Wand. Aus ihr treten in wechselnden Richtungen drei ungleich lange breite und sehr flache Streifen aus grauem lebendem Gewebe. Unter ihnen bleiben trichterlose Spalten offen.
+- **Ökologische Rolle und Grenze:** Chemosynthetischer Flora-Analog an mineralhaltigem Sickerwasser. Trockene Seitenwände werden nicht besiedelt.
+- [Einzelbild: Rhekal-Krustennaht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL25_rhekal_krustennaht.webp)
+
+## KAV-FL26 · Namar-Porenstachel
+
+- **Größe und Nische:** 10–19 cm; leicht erwärmte helle Basaltnischen außerhalb industrieller Flächen.
+- **Körperbau und Wuchs:** Ein gestielter ausgehöhlter Blattkörper läuft schräg nach oben spitz zu. Von der schmalen Öffnung ziehen mehrere gelbgrüne Grate zur sichtbaren Haftwurzel hinab.
+- **Ökologische Rolle und Grenze:** Leitet Kondenswasser in den Hohlraum, wenn an der Terrassenkante kalte Luft einströmt. Die Blattwand wächst nur mit regelmäßigem Licht.
+- [Einzelbild: Namar-Porenstachel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL26_namar_porenstachel.webp)

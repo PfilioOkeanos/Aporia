@@ -185,3 +185,37 @@ Gebundene Rotation: offener rötlicher Tagseitenozean, Dämmerung und Nachteis. 
 - [Einzelbild: Schattenkantenfilz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Flora/YSM-FL22_schattenkantenfilz.webp)
 
 
+## YSM-FL23 · Rotflut-Schnittspross
+
+- **Größe und Nische:** 23–58 cm; untergetauchte Felsstufen im oberflächennahen Tagseitenozean.
+- **Körperbau und Wuchs:** Aus einem hellen, schraubig in den Fels greifenden Fuß steigt eine breite senkrechte, dunkelviolette Gewebezunge mit ungleich hohen Stufen. Die Stufenvorderseiten sind zinnoberrot; stark eingeschnittene luftfreie Kanäle bleiben dahinter offen.
+- **Ökologische Rolle und Grenze:** Erntet rötliches Restlicht aus wechselnden Wasserwinkeln. Wird von Schlick bedeckt, wenn die Wasserbewegung dauerhaft schwach ist.
+- [Einzelbild: Rotflut-Schnittspross](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Flora/YSM-FL23_rotflut_schnittspross.webp)
+
+## YSM-FL24 · Dämmerfenster-Dreifuß
+
+- **Größe und Nische:** 13–31 cm; bodennah unmittelbar vor dem Eisabbruch im lichtschwachen Dämmerungsozean.
+- **Körperbau und Wuchs:** Drei kurze dicke Wurzelstiele tragen einen einzigen geschlossenen, flach gedrückten burgunderfarbenen Körper, an dessen Stirn drei tiefe ungleich große Lichtgrübchen sitzen. Die runden Lünetten sind innen rau, die Außenseite ist glatt und stumpf.
+- **Ökologische Rolle und Grenze:** Sammelt kurz einfallendes Restlicht, ohne bewegliche Pflanzenteile zu strecken. Unter völlig lichtdichtem Nachteis wächst die Form nicht.
+- [Einzelbild: Dämmerfenster-Dreifuß](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Flora/YSM-FL24_daemmerfenster_dreifuss.webp)
+
+## YSM-FL25 · Kieselspalt-Quellfalte
+
+- **Größe und Nische:** 19–36 cm; feste Kanten seitlich lichtloser hydrothermaler Warmaustritte.
+- **Körperbau und Wuchs:** Aus einem kleinen, dicht porigen schwarzen Fuß wächst eine dicke, cremefarbene Sprossebene nach außen. Deren linke Kante ist tief aufgefaltet, die rechte bildet drei gedrungene Speicherknoten über einem durchgehenden seitlichen Schlitz.
+- **Ökologische Rolle und Grenze:** Chemosynthetischer Produzent, der Reaktionspartner aus dem Mischstrom bezieht. Direkt am heißen Austritt gehen die weichen Knoten zugrunde.
+- [Einzelbild: Kieselspalt-Quellfalte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Flora/YSM-FL25_kieselspalt_quellfalte.webp)
+
+## YSM-FL26 · Eiskeil-Spreiznarbe
+
+- **Größe und Nische:** 0,46–0,84 m; an rauen Eisfüßen in schwach belichteten Übergangsgewässern, nicht im lichtlosen Nachteis.
+- **Körperbau und Wuchs:** Ein dickes rotbraunes, flach anliegendes Rhizom bildet einen tiefliegenden, mehrfach unterbrochenen Kranz aus gekehlten Hartwarzen. Nur ein Segment hebt sich vom Eis ab und trägt ein einziges schräg abgespreiztes gefenstertes Blatt, dessen außen flache Maserung im Licht blassrot durchscheint.
+- **Ökologische Rolle und Grenze:** Wächst entlang rauer Eisbruchflächen; der flexible Kranz reißt nicht sofort beim Oberflächenbruch. Bei Freiwasser ohne haftfähige Eisfläche wird es abgedriftet.
+- [Einzelbild: Eiskeil-Spreiznarbe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Flora/YSM-FL26_eiskeil_spreiznarbe.webp)
+
+## YSM-FL27 · Tiefsaum-Kammkeim
+
+- **Größe und Nische:** 6–18 cm; Seitenflächen nährstoffführender Steine an chemisch aktiven, lichtlosen nächtlichen Untereisrinnen.
+- **Körperbau und Wuchs:** Auf einem seitlich anhaftenden hellen Wurzellatz stehen mehrere stumpfe, kurze Borsten in einer unteren Bogenreihe. Darüber hält ein einziger poröser bläulichgrauer Wachstumsfortsatz einen rundlichen, vollständig eingebetteten Keimpunkt.
+- **Ökologische Rolle und Grenze:** Verwertet Stoffe aus sauerstoffhaltigem Mischwasser mit geeignetem chemischem Gefälle. Unter einer dicken, ruhigen Sedimentschicht versiegt der Transport.
+- [Einzelbild: Tiefsaum-Kammkeim](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Flora/YSM-FL27_tiefsaum_kammkeim.webp)

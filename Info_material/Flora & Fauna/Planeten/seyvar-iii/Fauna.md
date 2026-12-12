@@ -228,3 +228,39 @@ Tundraversenker
 - **Körperbau und Fortbewegung:** Zwei breite, chitinartige Dreiecksarme stehen von einem kleinen tannengrünen Leib diagonal nach unten. Zwischen den Armen bleibt ein offener Einschnitt, in dem eine lange beige, biegsame Steuerstange hin und her schwingt. Die beiden Tragflächen sind nicht miteinander verbunden.
 - **Nahrung, ökologische Rolle und Grenze:** Nutzt kurze Abwinde, um aus den feuchten Tälern Insektenschwärme anzufliegen. In starken Fallwinden bleibt das Tier auf der Felsstufe; die Steuerstange kann fehlenden Aufwind nicht ersetzen.
 - [Einzelbild: Theravon-Spitzensenker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA26_theravon_spitzensenker.webp)
+
+
+## SYV-FA27 · Kharavel-Schneidbraue
+
+- **Größe und Nische:** 26–40 cm | kühle Steinheiden Kharavels zwischen trockenen Pflanzennestern.
+- **Körperbau und Fortbewegung:** Der Körper sitzt auf zwei gestaffelten Stemmfüßen und einem breiten nach hinten gezogenen Fersenpolster. Kurzer heller Flaum liegt nur am Rand der abgeknickten Wangenkante. Seitlich über der flachen klappbaren Schneidlippe sitzt eine dunkle Augenlinse.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Schneidet mit der Lippe dürre Pflanzenfasern auf und sammelt weiches Innengewebe. In klebrigem Tau klumpt das Wangenfell; dann meidet es tiefe Pflanzennester.
+- [Einzelbild: Kharavel-Schneidbraue](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA27_kharavel_schneidbraue.webp)
+
+## SYV-FA28 · Orelvara-Schalenzüngler
+
+- **Größe und Nische:** 37–57 cm | geschützte marine Steinspalten unterhalb lebender Küsten.
+- **Körperbau und Fortbewegung:** Ein kräftiger, flach gestellter Leib besitzt zwei eng beieinander liegende seitliche Stützen vorn. Eine einzige bewegliche ausladende hintere Ruderschiene endet stumpf. Neben einem großen Auge liegt eine gefaltete Greifzunge.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Hebt kleine Schalen an ihrem offenen Rand mit der Greifzunge an. In offenen Brandungsrinnen kann sich der Leib nicht lange abstemmen.
+- [Einzelbild: Orelvara-Schalenzüngler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA28_orelvara_schalenzuengler.webp)
+
+## SYV-FA29 · Vaelora-Rindenklemmer
+
+- **Größe und Nische:** 9–16 cm | feuchte Borke an Waldrändern Vaeloras.
+- **Körperbau und Fortbewegung:** Ein senkrechter kurzer Leib hat eine deutlich schräg nach links abstehende helle Halblinse. Am oberen und unteren Ende sitzt je eine quer gestellte Haftbacke. Oben am Linsenrand liegen ein einzelnes Auge und ein kurzer Spaltkiefer.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Klettert im Wechsel der Haftbacken und liest Kleintiere vom Borkenrand auf. Ohne raue Rinde drehen beide Backen weg.
+- [Einzelbild: Vaelora-Rindenklemmer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA29_vaelora_rindenklemmer.webp)
+
+## SYV-FA30 · Sickerfeld-Trittbalg
+
+- **Größe und Nische:** 25–44 cm | fester Feuchtboden am Rand von Pulsationsfeldern, nicht auf lebendem Gewebe.
+- **Körperbau und Fortbewegung:** Unter einem schlanken, außen grob gefalteten Rumpf sitzen drei getrennt bewegliche halbkreisförmige Sohlen. Vorn schwenkt ein kurzer, heller Kauarm neben einer sichtbaren dunklen Linse seitlich ab.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Nimmt verwertbare Reste aus verdrifteten, abgestoßenen Organhäuten auf. Intaktes Gewebe öffnet die Art nicht; bei langem Überstau wandert sie zum Rand.
+- [Einzelbild: Sickerfeld-Trittbalg](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA30_sickerfeld_trittbalg.webp)
+
+## SYV-FA31 · Theravon-Gratkieler
+
+- **Größe und Nische:** 30–52 cm | kurze Felsabsätze über kühlen, feuchten Flusstälern.
+- **Körperbau und Fortbewegung:** Am kurzen breit gerundeten Rumpf stehen hinten lange schmale, spitz zulaufende Steuerblätter ab. Zwei feste Greiffüße halten sich oben am Stein; unter einem dunklen Augenpaar liegt eine kleine steife Sacklippe.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Setzt die Blätter beim kurzen kontrollierten Abstieg von Felskanten zur Drehung ein. Windarme Abende eignen sich für den Fang kleiner Flieger; aus dem Tal kann die Art nicht hochstarten.
+- [Einzelbild: Theravon-Gratkieler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA31_theravon_gratkieler.webp)

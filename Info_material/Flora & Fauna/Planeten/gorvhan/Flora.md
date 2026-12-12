@@ -175,3 +175,39 @@ Vulkanische Erzwelt, Archivmittel etwa 46 °C, Tiefländer teils bis 90 °C. Run
 - **Körperbau und Wuchs:** Aus einer sichtbaren niedrigen breiten Wurzelplatte steigt ein einziger rußschwarzer, mehrfach gebogener Strunk. Glatte freiliegende Innenwinkel tragen gepolsterte Stücke cremefarbenen Marks.
 - **Ökologische Rolle und Grenze:** Vorgeschlagene Technoiden-Nutzkultur für faseriges Mark als Polstermaterial. In trockener Zugluft versprödet das Mark, bei Staunässe löst sich der Wurzelfuß.
 - [Einzelbild: Kohlenmarkstab](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL22_kohlenmarkstab.webp)
+
+
+## GOR-FL23 · Gegentau-Oktaeder
+
+- **Größe und Nische:** 10–21 cm breit; schwach belichtete, abgekühlte Erzklüfte mit nächtlichem Schwitzwasser.
+- **Körperbau und Wuchs:** Ein zottiger Wurzelstock hält über einer Vertiefung einen hellgrünen Wuchskörper mit ungleich großen Flächen und tiefen Poren. An seinen unteren Kanten liegen dunkelrote Kapillarfelder.
+- **Ökologische Rolle und Grenze:** Die Kanten fangen kleine Tropfen vor ihrem Abfluss ab und leiten sie zum Wurzelstock. Bei dauerhaft trockenem Stein stirbt das oberirdische Gewebe ab.
+- [Einzelbild: Gegentau-Oktaeder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL23_gegentau_oktaeder.webp)
+
+## GOR-FL24 · Aschenhang-Fingersieb
+
+- **Größe und Nische:** 14–31 cm hoch; beschlagene erloschene Aschenbänke in lichten Vertiefungen.
+- **Körperbau und Wuchs:** Zwei dicke versetzt ansetzende Wurzelschäfte fassen eine verdichtete Aschebank. Von beiden hängen mehrere schmale, weit auseinanderstehende schwarze Gewebezungen wie zwei gegenläufige Besen in den Wind.
+- **Ökologische Rolle und Grenze:** Die Zungen halten Tau, während loser Aschestaub zwischen ihnen abzieht. Eine dauerhafte Deckschicht lässt kein Licht zu; dann überleben nur vorübergehend die Wurzeln.
+- [Einzelbild: Aschenhang-Fingersieb](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL24_aschenhang_fingersieb.webp)
+
+## GOR-FL25 · Höhlensims-Quellweg
+
+- **Größe und Nische:** 6–18 cm lang; dauerhaft feuchte lichtlose Erzsimse mit schwachem mineralischen Zulauf.
+- **Körperbau und Wuchs:** Ein flacher dunkler Haftsaum sitzt auf einer vorspringenden Felskante. Aus ihm wachsen drei getrennte, daumendicke, U-förmige gelbe Quellrinnen, deren Enden zum Fels zurückführen. An den tiefsten Stellen sitzen körnige blassgraue Gewebefelder.
+- **Ökologische Rolle und Grenze:** Die Felder tragen den chemotrophen Aufwuchs im dünnen Mineralwasserfilm. Vollständiges Überstauen oder Austrocknen beendet den passenden Stoffaustausch.
+- [Einzelbild: Höhlensims-Quellweg](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL25_hoehlensims_quellweg.webp)
+
+## GOR-FL26 · Sinterbank-Wachstafel
+
+- **Größe und Nische:** 14–33 cm breit; kühle Kanten schwach beleuchteter Versorgungsstollen; Technoiden-Kulturform, Lore-Entwurf.
+- **Körperbau und Wuchs:** Ein faseriger Wurzelstock verzweigt sich in zwei seitlich getrennte, massive, schräg aufgerichtete Blattplatten. Auf der dunklen Trägerhaut liegen breite cremefarbene, stumpf glänzende Wachsteile, die durch tiefe Leerräume voneinander getrennt sind.
+- **Ökologische Rolle und Grenze:** Die Technoiden können die fertigen Wachsstücke abnehmen, ohne den Wurzelstock zu beschädigen. Zu viel Wärme erweicht sie und lässt sie vorzeitig abfließen.
+- [Einzelbild: Sinterbank-Wachstafel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL26_sinterbank_wachstafel.webp)
+
+## GOR-FL27 · Kraterrand-Randhorn
+
+- **Größe und Nische:** 19–42 cm lang; lichte abgekühlte Schlackenränder über kurzen Kondensatstreifen.
+- **Körperbau und Wuchs:** Ein niedriger schuppiger Querspross hält sich mit zwei eingewachsenen Haarwurzelsäumen an einer kleinen Schlackenplatte fest. Aus nur einem Ende wächst eine einzelne dicke blattlose fleischige Röhre senkrecht nach oben, mit einem seitlich auslaufenden roten Lappen am Rand.
+- **Ökologische Rolle und Grenze:** Der Seitenlappen spendet der Keimzone im Röhrenhals Schatten. Das innere Gewebe zieht Feuchte vom Faserstock nach. Glühende oder stark schwefelgasführende Ränder werden nicht besiedelt.
+- [Einzelbild: Kraterrand-Randhorn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL27_kraterrand_randhorn.webp)

@@ -209,3 +209,39 @@ Etwa 12 °C, 1,15 bar N₂/O₂, lange Nächte und geschützte Terrassensenken. 
 - **Körperbau und Fortbewegung:** Zwei unterschiedlich lange, dick gepolsterte violette Körperbögen laufen über den niedrigen Rumpf. Kleine helle Seitenfüßchen stützen ihn; am vorderen Bogen sitzt ein quer gestellter, dunkel gerippter Kauwulst.
 - **Nahrung, ökologische Rolle und Grenze:** Nimmt abgestorbene Keime und kleine Tiere unter losem Geröll auf. Unter festsitzenden Platten fehlt Raum für die Bögen.
 - [Einzelbild: Nachtgeröllkauer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA26_nachtgeroellkauer.webp)
+
+
+## IRA-FA27 · Frostwoll-Stirnsichter
+
+- **Größe und Nische:** 26–38 cm; schneearme windgeschützte Hochlandterrassen der Veyran-Hochländer.
+- **Körperbau und Fortbewegung:** Ein langer, schmaler Rücken trägt drei getrennte wollige Polster. Unter dem kurzen flachen Gesicht sitzen zwei geknickte Vorderarme; hinten stützen zwei große schmale Fersensohlen den Rumpf. Zwei dunkelgoldene Augen liegen im hellen Gesichtsfeld oberhalb einer punktförmigen Schnute.
+- **Nahrung, ökologische Rolle und Grenze:** Liest abgefallene weiche Früchte und kleine Bodenbewohner aus trockenen Felsnischen. Die Fellpolster verlieren bei anhaltender Nässe ihre isolierende Wirkung.
+- [Einzelbild: Frostwoll-Stirnsichter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA27_frostwoll_stirnsichter.webp)
+
+## IRA-FA28 · Senkenstich-Kaukranz
+
+- **Größe und Nische:** 30–48 cm; nachts an dichten Wurzelrändern der Stillbecken.
+- **Körperbau und Fortbewegung:** Der flache Leib steht auf einem breiten vorderen und einem kürzeren hinteren Bandfuß. Vorn sitzt eine flache sichtbare Gesichtsrosette mit drei dunklen, ungleich verteilten Augenflecken und einem ringförmigen Maul aus beweglichen Plättchen.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet kleine Faserreste von dicht über der Erde liegenden Wurzeln. Auf lockerem Schlick greifen die Bandfüße schlecht.
+- [Einzelbild: Senkenstich-Kaukranz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA28_senkenstich_kaukranz.webp)
+
+## IRA-FA29 · Avareth-Furchenlöffler
+
+- **Größe und Nische:** 22–34 cm; flaches, klares Brackwasser zwischen Ufersteinen.
+- **Körperbau und Fortbewegung:** Ein schmaler zinnfarbener Rumpf trägt zwei sehr tiefe, frei bewegliche Schaufellappen unter dem Kinn. Vier kleine griffige Seitenarme liegen seitlich an; über dem kurzen Mundschlitz sitzt je eine große, nach unten blickende Sinneslinse.
+- **Nahrung, ökologische Rolle und Grenze:** Schöpft lose organische Reste zwischen Steinen und geht in langsamen Seitenschritten vorwärts. In tiefer Brandung reicht sein Griff nicht.
+- [Einzelbild: Avareth-Furchenlöffler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA29_avareth_furchenloeffler.webp)
+
+## IRA-FA30 · Steilsteg-Fächerhüpfer
+
+- **Größe und Nische:** 18–31 cm; auf niedrigen Felskanten der trockenen Südplateaus.
+- **Körperbau und Fortbewegung:** Ein heller schmaler hakenförmiger Leib hängt über einem einzigen gegabelten Sprungfuß. Seitlich stehen drei kurze Membranzungen fächerartig ab; am vorderen Hakenende liegen zwei rote Sehflecken und ein dunkler Maulspalt.
+- **Nahrung, ökologische Rolle und Grenze:** Springt über kleine Ausbrüche im Fels und fängt beim Landen weichhäutige Kleintiere. Die Zungen stabilisieren den Sprung, erlauben keinen Flug.
+- [Einzelbild: Steilsteg-Fächerhüpfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA30_steilsteg_faecherhuepfer.webp)
+
+## IRA-FA31 · Terrassen-Schlickkranz
+
+- **Größe und Nische:** 45–63 cm; tiefe ruhige Süßwasserrinnen der Sorel-Terrassen.
+- **Körperbau und Fortbewegung:** Ein flacher kupfergrauer Rumpf ruht vorn auf zwei deutlich ungleichen flachen Greifern. Hinter dem Rumpf steht ein einziger dicker, geschlossen ringförmiger Muskelfuß, der am unteren Rand auf dem Untergrund abrollt. Zwei blasse Sehfelder und eine breite Lippe bilden den flachen Kopf.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich mit den vorderen Greifern an wechselnden Auflagerpunkten fest und rollt den einzelnen hinteren Fuß nach. Weidet Sediment auf festem Kies. Im freien Wasser ist das langsame Tier ungeschickt.
+- [Einzelbild: Terrassen-Schlickkranz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA31_terrassen_schlickkranz.webp)

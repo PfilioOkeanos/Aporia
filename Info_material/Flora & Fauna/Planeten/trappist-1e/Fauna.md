@@ -228,3 +228,39 @@ Lehmsternnadelwächter
 - **Körperbau und Fortbewegung:** Auf flach quer abstehenden dunkelbraunen Rutschriegeln sitzt ein kantiger hellgrauer Rumpf. Seine untere linke Seite trägt eine dicke, gezahnte, stumpf endende violette Maulscheide, die sich zum Fressen vom Leib wegdreht.
 - **Nahrung, ökologische Rolle und Grenze:** Entnimmt weiche Kleinfauna hinter losen Splittern, indem die Maulscheide Einzelstücke zur Seite schiebt. Verbackene Krusten und größere Steine bleiben liegen; heftigen Kristallstürmen weicht es in Spalten aus.
 - [Einzelbild: Splitterrand-Panzerschneider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA26_splitterrand_panzerschneider.webp)
+
+
+## T1E-FA27 · Splitterstirn-Hocktritt
+
+- **Größe und Nische:** 0,45–0,74 m | ruhige Engstellen unterhalb alter Sturmablagerungen.
+- **Körperbau und Fortbewegung:** Ein kompakter blauaschgrauer Leib steht auf zwei kräftigen, nach außen geknickten Hinterbeinen und einem breiten mittigen Vorderfuß. Unter der kräftigen Stirn mit zwei Augen sitzt eine abwärts gerichtete weiche, spatelförmige Lippe.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt mit der Lippe die oberste Splitterschicht an, um darunter nach organischen Resten zu suchen. Bei einem Sturm zieht es sich in Risse zurück.
+- [Einzelbild: Splitterstirn-Hocktritt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA27_splitterstirn_hocktritt.webp)
+
+## T1E-FA28 · Laubsaum-Schnippmaul
+
+- **Größe und Nische:** 17–30 cm | kühle gemäßigte Waldschluchten unter niedrigen Wurzeln.
+- **Körperbau und Fortbewegung:** Ein kurzer violetter Rumpf spreizt sich nach oben zu einem tiefen V. Vier dunkle, gegliederte Beine stützen ihn auf je einem flachen Greiffuß. Drei Augen stehen über einem kurzen seitlich schließenden Mund, den zwei helle, samtige Wangenfelder flankieren.
+- **Nahrung, ökologische Rolle und Grenze:** Zwickt kleine Bodentiere aus Blattfalten. Der Pelz liegt nur an den trockenen Wangen; in länger nassem Laub sucht es Deckung.
+- [Einzelbild: Laubsaum-Schnippmaul](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA28_laubsaum_schnippmaul.webp)
+
+## T1E-FA29 · Kiesfuge-Saugsegler
+
+- **Größe und Nische:** 0,48–0,86 m | flach überströmte Kiesrinnen an einem geschützten Binnensee.
+- **Körperbau und Fortbewegung:** Der rundlich abfallende Keil trägt zwei getrennte asymmetrische Seitensegel, die nicht an der Spitze zusammentreffen. Ein wulstiger Saugrand liegt unter dem Vorderleib; zwei kleine dunkle Augen sitzen an den Seiten darüber.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich kurz mit der Saugkante an einem flachen Kiesel und schwenkt mit den Segeln in die nächste Rinne. Tiefes offenes Wasser meidet die Art.
+- [Einzelbild: Kiesfuge-Saugsegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA29_kiesfuge_saugsegler.webp)
+
+## T1E-FA30 · Wandspalt-Knickträger
+
+- **Größe und Nische:** 0,4–0,65 m | windgeschützte Wandspalten über einem Waldtal.
+- **Körperbau und Fortbewegung:** Zwei dicke fleischige Rumpfglieder hängen im rechten Winkel zueinander. Zwei gerippte, einzeln bewegliche Druckfüße stützen den Körper zwischen gegenüberliegenden Wänden ab. Zwei gewölbte Sehfelder flankieren das schmale Rindenpickmaul.
+- **Nahrung, ökologische Rolle und Grenze:** Schabt kleinste Aufwüchse von Fels und Wurzeln. Auf ebenem Boden ist es sehr langsam.
+- [Einzelbild: Wandspalt-Knickträger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA30_wandspalt_knicktraeger.webp)
+
+## T1E-FA31 · Felsleck-Kurbelkiefer
+
+- **Größe und Nische:** 12–24 cm | feuchte Niederschlagsnischen unter Felsplatten.
+- **Körperbau und Fortbewegung:** Ein schmaler Körper mit hochgezogener Stirn steht auf kurzen geknickten Beinen. Über dem Mund liegt ein einzelnes sichtbares Sehorgan; aus der Unterlippe kippt eine lange blaue Zunge nach vorn.
+- **Nahrung, ökologische Rolle und Grenze:** Nimmt mit der umgebogenen Zungenspitze wassertragende Filme auf. Bei trockenem Wind bleibt es tief in geschützten Nischen.
+- [Einzelbild: Felsleck-Kurbelkiefer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA31_felsleck_kurbelkiefer.webp)

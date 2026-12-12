@@ -223,3 +223,39 @@ Sinterflechter
 - **Körperbau und Fortbewegung:** Ein vorn breiter, flach geneigter Steifrumpf trägt hinten einen einzelnen breiten längs gefalteten Ruderfächer. Die beiden gleich hohen Vorderlamellen stehen seitlich an stumpfen Wangen und klappen über gelockertes Sediment.
 - **Nahrung, ökologische Rolle und Grenze:** Klappt organische Flocken von einer ruhenden Bodenkante zwischen die Vorderwangen. Schiebt sich erst danach mit dem hinteren Fächer weiter. Grobes Geröll verhindert dichtes Schließen.
 - [Einzelbild: Sediment-Faltsammler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ossaryn/Fauna/OSR-FA26_sediment_faltsammler.webp)
+
+
+## OSR-FA27 · Solebank-Kammstampfer
+
+- **Größe und Nische:** 29–53 cm | flache Steinbänke am mineralreichen Tiefenseezufluss.
+- **Körperbau und Fortbewegung:** Ein schmaler kantiger Leib stößt sich mit zwei vorderen, nach außen geknickten Stützfüßen ab und zieht einen dritten breiten Schleppfuß nach. Unter einer kleinen Sinneskuppel sitzt ein quer gezähnter Mundkamm.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Schiebt Mulm mit dem Mundkamm zusammen und frisst organische Partikel. In lockerem Kies fehlt dem Schleppfuß das Gegenlager.
+- [Einzelbild: Solebank-Kammstampfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ossaryn/Fauna/OSR-FA27_solebank_kammstampfer.webp)
+
+## OSR-FA28 · Frostspalt-Schnauzgreifer
+
+- **Größe und Nische:** 17–30 cm | windgeschützte, kühle Spritzwasserbänke einer oberflächennahen Warmquelle.
+- **Körperbau und Fortbewegung:** Der kompakte Leib steht auf zwei kurzen vorderen Hakenfüßen und einem ausladenden einzelnen Hinterfuß. Nur ein schmaler Rückenstreifen trägt dichten Kurzpelz. Zwei kleine Augen stehen seitlich an einem schräg aufstehenden Greifschnabel.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Greift Biofilmfetzen und Kleinstlebewesen zwischen Frostschollen. Jenseits des erwärmten Ufers kann der einzelne Rückenpelz das Tier nicht ausreichend schützen.
+- [Einzelbild: Frostspalt-Schnauzgreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ossaryn/Fauna/OSR-FA28_frostspalt_schnauzgreifer.webp)
+
+## OSR-FA29 · Deckenkiesel-Kippwange
+
+- **Größe und Nische:** 12–24 cm | feste Kalkdecken nahe einer sanft tropfenden Kondensationsrinne.
+- **Körperbau und Fortbewegung:** Ein flachovaler Leib hängt dicht unter der Decke und greift mit drei voneinander getrennten Stemmgliedern. Eine Einzelfläche aus ungleichen beweglichen Wangen kippt an der Stirn auf; ein kleines Auge liegt an ihrem Drehpunkt.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Hebt mit dem Backenkeil weiche Belagstücke von der Deckenkante. Wenn die Kondensationsrinne austrocknet, ziehen sich die Tiere in tiefere Nischen zurück.
+- [Einzelbild: Deckenkiesel-Kippwange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ossaryn/Fauna/OSR-FA29_deckenkiesel_kippwange.webp)
+
+## OSR-FA30 · Sickersee-Halbzahn
+
+- **Größe und Nische:** 20–39 cm | langsame Wasserbewegung knapp über einem unterirdischen Geröllsaum.
+- **Körperbau und Fortbewegung:** Ein dickes, links höheres Muskelstück läuft in eine gegabelte Hinterkante aus. Zwei kleine, getrennte Schubflächen setzen seitlich direkt am Gabelansatz an. Vorne sitzt vor dem tiefliegenden Auge eine einzelne gekrümmte Fresskante.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Schlägt die beiden Schubflächen abwechselnd und kratzt schwebend lose Nahrung von Steinen. Im starken Zufluss ist das Tier manövrierunfähig.
+- [Einzelbild: Sickersee-Halbzahn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ossaryn/Fauna/OSR-FA30_sickersee_halbzahn.webp)
+
+## OSR-FA31 · Kavernen-Pulswippe
+
+- **Größe und Nische:** 36–62 cm | tief gelegener, mineralischer Schluff an kühlen Seitenhängen warmer Kammern.
+- **Körperbau und Fortbewegung:** Ein querovaler Leib stützt sich auf zwei kurze, getrennte Kufen. In der Mitte steht eine halbtransparente weiche Sinnesblase, an der vorderen Seite sitzen zwei kleine Augen und eine wulstige, quergeschlitzte Schneidlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Kippt bei schwachen Erschütterungen von Kufe zu Kufe und richtet sich zur Quelle aus. Frisst langsam kriechende Kleintiere; starke Dauererschütterung überdeckt die schwachen Signale.
+- [Einzelbild: Kavernen-Pulswippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ossaryn/Fauna/OSR-FA31_kavernen_pulswippe.webp)

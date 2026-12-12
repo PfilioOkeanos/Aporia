@@ -234,3 +234,39 @@ Vorhangkammflug
 - **Körperbau und Fortbewegung:** Ein gewölbter grau-beiger Rumpf ruht auf drei kurzen dicken Stützen, deren abgeflachte Enden sich weit um den Bauch verteilen. Aus dem schmalen Vorderende ragen zwei dünne rotbraune Kiefer als lange schräg aufgerichtete Haken.
 - **Nahrung, ökologische Rolle und Grenze:** Zieht weiche abgestorbene Faserstränge aus dem flachen Geflecht und bündelt sie zum Fressen oberhalb des nassen Bodens. Auf lebenden zähen Matten kann es die Faserstränge nicht lösen.
 - [Einzelbild: Fadenkronenbock](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA27_fadenkronenbock.webp)
+
+
+## MYP-FA28 · Plateau-Dreipfandkauer
+
+- **Größe und Nische:** 32–44 cm; begehbare Oberseiten feuchter, aber fest verwachsener Pilzplateaus.
+- **Körperbau und Fortbewegung:** Ein plumper, dreieckiger Rumpf ruht auf zwei kräftigen stufig geknickten Vorderbeinen und einer breiten einzelnen Hinterpranke. Über einem dreieckig gegliederten Kauwinkel sitzen zwei kupferfarbene Augen seitlich versetzt.
+- **Nahrung, ökologische Rolle und Grenze:** Bricht abgestorbene harte Sporenteller zu kleinen Stücken. Auf lockerem neuem Pilzgewebe bricht die schwere Hinterpranke ein.
+- [Einzelbild: Plateau-Dreipfandkauer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA28_plateau_dreipfandkauer.webp)
+
+## MYP-FA29 · Binnensee-Linsenhechter
+
+- **Größe und Nische:** 34–55 cm; freie, ruhige Wasserflächen am Rand der Myzelinseln.
+- **Körperbau und Fortbewegung:** Ein länglicher, abgeflachter Körper hat zwischen der hoch gedrückten Stirn und dem Oberrand zwei übereinander liegende Sehfenster. Seitlich hinter der Körpermitte sitzen zwei ungleich große, fleischige Ruderblätter. Zwei kurze knorpelige Zahnteller schließen an der nach unten gerichteten Mundöffnung.
+- **Nahrung, ökologische Rolle und Grenze:** Stößt aus dem klaren Wasser gegen kleine Beutetiere unter der Oberfläche. In trüben Pilzbreizonen verliert er den visuellen Vorteil.
+- [Einzelbild: Binnensee-Linsenhechter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA29_binnensee_linsenhechter.webp)
+
+## MYP-FA30 · Sporenwangen-Nesterer
+
+- **Größe und Nische:** 15–24 cm; kühle windgeschützte Löcher am Fuß höherer Pilzplateaus.
+- **Körperbau und Fortbewegung:** Ein kurzer breiter Rumpf trägt beidseits eine kleine weich behaarte Wangentasche mit einer matten, offenen Mundspalte dazwischen. Ein einzelnes Auge liegt erhöht in der Mitte. Zwei kräftige kurze Vorderfüße kippen das Tier vor, ein Paar dünnerer Hinterfüße fängt den Schritt ab.
+- **Nahrung, ökologische Rolle und Grenze:** Trägt lose Faserflocken in den Wangentaschen zu trockeneren Nischen und verzehrt sporenreichen Belag. Ununterbrochene Nässe lässt den Wangenflaum verklumpen.
+- [Einzelbild: Sporenwangen-Nesterer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA30_sporenwangen_nesterer.webp)
+
+## MYP-FA31 · Lamellen-Randgreifer
+
+- **Größe und Nische:** 15–28 cm; an den Unterseiten fester alter Pilzränder oberhalb feuchter Mulden.
+- **Körperbau und Fortbewegung:** Ein einzelner langer, abgeflachter Rumpf klammert sich mit vier nach oben gebogenen, gegliederten Beinen an die Unterseite. Im vorderen Drittel steht ein Bügel quer zum Körper; auf dem Bügel sitzt links und rechts je ein Auge. Direkt vor den beiden Augen spaltet sich die kurze Mundröhre in zwei kleine Hakenspitzen.
+- **Nahrung, ökologische Rolle und Grenze:** Zupft tropfennasse Kleintiere aus dem Rippengrund. Sehr junge Pilzränder geben unter seinen Klauen nach; vom losen Myzel hält er Abstand.
+- [Einzelbild: Lamellen-Randgreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA31_lamellen_randgreifer.webp)
+
+## MYP-FA32 · Regenrand-Doppelschlucker
+
+- **Größe und Nische:** 26–41 cm; weiche, zeitweise überspülte Myzelufer mit flachen Rinnen.
+- **Körperbau und Fortbewegung:** Ein aufrechter, wappenschildförmiger Leib trägt zwei kurze, einzeln ansetzende seitliche Schubschwingen. Unten sitzt eine breite, mit Querrippen versehene Sohle; über ihr enden zwei seitlich getrennte kleine, unterschiedlich große Saugmäuler. Zwei dunkle Sehschlitze liegen an den oberen Schultern.
+- **Nahrung, ökologische Rolle und Grenze:** Saugt Biofilm aus verschieden großen Poren; die Schwingen schieben den Körper nach der Ebbe seitwärts. Im dauerhaften offenen Wasser trägt die Sohle nicht.
+- [Einzelbild: Regenrand-Doppelschlucker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA32_regenrand_doppelschlucker.webp)

@@ -167,3 +167,39 @@
 - **Körperbau und Wuchs:** Ein niedrig liegender blassrosa Wachsstock hält eine schmale gekräuselte dunkelgrüne Wachstumskante steil über dem Schmelzwasser. Feine rötliche Haftwurzeln spreizen sich seitlich vom Wachsstock ab.
 - **Ökologische Rolle und Grenze:** Sobald das Eis zurückgeht, richtet sich die Kante auf und nutzt das kurze Lichtfenster. Neuer Frost legt den Austrieb flach; auf ständig nassem Grund bildet sich keine stabile Wachshülle.
 - [Einzelbild: Eisrand-Wachsfahne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veshkara/Flora/VSH-FL21_eisrand_wachsfahne.webp)
+
+
+## VSH-FL22 · Wurzelwald-Nietenhut
+
+- **Größe und Nische:** 40–73 cm breit | nasse Waldböden zwischen alten Säulenwurzeln.
+- **Körperbau und Wuchs:** Ein flacher heller Wurzelstern hält einen breiten, schräg geneigten Hut. Auf dem Hut stehen nur am äußeren Rand fünf dicke, dunkelviolette Gewebezapfen.
+- **Ökologische Rolle und Grenze:** Wildform. Tropfen laufen zwischen den Zapfen in den Wurzelbereich, ohne die restliche Lichtfläche zu überspülen. Unter dichtem Schatten verkümmert die Krone.
+- [Einzelbild: Wurzelwald-Nietenhut](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veshkara/Flora/VSH-FL22_wurzelwald_nietenhut.webp)
+
+## VSH-FL23 · Vauler Regenfalz
+
+- **Größe und Nische:** 35–65 cm | trockene felsige Hänge Vauls mit kurzen Regenphasen.
+- **Körperbau und Wuchs:** Eine kurze Korkachse flacht sich oben zu zwei stumpfen, versetzten Gewebewänden ab. Nur die untere Wand ist längs eingesenkt; darin liegen raue rote Noppen.
+- **Ökologische Rolle und Grenze:** Wildform. Die Längsrinne hält nach Regen Wasser am empfindlichen Austrieb fest. Dauerfeuchte lässt die hohle Korkachse faulen.
+- [Einzelbild: Vauler Regenfalz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veshkara/Flora/VSH-FL23_vauler_regenfalz.webp)
+
+## VSH-FL24 · Brackschlick-Keilbüschel
+
+- **Größe und Nische:** 17–28 cm | knapp unter Wasser auf festem Feinsediment einer Deltamulde.
+- **Körperbau und Wuchs:** Ein einziger gewundener Fuß verankert drei dicke senkrechte Keilkörper. Die Keile stehen wie versetzte Stufen und zeigen oben je eine fleischige Drehfalte.
+- **Ökologische Rolle und Grenze:** Wildform. Beim Absinken des Wassers schließen die Falten ihre Gewebeschlitze. Auf beweglichem Sand findet die Haftbasis keinen Halt.
+- [Einzelbild: Brackschlick-Keilbüschel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veshkara/Flora/VSH-FL24_brackschlick_keilbueschel.webp)
+
+## VSH-FL25 · Hochland-Pelzfenster
+
+- **Größe und Nische:** 19–38 cm | geschützte windstille Felsmulden mit kalten Nächten.
+- **Körperbau und Wuchs:** Ein breiter, offenliegender Wurzelknoten teilt sich in zwei ungleiche niedrige Stützwülste. Zwischen ihnen spannt sich eine flache matthelle Haut, an einer Seite von trockenem Pflanzenfilz eingefasst.
+- **Ökologische Rolle und Grenze:** Wildform. Der Filz hält eine dünne ruhige Luftschicht über jungem Gewebe. Im tiefen Schatten kann die Haut die Reserven über Winter nicht zurückgewinnen.
+- [Einzelbild: Hochland-Pelzfenster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veshkara/Flora/VSH-FL25_hochland_pelzfenster.webp)
+
+## VSH-FL26 · Faserriegel von Sereth
+
+- **Größe und Nische:** 45–80 cm | erhöhte Beete entlang gemäßigter Flussauen Sereths.
+- **Körperbau und Wuchs:** Aus einem faserigen sichtbaren Wurzelpolster wachsen zwei diagonal übereinander liegende querovale Riegel. Blassgrüne Faserleisten liegen an den Unterseiten; nur oben sitzen sehr kurze kräftige Lichtblätter.
+- **Ökologische Rolle und Grenze:** Lore-Entwurf: mögliche Chitinoiden-Nutzpflanze. Die Unterseiten liefern passend zur Gewebereife kurze robuste Faserbänder. Staunässe schwächt den Ansatz; geschlossene Wurzelwälder bieten zu wenig Licht.
+- [Einzelbild: Faserriegel von Sereth](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veshkara/Flora/VSH-FL26_faserriegel_von_sereth.webp)

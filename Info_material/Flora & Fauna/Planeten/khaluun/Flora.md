@@ -177,3 +177,39 @@ Etwa 14 °C, 1,1 bar N₂/O₂, 61 % Wasser, aktive Tektonik und wandernde Delta
 - **Körperbau und Wuchs:** Ein langer senkrecht gespannter lederner Blattkeil ist von der Felswand abgehoben. Kurze braune Bündelwurzeln stehen schräg vom unteren Ende in eine Kerbe; zwei kürzere, helle Kontaktansätze verhindern Seitendrehung.
 - **Ökologische Rolle und Grenze:** Nutzt Streulicht oberhalb der Spritzwasserlinie und festigt die kleine Feuchtkerbe. Über geschlossenen glatten Stein kann er keine neuen Anker bilden.
 - [Einzelbild: Basaltkletterkeil](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Flora/KHL-FL21_basaltkletterkeil.webp)
+
+
+## KHL-FL22 · Deltakiel-Saatwickel
+
+- **Größe und Nische:** 20–31 cm; helle Randkanten frisch abgelagerter Delta-Inseln.
+- **Körperbau und Wuchs:** Ein flacher verwurzelter Stamm trägt genau einen dicken, um eine waagerechte Achse gerollten Blattkiel. Bei steigendem Wasser entfaltet sich der bläulichgrüne äußere Rand und legt einen einzelnen dunklen Samenstreifen frei.
+- **Ökologische Rolle und Grenze:** Die Strömung trägt einzelne reife Samen ab. Dauernder Überstau verhindert, dass der geschlossene Austrieb wieder Licht und Luft erreicht.
+- [Einzelbild: Deltakiel-Saatwickel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Flora/KHL-FL22_deltakiel_saatwickel.webp)
+
+## KHL-FL23 · Nebelhorch-Löffeldorn
+
+- **Größe und Nische:** 12–24 cm; seitlich auf Ästen in hellen Nebelwaldlücken.
+- **Körperbau und Wuchs:** Ein kompakter, graurötlicher Haftfuß sitzt auf der Astseite. Ein einziger grüner Blattlappen bildet einen aufrechten Löffel mit tiefem Schlitz. Zwei stumpfe schmale Randleisten biegen sich bei lang anhaltender Benetzung voneinander weg.
+- **Ökologische Rolle und Grenze:** Wirkt, als würde die Pflanze den Nebel abtasten. Die Bewegung entsteht beim Quellen der Randleisten und leitet Wasser zum Haftfuß. Dauerschatten bremst den Austrieb.
+- [Einzelbild: Nebelhorch-Löffeldorn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Flora/KHL-FL23_nebelhorch_loeffeldorn.webp)
+
+## KHL-FL24 · Basalt-Hohlgrat
+
+- **Größe und Nische:** 19–38 cm; feuchte mineralreiche Spalten der Basaltstufen, oberhalb aktiver Quellaustritte.
+- **Körperbau und Wuchs:** Zwei dicke parallele gelbgrüne Rückenrippen tragen eine einzige steile, braungrüne Blattplatte, die sich zur Mitte muldenförmig absenkt. Drei helle Wurzeln ragen seitlich aus dem niedrigen Fuß und greifen um lockere Steinränder.
+- **Ökologische Rolle und Grenze:** Die eingesunkene Blattmitte fängt kurze Schauer und leitet sie über eine offene Seitenkante ab. Auf glattem Basalt ohne Fugen fehlt Halt.
+- [Einzelbild: Basalt-Hohlgrat](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Flora/KHL-FL24_basalt_hohlgrat.webp)
+
+## KHL-FL25 · Kältefalten-Samenriegel
+
+- **Größe und Nische:** 8–16 cm; saisonal frostfreie geschützte Absätze der polaren Randzonen.
+- **Körperbau und Wuchs:** Ein erdnaher, dickwandiger weinroter Riegel trägt auf einer Seite eine Doppelreihe breiter, kurzer hellgrüner Faltblättchen. Über dem stumpfen Ende sitzt ein einzelner prismatisch geformter heller Samenstand.
+- **Ökologische Rolle und Grenze:** Die gefalteten Blattbasen schützen das wachsende Gewebe vor kurzem Frost. Sobald die Schneedecke länger liegen bleibt, setzt die Samenreife aus.
+- [Einzelbild: Kältefalten-Samenriegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Flora/KHL-FL25_kaeltefalten_samenriegel.webp)
+
+## KHL-FL26 · Deyra-Leinenblase
+
+- **Größe und Nische:** 17–30 cm; flaches Wasser geschützter küstennaher Randmeere.
+- **Körperbau und Wuchs:** An einem sichtbaren Wurzelstock hängt eine einzige hellbraune, rautenförmige Schwimmblase an einem langen dünnen elastischen Stiel. Zwei flache grüne Blatttücher sitzen auf ihrer Unterkante.
+- **Ökologische Rolle und Grenze:** Beim Flutwechsel streckt sich der Stiel und die Blase hält die Lichtblätter frei vom Sediment. Starke Brandung reißt den Ansatz aus.
+- [Einzelbild: Deyra-Leinenblase](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Flora/KHL-FL26_deyra_leinenblase.webp)

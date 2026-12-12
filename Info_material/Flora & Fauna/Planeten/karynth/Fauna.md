@@ -209,3 +209,37 @@ Etwa 15 °C, 1,06 bar, N₂/O₂, ca. 65 % Ozean; nebelreiche Gezeitenräume und
 - [Einzelbild: Kieswallstopfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/karynth/Fauna/KAR-FA26_kieswallstopfer.webp)
 
 
+## KAR-FA27 · Sichelwangen-Risshorcher
+
+- **Größe und Nische:** 0,46–0,82 m; windgeschützte Temperaturinseln zwischen Felsen der Kalten Kämme auf Theryss.
+- **Körperbau und Fortbewegung:** Eine seitlich verbreiterte Mittellinse aus dichtem sandgrauem Fell steht auf zwei Paar kurzen nackten Gelenkbeinen. Kopfseitig umschließen zwei aufrechte Sichelwangen ein einzelnes großes ovales Auge. Darunter endet die kurze Schnauze in einer senkrechten, gepaarten Fresslippe.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt kleine Beute an schneeärmeren Spalten; die Wangen decken die seitlichen Sinnesflächen ab. Tiefe Verwehungen sind für die kurzen Beine kaum überwindbar.
+- [Einzelbild: Sichelwangen-Risshorcher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/karynth/Fauna/KAR-FA27_sichelwangen_risshorcher.webp)
+
+## KAR-FA28 · Tidenwanne mit Gabelschnabel
+
+- **Größe und Nische:** 19–38 cm; seichte Brackwasserbuchten in Varakeths Ursprungsbecken.
+- **Körperbau und Fortbewegung:** Am waagerecht abgeflachten Beckenrumpf steht vorne eine offene doppelte Schnabelgabel mit dunklen Augen an den Gelenkbasen. Die Unterseite wird durch dicht stehende flexible Muskelbänder getragen, während hinten ein einzelner dicker Wendefuß schräg ansetzt.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt feinen Pflanzenabrieb mit der Schnabelgabel aus Spülsäumen und dreht in kurzer Strömungsruhe mit dem Wendefuß. Auf hartem trockenem Boden haften die Bänder nicht.
+- [Einzelbild: Tidenwanne mit Gabelschnabel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/karynth/Fauna/KAR-FA28_tidenwanne_mit_gabelschnabel.webp)
+
+## KAR-FA29 · Dreiklapp-Spannfühler
+
+- **Größe und Nische:** 10–19 cm; schwebende Wurzelsäume über geschützten Kanälen der Veyr-Sümpfe.
+- **Körperbau und Fortbewegung:** Ein weicher hakenförmiger Leib hängt an einem breiten oberen Klebekeil und zwei getrennten unteren Greifzehen. Vorn sitzt eine runde Kopfplatte mit drei seitlich versetzt liegenden Sensorklappen. Aus ihrer freien Mitte strecken sich zwei kurze gebogene Taster über ein kleines querovales Maul.
+- **Nahrung, ökologische Rolle und Grenze:** Verändert den Winkel der Kopfplatte, um Insekten zwischen Wurzelfasern zu orten. Ohne nahe Haftflächen kann es nicht frei durch den Kanal schwimmen.
+- [Einzelbild: Dreiklapp-Spannfühler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/karynth/Fauna/KAR-FA29_dreiklapp_spannfuehler.webp)
+
+## KAR-FA30 · Faltwand-Muldenradler
+
+- **Größe und Nische:** 0,27–0,52 m; mäßig bewegte Küstenbänke auf Theryss zwischen flachen Rinnen.
+- **Körperbau und Fortbewegung:** Ein breiter bohlenartiger Rumpf steht seitwärts auf drei kräftigen drehbaren Tellergelenken. Am linken kurzen Ende trägt er eine gefaltete bernsteinfarbene Seitenwand, die sich bei Strömungswechsel fächert. Zwei längliche Augen und ein schmaler Längsmund sitzen auf der gegenüberliegenden Stirn.
+- **Nahrung, ökologische Rolle und Grenze:** Versetzt sich quer zwischen Rinnen und senkt den Fächer bei starkem Rückstrom. Auf steilen Bänken reichen die Kontaktteller nicht aus.
+- [Einzelbild: Faltwand-Muldenradler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/karynth/Fauna/KAR-FA30_faltwand_muldenradler.webp)
+
+## KAR-FA31 · Hangglas-Kappenzieher
+
+- **Größe und Nische:** 0,72–1,10 m; helle, steile Waldhänge am Rand der Schlundplateaus.
+- **Körperbau und Fortbewegung:** Der flach auf einer Felskante gespannte Leib bildet einen offenen Dreieckskörper mit drei stumpfen beweglichen Sohlen an den Ecken. An einer Ecke ist der Kopf seitlich versetzt; auf ihm sitzt eine durchscheinende polygonale Kappe über zwei schräg zueinander stehenden Linsenaugen und einem gezackten Querschlitz.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich mit zwei Ecksohlen fest, während die dritte nach einer neuen Auflage tastet. Weidet von den Felskanten schmalen Aufwuchs ab und meidet glatte Steilwände.
+- [Einzelbild: Hangglas-Kappenzieher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/karynth/Fauna/KAR-FA31_hangglas_kappenzieher.webp)

@@ -236,3 +236,39 @@ Erzkrücker
 - **Körperbau und Fortbewegung:** Zwei dunkelblaue, gegenläufig versetzte Körperpolster sind über ein auffälliges elastisches gelbes Rückenband verbunden. Jedes besitzt eine verbreiterte Unterseite zum zeitweisen Anhaften.
 - **Nahrung, ökologische Rolle und Grenze:** Zieht sich durch abwechselndes Festhalten und Nachziehen unter lose Krusten und nutzt abgestorbene Biomasse. Kann nur kurze Spalten überbrücken und bleibt dort bei vertrockneten Haftflächen hängen.
 - [Einzelbild: Sinterstaffel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Fauna/GOR-FA27_sinterstaffel.webp)
+
+
+## GOR-FA28 · Basaltbucht-Keilruderer
+
+- **Größe und Nische:** 9–17 cm; nur örtlich vorkommende, flache und abgekühlte Kondensatbecken.
+- **Körperbau und Fortbewegung:** Ein niedriger dreilappiger Rumpf ruht auf zwei großen hinteren Gelenkrudern und vorn auf einer einzelnen breiten Bauchsohle. Zwei kleine dunkle Augen stehen über einem waagerechten Kammmaul; um den Rücken schließt sich eine trockene körnige Kruste.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt sich mit abwechselnden Ruderschlägen durch seichtes Kondensat und streicht lose Aufwuchsstücke mit dem Kammmaul ab. In tiefem Wasser reicht die Bauchsohle beim Richtungswechsel nicht an Grund.
+- [Einzelbild: Basaltbucht-Keilruderer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Fauna/GOR-FA28_basaltbucht_keilruderer.webp)
+
+## GOR-FA29 · Erzfalte-Kapselbeißer
+
+- **Größe und Nische:** 11–22 cm; poröse und feuchte feinkörnige Seitenwände stiller unterirdischer Erzhohlräume.
+- **Körperbau und Fortbewegung:** Ein schmaler Körper klemmt sich mit vier kurzen, einzeln angesetzten Spreizgliedern in einer breiten flachen Fuge fest. Auf einem kurzen roten Stirnstiel sitzt ein klares Linsenauge; unmittelbar darunter schließen sich zwei waagerechte gepolsterte Kieferbacken.
+- **Nahrung, ökologische Rolle und Grenze:** Öffnet abgestorbene Keimhüllen in der Fuge und nimmt feuchte Nährreste auf. Setzt jeweils zwei Halteglieder weiter, während die übrigen stützen. Heiße oder trockene Klüfte bieten keine Nahrung.
+- [Einzelbild: Erzfalte-Kapselbeißer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Fauna/GOR-FA29_erzfalte_kapselbeisser.webp)
+
+## GOR-FA30 · Sinterfenster-Schirmkauer
+
+- **Größe und Nische:** 25–43 cm; kühle beschlagene Sinterterrassen abseits aktiver Gasaustritte.
+- **Körperbau und Fortbewegung:** Ein kurzer breiter Rumpf trägt zwei vorn sitzende flache Gelenkbeine und dahinter zwei Reihen kurzer Stützfüße. Über dem Rücken sitzt eine dünne durchbrochene, nach hinten gebogene Schutzlasche mit deutlichem Hohlraum. Zwei bernsteinfarbene Schlitzaugen liegen über einer einziehbaren dicken Fressscheibe.
+- **Nahrung, ökologische Rolle und Grenze:** Die Stützfüße halten den Rumpf auf steilen Stufen, während die Fressscheibe lose mikrobielle Flocken von nassen Flächen anheftet. Ungebremste Seitenböen verdrängen das Tier von offenen Kanten.
+- [Einzelbild: Sinterfenster-Schirmkauer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Fauna/GOR-FA30_sinterfenster_schirmkauer.webp)
+
+## GOR-FA31 · Kluftzug-Nietläufer
+
+- **Größe und Nische:** 0,46–0,71 m lang; kühle Basaltleisten über nächtlichen Kondensatrinnen.
+- **Körperbau und Fortbewegung:** Der schmale Rumpf trägt einen steilen Rücken aus fast senkrecht nebeneinander stehenden groben Mineralplatten. Vier kräftige Gelenkbeine setzen in zwei getrennten Paaren weit auseinander auf. Vorn liegen zwei Augen in Schräggruben; ein kurzer quer gezahnter Hartsteg ragt über die Unterlippe hinaus.
+- **Nahrung, ökologische Rolle und Grenze:** Klinkt mit dem Hartsteg lose abgehärtete Aufwuchsschuppen aus flachen Fugen, um das feuchte Innere zu fressen. Kehrt nach wenigen Minuten in die kühlere Fuge zurück, damit die Gelenkhäute nicht austrocknen.
+- [Einzelbild: Kluftzug-Nietläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Fauna/GOR-FA31_kluftzug_nietlaeufer.webp)
+
+## GOR-FA32 · Dampfsaum-Schlotlippe
+
+- **Größe und Nische:** 6–14 cm; feuchte Übergänge an alten Seitenschloten, außerhalb heißer Gasstöße.
+- **Körperbau und Fortbewegung:** Ein länglicher blassvioletter Weichkörper trägt eine durchgehende samtige Laufsohle. Am vorderen Ende wölbt sich aus einem grob gekörnten Stirnring eine einzelne lange, weiche und seitlich eingekerbte Lippenzunge. Ein Paar matte Tastfelder liegt unterhalb des Mundansatzes; die Art hat keine Bildaugen.
+- **Nahrung, ökologische Rolle und Grenze:** Tastet mit der Zunge unregelmäßige Reste in sehr dünnen Feuchtfilmen ab und streift sie in den Mund. Das Tier kriecht nur auf kühlen älteren Schlotwänden; heiße, trockene Stöße schädigen die Sohle.
+- [Einzelbild: Dampfsaum-Schlotlippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Fauna/GOR-FA32_dampfsaum_schlotlippe.webp)

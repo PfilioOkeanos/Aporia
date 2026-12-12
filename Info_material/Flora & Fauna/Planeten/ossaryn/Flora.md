@@ -167,3 +167,39 @@ Etwa −75 °C an der Oberfläche, 0,42 bar mit N₂ und CO₂-Anteil; +15 bis +
 - **Körperbau und Wuchs:** Ein gedrungener violetter Gewebestamm mit seitlich weit ausgreifenden dunklen Halteleisten ist mehrfach geknickt. An den Knickstellen zeigen weiße, weich gerandete Zungen schräg nach unten.
 - **Ökologische Rolle und Grenze:** Die einzelnen Zungen fangen abgesetzte Mineralschwebstoffe ab, entlang der Anheftungsränder sitzen die Symbionten. Verschüttet der Quellstrom die Insel, faulen die Halteleisten.
 - [Einzelbild: Sinterknoten-Gesträuch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ossaryn/Flora/OSR-FL21_sinterknoten_gestraeuch.webp)
+
+
+## OSR-FL22 · Sinterfenster mit Zackensegel
+
+- **Größe und Nische:** 18–32 cm breit | schwach überströmte Seitenwand einer warmen Tiefenkammer.
+- **Körperbau und Wuchs:** Eine breite bernsteinfarbene Befestigungsplatte trägt ein seitlich abstehendes, flaches, glasig violettes Zackensegel. Der freie Rand ist in Stufen gezackt; grünliche Besiedlungszonen sitzen an den äußersten Spitzen.
+- **Ökologische Rolle und Grenze:** Chemosynthetischer Primärproduzent. Die Besiedlungszonen liegen im Übergang zweier Wasserströme. Über einen gleichförmigen Quellstrom hinweg kann der Organismus sich nicht ausbreiten.
+- [Einzelbild: Sinterfenster mit Zackensegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ossaryn/Flora/OSR-FL22_sinterfenster_mit_zackensegel.webp)
+
+## OSR-FL23 · Frostfugen-Kappenzunge
+
+- **Größe und Nische:** 5–11 cm | schmaler Frostsaum über einer warmen geothermischen Spalte.
+- **Körperbau und Wuchs:** Ein kleiner rauer Haftzapfen sitzt im seichten Basaltbruch. Nach oben endet er in drei kurzen überlappenden bleichen Gewebeschuppen; nach unten schiebt sich eine einzige rote Zunge knapp über das Eis.
+- **Ökologische Rolle und Grenze:** Wildform, lokale Wärmeinsel. Der mehrlagige Überzug schützt die Feuchtzone am Zapfen gegen Verwehen. Über durchgehend gefrorenem Gestein ohne warme Spalte wächst sie nicht.
+- [Einzelbild: Frostfugen-Kappenzunge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ossaryn/Flora/OSR-FL23_frostfugen_kappenzunge.webp)
+
+## OSR-FL24 · Quellspindel mit Seitenkammern
+
+- **Größe und Nische:** 25–51 cm hoch | direkt unter einer warmen Gesteinswand, abseits des heißesten Quellzugs.
+- **Körperbau und Wuchs:** Zwei dicke Fußkeile greifen beidseits in den Fels. Dazwischen steht eine flachovale, dunkelgraue Spindel mit kurzen hellen Zellkammern an einer einzigen Seite.
+- **Ökologische Rolle und Grenze:** Chemosynthetischer Primärproduzent. Die Kammern halten kurzzeitig mineralische Flüssigkeit zwischen Strömungsschüben. Die Art verträgt kein dauerhaft heißeres Quellwasser.
+- [Einzelbild: Quellspindel mit Seitenkammern](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ossaryn/Flora/OSR-FL24_quellspindel_mit_seitenkammern.webp)
+
+## OSR-FL25 · Kammerwand-Kieselfibel
+
+- **Größe und Nische:** 14–29 cm | feinporöse Wand in einer mäßig warmen, feuchten Kaverne.
+- **Körperbau und Wuchs:** Ein lebender flachgedrückter Körper verbindet zwei vertikal versetzte, handtellergroße Haftknoten. Nur die zwischen ihnen gelegene, gerade Kante ist rau und dicht gerippt.
+- **Ökologische Rolle und Grenze:** Wildform. Zieht nährstoffreichen Wasserfilm zwischen den Haftknoten nach innen. An rissigen, schnell austrocknenden Wänden unterbricht der Film zu oft.
+- [Einzelbild: Kammerwand-Kieselfibel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ossaryn/Flora/OSR-FL25_kammerwand_kieselfibel.webp)
+
+## OSR-FL26 · Soleblatt-Schotterleiter
+
+- **Größe und Nische:** 18–34 cm | flache ruhige Solezone am erhöhten Rand eines Tiefenseezuflusses.
+- **Körperbau und Wuchs:** Zwei schmale Gewebeleisten liegen parallel, aber in deutlich versetzten Höhen. Vier unregelmäßige, dicke Querpolster verbinden sie. Kurze Haftfransen unter der unteren Leiste greifen zwischen die Kiesel.
+- **Ökologische Rolle und Grenze:** Chemosynthetischer Primärproduzent. Versetzte Leisten lassen kurze Solepulse zwischen den Querpolstern durch. Die Haftfransen lösen sich in scharfem Dauerstrom.
+- [Einzelbild: Soleblatt-Schotterleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ossaryn/Flora/OSR-FL26_soleblatt_schotterleiter.webp)

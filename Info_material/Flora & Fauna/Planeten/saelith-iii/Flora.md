@@ -175,3 +175,39 @@ Gasriese ohne zugänglichen Festboden; etwa 87 % Wasserstoff, 12,3 % Helium, 0,4
 - **Körperbau und Wuchs:** Eine schräge Kette aus fünf ungleichen korallenroten, kantigen Zapfen; die Verbindungsstellen bestehen jeweils aus zwei kurzen, gemeinsam geführten Fasern. An den breiten Enden liegen grünliche Körnerfelder.
 - **Ökologische Rolle und Grenze:** Erzeugt Biomasse bei diffusem Licht. Die raue Endfläche sammelt feinen Nebel; bei Tropfenüberschuss lässt sich ein belastetes Endglied abtrennen.
 - [Einzelbild: Tauzapfenkette](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/saelith-iii/Flora/SAE-FL22_tauzapfenkette.webp)
+
+
+## SAE-FL23 · Aurum-Wabennadel
+
+- **Größe und Nische:** 10–19 cm lang; helle, feuchte Aufwindfurchen unter dem Aurumgürtel, etwa 5–7 bar.
+- **Körperbau und Wuchs:** Ein kurzes helles Bogenstück aus porigem Gewebe trägt an einer Seitenkante kleine grüne Wachstumstaschen. Am linken Ende zieht sich eine einzelne dünne durchsichtige Hohlfaser aus dem Bogen nach oben.
+- **Ökologische Rolle und Grenze:** Streulicht erreicht die einzeln geöffneten Wachstumstaschen. Die leichte Faser richtet sich passiv im Aufwind aus und umlenkt die Taschen vom stärksten Strom weg. Ohne Aufwind sinkt der Verband.
+- [Einzelbild: Aurum-Wabennadel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/saelith-iii/Flora/SAE-FL23_aurum_wabennadel.webp)
+
+## SAE-FL24 · Blauschlucht-Dochtrosette
+
+- **Größe und Nische:** 0,6–2,1 mm; leicht beleuchteter, feuchter Rand der Blauen Schluchten, etwa 7–8 bar; Makroansicht.
+- **Körperbau und Wuchs:** Drei lange, flache, biegsame Gewebespangen sind nur an einem rauen kobaltblauen Zellknopf miteinander verwachsen. An jeder Spange liegt ein eigener dünner Kondensatstreifen. Kurze weiße Dochtfransen verlaufen links und rechts der freien Spitzen.
+- **Ökologische Rolle und Grenze:** Kapillarfransen leiten Kondensat zu den lichtnutzenden Zellen. Die aufgespreizten Spangen driften im feuchten Aufwind; wenn sie austrocknen, brechen sie am gemeinsamen Zellknopf.
+- [Einzelbild: Blauschlucht-Dochtrosette](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/saelith-iii/Flora/SAE-FL24_blauschlucht_dochtrosette.webp)
+
+## SAE-FL25 · Dunstmulden-Zellziegel
+
+- **Größe und Nische:** 24–41 cm Spannweite; lichtarmer feuchter Übergang chemisch unterschiedlicher Aerosolschichten, 10–12 bar.
+- **Körperbau und Wuchs:** Eine dünne waagerechte, weich umfaserte hellgraue Trägerscholle trägt an der Unterseite genau drei gegeneinander versetzte, frei vorstehende dicke moosbraune Zellstege. Ihre Enden bleiben stumpf und tragen grobporige Nährfelder.
+- **Ökologische Rolle und Grenze:** Der chemotrophe Verband wächst in den feuchten Mikrofilmen an den grobporigen Enden; die Stege halten die Filme auch kurz nach schwankendem Stoffeintrag. In dauerhaft gleichförmiger Luft drosselt die Kolonie ihr Wachstum und sinkt beim Ausfall des Aufwinds.
+- [Einzelbild: Dunstmulden-Zellziegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/saelith-iii/Flora/SAE-FL25_dunstmulden_zellziegel.webp)
+
+## SAE-FL26 · Keimleder-Faltknopf
+
+- **Größe und Nische:** 3–9 cm; helle Kondensationsränder der gemäßigten Schwebezone bei 6–8 bar.
+- **Körperbau und Wuchs:** Eine rundliche, dicke, marmorierte Keimscheibe trägt drei voneinander getrennte, ungleich geformte kurze Randklappen. Eine klappt bei Kondensat nach unten auf; zum Vorschein kommt eine einzige blassgelbe raue Saatfläche mit punktförmigen Ausbreitungskörpern.
+- **Ökologische Rolle und Grenze:** Die Klappe reagiert passiv auf das Quellen des feuchten Gelenkgewebes. Kleine Keime lösen sich im warmen Aufwind; anhaltende Nässe macht die Mutterscheibe zu schwer.
+- [Einzelbild: Keimleder-Faltknopf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/saelith-iii/Flora/SAE-FL26_keimleder_faltknopf.webp)
+
+## SAE-FL27 · Lichtader-Kulturtafel
+
+- **Größe und Nische:** 18–37 cm breite Verbände; helle, scherfreie Hohlräume schwebender Kultivierungsanlagen bei 7–8 bar; Aerothanen-Kulturform, Lore-Entwurf.
+- **Körperbau und Wuchs:** Ein flaches Zellenblatt ist als offene Spirale aus einem einzigen sehr leichten, breit gerippten Elfenbeinband gewachsen. Nur an der Innenkante sitzen locker aufgereihte pflaumenfarbene Nährknöpfe. Zwischen den Spiralwindungen bleibt viel freier Raum.
+- **Ökologische Rolle und Grenze:** Die ablösbaren Nährknöpfe sind für Aerothanen erntbar. Das Lichtblatt wächst bei mildem Luftzug weiter, außerhalb der geschützten Strömung reißt das Band zwischen den Rippen.
+- [Einzelbild: Lichtader-Kulturtafel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/saelith-iii/Flora/SAE-FL27_lichtader_kulturtafel.webp)

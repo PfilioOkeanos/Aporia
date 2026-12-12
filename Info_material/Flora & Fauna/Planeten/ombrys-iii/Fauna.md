@@ -228,3 +228,39 @@ Filznestzieher
 - **Körperbau und Fortbewegung:** Ein einziger fleischiger, seitlich schief gebogener Leib steht auf einem dicken, senkrechten, ausscherbaren Muskelfuß. Gegenüber dem überhängenden Vorderende besitzt das Hinterende einen fast bodennahen, breiten Gegengewichtswulst.
 - **Nahrung, ökologische Rolle und Grenze:** Wiegt sich um den Muskelfuß und schiebt lose leere Hülsen mit dem überhängenden Vorderende beiseite, um vermoderndes Gewebe darunter zu fressen. In Sand sinkt der Fuß ein.
 - [Einzelbild: Leerschalenwieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA26_leerschalenwieger.webp)
+
+
+## OMB-FA27 · Frostfugen-Stupssegler
+
+- **Größe und Nische:** 18–29 cm; kühle überwiegend trockene Übergangshöhlen der Zone II.
+- **Körperbau und Fortbewegung:** Unter einer nach hinten gekippten, stumpfen Stirn sitzt ein kleines einzelnes lichtempfindliches Auge über einer quer stehenden beweglichen Stupsplatte. Zwei runde, seitlich faltbare Führungssegel helfen beim kurzen Sprung hangabwärts. Zwei langgliedrige federnde Füße tragen das Tier beim Stand; auf den Schultern liegt kurz geschoren wirkende Unterwolle.
+- **Nahrung, ökologische Rolle und Grenze:** Die Stupsplatte löst Krustentiere von trockenen Verstecken. Mit eingeklappten Segeln kriecht das Tier im Bodenwindschutz weiter; bei Nässe verliert der Schulterflaum seine Wirkung.
+- [Einzelbild: Frostfugen-Stupssegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA27_frostfugen_stupssegler.webp)
+
+## OMB-FA28 · Uferkies-Schienenleser
+
+- **Größe und Nische:** 22–36 cm; feuchte Kiesstreifen oberhalb des Wasserstands in großen Höhlen der Zone III.
+- **Körperbau und Fortbewegung:** Auf dem langgestreckten tiefen Körper sitzt ein einziger kantiger, sich nach hinten verjüngender Rückenschild. Zwei Paar am Bauch angesetzte Laufbeine enden in schlanken gegliederten Doppelzehen. Die schmale Stirn trägt zwei kurze, hell bernsteinfarbene Taststäbe; tief darunter sitzt eine flache Greifzunge wie eine abgerundete Pinzette.
+- **Nahrung, ökologische Rolle und Grenze:** Liest lose organische Fasern vom Kies ab und lässt größere mineralische Körner liegen. Auf feinem Schlamm finden seine Zehen keinen stabilen Tritt.
+- [Einzelbild: Uferkies-Schienenleser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA28_uferkies_schienenleser.webp)
+
+## OMB-FA29 · Wassergewölbe-Kugelreibling
+
+- **Größe und Nische:** 28–49 cm; kühle, ruhigere Felsnischen am Boden von unterirdischen Süßwasserseen.
+- **Körperbau und Fortbewegung:** Ein kräftiger, achsenförmiger Leib trägt vorn eine fleischige Röhre, aus der eine gestielte raue Reibkugel an den Stein gedrückt wird. Am Rücken sitzen drei sehr kurze seitlich versetzte Kiemenkeile. Ein linkes und ein rechtes Bauchpaddel arbeiten an getrennten Ansätzen; das Tier tastet mit Druckfeldern am Röhrenrand.
+- **Nahrung, ökologische Rolle und Grenze:** Reibt den weichen Belag von überhängenden Steinen ab. Häufiger Wassertausch in der Nische ist nötig; auf sandigem Grund setzt sich die Reibkugel zu.
+- [Einzelbild: Wassergewölbe-Kugelreibling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA29_wassergewoelbe_kugelreibling.webp)
+
+## OMB-FA30 · Sinterfugen-Klapptritter
+
+- **Größe und Nische:** 19–33 cm; luftfeuchte, zeitweise überspülte Sinterrinnen der Hauptbiosphäre.
+- **Körperbau und Fortbewegung:** Unter einem niedrigen flachen, nach vorne stumpf geschnittenen Panzer sitzen zwei lange geknickte Laufarme. Eine kurze querstehende Hinterklappe greift bei jedem Schritt an der Kante nach. Drei unterschiedlich große Tastlinsen bilden ein flaches Dreieck über einem schmalen, seitlich ausklappenden Greifmund.
+- **Nahrung, ökologische Rolle und Grenze:** Greift nach Kleintieren, die im Rücklauf zwischen Sinterlamellen hängen. Tiefes lockeres Sediment verhindert das Nachfassen der Klappe.
+- [Einzelbild: Sinterfugen-Klapptritter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA30_sinterfugen_klapptritter.webp)
+
+## OMB-FA31 · Kammerhaut-Taschenkiel
+
+- **Größe und Nische:** 30–48 cm; Gesteinsbänke oberhalb wasserreicher Höhlenkorridore der Zone III.
+- **Körperbau und Fortbewegung:** Der zweilappige Leib schiebt sich auf einer kurzen Reihe länglicher, untereinander beweglicher Haftkissen seitlich vor. Am vorderen Lappen ragt eine dicke, eckig abgewinkelte bronzefarbene Kautasche nach unten. Zwei schwarze seitliche Gruben wirken als Druckrezeptoren.
+- **Nahrung, ökologische Rolle und Grenze:** Hebelt lockere, nährstoffhaltige Hautschollen vom Gestein, ohne tragenden Fels zu lösen. Raue trockene Staubflächen unterbrechen den Halt der Kissen.
+- [Einzelbild: Kammerhaut-Taschenkiel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Fauna/OMB-FA31_kammerhaut_taschenkiel.webp)

@@ -178,3 +178,39 @@ Atmosphärischer Gesteinsmond der Velorithen; im Dossier rund 4,2 bar N₂-domin
 - **Körperbau und Wuchs:** Ein kräftiger tief verwurzelter Stamm endet in zwei kurzen aufrechten Backen, zwischen denen ein einziger länglicher, cremefarbener Fruchtbalg hängt. Der Balg zeigt drei tiefe umlaufende Falten; junge dunkelgrüne Wachstumsknospen sitzen getrennt am Sockel.
 - **Ökologische Rolle und Grenze:** Kulturform, Lore-Entwurf: Von Velorithen für ihre Versorgung ausgewählte Nutzpflanze. Der ausgereifte Balg liefert saftreiches Speichergewebe; ohne windgeschütztes Beet reißen die Aufhängungen vor der Reife.
 - [Einzelbild: Hochland-Balgfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL22_hochland_balgfrucht.webp)
+
+
+## RHA-FL23 · Windkronen-Querschiffblüte
+
+- **Größe und Nische:** 0,74–1,3 m | Lee kleiner Felsrücken der Windkronen.
+- **Körperbau und Wuchs:** Ein flach geflochtener Wurzelsockel trägt einen schrägen kurzen Stamm. Eine einzige rötlich-violette Doppelrinne bildet den Blütenstand; zwei flache türkisfarbene Lichtblätter sitzen tiefer und bleiben davon getrennt.
+- **Ökologische Rolle und Grenze:** Die äußere Rinnenkante hält Böen vom Pollen ab. Über offenen Gebirgskämmen belasten starke Turbulenzen die Blüte zu sehr.
+- [Einzelbild: Windkronen-Querschiffblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL23_windkronen_querschiffbluete.webp)
+
+## RHA-FL24 · Nebelmeer-Kantentropfen
+
+- **Größe und Nische:** 0,36–0,66 m | geschützter, lichtreicher Rand der bodennahen Nebelschicht.
+- **Körperbau und Wuchs:** Drei einzeln angesetzte, bernsteinviolette Eckfrüchte sitzen an kurzen Stielen seitlich an einer lebenden, senkrechten grünen Wachstumsleiste. Die Leiste wächst aus einem flachen silbrigen Haftwurzelnetz.
+- **Ökologische Rolle und Grenze:** Reife Früchte spalten an einer Kante und geben Samen frei. Dichte Dunkelheit unterbricht das Wachstum; die gespeicherten Vorräte reichen aber für die lokale Dunkelphase.
+- [Einzelbild: Nebelmeer-Kantentropfen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL24_nebelmeer_kantentropfen.webp)
+
+## RHA-FL25 · Wolkenbecken-Tuchkranz
+
+- **Größe und Nische:** 0,58–0,96 m | lichter und feuchter Rand des Großen Wolkenbeckens.
+- **Körperbau und Wuchs:** Ein niedriger scharlachroter Vortrieb entwickelt auf einer Seite ein fast waagerechtes, eingeschnittenes Blatt. Entlang der Blattader wachsen kleine violettblaue Blüten an einzeln sichtbaren Ansätzen; die gegenüberliegende Blattfläche bleibt frei.
+- **Ökologische Rolle und Grenze:** Die breite Fläche hält tropfendes Kondenswasser von den Wurzelnutzschichten fern, und die Blüten verteilen Pollen bei ruhiger Luft. Die Art verträgt kein stehendes Wasser.
+- [Einzelbild: Wolkenbecken-Tuchkranz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL25_wolkenbecken_tuchkranz.webp)
+
+## RHA-FL26 · Hochland-Frostlampe
+
+- **Größe und Nische:** 0,42–0,72 m | kühle Mulden der Stillen Hochländer.
+- **Körperbau und Wuchs:** Ein silbriger, gegabelter Wurzelstock trägt einen seitlich geknickten Stängel. Ein asymmetrisches karminrotes Gerüst hält ein goldgelbes Pollenpolster an feinen verzweigten Ansatzstellen. Tief am Stängel sitzt ein einzelnes blaues Bandblatt.
+- **Ökologische Rolle und Grenze:** Die abgespreizten Ränder halten abgelagerten Reif vom Pollenpolster fern. In offenen Kältesenken bleibt der Bestand klein.
+- [Einzelbild: Hochland-Frostlampe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL26_hochland_frostlampe.webp)
+
+## RHA-FL27 · Abgrund-Knotenblume
+
+- **Größe und Nische:** 0,28–0,56 m | benetzte Seitenrisse der Langen Abgründe abseits starker Fallwinde.
+- **Körperbau und Wuchs:** Ein dunkelroter verzweigter Stängel wächst aus einer seitlich flach anliegenden Haftwurzel. Nahe den Stammknoten verzweigen sich einzeln gestielte, orangegrün gezeichnete Blütensporne ungleich nach links und rechts.
+- **Ökologische Rolle und Grenze:** Flache Verzweigung hält die Belastung durch kurze Böen klein. Ohne Feuchtigkeit im Spalt trocknet das Haftgewebe aus.
+- [Einzelbild: Abgrund-Knotenblume](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL27_abgrund_knotenblume.webp)

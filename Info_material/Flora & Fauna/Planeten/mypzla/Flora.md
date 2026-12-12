@@ -173,3 +173,39 @@ Archiv etwa 26 °C und 1,6 bar, warme feuchte Oberfläche, Myzelteppiche, Pilzpl
 - **Körperbau und Wuchs:** Ein fast senkrechter kurzfaseriger blassgrauer Stamm bringt dicht am Fuß zwei übergroße, schwarzrot gestreifte geschlossene Bastsäcke hervor. Die Spitze bleibt weiß und weich, die Ansatzfasern bleiben außen sichtbar.
 - **Ökologische Rolle und Grenze:** Kulturform, Lore-Entwurf: Mykonoiden könnten die zähen Fasern reifer Säcke für austauschbare feuchte Träger kultivieren. Der Entwurf knüpft an ihre Materialkultivierung an; außerhalb feuchter Versorgung werden die Fasern brüchig.
 - [Einzelbild: Plateaubastkapsel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL22_plateaubastkapsel.webp)
+
+
+## MYP-FL23 · Plateau-Sporenstaffel
+
+- **Größe und Nische:** 17–30 cm; trocknere, luftbewegte Bruchkante alter Pilzplateaus.
+- **Körperbau und Wuchs:** Ein heller faseriger Pilzfuß entsendet drei dicke kurze, ungleich hoch endende Seitenarme in verschiedene Richtungen. Nur auf der Oberseite jedes Seitenarms sitzt eine einzelne raue, becherartig offene Sporenkapsel. Die Innenwände sind dunkelrot und fein bepudert.
+- **Ökologische Rolle und Grenze:** Die erhöhte Position hält die Fruchtflächen bei Nieselregen frei vom Bodenwasser; stärkerer Regen verklumpt den losen Sporenbelag.
+- [Einzelbild: Plateau-Sporenstaffel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL23_plateau_sporenstaffel.webp)
+
+## MYP-FL24 · Ufer-Flachscharnier
+
+- **Größe und Nische:** 22–38 cm; sonniger Saum offener Feuchtgebiete oberhalb der Wasserlinie.
+- **Körperbau und Wuchs:** Eine breite weiche speicheartige Wurzelplatte hält einen kurzen salbeigrünen Stumpf. Auf seinem rötlichen waagerechten Gelenk liegen zwei versetzt übereinandergeschobene, flache raue Blattkissen, die bei Druck auf das obere Kissen langsam seitlich gegeneinander gleiten.
+- **Ökologische Rolle und Grenze:** Schließt bei starkem Regen Schlitze zwischen den Blattkissen und begrenzt Wassereintritt. Die Bewegung entsteht durch Gewebedruck, nicht durch bewusstes Verhalten; dauerhafter Überstau schadet.
+- [Einzelbild: Ufer-Flachscharnier](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL24_ufer_flachscharnier.webp)
+
+## MYP-FL25 · Binnengrund-Wachsraupe
+
+- **Größe und Nische:** 13–25 cm; untergetauchte lichte Kiesbänke flacher Binnengewässer.
+- **Körperbau und Wuchs:** Ein kurzer breiter Bodenspross hat einen hellen, am Grund sichtbaren Wurzelschopf. Eine schräge Folge von fünf abgeflachten, ineinander verwachsenen grünen Blattknubbeln wächst frei ins Wasser; von jedem Knubbel steht auf einem kurzen Stiel ein dunkler Faden mit heller Knospe ab.
+- **Ökologische Rolle und Grenze:** Die Wachsschicht auf den Knubbeln vermindert die Besiedlung durch Aufwuchs. Bei saurem, trübem Grundwasser bildet die Art keine Knospen.
+- [Einzelbild: Binnengrund-Wachsraupe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL25_binnengrund_wachsraupe.webp)
+
+## MYP-FL26 · Fasermantel-Sporenspule
+
+- **Größe und Nische:** 21–33 cm; schattige, periodisch antrocknende Überhänge im Myzelteppich.
+- **Körperbau und Wuchs:** Eine einzelne flache, grobfaserige Ligatur hält an der Unterseite eines großen alten Pilzfruchtkörpers. Daran hängt ein dickes waagerechtes cremefarbenes Oval, dessen lose Außenhülle sich nur an einem Ende in mehrfach gefaltete trockene Streifen ablöst. Die Sporen liegen innen unter den Streifen.
+- **Ökologische Rolle und Grenze:** Setzt bei kurzen Trockenphasen Sporen frei, ohne dass der ganze Fruchtkörper zerfällt. Bei stehender Nässe bleiben die Faserstreifen weich und geben kaum Sporen ab.
+- [Einzelbild: Fasermantel-Sporenspule](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL26_fasermantel_sporenspule.webp)
+
+## MYP-FL27 · Teppich-Lamellenwiege
+
+- **Größe und Nische:** 10–19 cm; junge offene Risse zwischen älteren Myzelteppichen mit Streulicht.
+- **Körperbau und Wuchs:** Ein bauchiger gelblich grauer Haltekörper sitzt einseitig in der Risswand. Drei flach gerippte rötlichgrüne Blätter ragen in abnehmender Breite schräg aus der Flanke, lassen Boden und Oberseite der Wiege aber frei.
+- **Ökologische Rolle und Grenze:** Der Haltekörper lässt Humus und Bodentiere unter den Blättern durch. Wächst der alte Teppich über die Rinne, fehlt den Blättern Licht für den Neuaustrieb.
+- [Einzelbild: Teppich-Lamellenwiege](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL27_teppich_lamellenwiege.webp)

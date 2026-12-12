@@ -167,3 +167,39 @@
 - **Körperbau und Wuchs:** Aus sehr flach ausgebreiteten rotbraunen Wurzeln steigt ein kurzer dicker Wachsstrunk. Oben bilden grüne Flechtstränge eine aufrecht stehende offene Gabel; nur zwischen den Gabelenden hängen zwei helle, ungleich geformte Früchte.
 - **Ökologische Rolle und Grenze:** Mögliche Selari-Nutzpflanze: Die reifen Früchte werden einzeln geerntet, das Wurzelgeflecht bleibt im Beet. Ohne erhöhte Pflanzplätze würde eine längere Überflutung die jungen Flechtstränge schwächen.
 - [Einzelbild: Nereth-Flechtapfel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Flora/NLS-FL21_nereth_flechtapfel.webp)
+
+
+## NLS-FL22 · Kronenhöhen-Gabeltritt
+
+- **Größe und Nische:** 0,7–1,3 m | feuchte Felsauflagen in den Hängenden Wäldern.
+- **Körperbau und Wuchs:** Zwei dicke, annähernd senkrechte Wurzelfüße sitzen versetzt auf zwei Felsstufen. Ein flaches dunkles Gewebeband verbindet die Füße; oben wachsen drei helle Blattstäbe ohne Krone.
+- **Ökologische Rolle und Grenze:** Wildform. Überbrückt eine kurze Lücke in der Felswand und hält Laub auf der oberen Stufe. Ohne beide Auflagen bricht der entsprechend lange Spross unter eigenem Gewicht.
+- [Einzelbild: Kronenhöhen-Gabeltritt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Flora/NLS-FL22_kronenhoehen_gabeltritt.webp)
+
+## NLS-FL23 · Spiegelmoor-Taukerbe
+
+- **Größe und Nische:** 18–39 cm | fester Torf seitlich der reflektierenden Flachwasserflächen Eshmeers.
+- **Körperbau und Wuchs:** Ein breit verwurzelter flacher Hautkörper trägt eine einzige sehr dicke und seitlich abgeknickte, blassviolette Blattplatte. Eine tiefe Längskerbe sammelt Wasser, während ein grüner Saum zum Licht ausgerichtet bleibt.
+- **Ökologische Rolle und Grenze:** Wildform. Nach kühleren Nächten läuft Wasser über die Kerbe zur Wurzel. Unter dauerhaftem Wasser kann die Blattplatte nicht genügend Licht aufnehmen.
+- [Einzelbild: Spiegelmoor-Taukerbe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Flora/NLS-FL23_spiegelmoor_taukerbe.webp)
+
+## NLS-FL24 · Ildeth-Geröllwiege
+
+- **Größe und Nische:** 22–45 cm | schwach beleuchtete Karstöffnungen Ildeths.
+- **Körperbau und Wuchs:** Ein brauner geknickter Seitenspross verlässt mit mehreren schmalen Lichtblättern die geneigte Kalkwand. In seiner äußeren Falte hängen kleine, fast durchscheinende flache Samenkammern; der untere Rand bleibt offen.
+- **Ökologische Rolle und Grenze:** Wildform. Streulicht im Eingangsbereich reicht für Wachstum, und Sickerwasser trägt reife Samen ab. Im lichtlosen inneren Karst gedeiht die Art nicht.
+- [Einzelbild: Ildeth-Geröllwiege](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Flora/NLS-FL24_ildeth_geroellwiege.webp)
+
+## NLS-FL25 · Glasplateau-Schotterzahn
+
+- **Größe und Nische:** 23–50 cm | trockene Felsrisse auf Varkuuns Glasplateau.
+- **Körperbau und Wuchs:** Eine kurze unregelmäßige Wurzel trägt eine deutlich V-förmig eingekerbte feste fleischige Säule. Kurze weiche Faserleisten wachsen nur in der Kerbe; deren Enden liegen deutlich unter den hohen Säulenkanten.
+- **Ökologische Rolle und Grenze:** Wildform. Die raue Kerbe hält Wasser und Staub an jungen Geweben fest. Im gleichmäßig feuchten Tal überwachsen weichere Pflanzen die langsame Säule.
+- [Einzelbild: Glasplateau-Schotterzahn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Flora/NLS-FL25_glasplateau_schotterzahn.webp)
+
+## NLS-FL26 · Nemer-Salzgewebehobel
+
+- **Größe und Nische:** 29–61 cm | über der Spritzwasserlinie im Eshmeer-Küstenbogen.
+- **Körperbau und Wuchs:** Ein dicht gefaserter Fuß trägt einen waagerecht flach gedrückten, geknickten Stiel. Am Ende steht eine quer gefurchte, dunkle, leicht gewölbte Blattsohle. Nur an ihrer Unterkante sitzen winzige helle Salzkörner.
+- **Ökologische Rolle und Grenze:** Wildform. Abgeschiedene Salzkörner fallen an der Blattkante ab. Wird die Pflanze dauerhaft überspült, kann sie die Salzlast nicht schnell genug abgeben.
+- [Einzelbild: Nemer-Salzgewebehobel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Flora/NLS-FL26_nemer_salzgewebehobel.webp)

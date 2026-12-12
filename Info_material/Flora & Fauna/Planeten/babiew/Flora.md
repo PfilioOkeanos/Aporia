@@ -169,3 +169,39 @@ Lebensschicht etwa 18 °C und rund 1 bar; überwiegend Wasserstoff und Helium, d
 - **Körperbau und Wuchs:** Ein offenes dreieckiges Gerippe aus schwarzen Längsstreben trägt nur im schmalen Spitzendrittel ein zusammenhängendes, grobmaschiges, orangefarbenes Gewebe. Eine stumpfe Endquerstrebe hält die breitere Öffnung frei.
 - **Ökologische Rolle und Grenze:** Wildform. Die Form hält in mäßigem Aufwind; das kurze Netz nutzt verbliebene Tröpfchen, ohne die restliche Öffnung zu versiegeln. In starker Scherung knicken zuerst die langen Streben.
 - [Einzelbild: Dunstporensegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL22_dunstporensegel.webp)
+
+
+## BAB-FL23 · Mischsaum-Kornpforte
+
+- **Größe und Nische:** 14–29 cm | fein staubführende, helle Rückstromtaschen unmittelbar über einer feuchteren Mischungsschicht.
+- **Körperbau und Wuchs:** Ein kurzes geschlossenes, abgeflachtes, mattes Speicherpaket trägt an seiner Unterseite eine einzige nach vorn gespannte helle dreieckige Lippe; zwischen Paket und Lippe liegt eine schmale offene Fallrinne.
+- **Ökologische Rolle und Grenze:** Die Rinne fängt Tröpfchen und Staub aus konvergierenden Strömungen. Ohne regelmäßige Aufwindpulse sinkt das Paket ab.
+- [Einzelbild: Mischsaum-Kornpforte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL23_mischsaum_kornpforte.webp)
+
+## BAB-FL24 · Nebelstock-Dreikapsel
+
+- **Größe und Nische:** 29–44 cm | helle, mäßig feuchte obere Wolkenrinnen mit wiederkehrenden Aufwindpulsen.
+- **Körperbau und Wuchs:** Ein steifes schwarzes Gewebestück steht frei schräg im Gas. Nur aus einer kurzen oberen Knickstelle wachsen drei pralle, abgestuft große Gewebekapseln seitwärts entlang derselben Linie. Die freie Unterkante bleibt biegsam.
+- **Ökologische Rolle und Grenze:** Der Verband nutzt eingeschlossene Gase und hält die Kapseln zur heller beleuchteten Wolkenflanke gerichtet. Schwere Tröpfchenfracht senkt ihn in lichtärmere Schichten.
+- [Einzelbild: Nebelstock-Dreikapsel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL24_nebelstock_dreikapsel.webp)
+
+## BAB-FL25 · Wolkenwand-Querfalz
+
+- **Größe und Nische:** 38–65 cm | schmaler stetiger Schrägaufwind im lichtreichen Rücklauf einer oberen Wolkenwand.
+- **Körperbau und Wuchs:** Zwei nahezu rechteckige Gewebeplatten kreuzen sich unmittelbar in ihrer Mitte wie zwei versetzte, senkrechte Faltwände. Nur die längere Platte hat eine dick gerollte Vorderkante; die kürzere bleibt porig und glatt gesäumt.
+- **Ökologische Rolle und Grenze:** Die zwei Wände halten die Kolonie trotz seitlicher Böen im Aufwind, ohne dass eine Haut die Zwischenräume verschließt. Bei abruptem Wechsel der Strömung kann die Kreuzung reißen.
+- [Einzelbild: Wolkenwand-Querfalz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL25_wolkenwand_querfalz.webp)
+
+## BAB-FL26 · Fasernetz-Knöpflein
+
+- **Größe und Nische:** 5–11 cm | auf gesunden, mäßig belichteten Außenfasern eines Wolkenwebstuhls, im feuchten Aufwind.
+- **Körperbau und Wuchs:** Ein niedriges, schiefes Gewebestück umgreift eine einzelne aufrechte Fremdfaser von nur einer Seite mit mehreren kurzen flachen Haftlappen. Aus der freien Seite ragt ein einziger hellgrüner flacher Keimknopf mit einem großen violetten Punkt in der Mitte.
+- **Ökologische Rolle und Grenze:** Überzieht den Wirt nicht vollständig und nutzt eigenes Licht. An glatten, neu gebildeten Faserstrecken fehlt zunächst ausreichend Halt.
+- [Einzelbild: Fasernetz-Knöpflein](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL26_fasernetz_knoepflein.webp)
+
+## BAB-FL27 · Tröpfchen-Reifnaht
+
+- **Größe und Nische:** 10–24 cm | an der kalten, fein tröpfchenführenden Seite eines Übergangs zu trockenerer Luft.
+- **Körperbau und Wuchs:** Zwei getrennte kurze Gewebeleisten stehen im spitzen Winkel zueinander und sind NUR am unteren Ende durch einen dicken glatten Sack verbunden. Eine Leiste trägt eine innere Reihe freier weißer Fasern, die Gegenseite bleibt grobporig.
+- **Ökologische Rolle und Grenze:** Weiße Filamente lenken feine Feuchte zwischen die beiden Leisten; anhaltender Reif beschwert aber den sackförmigen Auftriebskörper.
+- [Einzelbild: Tröpfchen-Reifnaht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL27_troepfchen_reifnaht.webp)

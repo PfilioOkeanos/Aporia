@@ -169,3 +169,39 @@ Arbeitsmodell: etwa −75 °C, 0,12 bar, CO₂-reiche Hülle. Flüssige tiefe Sa
 - **Körperbau und Wuchs:** Ein flach verwachsenes hellgrünes Wurzelgewebe trägt sechs stumpfe hellgraue Kurzstücke wie in einem schrägen Reihenverband. Ihre freie Vorderseite besteht aus weichem kupferfarbenem Filz; sie sitzen auf nacktem Mineral, nicht auf einem Lithonetzwerk-Körper.
 - **Ökologische Rolle und Grenze:** Als möglicher Indikator für konstanten Solezustrom beobachtet; junger Filz bleibt weich, bei abrupter Änderung der Stoffgrenze verhärtet er. Kein Bestandteil der intelligenten Spezies und kein aktives Messgerät.
 - [Einzelbild: Solekassettenfilz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL22_solekassettenfilz.webp)
+
+
+## TAL-FL23 · Adergrat-Salzkrippe
+
+- **Größe und Nische:** 12–24 cm | geflutete Kanten nackter eisenreicher Tiefenplatten.
+- **Körperbau und Wuchs:** Ein kurzer breiter Gewebefuß sitzt auf der scharfen Plattenkante. Zwei dicke Korkrippen stehen ungleich hoch auf der Oberkante und richten sich nach außen. Ein einziges leuchtend ockerfarbenes Einsprengungskissen wächst an der senkrechten Unterseite knapp unter der Kante.
+- **Ökologische Rolle und Grenze:** Hält feines mineralisches Material im vorbeiziehenden Solefilm fest. Grobe Körner verschließen die Oberfläche des Kissens.
+- [Einzelbild: Adergrat-Salzkrippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL23_adergrat_salzkrippe.webp)
+
+## TAL-FL24 · Sickerfirst-Kiesmantel
+
+- **Größe und Nische:** 4–11 cm | geneigte Felsdecke in einem kühlen, stetig gespeisten Seitensicker.
+- **Körperbau und Wuchs:** Eine feste helle Haftnaht befestigt einen dünnen violetten Gewebemantel an der Unterseite eines einzigen flachen Kalksplitters. Der Mantel ist links geschlossen und rechts in zwei kurze deutlich getrennte Zipfel aufgeteilt.
+- **Ökologische Rolle und Grenze:** Bindet den flachen Splitter in einer Rinne und hält die Unterseite dauerhaft benetzt. Größere Steine kann der Mantel nicht tragen.
+- [Einzelbild: Sickerfirst-Kiesmantel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL24_sickerfirst_kiesmantel.webp)
+
+## TAL-FL25 · Solefuge-Punktfenster
+
+- **Größe und Nische:** 13–30 cm | senkrechte Fugen zwischen Bänken aus Eisenmineral und altem Silikat.
+- **Körperbau und Wuchs:** Eine lebende dunkelblaue Gewebeschwelle wächst nur an einer Fugenwand fest und ragt schräg weit in den Spalt. In ihrem freien Ende öffnet sich ein rundes Fenster mit einer körnigen hellen Innenhaut.
+- **Ökologische Rolle und Grenze:** Die besiedelte Innenhaut nutzt stetig erneuertes Mischwasser; bei zu engem Spalt wird das Ende gegen die Wand gedrückt.
+- [Einzelbild: Solefuge-Punktfenster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL25_solefuge_punktfenster.webp)
+
+## TAL-FL26 · Porenschwemmer-Salzgarn
+
+- **Größe und Nische:** 11–25 cm | langsame seitliche Zufuhr an der oberen Grenze eines tiefen Salzreservoirs.
+- **Körperbau und Wuchs:** Ein niedriger flach verankerter schwarzer Gewebekamm trägt eine einzige breite, locker gedrehte Lage aus vielen zusammenhaltenden hellgrauen Fäden. Die Fasern spannen sich schräg nach oben, ohne sich am Gegengestein zu befestigen.
+- **Ökologische Rolle und Grenze:** Verlangsamt den Zustrom knapp über den Bodenporen. Starke oder häufig wechselnde Strömung reißt das Garn aus.
+- [Einzelbild: Porenschwemmer-Salzgarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL26_porenschwemmer_salzgarn.webp)
+
+## TAL-FL27 · Mineralkehle-Ablasssaum
+
+- **Größe und Nische:** 20–46 cm | natürliche niedrige Krustenrippen zwischen zwei unterschiedlich mineralisierten Zuflüssen.
+- **Körperbau und Wuchs:** Eine dicke zweilappige hellbraune Polsterbasis liegt quer über der Rippe. Hangabwärts öffnet sich eine einzige kurze, offene gelbliche Ablasslippe mit dünner feucht glänzender Innenrinne.
+- **Ökologische Rolle und Grenze:** Die Rinne lenkt Mischwasser an einer dünnen Symbiontenschicht vorbei. Einseitig trockene Krustenrippen tragen keine neue Kolonie.
+- [Einzelbild: Mineralkehle-Ablasssaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL27_mineralkehle_ablasssaum.webp)

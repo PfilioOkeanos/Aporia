@@ -228,3 +228,39 @@ Tauwalzennascher
 - **Körperbau und Fortbewegung:** Ein breiter, oben flachgewölbter Körper hängt unter zwei sehr schmalen, seitlich federnden Flugleisten. Ein einzelner langer, dünner, am Ende teilelastischer Fangstrang hängt nach unten; die beiden Spitzen der Flugleisten neigen sich gegenläufig.
 - **Nahrung, ökologische Rolle und Grenze:** Streift im tiefen Überflug Kleingetier von der Wasseroberfläche. Fallwinde mit abruptem Richtungswechsel werfen den Fangstrang nach oben; dann streicht das Tier keinen offenen Flussabschnitt mehr ab.
 - [Einzelbild: Tharoven-Seilfischer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1d/Fauna/T1D-FA26_tharoven_seilfischer.webp)
+
+
+## T1D-FA27 · Isvaron-Wärmsaumspringer
+
+- **Größe und Nische:** 19–35 cm | kühle trockene Felsränder direkt neben geothermischen Sickerstellen.
+- **Körperbau und Fortbewegung:** Ein spitz nach vorn geneigter Rumpf ruht auf kräftigen abgewinkelten Stützfüßen. Kurzes gelbbraunes Fell bleibt auf die schmale Ansatzkante an der Schulter beschränkt. Seitlich über den niedrigen Fressleisten sitzt eine dunkle Sinneslinse.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Springt über vereiste Sickerfugen und nimmt die weiche Streu in erwärmten Nischen auf. Weit vom Wärmefenster reicht der Fellkragen nicht.
+- [Einzelbild: Isvaron-Wärmsaumspringer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1d/Fauna/T1D-FA27_isvaron_waermsaumspringer.webp)
+
+## T1D-FA28 · Naevora-Maulspange
+
+- **Größe und Nische:** 24–42 cm | unter Wasser an rauen Kanten ruhiger Deltaarme.
+- **Körperbau und Fortbewegung:** Ein querovaler Leib mit einer deutlichen abwärts gerichteten Front stützt sich auf zwei getrennte breite Sohlen. Vorn sitzt eine ungleich geformte knorpelige Maulspange: eine Hälfte trägt kurze Tastborsten, die andere umfasst eine dunkle Augenlinse.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Hebt mit der borstigen Spange feines Pflanzenmaterial von Holz. Bei hohem Schluffeintrag muss es zu höher liegenden Wurzeln wechseln.
+- [Einzelbild: Naevora-Maulspange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1d/Fauna/T1D-FA28_naevora_maulspange.webp)
+
+## T1D-FA29 · Tharoven-Rippentaschenläufer
+
+- **Größe und Nische:** 38–61 cm | trockene Bänke unter feuchten Gebirgsüberhängen.
+- **Körperbau und Fortbewegung:** Ein schmaler Körper läuft auf vier niedrigen, gewinkelten Beinen. Nur die rückwärtige Hälfte trägt drei abgewinkelte Rippenkammern. Zwei kleine Augen und ein abgesenkter, breiter Kratzlöffel sitzen unter dem kurzen Stirnkeil.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Scharrt über feuchte Steinplatten und frisst harte Schalenreste. In niedrigen Löchern bleiben die Rippenkammern hängen; die Art meidet sie.
+- [Einzelbild: Tharoven-Rippentaschenläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1d/Fauna/T1D-FA29_tharoven_rippentaschenlaeufer.webp)
+
+## T1D-FA30 · Korvath-Scherbenhörer
+
+- **Größe und Nische:** 41–68 cm | windgeschützte Steininseln trockener Korvath-Steppen.
+- **Körperbau und Fortbewegung:** Ein tiefliegender Leib ist zwischen zwei unterschiedlich langen Laufstützen aufgehängt. Ein dritter Haftzapfen stabilisiert hinten. Die Vorderseite besitzt eine breite reglose Tastplatte mit einer seitlich ausfahrbaren kleinen Fangscheide.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Spürt Schwingungen von Kleintieren durch losen Schotter. Bei heftigen Windstößen überlagert rollendes Geröll die Signale.
+- [Einzelbild: Korvath-Scherbenhörer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1d/Fauna/T1D-FA30_korvath_scherbenhoerer.webp)
+
+## T1D-FA31 · Velkaris-Ufersegelknipser
+
+- **Größe und Nische:** 42–74 cm | niedrig bewachsene feuchte Uferflächen an Flusskanten.
+- **Körperbau und Fortbewegung:** Ein flach gestellter, dunkelroter Körper trägt eine kurze hochstehende Membran nur an einer Hinterkante. Zwei diagonal einwärts gewinkelte Sohlen halten ihn am Wurzelgrat. Ein heller breiter Lippenknipser sitzt unter zwei kleinen dunklen Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Schneidet weiche absinkende Blätter vom Ufersaum ab. Die Membran stabilisiert kurze Sprünge, ersetzt aber keinen Flügel für längeren Flug.
+- [Einzelbild: Velkaris-Ufersegelknipser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1d/Fauna/T1D-FA31_velkaris_ufersegelknipser.webp)

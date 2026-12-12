@@ -163,3 +163,39 @@ Etwa 12 °C, 1,65 bar, 76 % N₂, 14 % O₂, 5 % CO₂; weite Steppe, Flussufer 
 - **Körperbau und Wuchs:** Aus einer sichtbaren Wurzelrosette mit bodennahen grünen Blättern steigen zwei schmale, rötliche Triebe auf. Sie umwinden sich zu einem offenen senkrechten Zopf; kurze helle Knospen wachsen an einzelnen Kreuzungen.
 - **Ökologische Rolle und Grenze:** Die Schwarmarchen könnten die weichen Seitenknospen als Rohstoff für Nährstoffkonzentrat sammeln, während der Zopf weiter austreibt. Bei austrocknender Bewässerung fallen die Knospen ab; kein festgelegtes biotechnisches Verfahren.
 - [Einzelbild: Rinnen-Keimzopf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ixar-iii/Flora/IXR-FL21_rinnen_keimzopf.webp)
+
+
+## IXR-FL22 · Flutkupfer-Kapselschnur
+
+- **Größe und Nische:** 8–16 cm je Kapsel | flache Schwemmbänke im saisonal überfluteten Delta.
+- **Körperbau und Wuchs:** Eine flache Wurzelader trägt fünf einzeln stehende, kupferbraune Samenkapseln wie versetzte Haken; kurze Seitenwurzeln halten jeden Knoten im Schlick.
+- **Ökologische Rolle und Grenze:** Wildform. Die Kapseln schließen beim Anstieg des Wassers; erst nach dem Trockenfallen öffnen sich ihre Bauchspalten. In Dauerstaunässe keimen die Samen nicht.
+- [Einzelbild: Flutkupfer-Kapselschnur](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ixar-iii/Flora/IXR-FL22_flutkupfer_kapselschnur.webp)
+
+## IXR-FL23 · Schattensimsen-Stufenkiel
+
+- **Größe und Nische:** 25–45 cm breit | Unterseite flacher Steinüberhänge im lichten Niederwald.
+- **Körperbau und Wuchs:** Zwei dicke, keilförmige Triebe stehen auf entgegengesetzten Seiten derselben flachen, verwurzelten Gewebesohle. Die höher liegende Spitze weist aus dem Schatten.
+- **Ökologische Rolle und Grenze:** Wildform. Die Spitzen nutzen seitliches Streulicht; die Sohle hält feinen Boden am Sims. Unter vollständig dunklen Überhängen stirbt der äußere Trieb ab.
+- [Einzelbild: Schattensimsen-Stufenkiel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ixar-iii/Flora/IXR-FL23_schattensimsen_stufenkiel.webp)
+
+## IXR-FL24 · Basaltfilz-Hängelasche
+
+- **Größe und Nische:** 13–27 cm | geschützte warme Basaltspalten mit Luftzug.
+- **Körperbau und Wuchs:** Eine dicke, körnige Wurzelzunge sitzt einseitig in einer Ritze. Daran hängt eine matte, ovale Gewebelasche, die außen trocken und auf der Unterseite weich ist.
+- **Ökologische Rolle und Grenze:** Wildform. Der Überhang schützt junge Triebe vor beigemischtem Staub und direkter Wärmestrahlung. Bei längerem Regen sättigt sich das Gewebe und reißt.
+- [Einzelbild: Basaltfilz-Hängelasche](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ixar-iii/Flora/IXR-FL24_basaltfilz_haengelasche.webp)
+
+## IXR-FL25 · Windsaum-Schrägjoch
+
+- **Größe und Nische:** 50–95 cm hoch | kühles Hochplateau mit saisonalen Seitenwinden.
+- **Körperbau und Wuchs:** Ein schräger Stamm trägt ein ungleiches Querjoch: Ein kurzer Arm endet in einer rauen, aufgerollten Blattbasis, am langen Arm sitzt eine einzige steife schmale Blattklinge.
+- **Ökologische Rolle und Grenze:** Wildform. Die Rolle hält bei Seitenwind junge Blattansätze geschützt. In aufgeweichtem Boden kann die flache Wurzel das einseitige Gewicht nicht halten.
+- [Einzelbild: Windsaum-Schrägjoch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ixar-iii/Flora/IXR-FL25_windsaum_schraegjoch.webp)
+
+## IXR-FL26 · Kerbsaat-Bodenstern
+
+- **Größe und Nische:** 30–55 cm breit | erhöhte, gut drainierte Niederungsbeete.
+- **Körperbau und Wuchs:** Sechs fleischige, einzeln gestielte Lappen wachsen bodennah um einen kurzen Wurzelstock. Nur der größte trägt eine helle, quer gekerbte Saatnaht.
+- **Ökologische Rolle und Grenze:** Lore-Entwurf: mögliche Schwarmarchen-Kulturform. Die Lappen sind aus verschiedenen Richtungen zugänglich; tiefer Wasserstand über dem Beet lässt die Saatnaht faulen.
+- [Einzelbild: Kerbsaat-Bodenstern](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ixar-iii/Flora/IXR-FL26_kerbsaat_bodenstern.webp)

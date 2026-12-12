@@ -236,3 +236,39 @@ Schleierzupfer
 - **Körperbau und Fortbewegung:** Vier kurze breite lederartige Ockerbögen gehen aus einem unregelmäßigen dunklen Muskelknoten hervor und enden offen, jeder mit einer stumpfen hellen raspelartigen Fläche.
 - **Nahrung, ökologische Rolle und Grenze:** Weidet chemotrophe Kolonien, indem es nur zwei Bögen anlegt und mit einem freien Bogen Flächen abreibt. Ohne nahen Rückaufwind sinkt es zu tief.
 - [Einzelbild: Dunstknotenweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/saelith-iii/Fauna/SAE-FA27_dunstknotenweider.webp)
+
+
+## SAE-FA28 · Drucksaum-Halbkiel
+
+- **Größe und Nische:** 26–45 cm lang; beständige schräge Aufwinde am kühlen Rand der Blauen Schluchten, etwa 7–9 bar.
+- **Körperbau und Fortbewegung:** Ein schlanker senkrechter Körper trägt auf einer Seite eine einzige weite dreieckige Bremsfläche. Auf der anderen liegt ein kleiner klappbarer Muskelkeil, unmittelbar darunter sitzen zwei kleine Rundaugen. Am unteren Ende öffnet sich ein weich eingefalteter zweilippiger Trichter.
+- **Nahrung, ökologische Rolle und Grenze:** Bremst mit der großen Fläche und kippt mit dem kurzen Keil in seitlich versetzte Tropfenspuren. Der Mundtrichter fängt einzelne Kleinorganismen; ohne schrägen Aufwind fehlt Schub.
+- [Einzelbild: Drucksaum-Halbkiel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/saelith-iii/Fauna/SAE-FA28_drucksaum_halbkiel.webp)
+
+## SAE-FA29 · Wolkensaum-Ritzfühler
+
+- **Größe und Nische:** 6–13 cm; lichtzugängliche Kondensatfahnen im Aufwind, etwa 6–8 bar.
+- **Körperbau und Fortbewegung:** Ein gedrungener rauer bernsteinfarbener Körper hat eine breite Stirnplatte mit zwei schmalen lichtempfindlichen Fenstern. Zwei nackte kurze Greifhaken greifen auf einer Seite gemeinsam um lose Wolkenschleier; am gegenüberliegenden Ende öffnet sich ein einzelner weicher faltbarer Widerstandssaum.
+- **Nahrung, ökologische Rolle und Grenze:** Verankert sich kurz an antreibendem losen Lichtgewebe und nimmt winzige Tiere aus dessen Taschen auf. Der Widerstandssaum hilft beim Abdriften; ohne Schwebegut geht die Nahrung aus.
+- [Einzelbild: Wolkensaum-Ritzfühler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/saelith-iii/Fauna/SAE-FA29_wolkensaum_ritzfuehler.webp)
+
+## SAE-FA30 · Stille-Tiefen-Kammerbrüter
+
+- **Größe und Nische:** 33–58 cm breit; gleichmäßige Aufwinde abseits tiefer Sturmschichten in den Stillen Tiefen, etwa 9–11 bar.
+- **Körperbau und Fortbewegung:** Ein oben gewölbter, unten nahezu waagerechter Körper bildet über zwei stumpfen seitlichen Steuerleisten eine hohe seitlich offene Brutnische. Die leichten Kammerwände sind netzartig geadert, in der Öffnung liegen drei helle Brutkugeln. Kurz unter der Nische sitzt ein einziges kleines Sehfeld über einer schmalen Fressröhre.
+- **Nahrung, ökologische Rolle und Grenze:** Hält die Brut in einer offenen Seitennische, die mit geringem Gaswechsel auskommt. Zwei kurze Schübe der Steuerleisten drehen die Öffnung aus härteren Seitenböen. Starke Abwinde zwingen das erwachsene Tier, die stabile Zone zu verlassen.
+- [Einzelbild: Stille-Tiefen-Kammerbrüter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/saelith-iii/Fauna/SAE-FA30_stille_tiefen_kammerbrueter.webp)
+
+## SAE-FA31 · Kronenrand-Prallzunge
+
+- **Größe und Nische:** 19–35 cm lang; feuchte mäßig bewegte Aufwinde außerhalb der harten Scherzone des Kronenwirbels, etwa 6–8 bar.
+- **Körperbau und Fortbewegung:** Ein langer waagerechter Körper trägt vorn zwei Reihen gestaffelter seitlicher Druckplatten. Zwischen den oberen Platten stehen zwei Augen an erhöhten Geweberändern. Vorn schnellt eine zweizinkige Fangzunge aus; am stumpfen Heck sitzt eine weiche gefaltete Muskeldüse.
+- **Nahrung, ökologische Rolle und Grenze:** Richtet sich mit den vorderen Druckplatten gegen wechselnde Strömung aus und schnappt mit der Fangzunge Kleintiere aus nächster Nähe. Der Düsenschub hilft nur für den kurzen Wechsel in einen angrenzenden Aufwind.
+- [Einzelbild: Kronenrand-Prallzunge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/saelith-iii/Fauna/SAE-FA31_kronenrand_prallzunge.webp)
+
+## SAE-FA32 · Dunstfuge-Schnappschaufel
+
+- **Größe und Nische:** 0,68–1,1 m breit; dunkle, feuchte Aerosolgrenzen in tragenden Aufwinden bei etwa 9–11 bar.
+- **Körperbau und Fortbewegung:** Ein kurzer breiter Körper sitzt zwischen zwei schräg gegeneinander gestellten löffelartigen Greifgliedern. Unter einem breiten rauen Stirnbogen steht ein kleines ungleich hohes Augenpaar, zwischen den Greifgliedern sitzt ein gepolsterter tiefer Fressnapf. Ein kurzer häutiger Heckkeil stabilisiert das Tier.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt lockere organische Flocken, indem die beiden Löffel sie einander übergeben und zum Fressnapf führen. Schwere feuchte Fracht zieht das Tier abwärts; es sammelt nur in tragenden Aufwinden.
+- [Einzelbild: Dunstfuge-Schnappschaufel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/saelith-iii/Fauna/SAE-FA32_dunstfuge_schnappschaufel.webp)

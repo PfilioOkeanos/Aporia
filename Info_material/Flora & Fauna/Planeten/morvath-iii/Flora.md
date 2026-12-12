@@ -169,3 +169,39 @@ Ozean −2 bis +8 °C unter globalem Eis; Oberfläche −140 bis −55 °C bei 0
 - **Körperbau und Wuchs:** Ein dickes olivgraues Gewebepolster ist flächig an der Oberseite einer einzigen Platte verankert. Auf der tieferen Seite pendelt ein einziger tief herunterhängender, dunkeloranger, grobporiger Sack.
 - **Ökologische Rolle und Grenze:** Hält chemisch reiches Sickerwasser nach einem Strömungswechsel länger im Porengewebe. Die hängende Spitze ist empfindlich gegen körnigen Abrieb und bleibt von lockerem Boden fern.
 - [Einzelbild: Grundschwammsturz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/morvath-iii/Flora/MOR-FL22_grundschwammsturz.webp)
+
+
+## MOR-FL23 · Stufenkeim-Faltblock
+
+- **Größe und Nische:** 5–11 cm | kühler, durchströmter Versatz im Basalt an diffusen Quellen.
+- **Körperbau und Wuchs:** Ein niedriger, fast rechteckiger Gewebeblock sitzt mit seiner breiten Unterseite fest. Drei scharf gewinkelte Treppenstufen sind nur auf seiner Stromseite ausgebildet; in der obersten liegt eine matte körnige Keimtasche.
+- **Ökologische Rolle und Grenze:** Symbionten beziehen Energie aus dem Mischstrom; bei feiner Schlickauflage verklebt die Keimtasche.
+- [Einzelbild: Stufenkeim-Faltblock](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/morvath-iii/Flora/MOR-FL23_stufenkeim_faltblock.webp)
+
+## MOR-FL24 · Eisriss-Schulterfuge
+
+- **Größe und Nische:** 7–19 cm | senkrechte Innenwände gefluteter Risse unter alten, stabilen Eisvorsprüngen.
+- **Körperbau und Wuchs:** Eine einzelne lange keilförmige Gewebeschulter sitzt auf nur einer Eiswand. Von ihr steht eine breite dünne, hellgraue Haut frei ins Wasser; ihr äußerer Rand hat zwei tiefe scharf versetzte Einschnitte.
+- **Ökologische Rolle und Grenze:** Die freie Haut klappt bei wechselnder Strömung um und spült ihre Symbiontenflächen frei; in engeren Spalten stößt sie an die Gegenwand.
+- [Einzelbild: Eisriss-Schulterfuge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/morvath-iii/Flora/MOR-FL24_eisriss_schulterfuge.webp)
+
+## MOR-FL25 · Solegrund-Punktkrater
+
+- **Größe und Nische:** 8–16 cm | obere mineralische Böschung eines kalten Solesees.
+- **Körperbau und Wuchs:** Ein niedriger birnenförmiger Gewebekörper ist mit der breiten Seite im Fels verankert. Auf der steil abfallenden Oberseite liegt ein einziger tiefer schräger Einlass mit stark überhängendem, ovalem Rand und feinen matten Poren an der Rückwand.
+- **Ökologische Rolle und Grenze:** Das Material im Krater hält aufsteigende feine Mineralpartikel im Mischwasser fest; in konzentrierter Sole verkümmern die Symbionten.
+- [Einzelbild: Solegrund-Punktkrater](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/morvath-iii/Flora/MOR-FL25_solegrund_punktkrater.webp)
+
+## MOR-FL26 · Resonanzsaum-Scherkamm
+
+- **Größe und Nische:** 21–38 cm | Durchlass an einem mineralischen Grat vor einer Resonanzkammer.
+- **Körperbau und Wuchs:** Eine flache, breit haftende Fläche trägt zwei fleischige, rechtwinklig gekreuzte Sprossbänder. Nur am langen, nach unten gewendeten Band stehen breite stumpfe Borsten.
+- **Ökologische Rolle und Grenze:** Scherströmung biegt die Bänder und spült ihre Symbiontenflächen frei; dauerhaft stehendes Wasser unterbindet das Wachstum.
+- [Einzelbild: Resonanzsaum-Scherkamm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/morvath-iii/Flora/MOR-FL26_resonanzsaum_scherkamm.webp)
+
+## MOR-FL27 · Quellfracht-Zipfelband
+
+- **Größe und Nische:** 12–24 cm | stetige schwache Auftriebsfahne oberhalb eines Thermalwaldes.
+- **Körperbau und Wuchs:** Frei schwebender, breiter C-Bogen aus dichtem faserigem Koloniegewebe, unten mit einem breiten nach außen weisenden Membranzipfel. An der Innenseite sitzen dicht gesetzte, hellere und weiche Symbiontenknötchen.
+- **Ökologische Rolle und Grenze:** Das Band trägt Biomasse aus dem Quellfeld in benachbarte Wasserschichten, sinkt in schwachem Auftrieb ab und wächst in heißem Quellwasser nicht.
+- [Einzelbild: Quellfracht-Zipfelband](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/morvath-iii/Flora/MOR-FL27_quellfracht_zipfelband.webp)

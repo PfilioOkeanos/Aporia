@@ -59,7 +59,12 @@ jobs:
           npm install --no-audit --no-fund
           npm install --no-save --no-audit --no-fund sharp
 
+      # Flora & Fauna und Himmelskörper kommen erst in ihre eigenen Repos, wenn das Secret dafür eingetragen ist –
+      # bis dahin bleiben die Bilder auf der Hauptseite. Repo-Namen: FLORA_REPO / HIMMEL_REPO (Standard in webseite-bauen.mjs).
       - name: Webfassung bauen
+        env:
+          FLORA_AUFTEILEN: ${{ secrets.FLORA_TOKEN != '' && 'ja' || 'nein' }}
+          HIMMEL_AUFTEILEN: ${{ secrets.HIMMEL_TOKEN != '' && 'ja' || 'nein' }}
         run: node scripts/web/webseite-bauen.mjs
 
       # Medienseiten der Spezies samt Bildern/Audio/Video (_medien) → Repo Aporia-Medien (eigene Pages-Seite, eigenes 1-GB-Kontingent)
@@ -78,10 +83,40 @@ jobs:
           git commit -q -m "Medienseite aus Aporia@${GITHUB_SHA::7}"
           git push --force -q "https://${GITHUB_ACTOR}:${MEDIEN_TOKEN}@github.com/${GITHUB_REPOSITORY_OWNER}/Aporia-Medien.git" main
 
+      # Zusatzseiten → eigene Repos (je eigene Pages-Seite, eigenes 1-GB-Kontingent). Repo-Namen setzt der Build (SOUNDS_REPO …).
+      #   _sounds  → aporia_sounds          (Secret SOUNDS_TOKEN)  alle Audiodateien
+      #   _flora   → aporia_flora           (Secret FLORA_TOKEN)   Bilder unter assets/bilder/Flora & Fauna/
+      #   _himmel  → aporia_himmelskoerper  (Secret HIMMEL_TOKEN)  Bilder unter assets/bilder/Himmelskörper/
+      # Je ein Fine-grained Token mit „Contents: Read and write“ nur für das jeweilige Repo.
+      # Jeder Lauf ersetzt den Inhalt der Repos vollständig (ein einzelner Commit, keine Altlasten).
+      - name: Zusatzseiten in ihre Repos
+        env:
+          SOUNDS_TOKEN: ${{ secrets.SOUNDS_TOKEN }}
+          FLORA_TOKEN: ${{ secrets.FLORA_TOKEN }}
+          HIMMEL_TOKEN: ${{ secrets.HIMMEL_TOKEN }}
+        run: |
+          schieben() {   # Ordner, Repo, Token
+            if [ ! -d "$1" ]; then echo "$1 fehlt – übersprungen"; return 0; fi
+            if [ -z "$3" ]; then echo "::error::Secret für $2 fehlt (Settings → Secrets and variables → Actions)"; return 1; fi
+            ( cd "$1"
+              git init -q -b main
+              git config user.name "github-actions[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git add -A
+              git commit -q -m "Aus Aporia@${GITHUB_SHA::7}"
+              git push --force -q "https://${GITHUB_ACTOR}:$3@github.com/${GITHUB_REPOSITORY_OWNER}/$2.git" main )
+            echo "$1 → $2 ($(du -sh "$1" | cut -f1))"
+          }
+          fehler=0
+          schieben _sounds "$SOUNDS_REPO" "$SOUNDS_TOKEN" || fehler=1
+          schieben _flora  "$FLORA_REPO"  "$FLORA_TOKEN"  || fehler=1
+          schieben _himmel "$HIMMEL_REPO" "$HIMMEL_TOKEN" || fehler=1
+          exit $fehler
+
       # Originale und Git-Daten werden nach dem Bauen nicht mehr gebraucht – Platz für das Upload-Paket
       - name: Aufräumen vor dem Hochladen
         run: |
-          rm -rf .git assets inhalte Info_material Menüs node_modules _medien
+          rm -rf .git assets inhalte Info_material Menüs node_modules _medien _sounds _flora _himmel
           df -h /
 
       - name: Pages-Artefakt hochladen

@@ -236,3 +236,39 @@ Grundfaltennascher
 - **Körperbau und Fortbewegung:** Ein kurzer kantiger perlmuttgrauer Vorderteil geht über ein offenes, kobaltblau quer gefaltetes Gelenk in einen deutlich längeren grauen, zum Ende schmal auslaufenden Hinterlappen über. Freistehende Seitenflossen fehlen.
 - **Nahrung, ökologische Rolle und Grenze:** Ein einzelner langer Klappschlag lässt ihn im Freiwasser unter langsam sinkende Nahrung tauchen. Die Wendigkeit ist begrenzt; in engen Felsrinnen kann er nicht vollständig schlagen.
 - [Einzelbild: Schneerand-Klapptaucher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/celeun-iii/Fauna/CEL-FA27_schneerand_klapptaucher.webp)
+
+
+## CEL-FA28 · Reifwangen-Schalentreter
+
+- **Größe und Nische:** 28–44 cm lang; kühle, windgeschützte Hochland-Quellwiesen oberhalb der Wasserlinie.
+- **Körperbau und Fortbewegung:** Ein niedrig gebauter Rumpf ruht auf vier kräftigen, nackten Knickbeinen mit gespaltenen Sohlen. Dichtes Winterfell bedeckt den Rumpf, mit besonders langen Haaren an Rücken und Wangen. Zwei dunkle Augen liegen weit auseinander neben einem flachen, nach oben offenen harten Löffelschnabel.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt lose Schalen unter Laub beiseite und sammelt die kleinen Weichtiere darunter. Das trockene Fell isoliert im Wind; durchnässt verliert es einen Teil seiner Wirkung, daher braucht das Tier trockene Rückzugsplätze.
+- [Einzelbild: Reifwangen-Schalentreter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/celeun-iii/Fauna/CEL-FA28_reifwangen_schalentreter.webp)
+
+## CEL-FA29 · Terrassen-Siphonwender
+
+- **Größe und Nische:** 18–32 cm lang; ruhige, klare Süßwasser-Terrassenbecken.
+- **Körperbau und Fortbewegung:** Ein schlanker, nahezu senkrecht schwimmender Körper besitzt in der oberen Hälfte eine einzelne dicke Atemkammer mit einem hellen Auge am Rand. Zwei halbmondförmige Ruderflossen sitzen seitlich hinten, ein schmaler beweglicher Wasserschlauch entspringt weiter unten vorn.
+- **Nahrung, ökologische Rolle und Grenze:** Schnappt winzige schwebende Tiere per kurzem Sog ein und wechselt mit seitlichen Ruderschlägen die Richtung. Der Schlauch verstopft in faserreichem Trübwasser.
+- [Einzelbild: Terrassen-Siphonwender](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/celeun-iii/Fauna/CEL-FA29_terrassen_siphonwender.webp)
+
+## CEL-FA30 · Stromkies-Dreieckklopfer
+
+- **Größe und Nische:** 8–16 cm breit; felsige, rasch durchströmte Süßwasserengstellen, geschützt zwischen Kieseln.
+- **Körperbau und Fortbewegung:** Der schieferartig raue Rücken läuft dreieckig aus. Drei Fußbeine mit sichtbaren Gelenken stützen den Körper ab, zwei vorn seitlich und eines am hinteren Eck. Zwei Augen liegen unter der Stirnkante, der stumpfe Klopfzahn in der Mitte trägt kein Körpergewicht.
+- **Nahrung, ökologische Rolle und Grenze:** Klopft kleine Futterstücke aus dünner Sinterkruste. Die Sohlen drücken dabei gegen drei verschiedene Auflagepunkte; auf gerundeten losen Kieseln fehlt der Halt.
+- [Einzelbild: Stromkies-Dreieckklopfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/celeun-iii/Fauna/CEL-FA30_stromkies_dreieckklopfer.webp)
+
+## CEL-FA31 · Kalkbogen-Packkiefer
+
+- **Größe und Nische:** 22–38 cm lang; schwach durchströmte unterirdische Süßwasserkorridore mit feuchtem Fels über der Wasserlinie.
+- **Körperbau und Fortbewegung:** Ein quergerippter Körper hängt mit zwei breit gepolsterten dorsalen Grifffüßen unter einem Kalkbogen. Der vordere Körperring ist glatt, die übrigen Segmente sind körnig. Zwei helle Tastnarben sitzen über einem kurzen gegliederten Kiefer mit paarigen Seitenplatten; keine Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Hangelt sich durch nasse Spalten und greift mit dem Kiefer kleine weiche Larven im Schlamm an der Wasserlinie. Auf sandigem Untergrund finden die Grifffüße keinen Halt.
+- [Einzelbild: Kalkbogen-Packkiefer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/celeun-iii/Fauna/CEL-FA31_kalkbogen_packkiefer.webp)
+
+## CEL-FA32 · Freiwasser-Winkelblatt
+
+- **Größe und Nische:** 42–74 cm lang; freies Wasser klarer Seenketten entlang kühler Zuflüsse.
+- **Körperbau und Fortbewegung:** Ein kurzer, breiter Schwimmkörper trägt links eine harte, annähernd senkrechte dreieckige Trimmflosse und rechts ein tiefes rundes Ruderblatt. Zwei sichtbare grüne Augen liegen weit außen; an der Vorderseite wölbt sich eine faltbare Fangtasche nach oben.
+- **Nahrung, ökologische Rolle und Grenze:** Stellt das feste Trimmblatt schräg in die Strömung und bewegt sich mit kurzen Schlägen des gegenüberliegenden Ruders seitwärts. Die Fangtasche greift langsam sinkende Nahrung; enge Rinnen begrenzen das Wendemanöver.
+- [Einzelbild: Freiwasser-Winkelblatt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/celeun-iii/Fauna/CEL-FA32_freiwasser_winkelblatt.webp)

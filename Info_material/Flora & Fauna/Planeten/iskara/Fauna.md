@@ -208,3 +208,39 @@ Etwa 12 °C, 1,3 bar N₂/O₂; Silikatwelt mit gewöhnlicher kohlenstoffbasiert
 - **Körperbau und Fortbewegung:** Der stumpf gebogene breite Leib ist an einer Seite rau schwarz, auf der anderen offen ockerbraun. Zwei sehr kurze weiche Tritte sitzen unter dem Bauch; am hinteren Ende ziehen zwei separate, graue tastende Falten diagonal nach oben.
 - **Nahrung, ökologische Rolle und Grenze:** Streift trockenes abgestorbenes Pflanzengewebe von gerauten Kanten ab und lenkt es mit den zwei Falten unter den Mund. Bei starken Böen findet es keinen zuverlässigen Halt.
 - [Einzelbild: Basaltschattenmischer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iskara/Fauna/ISK-FA26_basaltschattenmischer.webp)
+
+
+## ISK-FA27 · Basaltwoll-Fugenkauer
+
+- **Größe und Nische:** 24–36 cm; kühle, windgeschützte Löcher in den Schwarzen Terrassen.
+- **Körperbau und Fortbewegung:** Ein schmaler waagerechter Leib trägt einen dichten stumpfgrauen Wollgürtel nur über der Hüfte; Schultern und Gelenke bleiben kahl. Vier kräftige Knickbeine tragen ihn im Wechsel. Zwei kupferfarbene Augen blicken vorwärts aus einem stumpfen Kopf mit zwei stumpf gezahnten, gegeneinander schiebenden Kauplatten.
+- **Nahrung, ökologische Rolle und Grenze:** Knackt trockene Fruchtschalen in geschützten Basaltmulden. Das Fell isoliert im Windschatten, nicht in durchweichtem Geröll nach langem Regen.
+- [Einzelbild: Basaltwoll-Fugenkauer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iskara/Fauna/ISK-FA27_basaltwoll_fugenkauer.webp)
+
+## ISK-FA28 · Silan-Flachschöpfer
+
+- **Größe und Nische:** 18–30 cm; flaches ruhiges Salzwasser neben den Terrassen des Silan-Salzmeers.
+- **Körperbau und Fortbewegung:** Ein blaugrüner, an den Seiten gerade abgeschnittener Gleitkörper trägt vorn einen aufgeweiteten ovalen Muldenmund unter zwei seitwärts gesetzten Augen. Eine einzelne breite Ringfalte an der Unterseite liefert seitlich gerichteten Vortrieb; die Oberhaut ist samtig matt.
+- **Nahrung, ökologische Rolle und Grenze:** Schöpft Salzfilme mit kleinen Organismen knapp oberhalb des Grundes. Im landseitigen Trockensalz kann die umlaufende Muskelfalte nicht arbeiten.
+- [Einzelbild: Silan-Flachschöpfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iskara/Fauna/ISK-FA28_silan_flachschoepfer.webp)
+
+## ISK-FA29 · Eryth-Kieselscheinzange
+
+- **Größe und Nische:** 29–44 cm; an hellen, feuchten Felsrändern über dem Eryth-Graben.
+- **Körperbau und Fortbewegung:** Ein kurzer ockerfarbener Rumpf ruht auf zwei geknickten Vorderfüßen und zwei harten kürzeren Hinterfüßen. Die vordere Mitte besitzt ein seitlich öffnendes Doppelbackenmaul aus rauen Hornpolstern; zwei kleine dunkle Augen sitzen in glatten seitlichen Vertiefungen.
+- **Nahrung, ökologische Rolle und Grenze:** Zieht weiche Kleintiere aus flachen Poren, wobei die Backen nach vorne nicht als Greifarme dienen. Schlechte Sicht bei austretenden Dämpfen zwingt zum Rückzug in kühlere Kanten.
+- [Einzelbild: Eryth-Kieselscheinzange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iskara/Fauna/ISK-FA29_eryth_kieselscheinzange.webp)
+
+## ISK-FA30 · Othun-Speerzungenhocker
+
+- **Größe und Nische:** 11–18 cm; nächtliche, kühle Schlammränder der äußeren Othun-Becken.
+- **Körperbau und Fortbewegung:** Ein birnenförmiger Leib mit trockenen, überlappenden Rückenplatten ruht auf einem rauen breiten Hinterfuß und zwei schlanken, gelenkigen seitlichen Spreizfüßen. Drei kleine dunkle Augen sitzen dreieckig an der Stirn. Darunter fährt eine einzelne feuchte Pfeilzunge aus einer runden, weichen Mundöffnung aus.
+- **Nahrung, ökologische Rolle und Grenze:** Nimmt winzige weiche Tiere vom Schlamm auf, ohne mit dem ganzen Rumpf in die Rinne zu rutschen. Der breite Fuß haftet nicht an trockenem Geröll.
+- [Einzelbild: Othun-Speerzungenhocker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iskara/Fauna/ISK-FA30_othun_speerzungenhocker.webp)
+
+## ISK-FA31 · Vahr-Lamellenrudler
+
+- **Größe und Nische:** 24–37 cm; klares, mäßig strömendes Quellrandwasser außerhalb der Vahr-Kluft.
+- **Körperbau und Fortbewegung:** Ein mattgrauer, in der Mitte flach verbreiterter Körper trägt eine auffällige weiche asymmetrische Rückenklappe. Darunter schwingen zwei versetzte, semitransparente Hautblätter; an der Kopfseite sitzt je ein dunkles nach unten gerichtetes Auge neben einem schmalen röhrenförmigen Saugmund.
+- **Nahrung, ökologische Rolle und Grenze:** Rudert knapp über dem Grund und saugt suspendierte weiche Nahrung ein. In plötzlich trübem, rascherem Wasser kann er seine Bahn kaum halten.
+- [Einzelbild: Vahr-Lamellenrudler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iskara/Fauna/ISK-FA31_vahr_lamellenrudler.webp)

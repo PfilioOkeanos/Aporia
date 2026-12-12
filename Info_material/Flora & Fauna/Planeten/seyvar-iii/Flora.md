@@ -172,3 +172,39 @@
 - **Körperbau und Wuchs:** Ein dicker einzelner Wurzelballen streckt mehrere dicke beige Haltewurzeln in das Substrat darunter. Auf dem Ballen wachsen fest anliegende kurze tealfarbene Assimilationsknorpel in zwei sich fast berührenden Querreihen, die Mitte bleibt rau und offen.
 - **Ökologische Rolle und Grenze:** Hält feine organische Partikel fest und ermöglicht so späteren Bodenbewuchs. Die kurzen Knorpel nutzen Schattenlicht; lebende Membranen werden nicht durchwurzelt.
 - [Einzelbild: Organrand-Knautschwurz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Flora/SYV-FL21_organrand_knautschwurz.webp)
+
+
+## SYV-FL22 · Narbenrain-Korkschrift
+
+- **Größe und Nische:** 18–39 cm | trocknende Ränder abgestoßener, nicht mehr lebender Gewebeplatten.
+- **Körperbau und Wuchs:** Drei stumpfe quer stehende Korkzungen sind nur entlang einer einzigen wurzelnden Basalnaht verbunden. Dunkelgrüne, körnige Lichtflächen sitzen jeweils ausschließlich am freien stumpfen Ende.
+- **Ökologische Rolle und Grenze:** Unabhängige Wildform. Bindet Staub auf totem Gewebe und erleichtert anderen Arten die Erstbesiedlung. Auf lebender, ständig erneuerter Membran kann die Naht nicht festwachsen.
+- [Einzelbild: Narbenrain-Korkschrift](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Flora/SYV-FL22_narbenrain_korkschrift.webp)
+
+## SYV-FL23 · Theravon-Zwischenfuge
+
+- **Größe und Nische:** 24–48 cm | mineralreiche Risse oberhalb wechselnder Quellaustritte.
+- **Körperbau und Wuchs:** Zwei dicke, kantige Teile stehen hochkant auf einer gemeinsamen sichtbar verwurzelten Sohle. Zwischen ihnen spannt sich tief unten nur ein einziger feuchter, weicher Gewebesteg.
+- **Ökologische Rolle und Grenze:** Wildform. Der Steg hält junge Gewebe im Schatten längerer Regenpausen feucht. Bei direktem Quellstrom werden die stumpfen Seiten unterspült.
+- [Einzelbild: Theravon-Zwischenfuge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Flora/SYV-FL23_theravon_zwischenfuge.webp)
+
+## SYV-FL24 · Vaelora-Scherenschlund
+
+- **Größe und Nische:** 59–108 cm | feuchte, noch helle Lücken oberhalb tiefen Waldunterholzes.
+- **Körperbau und Wuchs:** Ein geknickter Spross mit kräftigen Haltewurzeln trägt dunkle eckige Blätter und eine asymmetrische karminrote Blüte. In ihrem Zentrum stehen sich zwei dunkle gebogene Fangbacken gegenüber. Kleine klebrige Knöpfe sitzen an den Innenkanten.
+- **Ökologische Rolle und Grenze:** Wildform. Nektar lockt kleine Tiere an die Blütenmitte; die Fangbacken schließen sich bei Kontakt und halten Beute an den klebrigen Innenkanten. Die Pflanze fängt keine größeren Tiere, kann aber ungeschützte Haut einklemmen.
+- [Einzelbild: Vaelora-Scherenschlund](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Flora/SYV-FL24_vaelora_scherenschlund.webp)
+
+## SYV-FL25 · Kharavel-Reifpflaume
+
+- **Größe und Nische:** 9–22 cm | feuchtes Geröll in subpolaren Kharavel-Tälern.
+- **Körperbau und Wuchs:** Eine niedrige, geduckte Staude trägt auf einem verzweigten rötlichen Holzspross steife, ovale blaugrüne Blätter. Vier kleine tiefviolette Früchte sitzen paarweise an kurzen Stielen dicht unter den Blättern. Eine aufgeplatzte Frucht zeigt bernsteinfarbenes Fruchtfleisch und breite dunkle Samen.
+- **Ökologische Rolle und Grenze:** Wildform. Tief sitzende Früchte bleiben bei leichtem Frost unter den Blättern geschützt. Bodennahe Tiere fressen sie und verschleppen die Samen. In trockener Kälte kann die Pflanze keine weichen Früchte bilden.
+- [Einzelbild: Kharavel-Reifpflaume](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Flora/SYV-FL25_kharavel_reifpflaume.webp)
+
+## SYV-FL26 · Orelvara-Quergrünspange
+
+- **Größe und Nische:** 20–46 cm breit | fester Grund unter seichten Orelvara-Schelfgewässern.
+- **Körperbau und Wuchs:** Eine breite Haftwurzel umgreift einen Stein und teilt sich darüber in zwei bogenförmige Blattkämme auf ungleichen Höhen. Ihre freien Ränder tragen stumpfe Kerben; zwischen den Kämmen bleibt der Raum offen.
+- **Ökologische Rolle und Grenze:** Wildform. Wasser und Licht erreichen durch die Abstände beide Blattkämme. Starker Sandtransport füllt die Kerben und scheuert junges Gewebe ab.
+- [Einzelbild: Orelvara-Quergrünspange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Flora/SYV-FL26_orelvara_quergruenspange.webp)

@@ -216,3 +216,37 @@ Gebundene Rotation: offener rötlicher Tagseitenozean, Dämmerung und Nachteis. 
 - [Einzelbild: Kieswiegenmutter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA27_kieswiegenmutter.webp)
 
 
+## YSM-FA28 · Aelun-Wirbelohr
+
+- **Größe und Nische:** 22–45 cm; schwächerer Seitenstrom am Rand nährstoffreicher Aelun-Strömungen im Tagseitenmeer.
+- **Körperbau und Fortbewegung:** Eine leicht hochkant schwimmende, seitlich flache Masse aus dunklem weinrotem Gewebe trägt zwei breite, liegende, seitlich offene, eingerollte Führohren sowie einen einzelnen hellen schmalen Schwimmlappen am Bauch. Zwischen den Führohren stehen zwei eng sitzende schwarze Linsen über einer tastenden gefalteten Lippe.
+- **Nahrung, ökologische Rolle und Grenze:** Richtet sich mit den Führohren zum Wasserstrom aus und fängt kleine Schwebetiere. Hohe Turbulenz überdeckt die seitlichen Drucksignale.
+- [Einzelbild: Aelun-Wirbelohr](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA28_aelun_wirbelohr.webp)
+
+## YSM-FA29 · Eisschrägling mit Tastfahne
+
+- **Größe und Nische:** 15–32 cm; raues Untereis an dunklen, sauerstoffreich umströmten Rinnen.
+- **Körperbau und Fortbewegung:** Ein stark schräg hängender stumpf viereckiger Leib greift mit einem breiten nach oben gerichteten Vorderkissen und zwei kleinen hinteren Spreizzehen ans Eis. An seiner freien unteren Stirn sitzen zwei untereinander versetzte Fühlgrübchen und ein langer elastischer Wangenlappen mit schmal zulaufender Spitze.
+- **Nahrung, ökologische Rolle und Grenze:** Versetzt sich kurz zwischen Rauflächen, um winzigen Aufwuchs abzustreifen. Glatte neue Eisdecken geben den Spreizzehen keinen Halt.
+- [Einzelbild: Eisschrägling mit Tastfahne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA29_eisschraegling_mit_tastfahne.webp)
+
+## YSM-FA30 · Schlotrand-Zangenschieber
+
+- **Größe und Nische:** 0,40–0,72 m; festes Geröll in seitlichen Mischströmen lichtloser Tiefseeschlote.
+- **Körperbau und Fortbewegung:** Ein niedrig aufgewölbter dreilappiger Rumpf ruht auf zwei sichtbaren fleischigen breit ausladenden Kufen. Vorn klappen zwei kurze übereinander liegende, leicht einwärts gezähnte Greifleisten wie ein Zangenkiefer zusammen. Ein schmales bernsteinfarbenes Sensorfeld sitzt an der seitlichen Kieferbasis.
+- **Nahrung, ökologische Rolle und Grenze:** Öffnet dünne Ablagerungen am Schlotrand und nimmt den Aufwuchs darunter auf. Im heißen Hauptstrom verliert der Organismus für den Vortrieb wichtige flexible Kufen.
+- [Einzelbild: Schlotrand-Zangenschieber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA30_schlotrand_zangenschieber.webp)
+
+## YSM-FA31 · Dämmerstrom-Narbenschwimmer
+
+- **Größe und Nische:** 0,55–0,92 m; freie Wassersäule im Dämmerungsozean knapp außerhalb des Eisschattens.
+- **Körperbau und Fortbewegung:** Ein langer offener, leicht nach unten durchhängender Bogen verbindet zwei unterschiedlich große Gewebehöcker. Nur am großen Höcker setzt eine dicke, aufrechte dreieckige Schlagplatte nach hinten an. Am kleineren vorderen Ende sitzen drei ungleich große schwach reflektierende Sinneslinsen über einer feinen Narbe am Mundsaum.
+- **Nahrung, ökologische Rolle und Grenze:** Erzeugt Vortrieb durch kurze Schläge der einzelnen Platte. Meidet stark geschichtete Scherströmungen, in denen der durchhängende Bogen unruhig rollt.
+- [Einzelbild: Dämmerstrom-Narbenschwimmer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA31_daemmerstrom_narbenschwimmer.webp)
+
+## YSM-FA32 · Nachttiefen-Kammenker
+
+- **Größe und Nische:** 29–51 cm; lichtlose nächtliche Grenzschicht über sandigen Kuppen des Ozeanbodens.
+- **Körperbau und Fortbewegung:** Ein niedriger hellvioletter Kammrücken sitzt auf zwei tief nach vorn geführten Schrittschlaufen. Ein dicker stumpfer Fächer über der kurzen, kleinen Maulzone leitet Sediment vom Paar kleiner heller Leuchtpunkte am Kopf weg. Die letzte hintere Flanke hängt frei ohne Schwanz oder Bein.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt lose Nahrungsreste zwischen den Schlaufen an; der Fächer hält grobe Teilchen vom Maul. Auf lockerem Feinschlamm sinken die Schlaufen ein.
+- [Einzelbild: Nachttiefen-Kammenker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA32_nachttiefen_kammenker.webp)

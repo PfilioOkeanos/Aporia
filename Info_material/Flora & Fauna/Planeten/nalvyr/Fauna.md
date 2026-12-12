@@ -223,3 +223,39 @@ Tessalstrudelfäßler
 - **Körperbau und Fortbewegung:** Drei muskulöse, stark nach innen gebogene Füße umschließen junge Äste unter einem schmalen, senkrecht orientierten, grüngrauen Rumpf. Auf dem Rumpf sitzt ein langer dünner ausziehbarer Dorn; eine rosafarbene Schiebehülse um den Dorn stützt ihn am Pflanzengewebe.
 - **Nahrung, ökologische Rolle und Grenze:** Entnimmt Mark aus abgebrochenen Zweigen. Wächst der Dorn nach Splitterschäden nach, muss das Tier vorübergehend weiches Falllaub auslesen. Unverletzte Rinde durchstößt es nicht.
 - [Einzelbild: Velar-Markzieher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Fauna/NAL-FA26_velar_markzieher.webp)
+
+
+## NAL-FA27 · Ishkar-Schneesaumkauer
+
+- **Größe und Nische:** 33–57 cm | windgeschützte Rinnen in Ishkars kalten Grassteppen.
+- **Körperbau und Fortbewegung:** Ein tiefliegender geschwungener Leib trägt kurzen dichten Winterpelz nur am Bauchsaum. Zwei vordere Gelenkfüße schieben Streu beiseite; zwei niedrigere Hinterfüße stemmen quer. Neben zwei hellen Linsen liegt eine seitlich ausfahrbare Schneidplatte.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Schneidet mit der Platte feuchte Wurzelsprossen frei. In tiefem Schnee reichen die kurzen Füße nicht bis zum festen Boden.
+- [Einzelbild: Ishkar-Schneesaumkauer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Fauna/NAL-FA27_ishkar_schneesaumkauer.webp)
+
+## NAL-FA28 · Elarin-Flachlippenlot
+
+- **Größe und Nische:** 22–37 cm | dicht über festem Deltaboden bei ruhigen Seitenströmungen.
+- **Körperbau und Fortbewegung:** Ein senkrecht abgeflachter Körper hat unten eine schmale Drucksohle und oben zwei bogenförmig gebogene, kurze Steuerzungen. Über der aufgefalteten Bauchlippe sitzt seitlich ein kleines Auge. Die breite Lippe streicht über Schluff.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Nimmt vorübertreibende organische Partikel mit der Bauchlippe auf. Abgeriebene Lippenränder können langsam nachwachsen; bis dahin sinkt der Ertrag.
+- [Einzelbild: Elarin-Flachlippenlot](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Fauna/NAL-FA28_elarin_flachlippenlot.webp)
+
+## NAL-FA29 · Tessal-Klappenflitzer
+
+- **Größe und Nische:** 17–30 cm | Wasserfilm über festen Felsleisten in Tessals Lagunen.
+- **Körperbau und Fortbewegung:** Vier kurze, kantig gebeugte Füße tragen einen fast rechteckigen, ledernen Rumpf. Auf einer Flanke liegt eine breite, durchscheinende Verschlussklappe; unter ihr sitzt neben einem dunklen Auge ein kleiner rauer Fanghaken.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Öffnet die Klappe seitlich zum flachen Wasserfilm und schnappt mit dem Haken nach kleinen Tieren. Bei Wellen rollen die kurzen Füße weg.
+- [Einzelbild: Tessal-Klappenflitzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Fauna/NAL-FA29_tessal_klappenflitzer.webp)
+
+## NAL-FA30 · Sareth-Schulterdreher
+
+- **Größe und Nische:** 24–41 cm | fester Geröllschutt oberhalb Sareth-Quellrinnen.
+- **Körperbau und Fortbewegung:** Ein abgeknickter länglicher Rumpf trägt vorn zwei paarig spreizende Fußscheiben. Hinten liegt ein einzelnes deutlich abgesetztes Stützpolster. Zwei Augen in einer flachen Stirnnaht und ein senkrechter Presskiefer bleiben beim Drehen dicht über dem Boden.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Presst Bruchstücke alter Fruchthüllen auf und frisst die jungen Sprosse. Bei lockerer Asche rutschen die Fußscheiben seitlich weg.
+- [Einzelbild: Sareth-Schulterdreher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Fauna/NAL-FA30_sareth_schulterdreher.webp)
+
+## NAL-FA31 · Nemor-Spaltsohle
+
+- **Größe und Nische:** 30–48 cm | im klaren Wasser an Felsnischen eines Nemor-Auftriebsgebiets.
+- **Körperbau und Fortbewegung:** Zwei lange niedrige Körperlappen ziehen zu getrennten Sohlstreifen aus. Vorn verbindet sie ein kurzer muskulöser Steg; über ihm sitzt ein dunkles Auge am Rand einer feinporigen Mundscheibe.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Spreizt beide Sohlen gegen gegenüberliegende Steinkanten und nimmt vorbeiströmende Schwebstoffe auf. Auf breiten glatten Felsflächen kann es sich nicht feststemmen.
+- [Einzelbild: Nemor-Spaltsohle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Fauna/NAL-FA31_nemor_spaltsohle.webp)

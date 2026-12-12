@@ -178,3 +178,39 @@ Kleiner Mond Nalvyrs mit 0,14 g; Archiv etwa 6 °C, 0,8 bar N₂/O₂. Lange Ste
 - **Körperbau und Wuchs:** Zwei dicke nahezu bodengleiche Hauptstränge greifen getrennt in den Boden. Dazwischen gabeln sich flache, biegsame Flechtblätter zu breiten, unregelmäßig versetzten Y-Verbindungen statt einer geschlossenen Decke.
 - **Ökologische Rolle und Grenze:** Kulturform, Lore-Entwurf: Gravanten könnten die seitlichen Flechtblätter für leicht reparierbare Erosionsnetze ernten. Ungepflegte Beete verlieren bei tiefer Verdichtung die tragenden Stränge.
 - [Einzelbild: Trittmaschen-Bast](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL21_trittmaschen_bast.webp)
+
+
+## ORI-FL22 · Nebelterrassen-Pollenwippe
+
+- **Größe und Nische:** 0,46–0,85 m | lichtoffene Leestufen der Nebelterrassen.
+- **Körperbau und Wuchs:** Ein breiter Wurzelsockel trägt einen seitlich geknickten Stängel mit zwei kleinen blauen Blattbändern. Oben sitzt eine offene karminrote Blütenspreite, in deren gelben Faserleisten der Pollen liegt.
+- **Ökologische Rolle und Grenze:** In windstillen Nebelpausen hebt sich die Spreite und gibt die Faserleisten frei. In tief beschatteten Stufen bilden sich keine Blüten.
+- [Einzelbild: Nebelterrassen-Pollenwippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL22_nebelterrassen_pollenwippe.webp)
+
+## ORI-FL23 · Wanderfeld-Sprossmosaik
+
+- **Größe und Nische:** 0,18–0,42 m | unbefahrene Ränder der Ewigen Wanderfelder.
+- **Körperbau und Wuchs:** Ein niedriger hellvioletter Wurzelstamm zieht sich flach über den Boden. An dünnen, getrennten Blattstielen sitzen türkisfarbene Rautenblätter mit Öffnungen. Kurze aprikosenfarbene Büschel wachsen an eigenen Seitentrieben unterhalb der Blattplatten.
+- **Ökologische Rolle und Grenze:** Getrennte Blattansätze lassen Luft und Regen zwischen den Platten durch. Seitentriebe erschließen nach leichter Verschüttung angrenzende Bodenstellen.
+- [Einzelbild: Wanderfeld-Sprossmosaik](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL23_wanderfeld_sprossmosaik.webp)
+
+## ORI-FL24 · Spiegelufer-Tropfenklaue
+
+- **Größe und Nische:** 0,34–0,71 m | nasse Kiesflächen am Rand des Spiegelbeckens.
+- **Körperbau und Wuchs:** Aus einer türkisen Wurzelgabel wächst ein gebogener gemeinsamer Stängel. Zwei kurze Seitenstiele tragen je eine leuchtend orange Spangenfrucht. Die reifere ist geöffnet; in ihrer inneren Naht sitzen helle Samen.
+- **Ökologische Rolle und Grenze:** Bei steigendem Pegel lösen sich die Samen im Ufersaum. Junge Wurzeln bleiben empfindlich gegen dauerhaften Wellenschlag.
+- [Einzelbild: Spiegelufer-Tropfenklaue](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL24_spiegelufer_tropfenklaue.webp)
+
+## ORI-FL25 · Knochenbogen-Fensterseide
+
+- **Größe und Nische:** 0,61–1,1 m | lichtoffene Risse alter mineralisierter Skelettbögen.
+- **Körperbau und Wuchs:** Ein schlanker dunkelroter Spross entspringt aus faserigen Haftwurzeln am Altknochen. Eine einzelne lachsfarbene Blattfläche ist tief eingekerbt und zieht sich auf zwei unterschiedlich langen Seiten nach oben. Am Innenrand stehen feine tiefblaue Blütenleisten.
+- **Ökologische Rolle und Grenze:** Die offene Kerbe lässt Wind durch und schützt die Ansätze. Die Art nutzt verwitterte Unterlagen und wächst nicht auf lebenden Gravanten.
+- [Einzelbild: Knochenbogen-Fensterseide](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL25_knochenbogen_fensterseide.webp)
+
+## ORI-FL26 · Tiefenbruch-Wärmekrone
+
+- **Größe und Nische:** 0,31–0,59 m | mäßig warme, helle Randfugen der Tiefenbrüche.
+- **Körperbau und Wuchs:** Ein kurzes violettes Stämmchen trägt ein seitlich abstehendes grünes Speicherblatt. Ein davon getrennter, waagerechter Blütentrieb besitzt knallgelbe, geschlitzte seitliche Blütenschalen; alle Ansätze stehen außerhalb der nassen Fuge.
+- **Ökologische Rolle und Grenze:** Die Blüten benutzen die warme Randluft. Dauernder Kontakt mit mineralreichem Quellwasser schädigt das Wurzelgewebe.
+- [Einzelbild: Tiefenbruch-Wärmekrone](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL26_tiefenbruch_waermekrone.webp)

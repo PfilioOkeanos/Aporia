@@ -228,3 +228,39 @@ Prismensackpicker
 - **Körperbau und Fortbewegung:** Ein glatter, dunkelpetrolfarbener, backsteinförmiger Rumpf trägt drei kurze rote, knöchern gerippte Keile rückenseitig und eine breite Faltlippe nur an der Unterseite des vorderen Endes.
 - **Nahrung, ökologische Rolle und Grenze:** Rollt sich seitlich in eine wachsende Welle, um verdriftende Kleintiere mit der Faltlippe abzufangen. Die Technik funktioniert nur in flachem Wasser und scheitert bei hohem Brecher.
 - [Einzelbild: Flutwender](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nerath/Fauna/NRT-FA26_flutwender.webp)
+
+
+## NRT-FA27 · Nebelrücken-Wärmwangen
+
+- **Größe und Nische:** 31–49 cm | kühle feuchte Waldhänge der Nebelrücken, zwischen niedrigen Zweigen über Waldboden.
+- **Körperbau und Fortbewegung:** Vier kurze eckige nackte Greiffüße mit sichtbar breiten handartigen Ballen. Der flache abgerundete Rumpf hat dichtes trockenes braungraues Fell bis an die breiten Wangen; zwei versenkte dunkle Augen und ein weiches seitlich aufklappendes Kaupolster bleiben sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Klettert von Ast zu Ast und öffnet trockene Samenhüllen mit dem Kaupolster. Das Fell hält ruhende Tiere warm, aber nicht bei längerem Untertauchen.
+- [Einzelbild: Nebelrücken-Wärmwangen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nerath/Fauna/NRT-FA27_nebelruecken_waermwangen.webp)
+
+## NRT-FA28 · Sielrand-Treppenbeißer
+
+- **Größe und Nische:** 18–36 cm | stufig abgetragene Brackwasserrinnen im Silven-Becken.
+- **Körperbau und Fortbewegung:** Drei stummelartige, gegliederte Standfortsätze sind oben zu sehen, wenn der schmale, leicht gewölbte Körper seitlich auf einer Sedimentwand haftet. Unter dem einzigen großen Stirnauge stehen zwei kurze waagerechte übereinander liegende Schabkiefer.
+- **Nahrung, ökologische Rolle und Grenze:** Kann bei fallender Tide den Biofilm oberhalb der Wasserlinie abtragen. Beim Ablösen bleibt stets ein zweites Standpolster am Sediment.
+- [Einzelbild: Sielrand-Treppenbeißer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nerath/Fauna/NRT-FA28_sielrand_treppenbeisser.webp)
+
+## NRT-FA29 · Varkal-Gegenstromlöffler
+
+- **Größe und Nische:** 0,46–0,82 m | klares Wasser knapp oberhalb von Basaltkanten in strömungsreichen Varkal-Buchten.
+- **Körperbau und Fortbewegung:** Ein massiv verdickter asymmetrischer Vorderkörper trägt zwei kleine tiefe Augen und einen langen breiten Unterkiefer mit feiner Siebkante. Der Hinterkörper besteht aus einem seitlich eingedrehten Muskelblatt, das die Position quer zur Strömung hält.
+- **Nahrung, ökologische Rolle und Grenze:** Filtert kleine Nahrungspartikel oberhalb des Basalts; im schlickigen Stillwasser setzt sich die Siebkante zu.
+- [Einzelbild: Varkal-Gegenstromlöffler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nerath/Fauna/NRT-FA29_varkal_gegenstromloeffler.webp)
+
+## NRT-FA30 · Sickerufer-Doppelhorcher
+
+- **Größe und Nische:** 22–41 cm | gut beschattete Süßwassersicker an älteren Varkal-Inseln.
+- **Körperbau und Fortbewegung:** Niedriger Leib mit genau sechs rund abgedichteten Laufbeinansätzen und kleinen breiten Sohlen. Zwei weiche runde Hörscheiben sitzen unterschiedlich hoch seitlich am Kopf. Ein flacher, hellbrauner Quetschmund öffnet sich senkrecht mitten zwischen den kleinen Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Ortung kurzer Stoßwellen im Gestein hilft, kleine Sedimenttiere zu finden; bei anhaltender starker Brandung ist das Signal nicht mehr klar.
+- [Einzelbild: Sickerufer-Doppelhorcher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nerath/Fauna/NRT-FA30_sickerufer_doppelhorcher.webp)
+
+## NRT-FA31 · Schlickrand-Faltzunge
+
+- **Größe und Nische:** 9–18 cm | dünner periodischer Wasserfilm in erhöhten Mulden der Schalenmarschen.
+- **Körperbau und Fortbewegung:** Ein kurzer flacher ovaler Leib zieht sich auf zwei breiten wellenförmig arbeitenden, dicht anliegenden Bauchbändern vorwärts. Vorn sitzen zwei kleine, tief gestellte Augen oberhalb einer seitwärts breit aus der Mundfalte ragenden gerippten Fresszunge.
+- **Nahrung, ökologische Rolle und Grenze:** Die Zunge streicht Sedimentkörnchen quer zur Kriechrichtung ab. Das Tier bleibt in feuchten Mulden und vertrocknet auf offenen Inselrücken rasch.
+- [Einzelbild: Schlickrand-Faltzunge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nerath/Fauna/NRT-FA31_schlickrand_faltzunge.webp)

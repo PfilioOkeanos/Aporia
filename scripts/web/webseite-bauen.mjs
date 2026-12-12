@@ -1,8 +1,9 @@
 // Webfassung bauen · erzeugt _site/ (Repo Aporia) und _medien/ (Repo Aporia-Medien) für GitHub Pages (Aufruf: node scripts/web/webseite-bauen.mjs)
-// Die Medienseiten der Spezies samt Bildern, Audio und Video kommen nach _medien/ – siehe medien-aufteilen.mjs.
+// Die Medienseiten der Spezies samt Bildern und Video kommen nach _medien/, Audio, Flora-&-Fauna- und Himmelskörper-Bilder in eigene Repos (_sounds/, _flora/, _himmel/) – siehe ZUSATZ und medien-aufteilen.mjs.
 // Das Repo bleibt unverändert; _site enthält eine verkleinerte, veröffentlichbare Kopie:
 //   - PNG → WebP (max. 1.400 px, Transparenz bleibt), große JPG/WebP verkleinert
-//   - WAV → MP3 (ffmpeg; ohne ffmpeg bleiben die WAV-Dateien erhalten)
+//   - WAV → MP3 (ffmpeg; ohne ffmpeg bleiben die WAV-Dateien erhalten). Liegt schon eine MP3 daneben
+//     (scripts/web/sounds-mp3.mjs, WAV nur lokal), wird diese genommen.
 //   - Verweise in HTML/CSS/JS/JSON werden auf die neuen Endungen umgeschrieben
 //   - Prüft Gesamtgröße (GitHub-Pages-Grenze 1 GB) und alle lokalen Verweise (Groß-/Kleinschreibung)
 // Benötigt: npm install --no-save sharp   (in der GitHub Action automatisch)
@@ -10,11 +11,14 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { medienAufteilen } from "./medien-aufteilen.mjs";
+import { medienAufteilen, AUDIO } from "./medien-aufteilen.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const ZIEL = path.join(ROOT, "_site");
 const MAX_PX = 1400, QUALITAET = 70, GRENZE = 1000 * 1024 * 1024;
+// Flora & Fauna: Katalogkarten und Dialog brauchen keine 1.400 px – kleiner und auch schon ab 60 KB neu komprimiert
+const KLEIN = /^assets\/bilder\/Flora & Fauna\//, KLEIN_PX = 1000, KLEIN_AB = 60 * 1024;
+const px = (r) => KLEIN.test(r) ? KLEIN_PX : MAX_PX;
 const QUELLEN = ["index.html", "Menüs", "inhalte", "assets", "Info_material"];
 // 3D-Modelle (assets/Modelle, FBX über Git LFS) kommen mit – sie landen mit den Medienseiten in _medien/.
 // FBX außerhalb von assets/Modelle bleibt ausgeschlossen (Arbeitsdateien).
@@ -55,23 +59,25 @@ for (const r of dateien) {
         png++;
         aufgaben.push(async () => {
             const aus = ziel(r.replace(/\.png$/i, ".webp")); sicher(aus);
-            try { await sharp(quelle, { limitInputPixels: false }).rotate().resize({ width: MAX_PX, height: MAX_PX, fit: "inside", withoutEnlargement: true }).webp({ quality: QUALITAET, effort: 4 }).toFile(aus); }
+            try { await sharp(quelle, { limitInputPixels: false }).rotate().resize({ width: px(r), height: px(r), fit: "inside", withoutEnlargement: true }).webp({ quality: QUALITAET, effort: 4 }).toFile(aus); }
             catch (e) { console.warn("PNG nicht umwandelbar, Kopie:", r, e.message); fs.copyFileSync(quelle, ziel(r)); }
         });
-    } else if (/\.webp$/i.test(r) && fs.statSync(quelle).size > 300 * 1024) {
+    } else if (/\.webp$/i.test(r) && fs.statSync(quelle).size > (KLEIN.test(r) ? KLEIN_AB : 300 * 1024)) {
         jpg++;
         aufgaben.push(async () => {
             const aus = ziel(r); sicher(aus);
-            try { await sharp(quelle, { limitInputPixels: false }).resize({ width: MAX_PX, height: MAX_PX, fit: "inside", withoutEnlargement: true }).webp({ quality: QUALITAET + 2 }).toFile(aus); }
+            try { await sharp(quelle, { limitInputPixels: false }).resize({ width: px(r), height: px(r), fit: "inside", withoutEnlargement: true }).webp({ quality: QUALITAET + 2 }).toFile(aus); }
             catch { fs.copyFileSync(quelle, aus); }
         });
     } else if (/\.jpe?g$/i.test(r) && fs.statSync(quelle).size > 250 * 1024) {
         jpg++;
         aufgaben.push(async () => {
             const aus = ziel(r); sicher(aus);
-            try { await sharp(quelle, { limitInputPixels: false }).rotate().resize({ width: MAX_PX, height: MAX_PX, fit: "inside", withoutEnlargement: true }).jpeg({ quality: 78, mozjpeg: true }).toFile(aus); }
+            try { await sharp(quelle, { limitInputPixels: false }).rotate().resize({ width: px(r), height: px(r), fit: "inside", withoutEnlargement: true }).jpeg({ quality: 78, mozjpeg: true }).toFile(aus); }
             catch { fs.copyFileSync(quelle, aus); }
         });
+    } else if (/\.wav$/i.test(r) && fs.existsSync(quelle.replace(/\.wav$/i, ".mp3"))) {
+        // MP3 aus sounds-mp3.mjs liegt daneben (die WAV ist nur das lokale Original) – die MP3 wird unten kopiert
     } else if (ffmpeg && /\.wav$/i.test(r)) {
         wav++;
         const aus = ziel(r.replace(/\.wav$/i, ".mp3")); sicher(aus);
@@ -138,12 +144,27 @@ fs.writeFileSync(path.join(ZIEL, "robots.txt"), "User-agent: *\nDisallow: /\n");
 // Ohne Aufteilung: MEDIEN_AUFTEILEN=nein node scripts/web/webseite-bauen.mjs
 const MEDIEN_ZIEL = path.join(ROOT, "_medien");
 const MEDIEN_BASIS = (process.env.MEDIEN_BASE ?? "/Aporia-Medien/").replace(/\/?$/, "/");
+// Zusatzseiten: reine Dateiordner in eigenen Repos (je eigene Pages-Seite mit eigenem 1-GB-Kontingent).
+// Repo-Name über <KENNUNG>_REPO änderbar, abschalten mit <KENNUNG>_AUFTEILEN=nein (die Dateien bleiben dann, wo sie sind).
+// Der Workflow (.github/workflows/pages.yml) schiebt jeden Ordner mit dem passenden Secret ins Repo.
 const aufteilen = process.env.MEDIEN_AUFTEILEN !== "nein";
-if (aufteilen) medienAufteilen({ ziel: ZIEL, medienZiel: MEDIEN_ZIEL, basis: BASIS, medienBasis: MEDIEN_BASIS });
+const ZUSATZ = [
+    { kennung: "SOUNDS", name: "Sounds-Seite", ordner: "_sounds", repo: "aporia_sounds", kurz: "[Sounds] ", inhalt: "alle Sounds und die Musik (Audiodateien unter assets/)",
+      nimmt: (r) => r.startsWith("assets/") && AUDIO.test(r) },
+    { kennung: "FLORA", name: "Flora-&-Fauna-Seite", ordner: "_flora", repo: "aporia_flora", kurz: "[Flora] ", inhalt: "die Bilder von Flora & Fauna (assets/bilder/Flora & Fauna/)",
+      nimmt: (r) => r.startsWith("assets/bilder/Flora & Fauna/") },
+    { kennung: "HIMMEL", name: "Himmelskörper-Seite", ordner: "_himmel", repo: "aporia_himmelskoerper", kurz: "[Himmel] ", inhalt: "die Bilder der Himmelskörper (assets/bilder/Himmelskörper/)",
+      nimmt: (r) => r.startsWith("assets/bilder/Himmelskörper/") },
+].map((z) => { const repo = process.env[z.kennung + "_REPO"] ?? z.repo; return { ...z, repo, ziel: path.join(ROOT, z.ordner), basis: "/" + repo + "/", aktiv: aufteilen && process.env[z.kennung + "_AUFTEILEN"] !== "nein" }; });
+const zusatz = ZUSATZ.filter((z) => z.aktiv);
+if (aufteilen) medienAufteilen({ ziel: ZIEL, medienZiel: MEDIEN_ZIEL, basis: BASIS, medienBasis: MEDIEN_BASIS, zusatz });
 else fs.rmSync(MEDIEN_ZIEL, { recursive: true, force: true });
+for (const z of ZUSATZ) if (!z.aktiv) fs.rmSync(z.ziel, { recursive: true, force: true });
+// Repo-Namen für den Workflow (GitHub Actions liest $GITHUB_ENV)
+if (process.env.GITHUB_ENV) fs.appendFileSync(process.env.GITHUB_ENV, ZUSATZ.map((z) => `${z.kennung}_REPO=${z.repo}\n`).join(""));
 
 // ---------- 5. Größe prüfen ----------
-const SEITEN = [{ name: "Hauptseite (_site)", wurzel: ZIEL, basis: BASIS }, ...(aufteilen ? [{ name: "Medienseite (_medien)", wurzel: MEDIEN_ZIEL, basis: MEDIEN_BASIS }] : [])];
+const SEITEN = [{ name: "Hauptseite (_site)", wurzel: ZIEL, basis: BASIS }, ...(aufteilen ? [{ name: "Medienseite (_medien)", wurzel: MEDIEN_ZIEL, basis: MEDIEN_BASIS, kurz: "[Medien] " }] : []), ...zusatz.map((z) => ({ name: `${z.name} (${z.ordner})`, wurzel: z.ziel, basis: z.basis, kurz: z.kurz }))];
 for (const s of SEITEN) {
     s.liste = walk(s.wurzel);
     s.groesse = s.liste.reduce((n, p) => n + fs.statSync(p).size, 0);
@@ -178,7 +199,7 @@ for (const s of SEITEN) for (const p of s.liste) {
                 ziel = decodeURIComponent(u.startsWith(seite.basis) ? u.slice(seite.basis.length) : u.slice(1)).normalize("NFC");
             } else ziel = path.posix.normalize(path.posix.join(path.posix.dirname(rel), decodeURIComponent(u))).normalize("NFC");
         } catch { continue; }
-        if (ziel.startsWith("..") || !gibt(seite, ziel)) defekt.set(`${s === SEITEN[0] ? "" : "[Medien] "}${rel} → ${u}`, true);
+        if (ziel.startsWith("..") || !gibt(seite, ziel)) defekt.set(`${s.kurz ?? ""}${rel} → ${u}`, true);
     }
 }
 if (defekt.size) {
@@ -189,4 +210,4 @@ if (defekt.size) {
 let zuGross = false;
 for (const s of SEITEN) if (s.groesse > GRENZE) { zuGross = true; console.error(`\nFEHLER: ${s.name} ist ${(s.groesse / 1048576).toFixed(0)} MB groß – GitHub Pages erlaubt höchstens 1 GB.`); }
 if (zuGross) process.exit(1);
-console.log(`\nFertig: _site/ ist bereit für GitHub Pages${aufteilen ? ", _medien/ für das Repo Aporia-Medien" : ""}.`);
+console.log(`\nFertig: _site/ ist bereit für GitHub Pages${aufteilen ? ", _medien/ für das Repo Aporia-Medien" : ""}${zusatz.map((z) => `, ${z.ordner}/ für das Repo ${z.repo}`).join("")}.`);

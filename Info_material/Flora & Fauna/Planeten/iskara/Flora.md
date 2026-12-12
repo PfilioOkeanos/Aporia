@@ -177,3 +177,39 @@ Etwa 12 °C, 1,3 bar N₂/O₂; Silikatwelt mit gewöhnlicher kohlenstoffbasiert
 - **Körperbau und Wuchs:** Zwei ineinander gewachsene flache Wurzelfersen tragen einen kurzen, quer aufsteigenden dunklen Stamm. An seiner schrägen Oberkante stehen hautdünne grüne Fiedertriebe nur in bogenförmigen Ausschnitten des alten Holzes.
 - **Ökologische Rolle und Grenze:** Verjüngt seine lichtnutzenden Flächen entlang eines vor Wind geschützten Randes. Kein Bewuchs aktiver mineralischer Denknetze; auf brüchigem, losem Schutt kippt der Wurzelfuß.
 - [Einzelbild: Othun-Rindensteg](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iskara/Flora/ISK-FL21_othun_rindensteg.webp)
+
+
+## ISK-FL22 · Silan-Salzschuppenlot
+
+- **Größe und Nische:** 14–22 cm; trockenfallende, helle Randterrassen des Silan-Salzmeers.
+- **Körperbau und Wuchs:** Ein einzelner aufrechter, flach gedrückter brauner Gewebestiel trägt genau drei breite, asymmetrisch versetzte, senkrechte Schwinglaschen. An den freien Spitzen sitzen papiermatte Salzschuppen, die grüne Blattinnenseite ist glatt und wachsig.
+- **Ökologische Rolle und Grenze:** Beim Trocknen lösen sich alte Schuppen von der Spitze. Die Pflanzen bleiben auf kurze Spritzwasserphasen angewiesen; dauerhafter Salzüberstau schädigt den Fuß.
+- [Einzelbild: Silan-Salzschuppenlot](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iskara/Flora/ISK-FL22_silan_salzschuppenlot.webp)
+
+## ISK-FL23 · Othun-Rindenauge
+
+- **Größe und Nische:** 8–16 cm; helle, feuchte Felsfüße am äußeren Rand der Neun Becken von Othun.
+- **Körperbau und Wuchs:** Ein niedriger, verzweigter Rindenfuß trägt ein einziges aufrechtes grünes Ovalblatt. Das Blatt ist glatt, seine Mitte deutlich geadert; eine dunkle fleischige Falte umfasst es auf einer Seite und zieht sich im trockenen Zustand zusammen.
+- **Ökologische Rolle und Grenze:** Der augenähnliche Eindruck entsteht durch den Kontrast der Gewebe. Die Falte verringert die Verdunstung bei Trockenheit, sie dient nicht der Wahrnehmung.
+- [Einzelbild: Othun-Rindenauge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iskara/Flora/ISK-FL23_othun_rindenauge.webp)
+
+## ISK-FL24 · Vahr-Sintertakt
+
+- **Größe und Nische:** 26–44 cm; sonnenhelle Gesteinsrippen am äußeren Vahr-Kluftrand.
+- **Körperbau und Wuchs:** Ein Spross liegt wie eine einzige breite Pflanzenlitze flach am Stein. Von der Litze reichen vier unterschiedlich hohe grüne Einzelflächen steil in Licht; jede bildet einen stumpfen Winkel mit rauem grauem Oberrand und feinwachsiger Innenseite.
+- **Ökologische Rolle und Grenze:** Steht außerhalb der heißen Austritte und wächst über älteren Mineralablagerungen. In stetig von heißem Wasser getroffenen Rinnen bleibt keine lebende Litze.
+- [Einzelbild: Vahr-Sintertakt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iskara/Flora/ISK-FL24_vahr_sintertakt.webp)
+
+## ISK-FL25 · Schwarzterrassen-Flügelkeim
+
+- **Größe und Nische:** 6–13 cm; trocknere, zeitweise schneefreie poröse Basaltstufen im kühlen Hochland.
+- **Körperbau und Wuchs:** Eine kompakte braune Keimknolle ist zur Hälfte freigelegt und trägt einen einzelnen großen, waagerechten und geflügelten Blattkörper. Zwei porige schwarze Stützbänder ragen unter den breiten Wurzelfuß; nur die dünne grüne Blattfläche wirkt seidig.
+- **Ökologische Rolle und Grenze:** Die dunklen Stützbänder halten auf offenem Basalt. Auf losem Staub fehlt der kleine Kapillarkontakt zu Mineralfeuchte.
+- [Einzelbild: Schwarzterrassen-Flügelkeim](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iskara/Flora/ISK-FL25_schwarzterrassen_fluegelkeim.webp)
+
+## ISK-FL26 · Eryth-Kalksaumleiter
+
+- **Größe und Nische:** 19–38 cm; schwach mineralisierte, lichtreiche flache Randsäume der Quellbecken am Eryth-Graben.
+- **Körperbau und Wuchs:** Zwei dicke, keilförmig zueinander geneigte Blattkämme sitzen an einem einzeln verwurzelten rötlichen Sockel. Jeder Kamm endet in stark unterschiedlich langen, beweglichen Lichtlappen; die porösen weißlichen Ansätze bleiben unbeweglich.
+- **Ökologische Rolle und Grenze:** Die Blattlappen neigen sich im Rückstrom, während die festeren Ansätze den Austrieb stützen. Nicht in heißen Austrittskanälen.
+- [Einzelbild: Eryth-Kalksaumleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iskara/Flora/ISK-FL26_eryth_kalksaumleiter.webp)

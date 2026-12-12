@@ -234,3 +234,39 @@ Beckenoberhautfalter
 - **Körperbau und Fortbewegung:** Ein kahler, fast halbkugeliger Rumpf sitzt über drei voneinander getrennten Gruppen kurzer breiter Zehen. Die vorderen Segmente krallen gleichzeitig an, dann dreht das Tier den Körper ruckartig seitwärts.
 - **Nahrung, ökologische Rolle und Grenze:** Wildform. Der kurze Drehschub schiebt losen Staub beiseite und legt vertrocknete Keimkapseln offen; auf festem Gestein kann es das Manöver nicht zum Fressen einsetzen.
 - [Einzelbild: Sandkuppelzwirner](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA27_sandkuppelzwirner.webp)
+
+
+## DOR-FA28 · Basalt-Schulterflauscher
+
+- **Größe und Nische:** 0,38–0,61 m | kühle trockene Nischen oberhalb der Schwarzen Terrassen.
+- **Körperbau und Fortbewegung:** Der flache blaugraue Leib steht auf vier weit auseinandergesetzten Knickbeinen. Kurzes dichtes Fell liegt nur auf zwei getrennten Schulterpolstern; zwei kleine Augen sitzen über der breiten, gekerbten Mundkante.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt kleine Bodentiere zwischen Basaltschuppen. Die bloßen Sohlen haften auf trockenen Stufen; nasse Trittflächen meidet es.
+- [Einzelbild: Basalt-Schulterflauscher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA28_basalt_schulterflauscher.webp)
+
+## DOR-FA29 · Thermalbogen-Faltkiem
+
+- **Größe und Nische:** 44–67 cm | unter Wasser an flachen, warmen Felsrinnen am Rand der Perlmuttbecken.
+- **Körperbau und Fortbewegung:** Ein dunkelvioletter Körper steht quer zur Strömung. Auf seiner freien Flanke setzen verschieden hohe gerippte Gewebefalten an; breite Füße verankern ihn im Kies. Eine rötliche Sieblippe liegt an seinem tieferen Ende.
+- **Nahrung, ökologische Rolle und Grenze:** Leitet Feinpartikel über den Saum der Sieblippe zum Mund. Bei starken Strömungsstößen zieht es sich zwischen dicht stehende Steine zurück.
+- [Einzelbild: Thermalbogen-Faltkiem](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA29_thermalbogen_faltkiem.webp)
+
+## DOR-FA30 · Quarz-Dornschneuzer
+
+- **Größe und Nische:** 0,21–0,38 m | flache Quarzschuttmulden am Rand der Weißen Quarzmeere.
+- **Körperbau und Fortbewegung:** Ein niedriger keilförmiger Körper bewegt sich auf geknickten Schubfüßen. Die breite helle Oberlippe ist in zwei kurze Schaufeln zerlegt; die kleinen Sehfelder liegen geschützt darüber.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt lockeren Quarzgrus auseinander und liest darunter Nahrung auf. Die Art kann keine Gänge in festen Quarz graben.
+- [Einzelbild: Quarz-Dornschneuzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA30_quarz_dornschneuzer.webp)
+
+## DOR-FA31 · Frostspalt-Kreuzsohler
+
+- **Größe und Nische:** 0,48–0,79 m | windberuhigte Bruchzonen mit fleckigem Eis und freiem Fels.
+- **Körperbau und Fortbewegung:** Der schräg aufgerichtete Körper besitzt drei voneinander abgesetzte Knorpelsäulen, die über Eck auf weichen Trittkreuzen stehen. Ein kleiner sichtbarer Mund sitzt tief unter zwei wulstigen Sehfeldern. Die matte Oberkante wird in kalten Nischen durch dichtes Gewebe isoliert.
+- **Nahrung, ökologische Rolle und Grenze:** Versetzt je zwei Sohlen nacheinander und tastet Bruchränder nach Pflanzengewebe ab. Lockeres Eis trägt das Tier nicht.
+- [Einzelbild: Frostspalt-Kreuzsohler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA31_frostspalt_kreuzsohler.webp)
+
+## DOR-FA32 · Rinnensaum-Spiegelpicker
+
+- **Größe und Nische:** 0,26–0,45 m | spritzwasserfeuchte Felskanten über den Türkisadern.
+- **Körperbau und Fortbewegung:** Vorn trägt ein dunkelroter hochgewölbter Leib einen flachen waagerechten Tastschirm. Unter seiner Kante liegt getrennt eine kurze U-förmige Fresslippe. Niedrige Klemmfüße halten die Flanken fest.
+- **Nahrung, ökologische Rolle und Grenze:** Pflückt Kleinstnahrung von feuchten Filmflächen. Für echte Schwimmstrecken fehlen dem Tier tragende Schwimmflächen.
+- [Einzelbild: Rinnensaum-Spiegelpicker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA32_rinnensaum_spiegelpicker.webp)

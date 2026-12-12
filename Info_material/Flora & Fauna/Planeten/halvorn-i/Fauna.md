@@ -228,3 +228,39 @@ Schlotkrümmer
 - **Körperbau und Fortbewegung:** Ein dünner flach dreilappiger ockergelber Rumpf ruht auf einer einzigen breiten violetten Sohle. Nur am hinteren Lappen hebt sich altes trockenes Gewebe in mehreren dünnen, übereinanderstehenden Streifen ab.
 - **Nahrung, ökologische Rolle und Grenze:** Streift in Feuchtephasen abgestorbenen Aufwuchs ab. Die ausgedünnte, überlappende Außenhaut löst sich dann in kurzen Streifen und hinterlässt kleine organische Häutchen; tagsüber ruht das Tier unter festen Felslippen.
 - [Einzelbild: Tauhautschäler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA26_tauhautschaeler.webp)
+
+
+## HAL-FA27 · Hochland-Muldenpelzer
+
+- **Größe und Nische:** 27–42 cm; kühle Randmulden der schwarzen Mineralplateaus.
+- **Körperbau und Fortbewegung:** Ein flachovaler Rumpf mit dichter grauer Unterwolle ruht auf zwei seitlich weit abgeknickten Beinpaaren. Ein niedriger kahler Vorderkeil trägt zwei dunkle Augen über einem kleinen zweilappigen Schnabel. Brust und Beine bleiben nackt; auf dem Rücken sträuben sich einzelne längere Härchen.
+- **Nahrung, ökologische Rolle und Grenze:** Knackt trockene Fruchtkapseln in kühlen Felsmulden. Das Fell schützt auf kaltem Basalt, eignet sich aber nicht für glühend heiße Freiflächen.
+- [Einzelbild: Hochland-Muldenpelzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA27_hochland_muldenpelzer.webp)
+
+## HAL-FA28 · Salzrand-Muldenstampfer
+
+- **Größe und Nische:** 40–62 cm; verfestigte Trockenränder der wandernden Salzmeere.
+- **Körperbau und Fortbewegung:** Zwei dicke, senkrechte Vorderbeine sind über Knickgelenke sichtbar mit einem schmalen hohen Torso verbunden. Hinten dient ein einziges federndes, seitlich abgesetztes Stützbein als Anschlag. Unter einer flachen Stirn mit drei Lichtgruben sitzt ein langer, biegsamer Rüssel mit verschließbarer Schöpföffnung.
+- **Nahrung, ökologische Rolle und Grenze:** Drückt weiche Salzkrusten ein und schöpft die feuchten organischen Einlagen heraus. Auf unterspülten Salzkrusten trägt der Boden das Tier nicht.
+- [Einzelbild: Salzrand-Muldenstampfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA28_salzrand_muldenstampfer.webp)
+
+## HAL-FA29 · Schluchten-Echostirner
+
+- **Größe und Nische:** 17–30 cm; abgeschirmte Nischen in den singenden Schluchten.
+- **Körperbau und Fortbewegung:** Ein kompaktes eiförmiges Bruststück sitzt unter einer dünnen seitlich gefalteten Stirnschale. Ein helles Einzelauge liegt etwas seitlich am unteren Schalenrand; darunter öffnet sich ein rundes Mundrohr. Zwei sichtbare Beinpaare greifen kurz unter dem Schwerpunkt am Fels; die Stirnschale berührt den Boden nicht.
+- **Nahrung, ökologische Rolle und Grenze:** Das Tier ortet kleine Insekten nach kurzen Klicks. An den lautesten Windkanten verdeckt das Umgebungsgeräusch die feinen Rückläufe.
+- [Einzelbild: Schluchten-Echostirner](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA29_schluchten_echostirner.webp)
+
+## HAL-FA30 · Gewölbe-Drehkiemer
+
+- **Größe und Nische:** 32–47 cm; strömungsarme Randzonen in den natürlichen Wassergewölben.
+- **Körperbau und Fortbewegung:** Am kurzen, beidseitig abgeflachten Rumpf sitzt ein seitlich versetztes, spiralförmig eingerolltes Schwimmband. Es pulsiert offen und dreht das Tier langsam gegen die Strömung. Auf der Gegenseite stehen zwei seitlich gesetzte Augen direkt hinter einer flachen Raspelplatte; beide Bereiche bleiben vom Band getrennt.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet Kleinaufwuchs an feuchten Felsvorsprüngen unter der Wasserlinie. Es schwimmt nicht kräftig genug für die Einläufe der Quellen.
+- [Einzelbild: Gewölbe-Drehkiemer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA30_gewoelbe_drehkiemer.webp)
+
+## HAL-FA31 · Nebeltal-Kapselheber
+
+- **Größe und Nische:** 21–34 cm; bodennah zwischen rauen Steinblöcken der Nebeltäler.
+- **Körperbau und Fortbewegung:** Der pummelige keilförmige Leib sitzt vorn auf zwei getrennten Laufpranken. Eine breite, sich nach hinten verjüngende Heckplatte liegt am Boden; bei trockenem Kies zieht sie den Körper nach. Unter einer Stirn mit zwei hellen Seitenaugen wächst ein zweigelenkiger Schöpflöffel aus der unteren Mundlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt leichte, aufgeweichte Fruchthüllen zur Mundspalte und schluckt die Reste. In dickem Schlamm verstopft der kurze Löffelschlitz.
+- [Einzelbild: Nebeltal-Kapselheber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA31_nebeltal_kapselheber.webp)

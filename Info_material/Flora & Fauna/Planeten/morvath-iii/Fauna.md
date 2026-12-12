@@ -234,3 +234,39 @@ Schlotgabelwacht
 - **Körperbau und Fortbewegung:** Ein steil gestellter, dunkelroter länglicher dreieckiger Rumpf trägt ventral zwei getrennte, faltige durchscheinende bernsteinfarbene Brutkammern. Zwei kleine dunkle Muskelwülste am unteren Rand dienen zum feinen Steuern.
 - **Nahrung, ökologische Rolle und Grenze:** Trägt Nachwuchs über dem Bodengrund und nutzt frisch aufsteigende Kleinteilchen. Leichte Trübung erschwert die Nahrungssuche; bei starker Strömung zieht er sich in ruhige Tiefenrinnen zurück.
 - [Einzelbild: Glimmglasbrüter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/morvath-iii/Fauna/MOR-FA27_glimmglasbrueter.webp)
+
+
+## MOR-FA28 · Schelfsteg-Unterkieferer
+
+- **Größe und Nische:** 34–62 cm | locker geschichteter Basalt am kalten Tiefseeschelf.
+- **Körperbau und Fortbewegung:** Ein rechteckiger, flacher Rücken über vier kräftigen Beinecken. Die sichtbaren Gelenke führen nach außen und dann steil hinab zu stumpfen Trittkissen. Zwei winzige Augen sitzen tief in der Vorderkante, darunter zieht eine fleischige tief ausgezogene Unterlippe Sediment entlang.
+- **Nahrung, ökologische Rolle und Grenze:** Walzt die oberste Detritusschicht gegen eine breite Mundplatte; schlammiger Untergrund bietet den Trittkissen zu wenig Halt.
+- [Einzelbild: Schelfsteg-Unterkieferer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/morvath-iii/Fauna/MOR-FA28_schelfsteg_unterkieferer.webp)
+
+## MOR-FA29 · Wasserfalz-Klemmspäher
+
+- **Größe und Nische:** 37–69 cm | enges kaltes Freiwasser vor Eishängen.
+- **Körperbau und Fortbewegung:** Dünner, schräg aufgerichteter flach-ovaler Körper. An der Hinterkante schiebt eine breite S-förmige Muskelmembran; an der Vorderkante sitzen zwei gegeneinander schließende fleischige Fanglippen und unmittelbar dahinter ein sichtbares schwarzes Auge.
+- **Nahrung, ökologische Rolle und Grenze:** Schließt die Lippen um frei schwimmende Beute; bei turbulentem Wasser verliert es die fein eingestellte Schräglage.
+- [Einzelbild: Wasserfalz-Klemmspäher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/morvath-iii/Fauna/MOR-FA29_wasserfalz_klemmspaeher.webp)
+
+## MOR-FA30 · Solekehle-Stelzenpaar
+
+- **Größe und Nische:** 22–45 cm | fester mineralischer Terrassenrand oberhalb kalter Sole.
+- **Körperbau und Fortbewegung:** Ein kurzer rund gewölbter Leib mit rauen Kalkschuppen trägt genau zwei seitlich außen ansetzende, geknickte Stelzen mit breiten elastischen Sohlen. Leicht versetzte Augen liegen oberhalb einer seitwärts aufgeklappten, glatten Mundschale mit breiten stumpfen Siebzähnen.
+- **Nahrung, ökologische Rolle und Grenze:** Schreitet langsam auf festem Untergrund und senkt die Mundschale in planktonreiche Rückströmung; die dichte Sole meidet es.
+- [Einzelbild: Solekehle-Stelzenpaar](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/morvath-iii/Fauna/MOR-FA30_solekehle_stelzenpaar.webp)
+
+## MOR-FA31 · Kragenstupser
+
+- **Größe und Nische:** 12–24 cm | kühle Wasserschicht unter stabiler Eiskruste.
+- **Körperbau und Fortbewegung:** Zwei ungleiche runde Rumpfpolster liegen übereinander. Ein einziger umlaufender, niedriger Mantelkragen pumpt das Wasser nach hinten. Vorn hebt sich zwischen zwei bernsteinfarbenen Augen ein kurzer stumpfer Röhrenmund.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt kleine Partikelaggregate aus dem Wasser; der weiche Kragen kann den Körper nicht gegen starke Strömung halten.
+- [Einzelbild: Kragenstupser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/morvath-iii/Fauna/MOR-FA31_kragenstupser.webp)
+
+## MOR-FA32 · Driftfleck-Schalenfädelnager
+
+- **Größe und Nische:** 6–15 cm | quellferner Boden mit kleinen treibenden Schalenresten.
+- **Körperbau und Fortbewegung:** Schmaler flachspindeliger Leib mit zwei hintereinander sitzenden Gruppen schwach gerippter Bauchhaftflächen. Aus der sichtbaren stumpfen Kopfstirn ragt ein heller, dünner Fresslöffel, der unter eine einzelne leere Schale fädelt. Eine flache seitliche Augenlinse dient zur Nahorientierung.
+- **Nahrung, ökologische Rolle und Grenze:** Raspelt verwertbare Beläge von der Schalenunterseite ab; kann gerade, schwerere Steine nicht umdrehen.
+- [Einzelbild: Driftfleck-Schalenfädelnager](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/morvath-iii/Fauna/MOR-FA32_driftfleck_schalenfaedelnager.webp)

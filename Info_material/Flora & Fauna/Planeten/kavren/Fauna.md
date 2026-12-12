@@ -209,3 +209,39 @@ Etwa −65 °C global; 1,25 bar N₂/O₂, 0,6 % CO₂ im Archiv. Natürliche Bi
 - **Körperbau und Fortbewegung:** Keilförmiges dunkelgrünes Tier mit einer einzelnen breiten, fächerförmig gerippten kupferbraunen Muskelklappe am unteren Ende. Zwei feine seitliche Haftfäden und das schmale obere Ende halten es am Stein.
 - **Nahrung, ökologische Rolle und Grenze:** Sammelt lockere Nahrungskörner aus Benetzungsfilmen. Durch Einklappen der großen Muskelkante gelangen sie an die Unterseite. Trockene Steine tragen die Haftansätze nicht.
 - [Einzelbild: Wandkornheber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA26_wandkornheber.webp)
+
+
+## KAV-FA27 · Serrix-Kinnpelzlauscher
+
+- **Größe und Nische:** 28–42 cm; windgeschützte, zeitweise schneefreie Hochlandnischen an wärmeren Felsspalten.
+- **Körperbau und Fortbewegung:** Ein rundlicher, nach hinten spitz zulaufender Leib trägt cremefarbenes Fell unter Kinn und Hals, nicht am Rücken. Zwei dunkle ovale Augen sitzen in der nackten rostgrauen Stirn über einem kurzen Mundsaum. Zwei dicke Kniehebel gehen seitlich ab; zwei kurze Bauchhaken geben zusätzlich Halt.
+- **Nahrung, ökologische Rolle und Grenze:** Horcht am Fels und liest Kleintiere aus warmen Fugen. Bleibt bei Sturm unter trockenen Überhängen; ohne lokale Wärmeinseln reicht die Isolation nicht.
+- [Einzelbild: Serrix-Kinnpelzlauscher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA27_serrix_kinnpelzlauscher.webp)
+
+## KAV-FA28 · Rhekal-Breitspaltwühler
+
+- **Größe und Nische:** 26–38 cm; feuchte mineralreiche weiche Sedimentbänke im Tiefenbogen.
+- **Körperbau und Fortbewegung:** Ein weicher, breiter grauvioletter Leib trägt an der Vorderseite zwei senkrechte, dünne Kupferlippen. Auf deren Außenseiten liegen drei ungleich hohe Sensornoppen. Vier stämmige, waagerechte Schubarme schieben von außen gegen Lehm.
+- **Nahrung, ökologische Rolle und Grenze:** Drückt die Vorderlippen auseinander und öffnet kurze Schlitze auf der Suche nach weichen Kleintieren. Hartes Gestein kann er nicht aufbrechen.
+- [Einzelbild: Rhekal-Breitspaltwühler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA28_rhekal_breitspaltwuehler.webp)
+
+## KAV-FA29 · Kelvras-Haubenheber
+
+- **Größe und Nische:** 33–49 cm; am kühlen Außenrand von warmen Quellbecken.
+- **Körperbau und Fortbewegung:** Ein schlankes beigefarbenes Tier trägt vorn eine aufgestellte flexible dunkle Haube. Darunter sind zwei schlitzförmige Augen und ein sehr breiter heller Mundsaum. Zwei ausklappbare Rückenarme und eine flache Bauchsohle heben den Körper bei der Hindernisüberwindung an.
+- **Nahrung, ökologische Rolle und Grenze:** Nimmt Aufwuchs von flachen Steinen auf und klappt die Arme beim Durchkriechen enger Uferspalten zusammen. Bei starker Strömung verliert die Bauchsohle Halt.
+- [Einzelbild: Kelvras-Haubenheber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA29_kelvras_haubenheber.webp)
+
+## KAV-FA30 · Orelth-Kreuzsegelweider
+
+- **Größe und Nische:** 40–60 cm; tiefere, klare Abschnitte unter Orelths Eisrand.
+- **Körperbau und Fortbewegung:** Der hochkant abgeflachte, blaugraue Leib trägt zwei verschieden große Flossen, die ein offenes, schiefes Kreuz bilden. Zwei helle Seitenaugen liegen vorn am Kopf oberhalb eines kleinen, blattförmigen Unterkiefers.
+- **Nahrung, ökologische Rolle und Grenze:** Steuert mit kleinen gegenläufigen Flossenschlägen über kalte Unterwasserkanten und frisst weichen Aufwuchs. Kann nicht gegen rasche Abflüsse anschwimmen.
+- [Einzelbild: Orelth-Kreuzsegelweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA30_orelth_kreuzsegelweider.webp)
+
+## KAV-FA31 · Namar-Kornstiefler
+
+- **Größe und Nische:** 16–24 cm; frostgeschützte Rinnen in natürlichen Basaltterrassen.
+- **Körperbau und Fortbewegung:** Ein steifer flacher, bernsteinbrauner Rumpf ruht auf zwei hohen seitlichen Röhrenbeinen. Das Vorderende bildet eine schräg gestellte breite Rückenmaske mit zwei kleinen schwarzen Augen unter stumpfen seitlichen Vorsprüngen.
+- **Nahrung, ökologische Rolle und Grenze:** Zupft feuchte Nährreste aus Poren und schwingt mit flachen Sohlen über kurze Felsrinnen. Bei trockenem Staub verkleben die Sohlen.
+- [Einzelbild: Namar-Kornstiefler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA31_namar_kornstiefler.webp)

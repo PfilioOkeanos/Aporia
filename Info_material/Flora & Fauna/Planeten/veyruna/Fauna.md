@@ -213,3 +213,39 @@
 - **Körperbau und Fortbewegung:** Der flache Leib besteht aus einer einzigen breiten milchig violetten S-Kurve. Entlang der Unterkanten kontrahieren kurze blasse Muskelstege, während der obere Rücken glatt bleibt.
 - **Nahrung, ökologische Rolle und Grenze:** Zieht seitlich über lockeren Grund und nimmt oberflächliche Biofilme ab. In grobem Geröll können die Innenstege keinen gleichmäßigen Tritt bilden.
 - [Einzelbild: Sohlenmäander](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA27_sohlenmaeander.webp)
+
+
+## VEY-FA28 · Leewoll-Kieselknopf
+
+- **Größe und Nische:** 12–18 cm; kühle Felsnischen auf der windabgewandten Seite der Mirael-Bögen, oberhalb der Spritzwasserzone.
+- **Körperbau und Fortbewegung:** Ein flacher, rautenförmiger Leib trägt kurze wollige Rückenfasern. Zwei blanke, seitwärts angeordnete Doppelzehenpaare greifen Kies. In der dunklen Gesichtsmulde sitzen zwei leuchtbraune Augen über einem kleinen abgeflachten Löffelmaul.
+- **Nahrung, ökologische Rolle und Grenze:** Sucht kleine Wirbellose zwischen trockenen Kieseln. Nasse Fasern isolieren schlecht; bei Sturm bleibt es in einer trockenen Felsnische.
+- [Einzelbild: Leewoll-Kieselknopf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA28_leewoll_kieselknopf.webp)
+
+## VEY-FA29 · Brackkies-Dreieckläufer
+
+- **Größe und Nische:** 16–25 cm; knapp über dem flachen Wasserstand in Höhlen der Mirael-Bögen.
+- **Körperbau und Fortbewegung:** Zwei blassgraue kräftige Vorderglieder tragen einen hohen, oben breiten und nach unten schmalen Rumpf; ein kurzer einzelner mittiger Hinterhaken zieht nach. Zwei ungleiche dunkle Augen liegen schräg übereinander, das kleine Maul seitlich darunter.
+- **Nahrung, ökologische Rolle und Grenze:** Schreitet über festes Geröll und frisst Aufwuchs an der wechselnden Wasserlinie. Auf schlammigem Grund sinkt der Hinterhaken ein.
+- [Einzelbild: Brackkies-Dreieckläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA29_brackkies_dreiecklaeufer.webp)
+
+## VEY-FA30 · Wellenchor-Tastsegel
+
+- **Größe und Nische:** 38–65 cm; mäßig bewegtes Freiwasser vor der Talarküste.
+- **Körperbau und Fortbewegung:** Der dreikantige flache Rumpf zieht dreimal übereinander gestaffelte, kurze seitliche Schwimmhäute durch das Wasser. Ein dünner fleischiger Kiel am stumpfen Kopf schwingt im Druckwechsel; je Seite sitzt ein kleines Silberauge unter dem Ansatz.
+- **Nahrung, ökologische Rolle und Grenze:** Positioniert sich mit den seitlichen Schwimmhäuten vor einzelnen Rückströmungen und erbeutet längliche Kleintiere. Starker Schwebstoff setzt sich am Tastkiel fest.
+- [Einzelbild: Wellenchor-Tastsegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA30_wellenchor_tastsegel.webp)
+
+## VEY-FA31 · Khavyr-Klanglast
+
+- **Größe und Nische:** 30–48 cm; trockene Felsplatten der Khavyr-Hochländer.
+- **Körperbau und Fortbewegung:** Vier abgespreizte Beine mit breiten Trittflächen sitzen unter drei kantigen, verwachsenen Rückenleisten. Ein einzelner violetter Stützpfeiler unter dem Bauch wird beim Horchen aufgesetzt. Vorne liegen zwei weit getrennte Augen an einem kupferfarbenen Gewebeband über der schmalen Mundlinie.
+- **Nahrung, ökologische Rolle und Grenze:** Liest feine Bodenschwingungen und vermutet so Beute in flachen Fugen. Lockere Steine dämpfen diese Signale.
+- [Einzelbild: Khavyr-Klanglast](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA31_khavyr_klanglast.webp)
+
+## VEY-FA32 · Norrat-Schubmanschette
+
+- **Größe und Nische:** 18–32 cm; geschützte Geröllnischen am Übergang zum tieferen Norrat-Becken.
+- **Körperbau und Fortbewegung:** Am hinteren Ende des schmalen Körpers sitzt eine halbkreisförmige, durchbrochene Manschette mit mehreren kurzen weichen Tastzipfeln. Vorn liegt der tief angesetzte, breite Kopf fast am Boden; kleine Augenflecken sitzen beidseits über der geraden Unterlippe. Zwei kurze Seitenfalten drücken gegen das Geröll.
+- **Nahrung, ökologische Rolle und Grenze:** Setzt rückwärts in Verstecke zurück und prüft mit der Manschette, ob der Durchlass frei ist. Frisst Kleintiere an den Mündungen, meidet tiefen Schlamm.
+- [Einzelbild: Norrat-Schubmanschette](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA32_norrat_schubmanschette.webp)

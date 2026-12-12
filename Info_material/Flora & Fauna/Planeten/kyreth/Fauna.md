@@ -231,3 +231,39 @@ Kapselwachtler
 - **Körperbau und Fortbewegung:** Ein nach vorn gekipptes, hochstehendes dunkelolives Gewebeoval läuft unten in einen einzigen breiten, mehrlappigen Standfuß. Vorn reicht ein langer, in stumpfem Winkel geknickter Tastfortsatz bis zum Boden.
 - **Nahrung, ökologische Rolle und Grenze:** Wildform. Prüft den Kies am Ende des Tastfortsatzes über schwache Kontaktsignale und zieht kleine Tiere aus den Poren. Entlädt sich nicht aktiv; in Störfeldern an der Gewitterkante orientiert es sich nur über Berührung.
 - [Einzelbild: Kieslot-Sondierer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA27_kieslot_sondierer.webp)
+
+
+## KYR-FA28 · Steinkante-Kragenläufer
+
+- **Größe und Nische:** 31–50 cm | kühle schattige Randlagen trockener Mineralrücken nach Regen.
+- **Körperbau und Fortbewegung:** Ein kurzer fast senkrechter Rumpf ruht mit zwei großen, breit gespreizten Schrittschuhen auf breiten nackten Ballen. Dichtes kurzfloriges Fell schützt nur die weit ausladenden seitlichen Wangenwülste . Zwei dunkle Augen sehen zwischen den Wülsten schräg nach vorn; ein kleiner stumpfer Hakenkiefer klappt seitwärts auf.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt trocknende Pflanzenreste an und weidet freigelegte Beläge. Auf stark nassem Schiefer haftet sein Fuß schlechter.
+- [Einzelbild: Steinkante-Kragenläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA28_steinkante_kragenlaeufer.webp)
+
+## KYR-FA29 · Schluffsohlen-Dreiklaucher
+
+- **Größe und Nische:** 20–46 cm | feuchtes tragfähiges Sediment auf trocknenden Signalinseln der Flutwechsel-Ebenen.
+- **Körperbau und Fortbewegung:** Der flach tropfenförmige Leib ruht auf drei kurzen steifen kräftigen Fußhebeln, zwei längs an einer Flanke und einer weit außen am Gegenrand. Vorn sitzt eine flache rote geriefte Kauplatte oberhalb einer sehr kleinen Mundöffnung.
+- **Nahrung, ökologische Rolle und Grenze:** Fußpolster registrieren grobe Leitfähigkeitsgrenzen und helfen bei der Wegwahl; sie entladen sich nicht. Im Wasserschlick stimmt die Rückmeldung nicht mehr zuverlässig.
+- [Einzelbild: Schluffsohlen-Dreiklaucher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA29_schluffsohlen_dreiklaucher.webp)
+
+## KYR-FA30 · Sickerhaut-Winkelgreifer
+
+- **Größe und Nische:** 8–18 cm | zeitweise benetzte Kanten zwischen Bruchstücken an einer schattigen Uferplatte.
+- **Körperbau und Fortbewegung:** Ein kurzer gebogener Rumpf verbindet einen langen Seitengriff mit weicher L-förmiger Spitze und einen breiten Haftfuß am Bauch. Unter einer einzelnen hoch angesetzten Augenlinse klappt eine kleine, aus zwei quer gerillten Lippen gebildete Maulfalte nach unten.
+- **Nahrung, ökologische Rolle und Grenze:** Zieht sich durch enge Kanten, indem erst der Greifarm einhakt und dann der Bauchfuß nachzieht. Ohne lang genug feuchtes Gestein trocknet er aus.
+- [Einzelbild: Sickerhaut-Winkelgreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA30_sickerhaut_winkelgreifer.webp)
+
+## KYR-FA31 · Bachschulter-Kieselrohr
+
+- **Größe und Nische:** 24–42 cm | klares Wasser oberhalb festliegender Kiesel am dauerhaften Rand eines flachen Beckens.
+- **Körperbau und Fortbewegung:** Ein schräg liegender, ovaler weicher Rumpf trägt vorn eine asymmetrisch gebogene flache Vorderplatte. Unter ihr stößt ein sichtbares, im Ansatz breites Trink- und Fressrohr schräg abwärts. Ein einziger gekrümmter endständiger Muskelstreifen verschiebt die Körperlage im Wasser.
+- **Nahrung, ökologische Rolle und Grenze:** Das Rohr sammelt kleine organische Stückchen aus Kehrwasser. Bei viel Feinsediment ist die Organöffnung zu empfindlich.
+- [Einzelbild: Bachschulter-Kieselrohr](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA31_bachschulter_kieselrohr.webp)
+
+## KYR-FA32 · Mineralrücken-Schlitzfalter
+
+- **Größe und Nische:** 22–37 cm Spannweite | windarme Lücken am Fuß trockener Mineralrücken, oberhalb der Überflutung.
+- **Körperbau und Fortbewegung:** Ein kurzer kugeliger Hinterleib sitzt unter nur einer weit ausladenden, unregelmäßig rechteckigen Gleitmembran. Vor ihrem Ansatz liegen zwei besonders breite dunkle Nahaugen und ein asymmetrischer Kauschnabel. Zwei kurze, nebeneinander aufsetzende Hakenfüße tragen das Tier beim Absetzen.
+- **Nahrung, ökologische Rolle und Grenze:** Überquert kleine Risslücken mit kurzen Gleitsprüngen. Bei schweren Regentropfen bleiben Flugfläche und Augen über längere Zeit beeinträchtigt.
+- [Einzelbild: Mineralrücken-Schlitzfalter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA32_mineralruecken_schlitzfalter.webp)

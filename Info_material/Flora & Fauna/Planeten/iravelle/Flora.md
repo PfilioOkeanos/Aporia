@@ -178,3 +178,39 @@ Etwa 12 °C, 1,15 bar N₂/O₂, lange Nächte und geschützte Terrassensenken. 
 - **Körperbau und Wuchs:** Eine niedrige geschlossene, raugrüne Matte bildet am Wasserrand drei kurze fingerförmige Ausläufer. Deren äußerste Ränder werden bei Neuaustrieb hellrosa.
 - **Ökologische Rolle und Grenze:** Die Ausläufer besiedeln unbewachsenen feuchten Schluff. Bei rasch wechselndem Wasserstand brechen die jüngsten Ränder ab.
 - [Einzelbild: Stillbeckenfarbsaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Flora/IRA-FL21_stillbeckenfarbsaum.webp)
+
+
+## IRA-FL22 · Reifrad-Keilwurzel
+
+- **Größe und Nische:** 10–18 cm; helle Randnischen der polaren Küste, über dem Treibeis.
+- **Körperbau und Wuchs:** Drei unterschiedlich breite saftige Blattscheiben stehen hochkant fächerartig versetzt direkt auf einer Wurzelkehle. Die äußerste Scheibe ist hell umrandet und keilförmig eingeschnitten.
+- **Ökologische Rolle und Grenze:** Die Scheiben fangen seitliches Winterlicht an schneearmen Stellen. In länger bedecktem Boden bleibt nur der Wurzelstock erhalten.
+- [Einzelbild: Reifrad-Keilwurzel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Flora/IRA-FL22_reifrad_keilwurzel.webp)
+
+## IRA-FL23 · Sorel-Wippzunge
+
+- **Größe und Nische:** 27–41 cm; Böschungen knapp über den Sorel-Terrassenbecken.
+- **Körperbau und Wuchs:** Ein dunkelbrauner, breiter Wurzelsattel trägt einen einzigen schrägen Blattsteg. Am freien Ende liegen zwei übereinanderstehende kräftige blattartige Zungen, die ihre Abstände bei starker Austrocknung verändern.
+- **Ökologische Rolle und Grenze:** Bei Trockenheit legen sich die Zungen zum Schutz der jüngsten Triebe zusammen. Sie wirken wie ein beobachtendes Maul, reagieren jedoch nur auf den Wassergehalt.
+- [Einzelbild: Sorel-Wippzunge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Flora/IRA-FL23_sorel_wippzunge.webp)
+
+## IRA-FL24 · Warmspalt-Schirmfuge
+
+- **Größe und Nische:** 18–27 cm; helle Randfugen an mäßig warmen Sickerstellen der nördlichen Bruchfelder.
+- **Körperbau und Wuchs:** Aus einer sichtbaren glatten Quellwurzel wachsen zwei bräunliche flachgewölbte Schirme aus festem Blattgewebe. Sie stehen nicht übereinander, sondern stoßen seitlich fast aneinander; das junge grüne Gewebe sitzt in der schmalen Fuge.
+- **Ökologische Rolle und Grenze:** Die Schirme halten groben Sprühregen von zartem Neuaustrieb ab und leiten Wasser an die Wurzel. Heiße Quellaustritte verträgt die Pflanze nicht.
+- [Einzelbild: Warmspalt-Schirmfuge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Flora/IRA-FL24_warmspalt_schirmfuge.webp)
+
+## IRA-FL25 · Salzbacken-Ritzensaat
+
+- **Größe und Nische:** 7–15 cm; trockener, stellenweise salzhaltiger Boden im Binnenbecken.
+- **Körperbau und Wuchs:** Ein helles, bodennahes Paar wachshaltiger Blätter bildet zwei parallele längliche Keile. Dazwischen liegt ein dunkler waagerechter Samensteg mit wenigen unregelmäßig versetzten Öffnungen.
+- **Ökologische Rolle und Grenze:** Bei kurzem Regen quillt der Samensteg und gibt einzelne Keime in geschützte Bodenrisse frei. In tiefem Schatten bilden sich keine reifen Samen.
+- [Einzelbild: Salzbacken-Ritzensaat](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Flora/IRA-FL25_salzbacken_ritzensaat.webp)
+
+## IRA-FL26 · Avareth-Flutsaumnetz
+
+- **Größe und Nische:** 35–60 cm Spannweite; lichte gedämpfte Strömung der Flussmündungen an der Avareth-Küste.
+- **Körperbau und Wuchs:** Ein einzelner spindelförmiger Stamm mit deutlichem Haftfuß verzweigt sich in breite Stützrippen; zwischen den Rippen spannen sich viele kleine grüne Blattflächen mit offenen Lücken.
+- **Ökologische Rolle und Grenze:** Die offenen Lücken verringern den Druck bei Flut und lassen Sediment passieren. Dauerhaft trübes Wasser begrenzt das Wachstum.
+- [Einzelbild: Avareth-Flutsaumnetz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Flora/IRA-FL26_avareth_flutsaumnetz.webp)

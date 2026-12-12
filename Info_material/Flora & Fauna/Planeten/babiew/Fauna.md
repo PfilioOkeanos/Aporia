@@ -229,3 +229,39 @@ Schwadenwechsler
 - **Körperbau und Fortbewegung:** Ein gerader dunkelgrauer senkrechter Leib trägt mittig eine einzige in der Breite ausfaltbare, beigefarbene Bauchhaut. Unterhalb ragen zwei kurze, getrennte Paddel schräg nach hinten.
 - **Nahrung, ökologische Rolle und Grenze:** Wildform. Öffnet die Bauchhaut nur beim Absinken, bremst damit und weidet die haftende organische Tröpfchenfracht anschließend ab. Ohne erneuten Aufwind reicht die Bremse nicht zum Höhehalten.
 - [Einzelbild: Aufwind-Faltsack](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA27_aufwind_faltsack.webp)
+
+
+## BAB-FA28 · Driftsaum-Faltmaul
+
+- **Größe und Nische:** 22–45 cm | ruhige feuchte Rückströmung im Inneren langsam drehender Wolkenwirbel.
+- **Körperbau und Fortbewegung:** Ein rundlich abgeflachter Körper hat eine breite fest gefaltete Rückenfläche und unten an beiden Flanken je eine breite bewegliche Drucktasche. Das Maul sitzt in einem frei vorspringenden, fächerförmig gefalteten Unterkiefer unter zwei engstehenden dunklen Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Druckänderungen in den weichen Flankentaschen unterstützen kleine Richtungswechsel. Die Falten des Mauls halten treibende Nahrungsteilchen fest; große Turbulenzen überfordern die Korrektur.
+- [Einzelbild: Driftsaum-Faltmaul](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA28_driftsaum_faltmaul.webp)
+
+## BAB-FA29 · Wolkenweb-Querbeißer
+
+- **Größe und Nische:** 8–16 cm | breite, tragfähige Kreuzungen im Wolkenwebstuhl, abseits der zerrissenen Außenkante.
+- **Körperbau und Fortbewegung:** Ein gedrungener flacher Rumpf ruht auf vier kurzen gebeugten Greifbeinen, die versetzt zwei verschiedene Wirtsfäden umfassen. Ein kleines seitlich herausragendes einzelnes Auge liegt direkt neben einem quergestellten, sehr kurzen Scherenmaul.
+- **Nahrung, ökologische Rolle und Grenze:** Schneidet lockere organische Ablagerungen vom Bewuchs, ohne intakte Tragfasern zu durchtrennen. Ohne genügend stabile Fäden kann er sich nicht halten.
+- [Einzelbild: Wolkenweb-Querbeißer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA29_wolkenweb_querbeisser.webp)
+
+## BAB-FA30 · Scherkante-Lotfischer
+
+- **Größe und Nische:** 32–64 cm | schmaler trockener Aufwind mit wenig Tröpfchen, unterhalb einer helleren Luftschicht.
+- **Körperbau und Fortbewegung:** Ein aufrechter kurzer Muskelstamm trägt oben eine einzelne glatte Auftriebsschulter, die weit zu einer Seite ragt. Am unteren Ende setzt ein breites schwärzliches Bremsblatt in Gegenrichtung an. Am Vorderteil liegt ein größeres zylindrisch gefasstes Auge seitlich versetzt über einer kurzen weichen Schnauze mit zwei unterschiedlich hohen Mundrändern.
+- **Nahrung, ökologische Rolle und Grenze:** Bremst auf der Stelle, um wenige größere treibende Nahrungspartikel zu greifen; bei zu feuchter Luft beschwert Niederschlag das Bremsblatt.
+- [Einzelbild: Scherkante-Lotfischer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA30_scherkante_lotfischer.webp)
+
+## BAB-FA31 · Rückwirbel-Flachseilfresser
+
+- **Größe und Nische:** 16–29 cm | trockene schwache Rückströmung zwischen zwei breiten Aufwinden.
+- **Körperbau und Fortbewegung:** Ein sehr kurzer seitlich abgeplatteter bernsteinfarbener Körper hat links einen breiten frei stehenden, auf sich zurückgebogenen Muskellappen und rechts eine schmalere kantige Dämpffläche. Mittig verläuft ein einziges kurzes, feines, am Ende nach innen gebogenes Fressseil.
+- **Nahrung, ökologische Rolle und Grenze:** Schwenkt das bewegliche Fressseil gegen die Luft und sammelt anhaftende Flocken. Bei schweren Tropfen zieht es sich an das Maul zurück und muss trockeneres Gas erreichen.
+- [Einzelbild: Rückwirbel-Flachseilfresser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA31_rueckwirbel_flachseilfresser.webp)
+
+## BAB-FA32 · Lichtschacht-Brutschild
+
+- **Größe und Nische:** 37–58 cm | strömungsberuhigte Zone unter einem oberen, hellen Wolkenschacht.
+- **Körperbau und Fortbewegung:** Ein breiter, waagerecht liegender, zweilappiger dunkler Leib trägt am äußeren Ende eines Lappens eine seitlich herausragende raue Brutleiste mit wenigen eingelassenen hellen Kapseln. Zwei kurze Muskelpaddel sitzen unter der Brutleiste. Das Gesicht liegt schräg unter dem gegenüberliegenden Lappen: ein dunkles Auge und eine kleine doppelflügelige Fresslippe.
+- **Nahrung, ökologische Rolle und Grenze:** Die Brutplatte schützt wenige eingelassene Kapseln vor kräftigem Luftstrom; Paddel gleichen langsame seitliche Drift aus. Starke Scherung gefährdet die Brut.
+- [Einzelbild: Lichtschacht-Brutschild](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA32_lichtschacht_brutschild.webp)

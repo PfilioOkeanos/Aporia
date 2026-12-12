@@ -175,3 +175,39 @@ Kühlgemäßigte Gewässerwelt, Archivmittel etwa 8 °C, 1,4 g, 1,8 bar, 80 % St
 - **Körperbau und Wuchs:** Ein niedriger hellbrauner rissiger Spross liegt auf weiten Haftwurzeln. Auf der Oberseite stehen in ungleichen Abständen dicke aufrechte kirschfarbene Hülsen, jede mit nur einer leeren Längsspalte.
 - **Ökologische Rolle und Grenze:** Lose Hülsengewebe liefern Biomasse für die Versorgungsbecken; nach der Ernte bleibt der Wurzelspross. An frei durchströmten steilen Beckenrändern werden junge Hülsen vor der Reife abgerissen.
 - [Einzelbild: Schwemmerbsensteg](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/celeun-iii/Flora/CEL-FL22_schwemmerbsensteg.webp)
+
+
+## CEL-FL23 · Schmelzwasser-Kniesäule
+
+- **Größe und Nische:** 38–64 cm hoch; sonnige Kiesinseln, die kurz nach der Schneeschmelze vom Süßwasser umspült werden.
+- **Körperbau und Wuchs:** Ein gedrungener knieförmig versetzter Stamm entspringt drei freiliegenden knorrigen Zugwurzeln. Direkt über dem Knick sitzen zwei senkrechte, gefelderte Blattscheiben dicht am Stamm; oben endet er stumpf und blattlos.
+- **Ökologische Rolle und Grenze:** Die dicht am Stamm stehenden Blattscheiben bleiben über dem Spülwasser, ohne breite Angriffsfläche zu bieten. Wo die Strömung den Kies dauerhaft umlagert, reißt die Verankerung aus.
+- [Einzelbild: Schmelzwasser-Kniesäule](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/celeun-iii/Flora/CEL-FL23_schmelzwasser_kniesaeule.webp)
+
+## CEL-FL24 · Kalktraufe mit Saatfäden
+
+- **Größe und Nische:** 24–46 cm breit; helle Kalksimse im Spritzbereich flacher Wasserfälle.
+- **Körperbau und Wuchs:** Eine flache kalkgraue Haftzunge wächst waagerecht aus dem Sims. Außen ragt ein einziges quer gewelltes, weißgrünes Blatt vor. Aus dessen äußerem Rand hängen dünne, klar getrennte grüne Saatfäden.
+- **Ökologische Rolle und Grenze:** Die Blattwellen leiten Tropfen zu den frei hängenden Saatfäden, aus denen sich bei anhaltender Nässe Keime ablösen. Unter geschlossenem Wasserfilm ersticken die Saatfäden.
+- [Einzelbild: Kalktraufe mit Saatfäden](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/celeun-iii/Flora/CEL-FL24_kalktraufe_mit_saatfaeden.webp)
+
+## CEL-FL25 · Eisrand-Muldenflotte
+
+- **Größe und Nische:** 16–31 cm Durchmesser; sonnige ruhige Buchten mit aufbrechendem saisonalem Eis.
+- **Körperbau und Wuchs:** Ein frei schwimmender Verband aus drei breiten, ungleich geformten Luftkammern liegt nahezu flach auf dem Wasser. Eine einzige rotgrüne trichterförmige Blattmulde erhebt sich aus einer der Kammern; ein dunkler Faserbüschel hängt unter dem Verband.
+- **Ökologische Rolle und Grenze:** Die Luftkammern halten das Lichtblatt über dem kalten Wasser. Abgerissene Tochterkammern können in geschützten Buchten anwachsen; in offener Brandung zerlegt das Eis die Flotte.
+- [Einzelbild: Eisrand-Muldenflotte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/celeun-iii/Flora/CEL-FL25_eisrand_muldenflotte.webp)
+
+## CEL-FL26 · Sickerkammer-Spindelkette
+
+- **Größe und Nische:** 12–25 cm lang; dauerhaft nasse Kalkschächte knapp oberhalb eines unterirdischen Süßwasserlaufs.
+- **Körperbau und Wuchs:** Ein kurzer schräger, dichter Haftstrang entspringt einem stumpfen Wurzelpolster im Kalk. Daran hängen vier poröse, verschieden lange helle Gewebespindeln ohne Blätter. Kleine Lichtpunkte sitzen ausschließlich an den unteren Spindelenden.
+- **Ökologische Rolle und Grenze:** Die Pflanze lebt von organischen Einträgen, die von Gewebesymbionten für sie aufgeschlossen werden; die Lichtpunkte locken kleine Sporenüberträger an. In schnell durchspülten Schächten halten sich die Spindeln nicht.
+- [Einzelbild: Sickerkammer-Spindelkette](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/celeun-iii/Flora/CEL-FL26_sickerkammer_spindelkette.webp)
+
+## CEL-FL27 · Grundloch-Seidenpfropf
+
+- **Größe und Nische:** 21–42 cm breit; klare, ruhige flache Becken mit löchrigem, festem Untergrund.
+- **Körperbau und Wuchs:** Ein offenes, dunkelgrünes Gewebedach hängt knapp über einem lockeren Ring aus vier dicken Stützwurzeln. Unter dem Dach hängt eine einzige kontrastreiche ziegelrote Matte aus langen feinen Pflanzenfasern bis kurz über die Sedimentoberfläche.
+- **Ökologische Rolle und Grenze:** Die Fasermatte hält organische Flocken in der Nähe der Wurzeln fest. Der freie Spalt unter der Matte lässt Wasser weiterströmen; zu viel Sediment setzt den Spalt zu.
+- [Einzelbild: Grundloch-Seidenpfropf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/celeun-iii/Flora/CEL-FL27_grundloch_seidenpfropf.webp)

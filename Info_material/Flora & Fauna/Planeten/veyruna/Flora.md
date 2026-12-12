@@ -177,3 +177,39 @@
 - **Körperbau und Wuchs:** Ein erdbodennaher, brauner Knollenleib wächst in zwei stumpfe, ungleich hohe Sockel aus. Jeder Sockel endet oben in einem kurzen Büschel aus sehr schmalen, grünlich weißen Blattnadeln.
 - **Ökologische Rolle und Grenze:** Speichert Wasser bodennah und stellt bei Trockenheit den Blattwuchs ein. Belegt keine überfluteten Küstennischen.
 - [Einzelbild: Leewuchsbolzen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL22_leewuchsbolzen.webp)
+
+
+## VEY-FL23 · Brandungs-Kippvisier
+
+- **Größe und Nische:** 8–16 cm; helle Gezeitenterrassen der Talarküste.
+- **Körperbau und Wuchs:** An einem flachen gekielten Wurzelstock sitzen zwei langstielige grüne Blattlinsen vor einer niedrigen, rötlichen Schutzkante. Bei hartem Spritzwasser neigen sich beide Linsen zur Schutzkante.
+- **Ökologische Rolle und Grenze:** Die Blattlinsen kehren bei nachlassender Belastung ins Licht zurück. Ihre scheinbar wachsame Bewegung ist mechanisch; kein Sehen oder Bewusstsein.
+- [Einzelbild: Brandungs-Kippvisier](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL23_brandungs_kippvisier.webp)
+
+## VEY-FL24 · Norrat-Schlauchfeder
+
+- **Größe und Nische:** 24–45 cm; beleuchteter Schelf am Rand des Norrat-Beckens.
+- **Körperbau und Wuchs:** Eine waagerechte, geradlinige grüne Hauptachse treibt aus einem seitlichen Haftfuß aus. An ihr sitzen drei geschlossene grüne Blattschlingen mit jeweils freier Mitte; ihre Wände bestehen aus weichem Gewebe.
+- **Ökologische Rolle und Grenze:** Bei Strömungsdruck strecken sich die Schlingen, während ihr Querschnitt kleiner wird. Auf lichtarmen Tiefenstufen stockt das Wachstum.
+- [Einzelbild: Norrat-Schlauchfeder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL24_norrat_schlauchfeder.webp)
+
+## VEY-FL25 · Spalten-Kantenband
+
+- **Größe und Nische:** 12–20 cm; besonnte Flanken der Ihsarek-Spalten.
+- **Körperbau und Wuchs:** Aus einer tiefen, kurzen Haftwurzel steigen zwei ungleich lange, matte zweifarbige Blattfahnen direkt aus dem Fels. Ihre dicken weißlichen Säume liegen im spitzen Winkel übereinander, ohne sich zu berühren.
+- **Ökologische Rolle und Grenze:** Die geschützte Innenkante bleibt nach Sprühregen länger feucht als der Außenrand; dauerhaft dunkle Fugen sind ungeeignet.
+- [Einzelbild: Spalten-Kantenband](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL25_spalten_kantenband.webp)
+
+## VEY-FL26 · Mirael-Kammkolben
+
+- **Größe und Nische:** 18–32 cm; luftige Eingänge der Brackwasserhöhlen an den Mirael-Bögen.
+- **Körperbau und Wuchs:** Ein massiver, schräg hängender Kolben aus sandfarbenem Gewebe setzt mit flachen Wurzelfingern an der Wand an. Ein grüner dunkler Lamellenkamm liegt an seiner Unterseite, dem Höhleneingang zugewandt.
+- **Ökologische Rolle und Grenze:** Nutzt Streulicht und lagert bei salzigen Spritzern Salz an der äußeren alten Kolbenhaut ab. Ohne einfallendes Licht bleibt kein aktiver Kamm.
+- [Einzelbild: Mirael-Kammkolben](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL26_mirael_kammkolben.webp)
+
+## VEY-FL27 · Khavyr-Trommelkeim
+
+- **Größe und Nische:** 8–14 cm; kiesige, vergleichsweise trockene Khavyr-Hochländer.
+- **Körperbau und Wuchs:** Eine einzige flach am Boden verankerte Blattrolle wächst zu einer aufgerichteten, auf einer Seite offenen Halbschale. Ein kleiner rotbrauner Samenstempel hängt von der inneren Schalenkante und schlägt bei Böen sanft an.
+- **Ökologische Rolle und Grenze:** Bei Wind fallen einzelne Samen in Steinlücken. In feuchtem Lehm quillt die Halbschale auf und verteilt kaum noch Samen.
+- [Einzelbild: Khavyr-Trommelkeim](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL27_khavyr_trommelkeim.webp)

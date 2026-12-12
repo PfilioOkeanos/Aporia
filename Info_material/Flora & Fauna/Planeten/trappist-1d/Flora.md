@@ -172,3 +172,39 @@ APORIA-Modell: 8 °C, 1,35 bar N₂/O₂, gebundene Rotation, dunkelrote/violett
 - **Körperbau und Wuchs:** Ein glatter dunkelgrauer Fuß verankert sich auf Basalt. Darüber staffeln sich vier helle durchscheinende Längszungen in einem seitlich geneigten, offenen Schopf; an ihren unteren Innenrändern sitzt mattes zimtfarbenes Symbiontengewebe.
 - **Ökologische Rolle und Grenze:** Das Symbiontengewebe nutzt mineralreiches Sickerwasser an sauerstoffhaltigen Übergängen. Bei versiegendem Rinnsal oder direkt an heißen Auslässen schrumpft der Bewuchs.
 - [Einzelbild: Isvaron-Kettenzunge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1d/Flora/T1D-FL21_isvaron_kettenzunge.webp)
+
+
+## T1D-FL22 · Naevora-Faltsternkelch
+
+- **Größe und Nische:** 32–58 cm | lichte, dauerhaft dämmerige Deltainseln abseits des Schwallstroms.
+- **Körperbau und Wuchs:** Aus schwarzviolettem Pfahlwurzelstock wachsen drei versetzte, tief gefaltete Blattarme. Am Ende des längsten Arms öffnet sich die Blüte als asymmetrische Drehscheibe: zwei breite zinnoberrote Fahnen um eine kurze, kantige türkisfarbene Pollenrinne.
+- **Ökologische Rolle und Grenze:** Wildform. Die beiden Fahnen leiten kleine Bestäuber nacheinander an den offenen Enden der Pollenrinne vorbei. Überstau der Rinne verhindert den Pollenwechsel.
+- [Einzelbild: Naevora-Faltsternkelch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1d/Flora/T1D-FL22_naevora_faltsternkelch.webp)
+
+## T1D-FL23 · Korvath-Dornkarussell
+
+- **Größe und Nische:** 24–49 cm | trockenes Geröll in den mineralischen Steinsteppen Korvaths.
+- **Körperbau und Wuchs:** Eine tief eingeschnittene sichtbare Wurzel schiebt einen knorrigen niedrigen Seitenschaft vor. Drei verschieden hohe bernsteinfarbene Fruchtkapseln sitzen außen an kurzen roten Stielgelenken um eine matte dunkelviolette Schutzplatte. Die reifste Kapsel zeigt eine offene Naht mit im Inneren befestigten schwarzen Samen.
+- **Ökologische Rolle und Grenze:** Wildform. Trockene Kapseln klappen am jeweiligen Gelenk von der Schutzplatte ab und streuen ihre Samen im Säumen der Steine. An windgeschützten Steinen bleiben mehr Samen in Bodennähe, Sandstürme scheuern die Gelenke zu früh ab.
+- [Einzelbild: Korvath-Dornkarussell](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1d/Flora/T1D-FL23_korvath_dornkarussell.webp)
+
+## T1D-FL24 · Velkaris-Spannblüte
+
+- **Größe und Nische:** 0,7–1,3 m | feuchte Hänge in der gemäßigten Tagzone Velkaris.
+- **Körperbau und Wuchs:** Zwei sichtbar getrennte Wurzelfüße tragen einen gemeinsamen flexiblen Bogen; aus dem kräftigeren Fuß drängen mehrere matte, schwarzgrüne Lichtblätter nach außen. Am Scheitel sitzt ein kräftig magentafarbenes, gefaltetes Blütenband mit feinem gelblichen Pollenrand.
+- **Ökologische Rolle und Grenze:** Wildform. Wind verbiegt den Bogen, dadurch streifen verschieden hohe Bestäuber die Pollenstifte. Bei Bruch eines Hebelstamms kann die Blütenfläche nicht gehalten werden.
+- [Einzelbild: Velkaris-Spannblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1d/Flora/T1D-FL24_velkaris_spannbluete.webp)
+
+## T1D-FL25 · Isvaron-Soleglut
+
+- **Größe und Nische:** 13–27 cm | dauerhaft dunkler, von warmem Sickerwasser gespeister Felsriss Isvarons.
+- **Körperbau und Wuchs:** Ein blaugrünes, faseriges Haftbett steckt sichtbar im dunklen Fels. Daraus wächst eine kurze unregelmäßige dicht gefaltete Gewebeschiene. Nur drei orangefarbene poröse Knöpfe am Rand sind freigelegt; jeder geht sichtbar in die darunterliegende Schiene über.
+- **Ökologische Rolle und Grenze:** Chemosynthetischer Primärproduzent. Die Knöpfe liegen an Übergängen warmer und kühler Mineralströme. Beim Versiegen der warmen Zufuhr sinkt die Stoffwechselleistung; die orange Farbe stammt aus Gewebepigmenten, nicht aus Sonnenlicht oder Eigenleuchten.
+- [Einzelbild: Isvaron-Soleglut](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1d/Flora/T1D-FL25_isvaron_soleglut.webp)
+
+## T1D-FL26 · Tharoven-Windgitterfrucht
+
+- **Größe und Nische:** 37–69 cm | lichtoffene geothermische Steinterrassen Tharovens.
+- **Körperbau und Wuchs:** Ein fester flach verwurzelter Stamm läuft oben in ein offenes dreieckiges Gewebegitter aus. An zwei deutlich sichtbaren kurzen Zweigen der unteren Gitterkante hängen außen glatte tiefblaue Früchte. In einem geöffneten Segment sind helle Samen an einer inneren Rippe befestigt.
+- **Ökologische Rolle und Grenze:** Wildform. Das Gitter lässt Wind durch und hält die außen sitzenden Früchte auseinander. Fällt eine Frucht ab, legt sich die Samenrippe am nächsten feuchten Felsstück an. Hohe dauerhaft trockene Stufen sichern keine Keimung.
+- [Einzelbild: Tharoven-Windgitterfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1d/Flora/T1D-FL26_tharoven_windgitterfrucht.webp)

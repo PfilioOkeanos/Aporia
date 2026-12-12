@@ -173,3 +173,39 @@ Rund 13 °C, 1,1 bar, N₂/O₂, 58 % Wasser. Küsten und Deltas gehören zur Fl
 - **Körperbau und Wuchs:** Aus einem dichten, flachen Wurzelfuß wächst ein seitwärts geknickter, dunkelgrüner, weithin kahler Kurztrieb. Nur am freien Ende entfalten sich drei lange blassgraue weiche Fäden mit gewellten Stumpfspitzen.
 - **Ökologische Rolle und Grenze:** Die Fäden sinken je nach Wasserstand bis knapp unter die Oberfläche und fangen seitliches Licht. Bleiben die Wasserlöcher tief oder trocknen sie ganz aus, erlischt das Wachstum.
 - [Einzelbild: Randwasserpeitsche](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/osselyr/Flora/OSS-FL22_randwasserpeitsche.webp)
+
+
+## OSS-FL23 · Deltakanten-Laufteller
+
+- **Größe und Nische:** 12–24 cm Durchmesser; feste, zeitweise flach überstaute Mineralbänke am Rand kurzlebiger Deltarinnen.
+- **Körperbau und Wuchs:** Eine gekerbte orangegrüne Blattscheibe wölbt sich über einem dunkelrot genarbten Wurzelknollen. Fünf kurze, kräftige Wurzelhaken stehen nur an der nassen Seite in verschiedenen Zugstellungen.
+- **Ökologische Rolle und Grenze:** Nach Öffnen neuer Rinnen wachsen feuchtewärts gerichtete Wurzelhaken aus und ziehen den Knollen über Tage einzelne Zentimeter; alte Haken lösen sich. Die Bewegung folgt Feuchte und bedeutet keine Intelligenz. Im weichen Schlamm finden die Haken keinen Halt.
+- [Einzelbild: Deltakanten-Laufteller](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/osselyr/Flora/OSS-FL23_deltakanten_laufteller.webp)
+
+## OSS-FL24 · Hochland-Tonbalg
+
+- **Größe und Nische:** 0,46–0,82 m breit; trockene mineralkörnige Hochflächen mit kurzen Regengüssen.
+- **Körperbau und Wuchs:** Drei miteinander verbundene matte, rau gefaltete Tonhäute stehen ungleich hoch auf einer einzigen flachen Wurzelzunge. Nur an der windabgewandten Seite treten kleine weiche grüne Striemen durch die trockenen Faltränder.
+- **Ökologische Rolle und Grenze:** Die äußeren Falten ziehen sich in trockener Luft vor den jungen Lichtflächen zusammen. Nach Regen entfalten sich die weichen Striemen wieder. Langanhaltende Staunässe zerstört die tonigen Luftkammern.
+- [Einzelbild: Hochland-Tonbalg](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/osselyr/Flora/OSS-FL24_hochland_tonbalg.webp)
+
+## OSS-FL25 · Brandungs-Haftkomma
+
+- **Größe und Nische:** 34–66 cm hoch; Küstenfelsen zwischen ruhigerer Ebbe und direkter Brandung.
+- **Körperbau und Wuchs:** Aus einem einzigen schwarzen, seitlich tief verwachsenen Haftfuß wächst ein kurzer dicker und glatter Spross. Er krümmt sich wie ein frei stehendes Komma nach unten. An seiner Innenseite sitzen genau drei weiche violette Lichtkissen, ohne lang auslaufende Fäden.
+- **Ökologische Rolle und Grenze:** Das Blattgewebe bleibt beim Untertauchen in der Bogeninnenseite vor Scheuerwirkung geschützt. Die tiefe Wurzelbindung benötigt festen Fels; lose Kiesunterlage schließt die Art aus.
+- [Einzelbild: Brandungs-Haftkomma](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/osselyr/Flora/OSS-FL25_brandungs_haftkomma.webp)
+
+## OSS-FL26 · Fasertassen-Kulturbeet
+
+- **Größe und Nische:** 0,9–1,5 m hoch; lichte, regengeschützte Uferterrassen mit regelmäßigem Wasserzufluss; Floranoiden-Kultivierungsentwurf.
+- **Körperbau und Wuchs:** Aus einem breiten Büschel kräftiger Wurzeln ragen zwei dicke, fast gerade parallele Blattschaften. Auf nur einem liegen mehrere offene hellgrüne Tassen horizontal dicht übereinander. Der andere Schaft trägt eine einzige breite, senkrechte, netzadrige Lichtspreite.
+- **Ökologische Rolle und Grenze:** Die Floranoiden gewinnen aus den abgelösten alten Tassen flexible Fasern; die grüne Lichtspreite und beide Wurzelschäfte bleiben unversehrt. In direkter Überflutung wären die Tassen dem Sediment ausgesetzt.
+- [Einzelbild: Fasertassen-Kulturbeet](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/osselyr/Flora/OSS-FL26_fasertassen_kulturbeet.webp)
+
+## OSS-FL27 · Pegelabdruck-Spangenblatt
+
+- **Größe und Nische:** 18–39 cm lang; geneigte Wände flacher saisonaler Überflutungsmulden im Küstenhinterland.
+- **Körperbau und Wuchs:** Eine auf den feuchten Ton aufgewachsene hufeisenförmige Wurzelspange umfasst drei tiefer liegende, einseitig befestigte weichgrüne Blattkissen. Das oberste Kissen hat eine auffällige ockerfarbene, porige Stirnfläche; die offene Unterseite lässt Schlamm abfließen.
+- **Ökologische Rolle und Grenze:** Bei fallendem Wasserstand werden die Lichtflächen von oben nach unten freigelegt; danach wachsen sie für wenige Wochen. Bleiben die Mulden überstaut oder trocknen sie vorzeitig, setzt das Wachstum aus.
+- [Einzelbild: Pegelabdruck-Spangenblatt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/osselyr/Flora/OSS-FL27_pegelabdruck_spangenblatt.webp)

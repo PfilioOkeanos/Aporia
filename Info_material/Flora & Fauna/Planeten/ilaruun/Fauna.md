@@ -208,3 +208,39 @@ Modellwert ca. 15 °C, 1,18 bar N₂/O₂, 58 % Wasser, lebhafte Tektonik. Entw�
 - **Körperbau und Fortbewegung:** Ein gedrungener dunkelblauer Weichkörper ähnelt einer stumpfen Faust. Kurze hellgraue Haftwarzen sitzen an seiner vom Meer abgewandten Unterkante. Aus einer schmalen seitlichen Rinne neben dem Mund stehen mehrere lange rötliche, fast waagerechte und parallel ausgerichtete Bürstenborsten hervor.
 - **Nahrung, ökologische Rolle und Grenze:** Kämmt bei Rücklauf Feinnahrung aus dem nassen Gestein. Schiebt das Körperzentrum auf den Haftwarzen vor, ohne die Borsten als Füße zu benutzen; trockene Stufen dürfen nicht weit auseinanderliegen.
 - [Einzelbild: Nerventerrassen-Gischtbürster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Fauna/ILA-FA26_nerventerrassen_gischtbuerster.webp)
+
+
+## ILA-FA27 · Kareth-Pelzstaffler
+
+- **Größe und Nische:** 38–54 cm lang; windgeschützte Hochlandrinnen bei kühlem Wetter.
+- **Körperbau und Fortbewegung:** Eine breite kurze Brust geht in einen flexiblen, schmaleren Hinterleib über. Zwei seitliche Schrittbeinpaare mit sichtbaren Knickgelenken enden in nackten zweizinkigen Füßen. Die breite niedere Stirn hat zwei weit getrennte, einzelne Augen; darunter zupft ein vorne offener horniger Löffelschnabel dürre Samenstände ab. Kurzer dichter Pelz liegt nur auf Brust und Rücken.
+- **Nahrung, ökologische Rolle und Grenze:** Öffnet hartschalige Samen und verschleppt manche unversehrt. In steilerem Schutt geraten die Spreizfüße ins Rutschen.
+- [Einzelbild: Kareth-Pelzstaffler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Fauna/ILA-FA27_kareth_pelzstaffler.webp)
+
+## ILA-FA28 · Theryss-Kielnapf
+
+- **Größe und Nische:** 20–34 cm; zwischen den flachen Kanälen von Theryss.
+- **Körperbau und Fortbewegung:** Ein querovaler Leib mit niedriger hufeisenförmiger Rückenschale sitzt viergliedrig über dem Boden. Unter dem Vorderrand öffnen sich zwei einziehbare Augenknöpfe und eine senkrechte, gefaltete Saugglocke; zwei kurze Laufarme vorne und zwei kräftigere Schubarme hinten enden in ovalen Haftsohlen.
+- **Nahrung, ökologische Rolle und Grenze:** Löst winzige Schalenlarven mit der Saugglocke von glatten Kanalwänden. Auf sandigen Flächen dichten die Haftsohlen und der Mund nicht ab.
+- [Einzelbild: Theryss-Kielnapf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Fauna/ILA-FA28_theryss_kielnapf.webp)
+
+## ILA-FA29 · Nethal-Deckenzupfer
+
+- **Größe und Nische:** 13–23 cm; überhängende, feuchte Mineralbänder in den oberen Spalten von Nethal.
+- **Körperbau und Fortbewegung:** Ein schmaler, hängender Rumpf verbindet eine vordere rosige Klammer und eine hintere breite lederige Haftferse. Beim Vorrücken zieht sich der Rücken zu einer tief herabhängenden Falte zusammen. Zwei kleine Augen sitzen übereinander außen an der vorderen Klammer; zwischen deren beiden Hälften arbeitet ein einzelner weicher Zupfrüssel.
+- **Nahrung, ökologische Rolle und Grenze:** Zupft die Eihüllen kleiner Wirbelloser aus weichem Belag an Überhängen. Auf sandig verwitterten Adern kann die Ferse nicht greifen.
+- [Einzelbild: Nethal-Deckenzupfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Fauna/ILA-FA29_nethal_deckenzupfer.webp)
+
+## ILA-FA30 · Selvar-Faltkieferflieger
+
+- **Größe und Nische:** 31–49 cm Spannweite; flache, gut durchströmte Selvar-Riffe.
+- **Körperbau und Fortbewegung:** Über einem kurzen flachen Rumpf sitzen zwei dünne, längsgefaltete Schwimmflügel an breiten Muskelansätzen. Kleine Augen liegen jeweils im äußeren vorderen Teil der Schulter. Unter der Schnauze schließt ein Paar quer in der Breite versetzter, biegsamer Schneidlippen.
+- **Nahrung, ökologische Rolle und Grenze:** Pflückt kleine lockere Weichtiere von Steinspitzen. Im Sand versunkene Beute liefert dem schräg ansetzenden Mund keinen Widerhalt.
+- [Einzelbild: Selvar-Faltkieferflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Fauna/ILA-FA30_selvar_faltkieferflieger.webp)
+
+## ILA-FA31 · Vekhar-Kuppelroller
+
+- **Größe und Nische:** 25–42 cm; feuchte Uferstreifen mäßig warmer Basaltquellen in Vekhar.
+- **Körperbau und Fortbewegung:** Auf einem kurzen, bauchseitig gebogenen Rumpf sitzt eine gestaffelte Kuppel aus matten Knochenplatten. Zwei Paare kurzer, gegliederter Druckfüße stützen die mittleren Körpersegmente jeweils ab; die Füße setzen in laufenden Wellen auf. Vorn tastet ein breiter knorpeliger Kragen mit drei kleinen Lichtgruben und einem einzelnen zungenförmigen Kehrapparat.
+- **Nahrung, ökologische Rolle und Grenze:** Fegt angeschwemmtes pilzartiges Material unter der Kuppel zusammen und rollt sich bei Erschütterungen zum Schutz teilweise ein. In tiefem Wasser verliert er die Haftung.
+- [Einzelbild: Vekhar-Kuppelroller](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Fauna/ILA-FA31_vekhar_kuppelroller.webp)

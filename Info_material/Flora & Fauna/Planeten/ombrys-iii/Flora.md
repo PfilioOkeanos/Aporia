@@ -167,3 +167,39 @@ Etwa −85 °C und 0,32 bar N₂/O₂ an der Oberfläche; 10–35 °C und 0,35�
 - **Körperbau und Wuchs:** Drei stumpfe quer stehende Kiele auf einem breiten niedrigen Muskelfaserband. Die Kiele steigen vom vorderen flachen zum hinteren hohen an; seitliche faserige Haftwurzeln liegen sichtbar im Schlamm.
 - **Ökologische Rolle und Grenze:** Leitet Sediment an den aktiven Stoffaustauschflächen vorbei, statt es anzustauen. Nur bei gleichbleibender Strömungsrichtung stabil.
 - [Einzelbild: Seeschlamm-Schirmkiel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Flora/OMB-FL21_seeschlamm_schirmkiel.webp)
+
+
+## OMB-FL22 · Sinterkanten-Porendose
+
+- **Größe und Nische:** 14–25 cm; schwach überströmte Sinterstufen in warmen Höhlen, Zone III.
+- **Körperbau und Wuchs:** Ein heller kegelförmiger Absorber liegt mit einer kräftigen dunklen Haftzunge längs auf dem Fels. Um seine verdickte kurze Spitze sitzen drei getrennte breite Porenwülste, der schmale Fuß bleibt frei.
+- **Ökologische Rolle und Grenze:** Seine symbiotischen Mikroorganismen nutzen chemische Energie aus dem Quellfilm. In vollkommen trockenem Sinter stagniert das Wachstum.
+- [Einzelbild: Sinterkanten-Porendose](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Flora/OMB-FL22_sinterkanten_porendose.webp)
+
+## OMB-FL23 · Oasen-Randnadel
+
+- **Größe und Nische:** 24–41 cm; belichtete Ränder geothermischer Oberflächenoasen.
+- **Körperbau und Wuchs:** Eine einzelne schwarze hartfaserige Bodenwurzel fährt dicht über frostbestäubten Kies. Sie steigt nur an einem Ende senkrecht auf und trägt dort einen herausragenden fein gezackten Schopf aus steilen kupfergrünen Lichtnadeln.
+- **Ökologische Rolle und Grenze:** Diese Lichtnadeln bilden Assimilate, solange die Wurzel im erwärmten Boden bleibt. Jenseits des warmen Saums friert der Grundtrieb durch.
+- [Einzelbild: Oasen-Randnadel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Flora/OMB-FL23_oasen_randnadel.webp)
+
+## OMB-FL24 · Höhlenwaben-Heftplatte
+
+- **Größe und Nische:** 12–23 cm; feuchte, schwach durchlüftete Karstwand oberhalb des Wasserstands.
+- **Körperbau und Wuchs:** Ein rechteckig begrenztes offenes Gitter aus dicken faserigen sechseckigen Kammerwänden haftet flach an vier kurzen Eckpfropfen. Nur einzelne Kammerwände tragen matte ockerfarbene Nährschichten; die rückwärtige Felswand bleibt durch die Kammern sichtbar.
+- **Ökologische Rolle und Grenze:** Die vorspringenden Rippen halten den chemisch nutzbaren Sickerfilm am Gitter, während die Öffnungen Luft durchlassen. Grober Schlamm verschließt sie.
+- [Einzelbild: Höhlenwaben-Heftplatte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Flora/OMB-FL24_hoehlenwaben_heftplatte.webp)
+
+## OMB-FL25 · Tiefenbach-Hakenpergament
+
+- **Größe und Nische:** 18–29 cm; nährstoffreiche Spülschatten in den Tiefenflüssen der Zone III.
+- **Körperbau und Wuchs:** Aus einer tief rötlichen am Bachgrund haftenden Faserfahne tritt jeweils ein zusammenhängendes flaches cremefarbenes Häutchen. Es hängt schräg empor in freier Strömung und biegt sich an der breiten Spitze zu einem stumpfen Haken um. Dunkle Streifen liegen quer zum Ansatz.
+- **Ökologische Rolle und Grenze:** Die glatte Oberfläche trägt chemotrophe Symbionten im porösen Streifengewebe. Bei Hochwasser klappt die Haut ab; grober Kies kann sie dennoch abschlagen.
+- [Einzelbild: Tiefenbach-Hakenpergament](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Flora/OMB-FL25_tiefenbach_hakenpergament.webp)
+
+## OMB-FL26 · Warmschacht-Sickerkeil
+
+- **Größe und Nische:** 28–47 cm; mäßig warme, schwefelreiche Risse an geothermischen Höhlenrändern.
+- **Körperbau und Wuchs:** Ein dicker graugrüner Keilstamm wächst schräg seitlich aus einem breiten braunen Faserwulst. Seine flache Oberseite ist von einer einzigen tiefen Rinne mit dicht gestaffelten querstehenden dunklen, weichen Querriegeln gespalten.
+- **Ökologische Rolle und Grenze:** Die Querriegel halten einen dünnen Schwefelfilm für symbiotische Mikroorganismen zurück. Heißes Sprudelwasser und rasch fließende Vollströme durchspülen die Rinne zu stark.
+- [Einzelbild: Warmschacht-Sickerkeil](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ombrys-iii/Flora/OMB-FL26_warmschacht_sickerkeil.webp)

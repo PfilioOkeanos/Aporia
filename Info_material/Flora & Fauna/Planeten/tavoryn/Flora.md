@@ -163,3 +163,39 @@ Ca. 16 °C und 1,07 bar N₂/O₂, 55 % Wasser; wandernde Gezeitenwälder. Verla
 - **Körperbau und Wuchs:** Ein dünner flach wurzelnder Zweig krümmt sich über den dunklen Boden. An seiner Unterseite hängen kleine bernsteinfarbene Tropfenfrüchte; oben treiben wenige schmale kupfergrüne Blätter.
 - **Ökologische Rolle und Grenze:** Die zähen Fruchthüllen halten beim Trocknen Salz von den Samen fern. Erst ein kräftiger Frischwassereintrag weicht sie auf; der Beckenboden darf nicht dauerhaft überstaut sein.
 - [Einzelbild: Silberbecken-Tropfharz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Flora/TAV-FL21_silberbecken_tropfharz.webp)
+
+
+## TAV-FL22 · Gezeitenwald-Sattelkelch
+
+- **Größe und Nische:** 0,6–1,1 m breit | geschützt hinter den ersten Wurzelreihen des Gezeitenwalds.
+- **Körperbau und Wuchs:** Ein kurzer breiter Stumpf trägt eine waagerechte, beidseitig abgesenkte Krone. Zwei schmale flache Blätter setzen getrennt am Mittelgrat an; darunter fassen Spreizwurzeln im Schlick Halt.
+- **Ökologische Rolle und Grenze:** Wildform. Die tiefen Randrinnen lassen Spritzwasser von den Lichtflächen ablaufen. Die Krone bleibt ortsfest; allein die leichten Samen treiben bei Flut.
+- [Einzelbild: Gezeitenwald-Sattelkelch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Flora/TAV-FL22_gezeitenwald_sattelkelch.webp)
+
+## TAV-FL23 · Theskar-Lichtlot
+
+- **Größe und Nische:** 35–62 cm | flache Rippe unter schräg reflektierenden Glasklippen.
+- **Körperbau und Wuchs:** Ein faseriger Wurzelfuß trägt eine aufrechte, gerade Blattplatte. Eine rauere zweite Platte hängt daran nach unten, sodass beide im Profil einen schiefen Winkel bilden.
+- **Ökologische Rolle und Grenze:** Wildform. Die obere Platte fängt reflektiertes Licht; die untere schirmt junge Austriebe gegen direkten Sprühnebel ab. Bei Abbruch der Wurzelfuge kann die Pflanze nicht neu anhaften.
+- [Einzelbild: Theskar-Lichtlot](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Flora/TAV-FL23_theskar_lichtlot.webp)
+
+## TAV-FL24 · Silberbecken-Lochsaum
+
+- **Größe und Nische:** 12–24 cm | feuchte Sedimentflecken unterhalb der trockenen Salzkruste.
+- **Körperbau und Wuchs:** Aus einem flachen Wurzelfuß steigen zwei ungleich hohe fleischige Ringe auf; neben der Basis sitzt ein kleiner Jungtrieb. Die Ringöffnungen bleiben frei; nur am unteren Saum sammeln sich helle Salzkörnchen.
+- **Ökologische Rolle und Grenze:** Wildform. Sinkt der Wasserspiegel, hält die gewachste Unterkante Feuchte über dem Sediment. Auf harter trockener Salzkruste können die Wurzeln nicht durchdringen.
+- [Einzelbild: Silberbecken-Lochsaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Flora/TAV-FL24_silberbecken_lochsaum.webp)
+
+## TAV-FL25 · Kharuve-Tropfharfe
+
+- **Größe und Nische:** 20–46 cm breit | Tageslichtrand kühl-feuchter Gewölbeeingänge in Kharuve.
+- **Körperbau und Wuchs:** Aus einem breiten Haftsockel wächst eine flache, seitlich ausgestellte Spreizachse. Darunter hängen mehrere helle faserige Stränge in ungleichen Längen; am Ende verdickt sich jeder zu einem stumpfen Haken.
+- **Ökologische Rolle und Grenze:** Wildform. Fängt ablaufende Kondensation an der Höhlenlippe. Ohne schwaches Licht von der Öffnung reichen die Wuchsreserven nicht aus.
+- [Einzelbild: Kharuve-Tropfharfe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Flora/TAV-FL25_kharuve_tropfharfe.webp)
+
+## TAV-FL26 · Furchenwabe von Vaelorin
+
+- **Größe und Nische:** 23–42 cm breit | gut drainierte Hochbeete in gemäßigten Flussebenen.
+- **Körperbau und Wuchs:** Auf einer kurzen Wurzelrübe sitzt ein quer gefurchter, flacher Speicherblock. In jeder Furche liegt eine kleine körnige Saatleiste; am Rand stehen zwei kurze, abgerundete Lichtblätter.
+- **Ökologische Rolle und Grenze:** Lore-Entwurf: mögliche memetidische Nutzpflanze. Saatleisten reifen entlang des Blocks zeitversetzt und lassen sich abschnittsweise ernten. Staunässe führt zu Fäulnis am Wurzelhals.
+- [Einzelbild: Furchenwabe von Vaelorin](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Flora/TAV-FL26_furchenwabe_von_vaelorin.webp)

@@ -208,3 +208,39 @@
 - **Körperbau und Fortbewegung:** Ein langes, schmales, kalkgraues Tier rollt seinen biegsamen Rumpf zur abfallenden Seite, bis die Enden fast aneinanderstoßen. An der Außenseite liegen stumpfe hellbraune Polster in weiten Abständen.
 - **Nahrung, ökologische Rolle und Grenze:** Die offene Rollform verkürzt die Flucht bergab. Auf ebener Fläche streckt sich das Tier und weidet junge Triebe; auf nassem Lehm rutscht der Rumpf weg.
 - [Einzelbild: Böschungsreif](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/neraveth/Fauna/NER-FA26_boeschungsreif.webp)
+
+
+## NER-FA27 · Muldenplüsch-Kerbmaul
+
+- **Größe und Nische:** 16–23 cm; kühle windgeschützte Spalten am Gebirgsfuß.
+- **Körperbau und Fortbewegung:** Ein rundlicher, nach hinten flach abgeschnittener Rumpf hat dichtes weiches taubengraues Unterfell. Unter der vorderen Fellbraue sitzen drei kleine Augen und ein waagerecht gekerbtes Maul. Zwei flache seitliche Laufbeine und ein einzelner mittiger Hinterfuß bleiben sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst winzige Bodenbewohner in kühlen feuchten Spalten, ohne tief zu graben. In überstauten Spalten durchnässt das Fell und isoliert schlecht; kein Hauptwirt der Kheravi.
+- [Einzelbild: Muldenplüsch-Kerbmaul](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/neraveth/Fauna/NER-FA27_muldenpluesch_kerbmaul.webp)
+
+## NER-FA28 · Sohlenrechen-Fädelhals
+
+- **Größe und Nische:** 25–37 cm; fester, feuchter Rand von Herdenpfaden.
+- **Körperbau und Fortbewegung:** Ein niedriges Tier mit breitem vorderen und sehr schmalem hinteren Rumpf zieht sich auf zwei sichtbaren langen Seitenleisten. Ein dünner, schlaufenartig abgeknickter Hals endet in einem Kopf mit zwei seitlich getrennten Augen und drei weichen senkrechten Rechenzungen.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt lose Faserreste an und frisst die winzigen Tiere darunter. Kann über tiefen lockeren Schlamm nicht hinweg; kein Hauptwirt.
+- [Einzelbild: Sohlenrechen-Fädelhals](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/neraveth/Fauna/NER-FA28_sohlenrechen_faedelhals.webp)
+
+## NER-FA29 · Keimwams-Kippsegel
+
+- **Größe und Nische:** 9–14 cm; am sonnenwarmen Rand offener Ebenen.
+- **Körperbau und Fortbewegung:** Birnenförmiger gerippter Leib mit drei großen radialen Sohlen. Auf dem Rücken sitzt ein dünnes, durchsichtiges Kippsegel; darunter kauert ein kleines Gesicht mit schrägen Augen und einem schmalen Schabmund.
+- **Nahrung, ökologische Rolle und Grenze:** Kippt sein Segel gegen Böen und schabt trockene keimende Beläge von harten Stängelresten. In Niederschlägen zieht es sich zurück; kein Hauptwirt.
+- [Einzelbild: Keimwams-Kippsegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/neraveth/Fauna/NER-FA29_keimwams_kippsegel.webp)
+
+## NER-FA30 · Wasserfalte-Klarauge
+
+- **Größe und Nische:** 35–50 cm; klares flaches Wasser im Seitenarm nach saisonaler Flut.
+- **Körperbau und Fortbewegung:** Ein auf die Kante gedrehter flacher Körper mit langen gekerbten Wellenrändern und spitzer Kehle. Ein großes helles Auge sitzt je Seite; die paarigen kurzen Kinnhaken unterstützen den Halt im Kies.
+- **Nahrung, ökologische Rolle und Grenze:** Welliges Flossengewebe hält das Tier knapp über festem Kies, während es Aufwuchs abweidet. In getrübtem Hochwasser fehlt die Sicht auf den Untergrund; kein Hauptwirt.
+- [Einzelbild: Wasserfalte-Klarauge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/neraveth/Fauna/NER-FA30_wasserfalte_klarauge.webp)
+
+## NER-FA31 · Kronennaht-Zugfinger
+
+- **Größe und Nische:** 20–31 cm; Rindenspalten höherer Küstenwaldäste.
+- **Körperbau und Fortbewegung:** Der hochkant aufgewölbte, rautenförmige Rumpf hat eine durchscheinende Haut. Zwei lange Vorderglieder greifen mit je einem Haken in die Rinde. Ein einzelner blattbreiter Hintergriff stützt sich am Ast ab. Auf dem hellen Stirnvorsprung liegen zwei kleine Augen über dem flachen Maul.
+- **Nahrung, ökologische Rolle und Grenze:** Liest weiches Futter aus senkrechten Rindennähten und wechselt mit langen Griffen zwischen Astgabeln. Verliert auf nassen glatten Ästen den Halt; kein Hauptwirt.
+- [Einzelbild: Kronennaht-Zugfinger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/neraveth/Fauna/NER-FA31_kronennaht_zugfinger.webp)

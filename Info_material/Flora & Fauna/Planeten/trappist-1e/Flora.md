@@ -172,3 +172,39 @@ APORIA-Modell: ca. 8 °C, regional −70 bis +45 °C, etwa 3 bar N₂/O₂ mit 2
 - **Körperbau und Wuchs:** Am oberen Rand eines roten Haftstrangs hängen fünf starre, schmale Schuppenzapfen dicht nebeneinander und in unterschiedlichen Längen. Unter den Spitzen trägt derselbe Strang eine kurze blassgrüne, querliegende Schrubbbürste.
 - **Ökologische Rolle und Grenze:** Lässt Nieselwasser über getrennte Zapfen langsam zur feinhaarigen Bürste ablaufen, die den Wurzelrand feucht hält. An senkrechten Flächen mit starkem Abfluss bricht der feine Schopf.
 - [Einzelbild: Niesel-Spaltkamm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL21_niesel_spaltkamm.webp)
+
+
+## T1E-FL22 · Splitterschleier-Staffelblüte
+
+- **Größe und Nische:** 0,7–1,3 m | helle Waldschlucht hinter Felsvorsprüngen.
+- **Körperbau und Wuchs:** Aus einem gelben Wurzelfächer wächst ein abgeknickter violetter Stamm. Seine abgeflachte, schräge Flanke trägt gestaffelte Reihen korallroter, seitlich offener Blütenkammern.
+- **Ökologische Rolle und Grenze:** Blüten öffnen sich in der Leephase. Überhängende, körnige Deckgewebe halten einzelne Splitter ab, aber keinen Vollsturm.
+- [Einzelbild: Splitterschleier-Staffelblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL22_splitterschleier_staffelbluete.webp)
+
+## T1E-FL23 · Ufernaht-Sattelbeere
+
+- **Größe und Nische:** 0,4–0,75 m | kiesiges, stilles Süßwasserufer oberhalb der Wasserlinie.
+- **Körperbau und Wuchs:** Zwei getrennte kurze Stützstämme teilen sich einen kräftigen türkisgrünen Quertrieb. An seiner Unterkante wachsen voneinander getrennte, orange Beeren mit offener sattelförmiger Mitte an sichtbaren Einzelstielen.
+- **Ökologische Rolle und Grenze:** Reife Beeren lösen sich bei Hochwasser; ein Teil wird in ruhigen Uferbuchten abgelagert. Ohne regelmäßige Feuchte vertrocknet der Wurzelsaum.
+- [Einzelbild: Ufernaht-Sattelbeere](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL23_ufernaht_sattelbeere.webp)
+
+## T1E-FL24 · Regenleiter-Quellfahne
+
+- **Größe und Nische:** 0,3–0,65 m | durchfeuchtete Felswand mit zeitweiligem Sickerwasser.
+- **Körperbau und Wuchs:** Eine Wurzelnaht zieht schräg durch den Fels. Von ihr setzen versetzt einzelne flache blaugrüne Blätter an; an ihren unteren Kanten wachsen kleine, senkrechte zitronengelbe Blütenfahnen.
+- **Ökologische Rolle und Grenze:** Die gestaffelten Blätter halten sich gegenseitig feucht. In dauerhaft überfluteten Rinnen fehlt der Art der nötige Wechsel von Wasser und Luft.
+- [Einzelbild: Regenleiter-Quellfahne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL24_regenleiter_quellfahne.webp)
+
+## T1E-FL25 · Böenstempel-Lackschirm
+
+- **Größe und Nische:** 0,27–0,48 m | geschütztes Geröll in der Nähe von Kristallsturmzonen.
+- **Körperbau und Wuchs:** Ein niedriger schräger Stamm trägt ein einzelnes flaches, asymmetrisch gezacktes Lackblatt. Direkt unter seiner Leekante sitzen offene fliederfarbene Blütenleisten mit langen hellen Staubfäden.
+- **Ökologische Rolle und Grenze:** Staubfäden werden bei Böen unter die elastische Kante gedrückt und verteilen in der ruhigen Phase Pollen. Auf ungeschütztem Geröll bricht der Schirm.
+- [Einzelbild: Böenstempel-Lackschirm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL25_boeenstempel_lackschirm.webp)
+
+## T1E-FL26 · Warmhang-Narbenfalter
+
+- **Größe und Nische:** 0,5–1,0 m | geschützte warme Waldlichtungen mit feuchtem Substrat.
+- **Körperbau und Wuchs:** Ein Bündel klar sichtbarer rostfarbener Bodenwurzeln trägt einen niedrigen gegliederten grünen Stamm mit zwei ungleichen Blattarmen. Am Ende des längeren Arms sitzen zwei scharf abgewinkelte magentafarbene Fruchtkapseln mit sichtbarer Mittelrippe.
+- **Ökologische Rolle und Grenze:** Die reife Kapsel öffnet sich an der Mittelnaht; Samen bleiben zunächst an kurzen Ansatzpunkten an der Innenwand. Keine Bestände in dauerhaftem Schatten.
+- [Einzelbild: Warmhang-Narbenfalter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL26_warmhang_narbenfalter.webp)

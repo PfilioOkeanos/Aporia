@@ -209,3 +209,39 @@ Atmosphärischer Gesteinsmond der Velorithen; im Dossier rund 4,2 bar N₂-domin
 - **Körperbau und Fortbewegung:** Ein flacher hochkant walzenförmiger Rumpf steht auf einer einzigen ledernen Schubsohle. Vorn liegt ein breites elfenbeinfarbenes Gesichtsfeld: Zwei senkrecht übereinander angeordnete nachtblau glänzende Augen sitzen in einem schützenden Halbkragen, das seitlich versetzte kleine Maul liegt außerhalb davon.
 - **Nahrung, ökologische Rolle und Grenze:** Wildform. Weidet dünne Krusten in Gesteinsnischen. Das untere Auge erfasst die Bodenkante im Streiflicht, das obere Helligkeitswechsel darüber. Vollständiges Dunkel unterbricht die Nahrungssuche.
 - [Einzelbild: Steinschatten-Rollenauge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Fauna/RHA-FA27_steinschatten_rollenauge.webp)
+
+
+## RHA-FA28 · Hochland-Wollrippenhüter
+
+- **Größe und Nische:** 0,39–0,68 m | kühle trockene Leesenken der Stillen Hochländer.
+- **Körperbau und Fortbewegung:** Ein orangefarbenes Muskelpolster geht durch eine schmale Sehnenbrücke in ein kleineres violettes Rumpfteil über. Vier kurze, freie Gelenkbeine tragen den Leib. Kurzes Fell liegt nur oben auf beiden Schulterpolstern; drei dunkle Augen sitzen seitlich über der grünen Unterlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt feste Pflanzenteile in Ritzen. Dickes kurzes Fell isoliert die Schulterpolster; Beine und Greifsohlen bleiben frei.
+- [Einzelbild: Hochland-Wollrippenhüter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Fauna/RHA-FA28_hochland_wollrippenhueter.webp)
+
+## RHA-FA29 · Aufwind-Sichelstoffer
+
+- **Größe und Nische:** 1,4–2,1 m Spannweite | schwache bis mäßige Aufwinde über den Windkronen.
+- **Körperbau und Fortbewegung:** Ein keilförmiger Leib trägt zwei klar getrennte, ungleich geformte Segelflächen. Ein kurzer am Bauch verwurzelter, elastischer Sichelfilter steht quer unter dem Rumpf; vorn liegen zwei in Hautfalten geschützte Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Siebt kleine schwebende Nahrungsteilchen aus dichtem Aufwind. In steilen Abwinden legt sich der Filter zum Schutz an.
+- [Einzelbild: Aufwind-Sichelstoffer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Fauna/RHA-FA29_aufwind_sichelstoffer.webp)
+
+## RHA-FA30 · Seebank-Spaltschnapper
+
+- **Größe und Nische:** 0,46–0,84 m | flach überströmte, geschützte Ufer rhaumischer Binnenseen.
+- **Körperbau und Fortbewegung:** Ein flacher blassgrüner Leib wird am Grund durch Klammerbeine gehalten. Der vordere dicke Mundwulst ist der Länge nach geteilt; seitliche Sehfelder liegen knapp dahinter.
+- **Nahrung, ökologische Rolle und Grenze:** Zieht weiche Nahrung von Kieselkanten. Tiefenwasser und weicher Schlamm bieten den Klammern nicht genug Halt.
+- [Einzelbild: Seebank-Spaltschnapper](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Fauna/RHA-FA30_seebank_spaltschnapper.webp)
+
+## RHA-FA31 · Wolkenrand-Saumtrommler
+
+- **Größe und Nische:** 0,31–0,58 m | Windschatten über feuchten Felsstufen am Großen Wolkenbecken.
+- **Körperbau und Fortbewegung:** Ein aufrechter dunkelbrauner Gelenkleib gleicht im Profil einem stumpfen Winkel. Drei kurze Haftsohlen stützen ihn; eine einzelne seitliche rötliche Tasttrommel sitzt an einem queren Fortsatz, getrennt vom kleinen Untermaul.
+- **Nahrung, ökologische Rolle und Grenze:** Schlägt mit der Tasttrommel gegen feuchte Pflanzenreste, um darin bewegliche Nahrung aufzuspüren. Auf offenen Windkanten verlieren die Sohlen den Halt.
+- [Einzelbild: Wolkenrand-Saumtrommler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Fauna/RHA-FA31_wolkenrand_saumtrommler.webp)
+
+## RHA-FA32 · Torwind-Fersengreifer
+
+- **Größe und Nische:** 0,52–0,79 m | windberuhigte Randfugen der Atmosphärischen Tore.
+- **Körperbau und Fortbewegung:** Ein schmaler waagerechter Rumpf hängt an zwei getrennten kräftigen, geknickten Greifarmen. Ein einzelner hinterer Greiffuß stützt quer gegen den Fels. Am anderen Ende wölbt sich eine weiche Fressfalte unter zwei hoch versetzten Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Nutzt kurze Windpausen, um Nahrungsbeläge von rauem Stein zu nehmen. Starke Turbulenzen zwingen das Tier in tiefe Spalten.
+- [Einzelbild: Torwind-Fersengreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Fauna/RHA-FA32_torwind_fersengreifer.webp)

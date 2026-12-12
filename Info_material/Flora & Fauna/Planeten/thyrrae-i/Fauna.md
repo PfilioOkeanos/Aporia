@@ -229,3 +229,39 @@ Puderritzler
 - **Körperbau und Fortbewegung:** Der flach gewölbte Rumpf läuft vorn zu einem abwärts gerichteten Probiermaul aus. Zwei Paar kurz angewinkelte Beine greifen seitlich an; ein dichter Büschel knickbarer Rückenborsten birgt Brutkapseln offen zwischen seinen Ansätzen.
 - **Nahrung, ökologische Rolle und Grenze:** Wildform. Schiebt abgestorbene Produzentenreste zusammen und trägt Brutkapseln auf dem Rücken bis zum Schlupf. Ständige Aschebelastung verstopft den Borstenfuß; dann weicht es in geschützte Absätze aus.
 - [Einzelbild: Rückenquastbrüter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA27_rueckenquastbrueter.webp)
+
+
+## THY-FA28 · Theravan-Kragenstöberer
+
+- **Größe und Nische:** 27–48 cm | trockenes kühles Felsrefugium in den höheren Theravan-Lagen.
+- **Körperbau und Fortbewegung:** Ein breiter, niedriger Rumpf ruht auf vier kräftigen, sichtbar abgewinkelten Beinen mit breiten Trittflächen. Kurzer dichter Schuppenfilz schützt nur den Hals gegen feinen Staub. Zwei dunkel eingelassene Augen unter je einer scharfen Brauenkante; das Maul sitzt in einer kräftigen, nach unten gegabelten Schnauzenplatte.
+- **Nahrung, ökologische Rolle und Grenze:** Drückt die Gabeln in trockene Risskanten und legt kleine Nahrungstiere frei; offene heiße Ebenen überschreitet er nur kurz.
+- [Einzelbild: Theravan-Kragenstöberer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA28_theravan_kragenstoeberer.webp)
+
+## THY-FA29 · Orthek-Drehschnauzer
+
+- **Größe und Nische:** 7–14 cm | schmale, haftfähige Trockenstufen unter gekühlten Orthek-Nebenfugen.
+- **Körperbau und Fortbewegung:** Ein stumpfer tropfenförmiger Leib besitzt drei flache dreieckige Haftflächen, hinten zwei und vorn eine. An der Stirn dreht sich ein weiches, seitlich abgeflachtes Mundoval mit hellem Innenrand; ein einziger dunkler Nahsensor sitzt unmittelbar darauf.
+- **Nahrung, ökologische Rolle und Grenze:** Die Haftflächen werden einzeln umgesetzt, während das Tier mit dem Mundoval Krustenreste abhebt. Starker Staubfall verklebt die kurzen Haftkanten.
+- [Einzelbild: Orthek-Drehschnauzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA29_orthek_drehschnauzer.webp)
+
+## THY-FA30 · Sulfatflanke-Pfeifwender
+
+- **Größe und Nische:** 20–46 cm Spannweite | am Rand schwacher Aufwinde über den Sulvarischen Tiefebenen.
+- **Körperbau und Fortbewegung:** Ein schmaler gekrümmter Körper verbindet zwei deutlich ungleiche Gleitlappen. Der große vordere Lappen ist tief zweigeteilt, der kleine hintere rund und ungeteilt. Eine seitlich perforierte Wärmesensormaske sitzt über kurzen weichen Schlitzlippen.
+- **Nahrung, ökologische Rolle und Grenze:** Steuert kurze Querflüge in schwachen Aufwinden mit unterschiedlich gekrümmten Lappen. Steigt die mineralische Staubfracht an, setzt das Tier auf geschützt liegenden Platten auf.
+- [Einzelbild: Sulfatflanke-Pfeifwender](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA30_sulfatflanke_pfeifwender.webp)
+
+## THY-FA31 · Kharavel-Thermokehle
+
+- **Größe und Nische:** 45–74 cm | abgekühlte rissige Basaltplatten am Rande der Kharavel-Hochfläche.
+- **Körperbau und Fortbewegung:** Ein kompakter, nahezu quaderförmiger Hinterkörper mit keramisch verstärkter Haut geht vorn in eine tiefere stumpfe Kopfpartie über. Ein einzelner mittiger Fächerfuß stützt die Vorderseite. Zwei getrennte kurze Kniefüße tragen den Hinterkörper. Unter den dunklen schmalen Sinnesöffnungen liegt ein breiter körniger Kauwulst.
+- **Nahrung, ökologische Rolle und Grenze:** Reibt spröde Nahrungsschichten mit dem Kauwulst ab, ohne heiße tiefe Risse zu betreten. Die Hornsohlen können in tiefem Aschestaub schlecht greifen.
+- [Einzelbild: Kharavel-Thermokehle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA31_kharavel_thermokehle.webp)
+
+## THY-FA32 · Kesselsaum-Brutlatte
+
+- **Größe und Nische:** 18–39 cm | windgeschützte, kühle Basaltnischen am Rand der Varketh-Calderen.
+- **Körperbau und Fortbewegung:** Ein schmaler poröser kantiger Körper steht geneigt, von einem breiten rückwärtigen Muskelstrang und zwei kurzen vorderen Haftpolstern abgestützt. Auf nur einer Flanke liegt eine längliche, offen aufklaffende Brutrinne mit wenigen hellen Kapseln; das Mundpolster bleibt am tieferen Vorderende.
+- **Nahrung, ökologische Rolle und Grenze:** Muskeln der Brutrinne verschieben die Kapseln langsam entlang der Flanke, während der Leib unter der Felskante Halt behält. Bei heißer Luft ohne Kantenabdeckung gibt das Tier den Standort auf.
+- [Einzelbild: Kesselsaum-Brutlatte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA32_kesselsaum_brutlatte.webp)

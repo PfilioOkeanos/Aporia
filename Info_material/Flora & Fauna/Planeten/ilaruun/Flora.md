@@ -167,3 +167,39 @@ Modellwert ca. 15 °C, 1,18 bar N₂/O₂, 58 % Wasser, lebhafte Tektonik. Entw�
 - **Körperbau und Wuchs:** Ein langer, schmaler rosafarbener Spross steigt aus einem breiten hellen Wurzelfuß zwischen abgestorbenen Riffblöcken auf. Drei kleine blaugrüne Assimilationsfelder sind in großen Abständen in die Breitseite der fleischigen Oberfläche eingelassen.
 - **Ökologische Rolle und Grenze:** Die lebenden Flächen sitzen oberhalb des vom Wasser immer wieder aufgewühlten Bodens. Der dicke Wurzelfuß stabilisiert sich zwischen abgestorbenen Riffstücken, ohne lebende Riffbildner zu umwachsen. In hartem Wellenschlag bricht der aufrechte Trieb.
 - [Einzelbild: Selvar-Wurzelscheide](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL21_selvar_wurzelscheide.webp)
+
+
+## ILA-FL22 · Theryss-Rillenstern
+
+- **Größe und Nische:** 18–31 cm Durchmesser; sonnige flache Kalkplatten in Theryss.
+- **Körperbau und Wuchs:** Eine cremefarbene verzweigte Wurzelplatte hält vier ungleich lange flache Blattstrahlen direkt am Stein. Jeder Strahl trägt mittig eine erhabene grüne Knopfreihe; die glänzenden Flanken sind blattfrei.
+- **Ökologische Rolle und Grenze:** Die niedrigen Blätter ducken sich unter den Rücklauf; auf ständig wanderndem Sand schlagen die Wurzeln nicht an.
+- [Einzelbild: Theryss-Rillenstern](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL22_theryss_rillenstern.webp)
+
+## ILA-FL23 · Nethal-Tastpendel
+
+- **Größe und Nische:** 24–43 cm; helle, vor starkem Rücklauf geschützte Felsspalten in Nethal.
+- **Körperbau und Wuchs:** Ein verholzter Seitenzweig ragt frei aus einer breiten Wurzelbacke. An seinem Ende hängt ein einzelnes tropfenförmiges dunkelgrünes Lichtblatt mit einem seidigen Tastrand. Bei wiederholten Spritzern kippt das Blatt durch Druckänderung langsam hoch.
+- **Ökologische Rolle und Grenze:** Das Umlegen schützt die empfindliche Blattfläche vor ständigem Anprall. Die Reaktion ist ein Pflanzenreflex, kein Verhalten eines bewussten Tieres.
+- [Einzelbild: Nethal-Tastpendel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL23_nethal_tastpendel.webp)
+
+## ILA-FL24 · Kareth-Schottsaat
+
+- **Größe und Nische:** 37–68 cm; trockene, helle Schwemmrinnen im Kareth-Hochland.
+- **Körperbau und Wuchs:** Auf drei sichtbaren pfahlartigen Wurzeln steht ein einziger hoher dreikantiger Spross mit grober sandfarbener Rinde. Kurze abgeflachte grüne Samenschoten sitzen in einem quer verlaufenden Band im oberen Drittel, zwischen ihnen liegen flache Laubschuppen.
+- **Ökologische Rolle und Grenze:** Die Rinde schirmt die Knospen gegen kurze Trockenperioden ab. Die Keimlinge brauchen saisonales Rinnenwasser; freie windige Plateaus bleiben kahl.
+- [Einzelbild: Kareth-Schottsaat](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL24_kareth_schottsaat.webp)
+
+## ILA-FL25 · Selvar-Riffquaste
+
+- **Größe und Nische:** 16–29 cm; lichtreiche Lagunen von Selvar, kurz unter der Wasseroberfläche.
+- **Körperbau und Wuchs:** An einem stumpfen violetten Wurzelfuß wächst ein schräges dickes, kordelartiges Stämmchen. Nur an dessen Ende sitzt eine breite Quaste aus dünnen abgeflachten Assimilationsbändern, die alle in Richtung des Wasseraustauschs zeigen.
+- **Ökologische Rolle und Grenze:** Das flexible Blattbündel vermindert seinen Widerstand in einer gleichmäßigen Strömung. Auf tieferen trüben Lagunenböden ist die Art nicht lebensfähig.
+- [Einzelbild: Selvar-Riffquaste](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL25_selvar_riffquaste.webp)
+
+## ILA-FL26 · Gischt-Kieselhälter
+
+- **Größe und Nische:** 11–23 cm; feuchte, zeitweise trockenfallende Küstenstufen der Nerventerrassen.
+- **Körperbau und Wuchs:** Zwei dicke, dunkelgrüne U-förmige Blattbügel wachsen versetzt aus flachen rötlichen Seitenwurzeln. In den offenen Bügeln sitzen kurze korkige Fruchtkeile; auf den Innenseiten halten raue Haare feinen Küstengrus zurück.
+- **Ökologische Rolle und Grenze:** Der zurückgehaltene Grus beschwert junge Triebe. Bei grobem Geröll werden die Blattbügel zerdrückt.
+- [Einzelbild: Gischt-Kieselhälter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL26_gischt_kieselhaelter.webp)

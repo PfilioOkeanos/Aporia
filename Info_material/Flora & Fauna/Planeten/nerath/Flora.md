@@ -163,3 +163,39 @@
 - **Körperbau und Wuchs:** Ein knorriger kurzer Stiel steigt aus einem haarigen Wurzelsockel auf, der sich am Kies in zwei Sohlen teilt. Ein einziges hellgelbes Gewebeband wächst über die Spitze hinaus, zieht sich in drei tiefen, nach außen gerichteten Wellen frei über den Kies und trägt einen verdickten, maserig gefaserten Rand.
 - **Ökologische Rolle und Grenze:** Die gegeneinander verdrehten Wellen verteilen Windlast und sammeln Licht. Nach langem Sturm aus ungewohnter Richtung bricht der Steg am Wurzelsockel.
 - [Einzelbild: Rinnenrostfahne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nerath/Flora/NRT-FL21_rinnenrostfahne.webp)
+
+
+## NRT-FL22 · Reifspalt-Knisterlaub
+
+- **Größe und Nische:** 6–13 cm | flache Felsspalten an höheren, saisonal frostigen Nebelrücken.
+- **Körperbau und Wuchs:** Ein bodennaher schwarzgrüner Speicherwulst haftet im Spalt. Unmittelbar darüber richten sich vier dicht benachbarte Blatttriebe als ungleich hohe, sattelförmig gebogene dicke Platten auf; zwischen den Bögen bleiben niedrige offene Zwischenräume.
+- **Ökologische Rolle und Grenze:** Die offenen Sättel leiten Tauwasser zum Speicher, ohne Schnee einzuschließen; mehrtägige Eisauflage stoppt den Austrieb.
+- [Einzelbild: Reifspalt-Knisterlaub](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nerath/Flora/NRT-FL22_reifspalt_knisterlaub.webp)
+
+## NRT-FL23 · Springtiden-Kapselschweller
+
+- **Größe und Nische:** 17–33 cm | festes Brackwassersediment an selten überspülten Vorlandkanten im Silven-Becken.
+- **Körperbau und Wuchs:** Zwei dicke, keilartige dunkle Wurzelbacken halten einen einzigen länglichen hellgrünen Kapselkörper flach waagerecht. Die Oberfläche trägt zwei breite wellig gefaltete Rippen und eine kurze seitliche Reifeschlitzzone.
+- **Ökologische Rolle und Grenze:** Bei längerer Überflutung quillt die seitliche Zone und gibt schwimmfähiges Saatgut frei. Im weichen Tiefschlick sinkt die Kapsel ein.
+- [Einzelbild: Springtiden-Kapselschweller](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nerath/Flora/NRT-FL23_springtiden_kapselschweller.webp)
+
+## NRT-FL24 · Bimsrinnen-Spiegeltrieb
+
+- **Größe und Nische:** 18–39 cm | helle, feuchte Oberkante verwitterter Bimsrinnen im Varkal-Archipel.
+- **Körperbau und Wuchs:** Ein einziger knorriger Stützfuß trägt einen diagonal aufsteigenden dunklen Trieb mit zwei wellig gewölbten Blättern aus weinrotem Wachsgewebe. Ein kurzer bodennaher Fortsatz reicht vom Stützfuß hangabwärts.
+- **Ökologische Rolle und Grenze:** Die gewölbte Oberseite leitet Niederschlag aus der Rinne in den Haftfuß; an regelmäßig salzüberspülten Kanten keimt die Art nicht.
+- [Einzelbild: Bimsrinnen-Spiegeltrieb](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nerath/Flora/NRT-FL24_bimsrinnen_spiegeltrieb.webp)
+
+## NRT-FL25 · Flutbank-Sickerraute
+
+- **Größe und Nische:** 23–44 cm | bewässerte Terrassenbeete Eshars außerhalb der regelmäßigen Flut; Kulturvorschlag für Tavari.
+- **Körperbau und Wuchs:** Aus zwei getrennt sichtbaren, dicht nebeneinander wurzelnden niedrigen Stützsäulen ragen starre, gleich gerichtete Gabelzweige. In deren Zwischenraum hängt ein einziger grobporiger, rhombisch geformter heller Speicherkörper. Schmale violette Assimilationstriebe stehen nur außen an den Gabelzweigen.
+- **Ökologische Rolle und Grenze:** Der Speicherkörper versorgt die jungen Sprosse zwischen Bewässerungen. Längerer Überstau schädigt beide Wurzelballen; geplante Kulturform, kein bestätigter Kanon.
+- [Einzelbild: Flutbank-Sickerraute](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nerath/Flora/NRT-FL25_flutbank_sickerraute.webp)
+
+## NRT-FL26 · Faltenfeld-Schlickstopp
+
+- **Größe und Nische:** 38–65 cm | sonniger Brackwasser-Abfluss am Rand der Schalenmarschen.
+- **Körperbau und Wuchs:** Ein breites linsenförmiges Wurzelbett sitzt bündig im Boden. Die Mitte trägt ausschließlich eine flache Reihe parallel hochstehender Blattfalten; am äußeren Rand hängen lange glatte Spülstreifen frei hinab.
+- **Ökologische Rolle und Grenze:** Hält auflaufenden Schluff zwischen den steifen Falten fest; glatte Spülstreifen knicken beim Rückstrom um und bleiben dadurch beweglich. Dauerhaft tiefe Flutung lässt den Wuchs verkümmern.
+- [Einzelbild: Faltenfeld-Schlickstopp](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nerath/Flora/NRT-FL26_faltenfeld_schlickstopp.webp)

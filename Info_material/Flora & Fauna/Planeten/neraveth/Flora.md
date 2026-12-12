@@ -177,3 +177,39 @@
 - **Körperbau und Wuchs:** Ein einzelner pflanzlicher Haftstrang sitzt quer auf einer freiliegenden Wurzel. Dunkle, ungleich lange Faserstreifen hängen daran herab und tragen erst an ihren bodennahen Enden fahlgrüne Blattkissen.
 - **Ökologische Rolle und Grenze:** Die tiefer liegenden Blattkissen erreichen verstreutes Seitenlicht knapp über der Laubschicht. Die Pflanze braucht luftfeuchtes Holz und wächst nicht auf vertrockneten Stämmen.
 - [Einzelbild: Schattenwurzvorhang](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/neraveth/Flora/NER-FL21_schattenwurzvorhang.webp)
+
+
+## NER-FL22 · Tautast-Reiter
+
+- **Größe und Nische:** 6–10 cm; windgeschützte Kronenäste im Küstenwald.
+- **Körperbau und Wuchs:** Ein flacher grüner Blattsegelkörper steht auf einer korkigen Haftmanschette. Zwei lange, getrennte Tastblätter krümmen sich bei anhaltender Benetzung zu einer Tauperle, wodurch die Pflanze wie ein waches Tier wirkt.
+- **Ökologische Rolle und Grenze:** Leitet Tropfen zur Haftmanschette und gewinnt Energie aus Licht. Bleibt fest verwurzelt; die Bewegung ist eine lokale Gewebereaktion, kein Hinweis auf Bewusstsein.
+- [Einzelbild: Tautast-Reiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/neraveth/Flora/NER-FL22_tautast_reiter.webp)
+
+## NER-FL23 · Lehmkamm-Wasserschrift
+
+- **Größe und Nische:** 18–26 cm; geneigte, kurz überflutete Schluffbänke.
+- **Körperbau und Wuchs:** Ein senkrechtes gewelltes Blatt bildet eine einzelne breite, ziehharmonikaartige Wand mit dunkelgrünen Kanten; vorn liegen weiße wasserdichte Leisten quer über der kammförmigen Oberfläche.
+- **Ökologische Rolle und Grenze:** Lässt ablaufendes Wasser an abwechselnden Kanten abtropfen und mindert lokal den Bodenabtrag. Dauerhafte Überflutung schädigt den Wurzelstock.
+- [Einzelbild: Lehmkamm-Wasserschrift](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/neraveth/Flora/NER-FL23_lehmkamm_wasserschrift.webp)
+
+## NER-FL24 · Dornschatten-Kissenranke
+
+- **Größe und Nische:** 35–60 cm Spannweite; trockene Hochlandrinnen.
+- **Körperbau und Wuchs:** Zwei getrennte bodennahe Seitenäste sind oben von kleinen starren Schattenplättchen bedeckt; darunter sitzen helle, aufgepolsterte Keimkissen, die keinen Bodenkontakt haben.
+- **Ökologische Rolle und Grenze:** Beschattet Keime vor der direkten Nachmittagssonne, bevor diese an den trockenen Rinnenrand fallen. In feuchten Senken verfaulen sie.
+- [Einzelbild: Dornschatten-Kissenranke](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/neraveth/Flora/NER-FL24_dornschatten_kissenranke.webp)
+
+## NER-FL25 · Flutwaage-Spaltblatt
+
+- **Größe und Nische:** 12–20 cm; Rand saisonal voller Restbecken.
+- **Körperbau und Wuchs:** Ein verwurzelter flacher Knoten trägt ein einziges gegabeltes Blatt. Ein kurzer schwammiger Ast schwimmt im Saumwasser und hebt dadurch den langen dünnen Blattarm in die Luft.
+- **Ökologische Rolle und Grenze:** Hält den größten Teil der Photosynthesefläche bei leichten Pegelschwankungen über Wasser. Wird bei heftigem Wellengang losgerissen.
+- [Einzelbild: Flutwaage-Spaltblatt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/neraveth/Flora/NER-FL25_flutwaage_spaltblatt.webp)
+
+## NER-FL26 · Regenzahn-Spiralstufe
+
+- **Größe und Nische:** 26–40 cm; kurzzeitig helle Lücken im Küstenwald.
+- **Körperbau und Wuchs:** Ein einzelner senkrechter Stamm ist über seine ganze Länge von einem offenen spiralförmigen Blattrand umwunden. Hohe grüne Zähne stehen daran wie kleine Leitbleche; es gibt keine geschlossenen Kragen.
+- **Ökologische Rolle und Grenze:** Die Zähne leiten kurze Regenschauer seitlich ab und halten den unteren Austrieb frei. Ohne genügend Seitenlicht bleibt das Wachstum bodennah.
+- [Einzelbild: Regenzahn-Spiralstufe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/neraveth/Flora/NER-FL26_regenzahn_spiralstufe.webp)

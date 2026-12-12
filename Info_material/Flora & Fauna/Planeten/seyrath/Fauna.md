@@ -228,3 +228,39 @@ Staubkeilschleicher
 - **Körperbau und Fortbewegung:** Drei getrennte, sehr breite blasse Gewichtswarzen setzen an der unteren Seite eines aufrechten dunkelbraunen Körpers an. Die obere Hälfte krümmt sich seitlich und endet in einem einzigen offenen pflaumenfarbenen Längsschnabel.
 - **Nahrung, ökologische Rolle und Grenze:** Entnimmt organische Flocken in geschützten Fugen und gibt überschüssiges Wasser als kurzen Strahl unter dem Schnabelrand ab. In künstlichen Leitungen mit gleichbleibend hohem Durchfluss gelangt die Art nicht an die Wand.
 - [Einzelbild: Tiral-Rinnengießer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyrath/Fauna/SEY-FA26_tiral_rinnengiesser.webp)
+
+
+## SEY-FA27 · Eryd-Flaumkufenläufer
+
+- **Größe und Nische:** 0,23–0,43 m | kühle Leemulden im kristallinen Hochland Eryds.
+- **Körperbau und Fortbewegung:** Ein sandfarbener Rumpf mit fächerförmigem Aufsatz steht auf zwei seitlich abgewinkelten Springbeinen. Hinten hält ein kleiner Hakenfuß die Balance. Ein kurzer heller Fasersaum isoliert den schmalen Bereich zwischen Rumpf und Aufsatz; das große Auge sitzt tief vorn.
+- **Nahrung, ökologische Rolle und Grenze:** Sucht unter lockerem Reif nach Pflanzenteilen. Auf glattem Eis greifen die Sohlen nicht.
+- [Einzelbild: Eryd-Flaumkufenläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyrath/Fauna/SEY-FA27_eryd_flaumkufenlaeufer.webp)
+
+## SEY-FA28 · Oshavar-Tropfenfänger
+
+- **Größe und Nische:** 0,33–0,62 m | kühle Unterseiten niedriger Felsbänke an Oshavars Quellfeldern.
+- **Körperbau und Fortbewegung:** Ein gedrungener violettgrauer Leib ist über zwei knorpelige Klemmfüße am Überhang befestigt. Aus dem seitlichen Kopf senkt sich eine zweiteilige Fanglippe mit zwei versetzten Schalen.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt mit der quer geöffneten Lippe absickernde Partikel und Futter zwischen den Tropfen. Verträgt kein heißes Quellwasser.
+- [Einzelbild: Oshavar-Tropfenfänger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyrath/Fauna/SEY-FA28_oshavar_tropfenfaenger.webp)
+
+## SEY-FA29 · Varenn-Scheibenwender
+
+- **Größe und Nische:** 0,55–0,82 m | ruhige Ufer eines Varenner Binnensees mit flachen Platten.
+- **Körperbau und Fortbewegung:** Ein aufrechter blauer Leib mit kurzem faserigem Scheitel sitzt auf zwei tief hängenden, deutlich getrennten gekerbten Muskelwalzen. Die tief sitzende breite Lippe streicht über den Spalt zwischen den tragenden Walzen; dunkle Sehfelder liegen über ihr.
+- **Nahrung, ökologische Rolle und Grenze:** Überquert unter Wasser glatte Plattenflächen und kratzt dabei dünne Nahrungsbeläge ab. Im tiefen Schlamm verliert es den Halt.
+- [Einzelbild: Varenn-Scheibenwender](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyrath/Fauna/SEY-FA29_varenn_scheibenwender.webp)
+
+## SEY-FA30 · Telyss-Randbügelstreifer
+
+- **Größe und Nische:** 0,45–0,79 m | flach überströmte Küstenbänke in Telyss.
+- **Körperbau und Fortbewegung:** Ein schräg aufsteigender blaugrüner Schulterbogen geht am tiefen Ende in kräftige Bodenhaken über. Am hohen Ende schwingt ein einzelner weicher Seitenschieber. Eine runde Kehllippe richtet sich zur Strömung.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich mit den Bodenhaken fest und rückt mit dem Seitenschieber quer zur Strömung vor. Bei tiefer Überflutung räumt es den Platz.
+- [Einzelbild: Telyss-Randbügelstreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyrath/Fauna/SEY-FA30_telyss_randbuegelstreifer.webp)
+
+## SEY-FA31 · Varenn-Schieferstippser
+
+- **Größe und Nische:** 11–23 cm | trockene Fugen in ruhigen, kristallinen Felswänden Varenns.
+- **Körperbau und Fortbewegung:** Ein asymmetrischer, violettschwarzer Leib besitzt vier schmale Knickbeine und eine ockerfarbene Doppelstirn. Dunkle Sehfelder liegen im geschützten Zwischenraum; das Fraßpolster sitzt tiefer.
+- **Nahrung, ökologische Rolle und Grenze:** Untersucht Schieferlagen per doppelter Stirn und raspelt organischen Belag aus trockenen Zwischenräumen. Vermeidet Staublawinen und lange Nässe.
+- [Einzelbild: Varenn-Schieferstippser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyrath/Fauna/SEY-FA31_varenn_schieferstippser.webp)

@@ -13,6 +13,10 @@
 //   - alle Dateien unter assets/audio/, assets/videos/ und assets/Modelle/ (3D, FBX über Git LFS)
 //   - jede Bilddatei unter assets/, die eine Medienseite verwendet (HTML/CSS)
 //   - Spezies-Bilder, die in inhalte/medien/medien.json eingetragen sind (Bildarchive der Medienseiten)
+// Zusatzseiten (Liste „zusatz“, festgelegt in webseite-bauen.mjs) nehmen reine Dateiordner ab, z. B.
+//   https://pfiliookeanos.github.io/aporia_sounds/   ← alle Audiodateien unter assets/ (_sounds/)
+//   …/<Flora-Repo>/ und …/<Himmelskörper-Repo>/     ← Bilder unter assets/bilder/Flora & Fauna/ bzw. Himmelskörper/
+// Eine Zusatzseite nimmt ihre Dateien von der Hauptseite und von der Medienseite.
 // Verweise werden umgeschrieben: zeigt eine Datei auf etwas, das auf der anderen Seite liegt, wird der Verweis
 // zu einem festen Pfad (/Aporia/… bzw. /Aporia-Medien/…). Verweise innerhalb einer Seite bleiben relativ.
 // Sicherheitsnetze: an den alten Adressen der Medienseiten liegt eine Weiterleitung, und die 404-Seite von
@@ -25,6 +29,11 @@ const MEDIENORDNER = /^assets\/(audio|videos|Modelle)\//i;
 const SPEZIESBILDER = /^assets\/bilder\/Alle Spezies\+Übersicht\//i;
 const MEDIENDATEI = /\.(webp|png|jpe?g|gif|avif|svg|mp3|wav|ogg|m4a|flac|aac|mp4|webm|mov|m4v|glb|gltf|fbx|obj|usdz)$/i;
 const VERWEISBAR = /\.(html?|css|m?js|json|webp|png|jpe?g|gif|avif|svg|mp3|wav|ogg|m4a|flac|aac|mp4|webm|mov|m4v|glb|gltf|fbx|obj|usdz|vtt|txt|md)$/i;
+export const AUDIO = /\.(mp3|wav|ogg|m4a|flac|aac|opus)$/i;
+// Dateien, deren Pfade ab der Projektwurzel gelten. ROH: Das Skript der Seite kodiert die Pfade selbst
+// (zuUrl in flora-daten.js / heimatwelt-verweis.js) – dort werden feste Pfade unkodiert eingesetzt.
+const WURZELRELATIV = /(^|\/)asset-catalog\.json$|^inhalte\/Flora & Fauna\/daten\/(aporia-arten|flora-fauna)\.json$|^inhalte\/spezies\/_gemeinsam\/heimatwelten\.js$/;
+const ROH = /^inhalte\/Flora & Fauna\/daten\/(aporia-arten|flora-fauna)\.json$|^inhalte\/spezies\/_gemeinsam\/heimatwelten\.js$/;
 const TEXT = /\.(html?|css|js|mjs|json|svg|webmanifest)$/i;
 
 const walk = (d) => fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]) : [];
@@ -36,22 +45,25 @@ const ZEICHENKETTE = /(["'`])([^"'`\n<>]{0,4000}?)\1/g;   // auch leere (alt="")
 const URL_OHNE = /url\(\s*([^"'()\s][^()\s]*)\s*\)/g;
 const URL_MIT = /url\(\s*(["'])([^"'\n]+?)\1\s*\)/g;   // zuerst prüfen: steckt oft in einem style="…"-Attribut
 
-export function medienAufteilen({ ziel, medienZiel, basis, medienBasis }) {
+// zusatz: [{ name, repo, ziel, basis, nimmt(r) → boolean, inhalt }]
+export function medienAufteilen({ ziel, medienZiel, basis, medienBasis, zusatz = [] }) {
     const rel = (wurzel, p) => path.relative(wurzel, p).split(path.sep).join("/").normalize("NFC");
     const ab = (wurzel, r) => path.join(wurzel, ...r.split("/"));
     fs.rmSync(medienZiel, { recursive: true, force: true });
+    for (const z of zusatz) { fs.rmSync(z.ziel, { recursive: true, force: true }); z.menge = new Set(); }
 
     const haupt = new Set(walk(ziel).map((p) => rel(ziel, p)));
     const medien = new Set();
 
+    const BASEN = [basis, medienBasis, ...zusatz.map((z) => z.basis)].sort((a, b) => b.length - a.length);
     // Pfad einer Zeichenkette auflösen (relativ zur Datei, fest ab /Aporia/ oder /Aporia-Medien/)
     const aufloesen = (roh, datei, wurzelRelativ = false) => {
         const [pfad, ...rest] = roh.split(/(?=[?#])/);
         const suffix = rest.join("");
         if (!pfad || pfad.includes("${") || /^(?:[a-z][a-z0-9+.-]*:|\/\/|#|data:)/i.test(pfad)) return null;
         let r;
-        if (pfad.startsWith(medienBasis)) r = dekodiere(pfad.slice(medienBasis.length));
-        else if (pfad.startsWith(basis)) r = dekodiere(pfad.slice(basis.length));
+        const b = BASEN.find((x) => pfad.startsWith(x));
+        if (b) r = dekodiere(pfad.slice(b.length));
         else if (pfad.startsWith("/")) return null;
         else r = wurzelRelativ ? dekodiere(pfad) : path.posix.join(path.posix.dirname(datei), dekodiere(pfad));
         r = path.posix.normalize(r).normalize("NFC");
@@ -60,7 +72,7 @@ export function medienAufteilen({ ziel, medienZiel, basis, medienBasis }) {
     };
     const verweise = (text, datei) => {
         const liste = [];
-        const katalog = datei.endsWith("asset-catalog.json");   // Pfade im Katalog gelten ab der Projektwurzel
+        const katalog = WURZELRELATIV.test(datei);   // Pfade im Katalog gelten ab der Projektwurzel
         for (const m of text.matchAll(URL_MIT)) { const v = aufloesen(m[2], datei); if (v) liste.push(v); }
         for (const m of text.matchAll(ZEICHENKETTE)) { const v = aufloesen(m[2], datei, katalog); if (v) liste.push(v); }
         for (const m of text.matchAll(URL_OHNE)) { const v = aufloesen(m[1], datei); if (v) liste.push(v); }
@@ -83,9 +95,12 @@ export function medienAufteilen({ ziel, medienZiel, basis, medienBasis }) {
         }
     }
 
+    // Zusatzseiten nehmen ihre Dateien – egal ob eine Medienseite oder die Hauptseite sie verwendet
+    for (const z of zusatz) for (const r of haupt) if (z.nimmt(r) && !zusatz.some((x) => x !== z && x.menge.has(r))) { z.menge.add(r); medien.delete(r); }
+
     // ---------- 2. Verschieben ----------
-    for (const r of medien) {
-        const nach = ab(medienZiel, r);
+    for (const [menge, wohin] of [[medien, medienZiel], ...zusatz.map((z) => [z.menge, z.ziel])]) for (const r of menge) {
+        const nach = ab(wohin, r);
         fs.mkdirSync(path.dirname(nach), { recursive: true });
         fs.renameSync(ab(ziel, r), nach);
         haupt.delete(r);
@@ -93,17 +108,19 @@ export function medienAufteilen({ ziel, medienZiel, basis, medienBasis }) {
 
     // ---------- 3. Verweise umschreiben ----------
     let geaendert = 0;
-    const umschreiben = (wurzel, eigene, andere, andereBasis) => {
+    // andere: [[Menge, Basis], …] – die Dateien der übrigen Seiten
+    const umschreiben = (wurzel, eigene, eigeneBasis, andere) => {
         for (const p of walk(wurzel)) {
             const datei = rel(wurzel, p);
             if (!TEXT.test(datei) || datei.startsWith("_aporia/")) continue;
             const alt = fs.readFileSync(p, "utf8");
-            const katalog = datei.endsWith("asset-catalog.json");
+            const katalog = WURZELRELATIV.test(datei);
+            const k = ROH.test(datei) ? (r) => r : kodiere;
             const ersetze = (roh, wurzelRelativ) => {
                 const v = aufloesen(roh, datei, wurzelRelativ);
                 if (!v) return null;
-                if (andere.has(v.r)) return andereBasis + kodiere(v.r) + v.suffix;                 // liegt auf der anderen Seite
-                if (v.fest && eigene.has(v.r)) return (wurzel === medienZiel ? medienBasis : basis) + kodiere(v.r) + v.suffix;
+                for (const [menge, b] of andere) if (menge.has(v.r)) return b + k(v.r) + v.suffix;   // liegt auf einer anderen Seite
+                if (v.fest && eigene.has(v.r)) return eigeneBasis + k(v.r) + v.suffix;
                 return null;
             };
             let neu = alt.replace(URL_MIT, (m, q, roh) => { const n = ersetze(roh, false); return n ? `url(${q}${n}${q})` : m; });
@@ -112,8 +129,10 @@ export function medienAufteilen({ ziel, medienZiel, basis, medienBasis }) {
             if (neu !== alt) { fs.writeFileSync(p, neu); geaendert++; }
         }
     };
-    umschreiben(ziel, haupt, medien, medienBasis);
-    umschreiben(medienZiel, medien, haupt, basis);
+    const Z = zusatz.map((z) => [z.menge, z.basis]);
+    umschreiben(ziel, haupt, basis, [[medien, medienBasis], ...Z]);
+    umschreiben(medienZiel, medien, medienBasis, [[haupt, basis], ...Z]);
+    for (const z of zusatz) umschreiben(z.ziel, z.menge, z.basis, [[haupt, basis], [medien, medienBasis], ...Z.filter(([m]) => m !== z.menge)]);
 
     // ---------- 4. Sicherheitsnetze und Zusatzdateien ----------
     const weiter = (ziel) => `<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Weiterleitung · APORIA</title>`
@@ -134,6 +153,15 @@ if (p.indexOf(b) === 0) location.replace(${JSON.stringify(basis)} + p.slice(b.le
     fs.writeFileSync(path.join(medienZiel, "robots.txt"), "User-agent: *\nDisallow: /\n");
     fs.writeFileSync(path.join(medienZiel, "README.md"), "# Aporia-Medien\n\nAutomatisch erzeugt von `scripts/web/webseite-bauen.mjs` im Repo **Aporia** – bitte hier nichts von Hand ändern, jeder Push auf `main` von Aporia überschreibt dieses Repo.\n\nEnthält die Medienseiten der Spezies und ihre Bilder, Audio- und Videodateien. Hauptseite: https://pfiliookeanos.github.io/Aporia/\n");
 
+    for (const z of zusatz) {
+        fs.mkdirSync(z.ziel, { recursive: true });
+        fs.writeFileSync(path.join(z.ziel, "404.html"), nach404.split(JSON.stringify(medienBasis)).join(JSON.stringify(z.basis)));
+        fs.writeFileSync(path.join(z.ziel, "index.html"), weiter(basis));
+        fs.writeFileSync(path.join(z.ziel, ".nojekyll"), "");
+        fs.writeFileSync(path.join(z.ziel, "robots.txt"), "User-agent: *\nDisallow: /\n");
+        fs.writeFileSync(path.join(z.ziel, "README.md"), `# ${z.repo}\n\nAutomatisch erzeugt von \`scripts/web/webseite-bauen.mjs\` im Repo **Aporia** – bitte hier nichts von Hand ändern, jeder Push auf \`main\` von Aporia überschreibt dieses Repo.\n\nEnthält ${z.inhalt}. Hauptseite: https://pfiliookeanos.github.io/Aporia/\n`);
+        console.log(`${z.name}: ${z.menge.size} Dateien nach ${path.basename(z.ziel)}/ verschoben`);
+    }
     console.log(`Medienseite: ${seiten.filter((r) => /\.html?$/i.test(r)).length} Medienseiten und ${medien.size - seiten.length} Mediendateien nach _medien/ verschoben, ${geaendert} Textdateien mit seitenübergreifenden Verweisen`);
-    return { medien };
+    return { medien, zusatz };
 }

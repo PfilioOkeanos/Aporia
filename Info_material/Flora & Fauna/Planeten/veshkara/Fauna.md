@@ -223,3 +223,39 @@ Küstenkammrobber
 - **Körperbau und Fortbewegung:** Ein dunkelbrauner, senkrecht abgeflachter Körper steht auf breiten, fächerförmig geteilten Fußpolstern. Eine längliche blasse Brutschale sitzt außen an einer Flanke; die Kapseln sind darin geschützt.
 - **Nahrung, ökologische Rolle und Grenze:** Weidet weiche Streu in den Torfmulden und hält die Brut bei kurzen Wasseranstiegen trocken. Sobald die Füße tief einsinken, wandert das Tier zu festeren Torfkanten.
 - [Einzelbild: Moor-Schichtwieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veshkara/Fauna/VSH-FA26_moor_schichtwieger.webp)
+
+
+## VSH-FA27 · Laubsaum-Wangenklauber
+
+- **Größe und Nische:** 20–31 cm | kühle gemäßigte Waldränder nach kurzen Regenfällen.
+- **Körperbau und Fortbewegung:** Der niedrige, schräg abgestufte Leib besitzt einen dichten Fellsaum nur an den Flanken. Vier kurze nackte Hakenfüße tragen ihn. Ein einzelnes Auge liegt direkt neben einer seitlich ausfahrbaren gezähnten Backenlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Zieht mit der Backenlippe feuchte Blattreste auseinander und frisst die darunter verborgenen Kleintiere. In offenem Wasser setzt sich der Fellsaum voll Schlamm.
+- [Einzelbild: Laubsaum-Wangenklauber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veshkara/Fauna/VSH-FA27_laubsaum_wangenklauber.webp)
+
+## VSH-FA28 · Schlickbogen-Druckschäler
+
+- **Größe und Nische:** 38–66 cm | feste flache Schlickbänke an weiten Deltaarmen.
+- **Körperbau und Fortbewegung:** Unter einem quergestellten Hartbogen schiebt ein einzelner mittiger, gekerbter Muskeltritt den Leib. Zwei kleine Stützen ragen seitlich schräg heraus. Tief unter dem Bogen sitzt neben einem Sensor ein heller Fresskeil.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Hebt mit dem Fresskeil dünne Platten aus organischem Schlamm. Im weichen Tiefschlick versinkt der mittlere Tritt, bevor er Druck aufbauen kann.
+- [Einzelbild: Schlickbogen-Druckschäler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veshkara/Fauna/VSH-FA28_schlickbogen_druckschaeler.webp)
+
+## VSH-FA29 · Wurzelblatt-Spreizflieger
+
+- **Größe und Nische:** 36–62 cm Spannweite | windarme Lücken im feuchtwarmen Wurzelwald.
+- **Körperbau und Fortbewegung:** Ein kurzer flacher Leib besitzt zwei breite ungleiche lappenförmige Tragflächen in diagonaler Stellung. Vorn sitzt eine breitere, leicht gefurchte Augenleiste; am Rand darunter ein runder Haftmund.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Steuert im kurzen Gleitflug von unterschiedlich hohen Blättern aus und sammelt an den Kanten organische Beläge. Über offener Wasserfläche bleibt der Gleitweg zu kurz.
+- [Einzelbild: Wurzelblatt-Spreizflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veshkara/Fauna/VSH-FA29_wurzelblatt_spreizflieger.webp)
+
+## VSH-FA30 · Sohlkahn mit Schaufelstirn
+
+- **Größe und Nische:** 13–25 cm | knapp unter der Wasserlinie an verwurzelten Brackufern.
+- **Körperbau und Fortbewegung:** Der gekrümmte Rumpf kriecht mit zwei breiten, versetzt einsetzenden Haftflächen über Wurzeln. Vorn sitzt eine einzige schalenförmige Stirnschaufel. Nahe ihrer Basis liegen seitliche Augen und darunter kurze Fressborsten.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Schiebt Sediment vom Wurzelholz, während die Sohlen versetzt nachfassen. Frei schwimmend kann er sich nicht festhalten und treibt ab.
+- [Einzelbild: Sohlkahn mit Schaufelstirn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veshkara/Fauna/VSH-FA30_sohlkahn_mit_schaufelstirn.webp)
+
+## VSH-FA31 · Kieslücke-Steckbrüter
+
+- **Größe und Nische:** 11–23 cm groß | trockener Schuttrand oberhalb von Hochlandquellen.
+- **Körperbau und Fortbewegung:** Ein weichhäutiger, steil seitlich abgeplatteter Rumpf stützt sich auf mehrere kleine bewegliche Ballen. Auf einer Seite öffnet sich ein rundes tiefes Brutfach. Zwei helle Linsen flankieren eine kurze senkrechte Knacklippe an der oberen Vorderkante.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Sammelt kleinere Samenkörner zwischen den Steinen; das Brutfach hält die Jungtiere beim Wechsel der Felsspalte geschützt. Lose Staubschichten nehmen den Ballen den Halt.
+- [Einzelbild: Kieslücke-Steckbrüter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veshkara/Fauna/VSH-FA31_kiesluecke_steckbrueter.webp)

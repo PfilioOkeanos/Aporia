@@ -223,3 +223,39 @@ Schlammfahnenschlucker
 - **Körperbau und Fortbewegung:** Auf einem kurzen gedrungenen Muskelschaft spreizen sich zwei dunkelblaue, quer geringelte Fressarme als weit offene Gabel. Am Schaftfuß sitzen kurze Greifpolster; die Armenden sind blass und abgeflacht.
 - **Nahrung, ökologische Rolle und Grenze:** Scheuert weiche organische Beläge von den Senkrechtkanten versunkener Uferstufen. Ohne festen waagerechten Halt kann es die hohen Hebelarme nicht einsetzen.
 - [Einzelbild: Delta-Gabelscheuerer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA26_delta_gabelscheuerer.webp)
+
+
+## TAV-FA27 · Schlicklot-Knackferse
+
+- **Größe und Nische:** 31–50 cm lang | feuchtes Treibholz und Kiesinseln am Rand des Vielstromdeltas.
+- **Körperbau und Fortbewegung:** Ein abfallend geformter Rumpf ruht auf einem breiten vorderen Muskeltritt und zwei deutlich getrennten hinteren Sprungbeinen. Ein dunkles Augenpaar liegt dicht über einem stumpfen, seitlich klappenden Kaukeil.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Hebt mit dem Kaukeil Treibholzsplitter an, um freiliegende Kleintiere zu fressen. Kann über schmale Rinnen springen, braucht zum Landen aber festen Boden.
+- [Einzelbild: Schlicklot-Knackferse](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA27_schlicklot_knackferse.webp)
+
+## TAV-FA28 · Glasbruch-Kragenlauscher
+
+- **Größe und Nische:** 28–47 cm | windgeschützte, kühle Hinterkanten der Glasklippen von Theskar.
+- **Körperbau und Fortbewegung:** Ein kurzer kantiger Leib steht auf zwei Paar niedrigen, blanken Klauenfüßen. Aus dem Hals wächst ein asymmetrischer, hinten geschlossener Isolierkragen aus kurzem Fell. Nahe am Fels sitzen zwei tiefe Augen und eine seitlich nach hinten laufende Tastlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Erfasst Erschütterungen im Fels über die niedrige Tastlippe und sucht in Bruchfugen nach Kleintieren. Nasser Sprühnebel lässt das Fell verklumpen; dann zieht es sich zurück.
+- [Einzelbild: Glasbruch-Kragenlauscher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA28_glasbruch_kragenlauscher.webp)
+
+## TAV-FA29 · Sturmtreppen-Speichenschwimmer
+
+- **Größe und Nische:** 33–58 cm | kurze Rückläufe zwischen überfluteten Felsstufen Elyssars.
+- **Körperbau und Fortbewegung:** Ein rundlicher Rumpf besitzt oben einen schmalen Steuergrat. Kurze gerippte Muskelpaddel fächern am hinteren Drittel auseinander; vorn liegen seitliche Augen neben einem kleinen einziehbaren Trichtermund.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Bremst im Rücklauf mit den versetzt schlagenden Paddeln und sammelt verdriftete Kleintiere. In anhaltender Brandung ist das Tier zu langsam.
+- [Einzelbild: Sturmtreppen-Speichenschwimmer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA29_sturmtreppen_speichenschwimmer.webp)
+
+## TAV-FA30 · Solefersen-Krebser
+
+- **Größe und Nische:** 11–19 cm lang | neu verdünnte Randtümpel der Silberbecken.
+- **Körperbau und Fortbewegung:** Ein schlanker, gebogener Leib stützt sich auf zwei lange längs gerillte Sohlen. Vorn führt ein einzelnes seitliches Auge zu einem kurzen, geschlitzten Fanglappen. Das Hinterende ragt über die Sohlen hinaus.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Streift mit kurzen Gleitstößen Kleinkrebse vom Salzrand ab. Auf trockenem Salz reißt die dünne schützende Schleimschicht an den Füßen.
+- [Einzelbild: Solefersen-Krebser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA30_solefersen_krebser.webp)
+
+## TAV-FA31 · Kharuve-Deckfalzer
+
+- **Größe und Nische:** 9–17 cm | trockene Kalkfugen mit feuchten Nischen nahe den Gewölbeeingängen.
+- **Körperbau und Fortbewegung:** Ein kompaktes, fast quadratisches Tier besitzt vier kurze, seitlich sichtbare Kletterfüße und einen hochkant gefalteten Brutdeckel am hinteren Rand. Zwei nach außen geneigte Augen stehen neben einem kleinen Reibmaul.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Reibt trocknende Biofilme ab und schützt Brut in feuchter Tiefe unter dem beweglichen Deckel. Die Art lebt nahe der Eingänge, nicht in überfluteten tieferen Gängen.
+- [Einzelbild: Kharuve-Deckfalzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA31_kharuve_deckfalzer.webp)

@@ -223,3 +223,39 @@ Fransenkrücke
 - **Körperbau und Fortbewegung:** Ein schmaler rostvioletter Leib besitzt an seiner vorderen Hälfte einen halb offenen, schräg gestellten dunkelgrünen Muskelkragen. Hinter dem Kragen haken zwei kurze Beine mit groben schiefen Schwimmsohlen in versetzten Schritten.
 - **Nahrung, ökologische Rolle und Grenze:** Wildform. Drückt mit dem Kragen loses Sediment unter freigespülten Wurzeln gegen den Strom und sammelt dabei aufgescheuchte Kleintiere. Geht bei langem Trockenfallen in Deckung; über festen Grund ist die Fortbewegung unbeholfen.
 - [Einzelbild: Delta-Kragenschwimmer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ixar-iii/Fauna/IXR-FA26_delta_kragenschwimmer.webp)
+
+
+## IXR-FA27 · Kieselklopfer mit Spreizsohlen
+
+- **Größe und Nische:** 19–31 cm lang | feuchter Kies auf freiliegenden Deltabänken.
+- **Körperbau und Fortbewegung:** Ein keulenförmiger, ungepanzerter Leib sitzt tief zwischen zwei seitlich ausladenden Laufbeinen. Das Vorderende trägt ein kleines seitliches Auge und zwei kurze, senkrecht nebeneinander liegende Klopfzähne.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Lockert Steinchen mit den Klopfzähnen und sammelt aufgescheuchte Larven ein. Auf glattem Schlamm finden die breiten Spreizsohlen keinen Halt.
+- [Einzelbild: Kieselklopfer mit Spreizsohlen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ixar-iii/Fauna/IXR-FA27_kieselklopfer_mit_spreizsohlen.webp)
+
+## IXR-FA28 · Reifpelz-Saatspalter
+
+- **Größe und Nische:** 24–39 cm hoch | kalte Hochlandwiesen mit windgeschützten Grasbüscheln.
+- **Körperbau und Fortbewegung:** Ein schräg aufgerichteter Rumpf steht auf zwei kräftigen, nackten Spaltfüßen. Der kurze dichte Rumpfpelz endet vor den Gelenken. Zwei kleine tiefliegende Augen sitzen neben dem mittig geteilten Knackkiefer.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Knackt im Sitzen trockene Samen mit den Kieferhälften. Im warmen Tal begrenzt das dichte Fell die Aktivität auf kühle Stunden.
+- [Einzelbild: Reifpelz-Saatspalter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ixar-iii/Fauna/IXR-FA28_reifpelz_saatspalter.webp)
+
+## IXR-FA29 · Wandschaber-Backenrad
+
+- **Größe und Nische:** 15–26 cm | nahezu senkrechte Basaltflächen oberhalb von Mineralquellen.
+- **Körperbau und Fortbewegung:** Ein hochovaler, flach gedrückter Leib trägt vier gelenkige Haftfüße am Saum. Eine kleine seitliche Augenkuppel sitzt oberhalb eines einzelnen vorstehenden schrägen Wangenschabers.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Schabt feuchte Beläge von rauem Stein, indem er sich um einen gehaltenen Fuß versetzt. Auf tropfnassen, glatten Flächen lösen sich die Füße.
+- [Einzelbild: Wandschaber-Backenrad](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ixar-iii/Fauna/IXR-FA29_wandschaber_backenrad.webp)
+
+## IXR-FA30 · Sohlenkeil-Strömungsnicker
+
+- **Größe und Nische:** 27–41 cm | unter Wasser an flachen, rasch durchströmten Deltaausläufen.
+- **Körperbau und Fortbewegung:** Der kurze, waagerechte Körper ist keilförmig. Eine einzige bewegliche Saumleiste liegt an seinen beiden Flanken und um das Heck, zwei schräg stehende Kiemenschlitze liegen vorn unter kleinen dunklen Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Die Saumleiste hält den Keil dicht über grobem Grund; aus dieser Position sammelt er Treibgut. In lockerem Feinsand verstopfen die Schlitze.
+- [Einzelbild: Sohlenkeil-Strömungsnicker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ixar-iii/Fauna/IXR-FA30_sohlenkeil_stroemungsnicker.webp)
+
+## IXR-FA31 · Schlickwange-Schaufelpolster
+
+- **Größe und Nische:** 36–62 cm | flache, periodisch trockenfallende Altarme.
+- **Körperbau und Fortbewegung:** Ein niedriger, breiter Körper gleitet auf vielen kurzen, nach außen sichtbaren Trittpolstern. Zwei kleine Augen stehen auf kurzer, breiter Stirn. Eine weiche, quergefaltete Wangenschaufel zieht seitlich über den Schlick.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Sammelt organisches Material seitlich ein und gibt feinen Schlamm am hinteren Saum ab. Harte Trockenkrusten kann die weiche Schaufel nicht lösen.
+- [Einzelbild: Schlickwange-Schaufelpolster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ixar-iii/Fauna/IXR-FA31_schlickwange_schaufelpolster.webp)

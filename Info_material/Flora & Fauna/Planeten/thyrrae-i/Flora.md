@@ -169,3 +169,39 @@ Arbeitsmodell rund 115 °C, 0,55 bar, CO₂/SO₂-reich, 0,32 g. Schwefelhaltige
 - **Körperbau und Wuchs:** Aus einem gelbbraunen Fuß wachsen zwei breite aufrechte, miteinander verwachsene Schenkel. Auf der Innenseite sitzen grobe wabenartige Vertiefungen, die Außenseite ist glatt und dunkel.
 - **Ökologische Rolle und Grenze:** Wildform. Im Windschatten der Schenkel setzt sich mineralischer Staub ab; der aktive Zellsaum wächst nur im passenden Gasgemisch. Überlagert Kruste die Hohlräume dauerhaft, stirbt der Saum ab.
 - [Einzelbild: Sulfatklappwabe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Flora/THY-FL22_sulfatklappwabe.webp)
+
+
+## THY-FL23 · Aschtrichter-Wärmebank
+
+- **Größe und Nische:** 13–31 cm | kühle Lee-Kieselbank am Rand der Varketh-Calderen.
+- **Körperbau und Wuchs:** Ein waagerechtes Haftband zieht sich quer über drei Kiesel. Auf dem höchsten Kiesel wächst ein seitwärts abgeflachter Gewebekeil. Unter seiner frei liegenden Kante öffnen sich drei kurze, in die Fläche eingelassene Trichterschlitze.
+- **Ökologische Rolle und Grenze:** Die Schlitze lenken feinen Staub über die chemosynthetische Innenhaut; senkrecht fallender Grobschutt verschließt sie.
+- [Einzelbild: Aschtrichter-Wärmebank](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Flora/THY-FL23_aschtrichter_waermebank.webp)
+
+## THY-FL24 · Theravan-Rippenflechte
+
+- **Größe und Nische:** 28–47 cm | kühlere windgeschützte Hochlagen von Theravan, auf trockenem Basalt.
+- **Körperbau und Wuchs:** Drei ungewöhnlich breite, federnd gebogene helle Sprossbänder wurzeln getrennt, verlaufen sehr bodennah und vereinigen sich auf nur einer Seite in einem dunkelroten Knoten. Die Mitte zwischen ihnen bleibt offen.
+- **Ökologische Rolle und Grenze:** Die tiefen Unterseiten binden Staub, ohne die chemisch aktive Oberseite zu verdecken. Eine zusammenhängende Ascheschicht unterbindet das Wachstum.
+- [Einzelbild: Theravan-Rippenflechte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Flora/THY-FL24_theravan_rippenflechte.webp)
+
+## THY-FL25 · Sulfatbast-Schwarzkerbe
+
+- **Größe und Nische:** 7–19 cm | stabiler schwefelreicher Verwitterungsrand oberhalb tief liegender Gasansammlungen.
+- **Körperbau und Wuchs:** Eine niedrige quer liegende organische Matte mit drei spitz zulaufenden flachen Schenkeln liegt dem Gestein auf. Nur ein Schenkel trägt über seine gesamte Länge eine tiefe schwarze, mit Sinter gefasste Kerbe.
+- **Ökologische Rolle und Grenze:** An der offenen Kerbe hält sich ein dünner chemisch aktiver Film. Bei stärkerem Luftwechsel trocknet er aus.
+- [Einzelbild: Sulfatbast-Schwarzkerbe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Flora/THY-FL25_sulfatbast_schwarzkerbe.webp)
+
+## THY-FL26 · Fasertiegel-Nestplatte
+
+- **Größe und Nische:** 35–58 cm | abgekühlte Faserbänke im Kharavel-Hochland; möglicher Kulturvorschlag der Pyrokariden.
+- **Körperbau und Wuchs:** Unter einem flachen, nach oben leicht gewölbten offenen Geflecht liegt ein einziger runder tiegelförmiger Speicherkörper. Die breite Haftbasis bleibt unter dem locker geflochtenen Rand sichtbar.
+- **Ökologische Rolle und Grenze:** Die Zellen unter dem Geflecht speichern Nährstoffe. Nur gepflegte, chemisch geeignete Standflächen kommen für die vorgeschlagene Kultur infrage.
+- [Einzelbild: Fasertiegel-Nestplatte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Flora/THY-FL26_fasertiegel_nestplatte.webp)
+
+## THY-FL27 · Orthek-Sickerfalte
+
+- **Größe und Nische:** 12–24 cm | feuchte und abgekühlte seitliche Felsfuge im Orthek-Bruchland.
+- **Körperbau und Wuchs:** Ein einzelner aufrechter schmaler Wuchs läuft unten breit in eine haftende Manschette aus. Nur oben ist die senkrechte Vorderkante wie eine tief doppelt gefaltete weiße Zunge geformt; der dickere dunkle Rücken bleibt glatt.
+- **Ökologische Rolle und Grenze:** Die zwei oberen Falten führen einen seltenen Sickerfilm zur Basis. In trockener warmer Hauptströmung schließt die Vorderkante.
+- [Einzelbild: Orthek-Sickerfalte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Flora/THY-FL27_orthek_sickerfalte.webp)

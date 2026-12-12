@@ -99,6 +99,7 @@ const KLANG = [
     { ordner: "kommunikation", schluessel: "kommunikation", name: "Sprachrufe" },
     { ordner: "koerpergeraeusche", schluessel: "koerpergeraeusche", name: "Körpergeräusche" },
     { ordner: "musik/hintergrundmusik", schluessel: "hintergrundmusik", name: "Hintergrundmusik" },
+    { ordner: "musik/kulturelle_musik", schluessel: "kulturelle_musik", name: "Kulturelle Musik" },
     { ordner: "01_Koerper_Panzer", schluessel: "koerper_panzer", name: "Körper & Panzer" },
     { ordner: "02_Bewegung_Schritte", schluessel: "bewegung", name: "Bewegung & Schritte" },
     { ordner: "03_Kommunikation", schluessel: "sprache", name: "Kommunikation" },

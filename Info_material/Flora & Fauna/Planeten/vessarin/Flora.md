@@ -181,3 +181,39 @@ Oberflächenwasser etwa 19 °C, 1,3 bar Luftdruck und N₂/O₂; 96 % Ozean, im 
 - **Körperbau und Wuchs:** Zwischen zwei niedrigen gelbbraunen Haftpolstern wächst ein einzelner breiter, flach gedrückter fleischiger Gurt; die weinrote Außenseite trägt dicke überlappende, breite Blätter, die um seine Oberkante zurückrollen.
 - **Ökologische Rolle und Grenze:** Die Thalassoiden sammeln die regelmäßig nachwachsenden breiten Blattränder als Biomasse. Das Gewebe entwickelt sich nur mit organischer Fracht und kontinuierlichem Wasseraustausch.
 - [Einzelbild: Tiefenwickler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/vessarin/Flora/VES-FL22_tiefenwickler.webp)
+
+
+## VES-FL23 · Inselbogen-Lichtkettenkelch
+
+- **Größe und Nische:** 26–43 cm; lichtreiche, geschützte Flanken vulkanischer Inselbögen.
+- **Körperbau und Wuchs:** Ein violettgrauer Wurzelfuß trägt eine kurze dicke, geschlossene Ringrippe in senkrechter Lage. An ihrem Außenrand wachsen kleine grüne Blattschuppen. Im großen freien Zentrum hängt nur eine kurze Häutchenkette mit getrennten Knospen von oben herab.
+- **Ökologische Rolle und Grenze:** Die Ringrippe schützt tiefer liegende Knospen gegen Treibgut, ohne den Wasseraustausch zu sperren. An stark wellenexponierten Kanten bricht der Fuß.
+- [Einzelbild: Inselbogen-Lichtkettenkelch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/vessarin/Flora/VES-FL23_inselbogen_lichtkettenkelch.webp)
+
+## VES-FL24 · Schlot-Speicherlot
+
+- **Größe und Nische:** 18–32 cm; im kühleren Randwasser eines Hydrothermalfeldes.
+- **Körperbau und Wuchs:** Ein hinten abgeplatteter, länglicher cremegelber Hohlkörper hängt schräg unter einem silbrig braunen Strang, der sich flach am Überhang teilt. Ein einziger dicker dunkler Fasersaum läuft von unten halb um ihn herum.
+- **Ökologische Rolle und Grenze:** Der Saum beherbergt mineralstoffnutzende Symbionten im Mischwasser. Im heißen Quellkern erliegt das weiche Speichergewebe thermischem Stress.
+- [Einzelbild: Schlot-Speicherlot](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/vessarin/Flora/VES-FL24_schlot_speicherlot.webp)
+
+## VES-FL25 · Flutlicht-Knotenschirm
+
+- **Größe und Nische:** 13–25 cm; ruhige flache Becken der vulkanischen Inselbögen, stets unter der Wasserlinie.
+- **Körperbau und Wuchs:** Eine breite polygonale niedrige Schirmhaut mit sichtbaren gekerbten Rändern sitzt über einem dichten, kurzen türkisgrauen Wurzelschopf im Sediment. Vom Schirm stehen drei dünne ungleich lange Stiele mit jeweils einem dunklen Assimilationsknoten ab.
+- **Ökologische Rolle und Grenze:** Der gedrungene Schirm schützt junge Wurzeln gegen aufwirbelnden Feinkies. Unter dauerhaft stark trübem Wasser verlieren die äußeren Knoten ihre Funktion.
+- [Einzelbild: Flutlicht-Knotenschirm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/vessarin/Flora/VES-FL25_flutlicht_knotenschirm.webp)
+
+## VES-FL26 · Felskanten-Bastschraube
+
+- **Größe und Nische:** 31–49 cm; kühle Felsvorsprünge unterhalb der hellsten Brandungszone.
+- **Körperbau und Wuchs:** Eine kräftige raue geknickte Stütze ragt mit verzweigtem Faserfuß seitlich aus einem Vorsprung. Nur am Ende umschlingt eine dicke hellgrüne Blattspirale den eigenen kurzen Trieb zweimal, mit offenem Zwischenraum.
+- **Ökologische Rolle und Grenze:** Der Abstand zwischen den Blattwindungen lässt Schwebstoffe abziehen und hält Faltenränder lichtzugänglich. Unter stärkerer Sedimentfracht bleiben nur alte Stützen übrig.
+- [Einzelbild: Felskanten-Bastschraube](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/vessarin/Flora/VES-FL26_felskanten_bastschraube.webp)
+
+## VES-FL27 · Talboden-Nährleiste
+
+- **Größe und Nische:** 20–31 cm breit; schwach überströmte Sedimenttaschen in dunklen Unterseetälern.
+- **Körperbau und Wuchs:** Zwei annähernd waagerechte braune Kammerblätter von ungleicher Breite liegen zu unterschiedlichen Seiten einer niedrigen, violetten Wurzelfaserleiste. Die Kammerblätter hängen über dem Boden; an ihrer Unterseite öffnet sich je eine Reihe schräger kurzer Schlitze.
+- **Ökologische Rolle und Grenze:** Die Schlitze führen vorbeiziehendes Wasser an den chemotrophen Symbionten im Gewebe vorbei. Auf verschlammtem Boden setzen sich die unteren Öffnungen zu.
+- [Einzelbild: Talboden-Nährleiste](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/vessarin/Flora/VES-FL27_talboden_naehrleiste.webp)

@@ -178,3 +178,39 @@ Dichter N₂/O₂-Mantel, rund 1,8 bar; globales Klimamodell −25 °C, geotherm
 - **Körperbau und Wuchs:** Über einem breiten Sockel stehen vier fleischige Seitenwände getrennt auf eigenen Rippen; oben offen, innen sind Bastschichten wie steife Seiten einer Buchbindung aufgefaltet.
 - **Ökologische Rolle und Grenze:** Kulturform, Lore-Entwurf: Megakolonien könnten einzelne reife Bastschichten als austauschbare Innenlage für kleine Gewebedichtungen nutzen. Direkt neben heißem Wasser quillt der Bast und verliert seine Form.
 - [Einzelbild: Bastkammer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Flora/DOR-FL22_bastkammer.webp)
+
+
+## DOR-FL23 · Perlmutt-Stufenkelch
+
+- **Größe und Nische:** 0,46–0,77 m | feuchter Rand der Perlmuttbecken.
+- **Körperbau und Wuchs:** Ein rötlicher Wurzelstock trägt einen schrägen, bandschmalen Stängel mit zwei seitlichen schmalen Blättern. Eine große gelb-türkise Blüte besteht aus fest zusammengewachsenen, versetzten Gewebestufen mit lilafarbenen Staubfadenleisten.
+- **Ökologische Rolle und Grenze:** Niedrige Innenflächen schützen Pollen vor Kondenswasser. Dauerhaft überstaute Ufer bleiben unbesiedelt.
+- [Einzelbild: Perlmutt-Stufenkelch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Flora/DOR-FL23_perlmutt_stufenkelch.webp)
+
+## DOR-FL24 · Quarz-Mosaikfrucht
+
+- **Größe und Nische:** 0,26–0,48 m | geschützter, zeitweilig feuchter Rand der Weißen Quarzmeere.
+- **Körperbau und Wuchs:** Ein fleischiger olivgrüner Zweig kriecht flach auf einer einzelnen weißen Wurzelgabel. An drei kurzen separaten Ansätzen wachsen flache rosaviolette Fruchtplättchen, mit farblich abgesetzten, dreieckigen Fächern.
+- **Ökologische Rolle und Grenze:** Trockenheit lässt reife Fruchtfächer an den Nähten aufgehen; die Ansatzstellen bleiben erkennbar. Offene Wanderdünen verschütten die Art.
+- [Einzelbild: Quarz-Mosaikfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Flora/DOR-FL24_quarz_mosaikfrucht.webp)
+
+## DOR-FL25 · Türkisader-Doppelgaumen
+
+- **Größe und Nische:** 0,5–0,92 m | beleuchtete Ränder warmer Fließrinnen der Türkisadern.
+- **Körperbau und Wuchs:** Ein niedriger roter Stängel sitzt auf zwei tief gestaffelten Wurzelflügeln. Zwei voneinander abgewandte orange Blütentrichter liegen am Ende eines gemeinsamen blaugrünen Quertriebs; ihre schmalen Öffnungen stehen senkrecht.
+- **Ökologische Rolle und Grenze:** Die Trichter öffnen quer zur Fließrichtung und halten Spritzwasser von den inneren Pollenleisten fern. Die Art braucht dauernden Wasserzugang, aber keine volle Überströmung.
+- [Einzelbild: Türkisader-Doppelgaumen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Flora/DOR-FL25_tuerkisader_doppelgaumen.webp)
+
+## DOR-FL26 · Bruchzonen-Schlotblume
+
+- **Größe und Nische:** 0,3–0,56 m | milde, helle Hohlkehlen am Rand der Kalten Bruchzone.
+- **Körperbau und Wuchs:** Ein kurzer verholzter Hals knickt nach oben. Daran sitzt ein einzelnes, seitlich offen gefaltetes magentafarbenes Schlotblatt mit nach außen wachsenden blassgelben Blütenpolstern am oberen Rand.
+- **Ökologische Rolle und Grenze:** Der Schlot sammelt Wärme in windstillen Phasen. Kleine örtliche Frosteinbrüche übersteht der Wurzelstock, mehrere kalte Tage hintereinander schließen die Blüten.
+- [Einzelbild: Bruchzonen-Schlotblume](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Flora/DOR-FL26_bruchzonen_schlotblume.webp)
+
+## DOR-FL27 · Basalt-Kapselfinger
+
+- **Größe und Nische:** 0,36–0,63 m | feuchter Schatten unter Basaltstufen der Schwarzen Terrassen.
+- **Körperbau und Wuchs:** Ein dicker ockergelber Wurzelarm setzt mit rauen Haftleisten am Basalt an. Sein einziges schwarzes Blatt klappt seitlich aus. Mehrere kurze blaurote Fruchtfinger treiben an dünnen Verbindungsstielen nur auf einer Blattseite.
+- **Ökologische Rolle und Grenze:** Vollreife Früchte lassen Samen in den Basaltriss fallen. Die Pflanze haftet auf standfestem Fels, aber nicht auf losem Gestein.
+- [Einzelbild: Basalt-Kapselfinger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Flora/DOR-FL27_basalt_kapselfinger.webp)

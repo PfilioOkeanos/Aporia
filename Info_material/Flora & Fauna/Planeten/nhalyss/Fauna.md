@@ -223,3 +223,39 @@ Kehlschattenruder
 - **Körperbau und Fortbewegung:** Vier schwere dunkelbraune Stützläufe rahmen unter einem überhängenden grauen, saalartig gewölbten Rumpf einen offenen Raum. Nur in der Vorderhälfte reicht eine Reihe fleischiger Greifstümpfe bis in diesen Raum hinab; bodennah liegen breite, geteilte Sohlen.
 - **Nahrung, ökologische Rolle und Grenze:** Sammelt im eigenen Körperschutz windverfrachtete Samen und hält zwischen den Läufen kleine Sträucher frei. Enge Felsklüfte sind für die starre Rumpfkuppel unpassierbar.
 - [Einzelbild: Varkuun-Saalträger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA26_varkuun_saaltraeger.webp)
+
+
+## NLS-FA27 · Varkuun-Fellstempel
+
+- **Größe und Nische:** 25–42 cm | kühle trockene Hochlandrinnen am Rand offener Ebenen.
+- **Körperbau und Fortbewegung:** Ein gedrungener flachseitiger Körper ruht auf vier deutlich abgesetzten, nackten balligen Füßen. Unter zwei über Eck stehenden hellen Augen sitzt ein kurzer senkrechter Stempelmund. Dichter Kurzpelz schützt nur die hintere Körperhälfte.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Hebt mit dem Stempelmund Samen aus trockenen Furchen. Bei klebrigem Nässelehm lassen sich die Körner kaum noch lösen.
+- [Einzelbild: Varkuun-Fellstempel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA27_varkuun_fellstempel.webp)
+
+## NLS-FA28 · Eshmeer-Spiegelsohle
+
+- **Größe und Nische:** 14–25 cm | knapp unter spiegelnden, seichten Wasserflächen.
+- **Körperbau und Fortbewegung:** Ein flachgedrückter Körper ruht auf drei kurzen muskulären Auflagezonen. Die schmale obere Leiste reflektiert einfallendes Licht; unter einem seitlichen Auge liegt ein weiches schräg geschlitztes Filtermaul.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Filtert vorbeigetriebene feine Teilchen. Die Leiste reflektiert nur Umgebungslicht; bei stark aufgewühltem Wasser hilft das nicht bei der Tarnung.
+- [Einzelbild: Eshmeer-Spiegelsohle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA28_eshmeer_spiegelsohle.webp)
+
+## NLS-FA29 · Soryn-Seitenstufenbeißer
+
+- **Größe und Nische:** 21–38 cm | raue, senkrechte Felswände zwischen Waldterrassen.
+- **Körperbau und Fortbewegung:** Ein kurzes wulstiges Hinterteil trägt eine abgespreizte schwere Stirn. Aus der wandnahen Körperseite wachsen drei kurze winklige Haftglieder in einer Reihe; außen stehen zwei schräg versetzte Augen über einem stumpfen breiten Schabmaul.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Schiebt sich seitlich zur nächsten feuchten Felsstufe und trägt weiche Beläge ab. An glatten frischen Bruchflächen lösen sich die Füße.
+- [Einzelbild: Soryn-Seitenstufenbeißer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA29_soryn_seitenstufenbeisser.webp)
+
+## NLS-FA30 · Selenmeer-Kappenpfeifer
+
+- **Größe und Nische:** 40–73 cm Spannweite | windarme Schilfränder am Selenmeer-Delta.
+- **Körperbau und Fortbewegung:** Ein kurzer waagerechter Körper trägt eine breite abstehende Hautkappe. Zwei deutlich gegliederte Beine unter dem Bauch klammern sich an getrennte Schilfrippen; ein dreieckiges Atemmaul sitzt unter dem seitlichen Auge.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Wechselt über kurze Sprünge mit ausgelenkter Kappe zwischen Halmen und pfeift bei der Revieranzeige. Die Kappe trägt keine längeren Flüge.
+- [Einzelbild: Selenmeer-Kappenpfeifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA30_selenmeer_kappenpfeifer.webp)
+
+## NLS-FA31 · Dunkelfluss-Lichttaster
+
+- **Größe und Nische:** 16–29 cm | flache ruhige Unterwasser-Schwellen des Dunkelfluss-Beckens.
+- **Körperbau und Fortbewegung:** Ein runder, an der Stirn gestauchter Leib trägt seitlich zwei breite, aber deutlich verschieden lange Klammerlappen. Eine einzelne kleine Lichttasche liegt unter dem sichtbaren Auge neben einer eingezogenen, gezähnten Fresslippe.
+- **Nahrung, ökologische Rolle und Grenze:** Wildform. Nutzt kurze grünliche Signale im Nahkontakt zur Partnererkennung. Starker Schwebstoff verdeckt die Signale; dann hält sich die Art am Rand fester Steine.
+- [Einzelbild: Dunkelfluss-Lichttaster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA31_dunkelfluss_lichttaster.webp)

@@ -6,6 +6,13 @@ node_modules/
 # Webfassung für GitHub Pages (wird in der Action gebaut)
 _site/
 _medien/
+_sounds/
+_flora/
+_himmel/
 
 # Lokale Werkzeugeinstellungen
 .codex/
+
+# Sound-Originale (WAV) bleiben lokal – ins Repo kommt die MP3 daneben (scripts/web/sounds-mp3.mjs).
+# Bereits eingecheckte WAVs sind davon nicht betroffen.
+assets/audio/**/*.wav

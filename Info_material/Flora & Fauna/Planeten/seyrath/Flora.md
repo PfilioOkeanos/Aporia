@@ -172,3 +172,39 @@
 - **Körperbau und Wuchs:** Eine fast senkrechte Stange wächst aus zwei eng verwachsenen stumpfen Wurzelknien. Nur auf der Windseite sitzen vier ockerfarbene, faserige, nach vorn zugespitzte Wickelkörper mit offen sichtbaren purpurnen Enden.
 - **Ökologische Rolle und Grenze:** Bei Wind schwingen die Spulen aneinander und geben trockenen Staub ab; auf der geschützten Rückseite bleibt das photosynthetische Gewebe frei. Unter wechselndem Schlamm verhaken sich die Spulen.
 - [Einzelbild: Windmulden-Schabfaser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyrath/Flora/SEY-FL21_windmulden_schabfaser.webp)
+
+
+## SEY-FL22 · Telyss-Dreikielblüte
+
+- **Größe und Nische:** 0,45–0,82 m | feuchtes, windarmes Küstensediment von Telyss.
+- **Körperbau und Wuchs:** An einer kurzen, flachen Wurzelferse steigt ein gebogener Stamm auf. An seiner Spitze sitzen drei verschieden lange, fächerartig versetzte magentafarbene Blütenkiele mit heller Pollenrinne.
+- **Ökologische Rolle und Grenze:** Die Rinnen halten unmittelbaren Regen vom Pollen ab und lassen kleine Bestäuber heran. Die Art wächst oberhalb regelmäßiger Überflutung.
+- [Einzelbild: Telyss-Dreikielblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyrath/Flora/SEY-FL22_telyss_dreikielbluete.webp)
+
+## SEY-FL23 · Varenn-Staffelfrucht
+
+- **Größe und Nische:** 0,7–1,16 m | lockere Schieferfugen an Varenner Feuchttälern.
+- **Körperbau und Wuchs:** Ein breiter Wurzelsockel verzweigt sich in einen diagonal aufsteigenden grünvioletten Stiel und einen niedrigen Blattarm. Drei orangefarbene, grün gerandete Keilfrüchte sitzen an drei sichtbaren Einzelstielen auf der Oberseite des höheren Triebs.
+- **Ökologische Rolle und Grenze:** Die Trennung hält nasse Früchte in der Reifephase auseinander. Durch Spitzenrisse können feuchte Samen an vorbeistreifende Tiere gelangen.
+- [Einzelbild: Varenn-Staffelfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyrath/Flora/SEY-FL23_varenn_staffelfrucht.webp)
+
+## SEY-FL24 · Oshavar-Kobaltfeder
+
+- **Größe und Nische:** 0,42–0,78 m | luftige, mäßig warme Schottersäume in Oshavar.
+- **Körperbau und Wuchs:** Ein sandfarbener Wurzelstock trägt einen waagerechten Zweig. An beiden Enden wachsen sehr ungleich breite blaue Blattfedern; am größeren Ende fächern sich die kobaltblauen Falten auf. Ein violetter Blütentrieb zweigt seitlich ab.
+- **Ökologische Rolle und Grenze:** Die breiten Federn bremsen trocknenden Wind über dem Wurzelstock. Die Blüten öffnen in feuchten Phasen; heiße Quellaustritte meidet die Art.
+- [Einzelbild: Oshavar-Kobaltfeder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyrath/Flora/SEY-FL24_oshavar_kobaltfeder.webp)
+
+## SEY-FL25 · Eryd-Reifzinnen
+
+- **Größe und Nische:** 18–39 cm | windgeschützte Hochlandmulden mit zeitweiligem Frost in Eryd.
+- **Körperbau und Wuchs:** Eine niedrige violett geaderte Blattauflage schmiegt sich an Fels. Nur aus einer Ecke wächst ein Seitentrieb mit einzeln angesetzten violettroten, stufigen Blüten.
+- **Ökologische Rolle und Grenze:** Der niedrige Blattschutz hält gegen Staub und trockene Böen; die Einzelblüten stehen nur in der Frostpause offen.
+- [Einzelbild: Eryd-Reifzinnen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyrath/Flora/SEY-FL25_eryd_reifzinnen.webp)
+
+## SEY-FL26 · Telyss-Saumzahnkelch
+
+- **Größe und Nische:** 0,31–0,59 m | feuchte Sedimentbänke oberhalb wechselnder Salzbracken.
+- **Körperbau und Wuchs:** Ein kurzer flacher dunkler Spross liegt auf groben Wurzelzügen. Zwei unterschiedlich große Kelchflügel wachsen auseinander; einer trägt helle Samenkammern, jede fest in der inneren Kelchwand.
+- **Ökologische Rolle und Grenze:** Die Kammern lösen sich nach dem Austrocknen einzelner Haltestege. In dauerhaft stark salzhaltigem Wasser keimt die Art nicht.
+- [Einzelbild: Telyss-Saumzahnkelch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyrath/Flora/SEY-FL26_telyss_saumzahnkelch.webp)

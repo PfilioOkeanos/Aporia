@@ -167,3 +167,39 @@ Etwa 31 °C, 1,1 bar N₂/O₂, nur rund 4 % offene Gewässer, tiefe Schluchten 
 - **Körperbau und Wuchs:** Eine einzelne glatte goldbraune Schleife liegt fast waagerecht am senkrechten Fels an. Statt einer runden Öffnung hat sie eine schmale seitliche Trennnaht. Nur an der Oberkante liegen kleine, weit getrennte grüne Lichtfelder.
 - **Ökologische Rolle und Grenze:** Unter der Schleife sammeln sich Kondenswasser und feuchte Partikel; in Dunkelheit bleiben die Lichtfelder ohne Wachstum.
 - [Einzelbild: Gewölbestrich](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL21_gewoelbestrich.webp)
+
+
+## HAL-FL22 · Nebeltal-Staffeltrichter
+
+- **Größe und Nische:** 28–47 cm; zwischen Steinen am feuchten Rand der Nebeltäler.
+- **Körperbau und Wuchs:** Ein weißes Wurzelgeflecht zieht durch die schattige Rinne. Ein einziger niedriger Lehnenstamm trägt drei grüne, im Profil deutlich getrennte Halbtrichter seitlich übereinander. Die Rückseite bleibt kahl und rau.
+- **Ökologische Rolle und Grenze:** Nebelwasser tropft von Schale zu Schale zur Wurzel. Wo Kondenswasser ausbleibt, bilden sich keine neuen Trichter.
+- [Einzelbild: Nebeltal-Staffeltrichter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL22_nebeltal_staffeltrichter.webp)
+
+## HAL-FL23 · Salzknospen-Taschensteg
+
+- **Größe und Nische:** 12–21 cm; hoch liegende Leisten am Rand der wandernden Salzmeere.
+- **Körperbau und Wuchs:** Flache faserige, gelbliche Haftwurzeln laufen an der Leiste entlang. Aus ihnen steht eine breite, seitlich flachgedrückte olivfarbene Blattkelle auf. In der Mitte tragen vier rötliche, durch getrennte Ränder abgesetzte Knospentaschen den Nachwuchs.
+- **Ökologische Rolle und Grenze:** Die kleinen Taschen schützen den Austrieb vor direkter Salzkruste. Längere Überflutung in konzentrierter Sole überlebt der Hauptspross nicht.
+- [Einzelbild: Salzknospen-Taschensteg](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL23_salzknospen_taschensteg.webp)
+
+## HAL-FL24 · Schichtwüsten-Fasertuch
+
+- **Größe und Nische:** 35–58 cm breit; zwischen zwei Kanten geschützter Senken in der Schichtwüste.
+- **Körperbau und Wuchs:** Eine einzelne, nach unten gewölbte Blattbahn ist an den beiden kurzen Enden durch jeweils eine dichte niedrige Wurzelbürste im Boden eingespannt. Fünf flache ockerfarbene Längsfaserbahnen liegen bündig im dunkelvioletten Blatt; schmale grüne Lichtfelder folgen ihren Rändern.
+- **Ökologische Rolle und Grenze:** Die niedrige Blattbahn wird von Sand nicht so leicht untergriffen; bei Wind gebeugt, federt sie zurück, statt die Wurzeln auszureißen. Breite arbeitende Erosionsrinnen sprengen beide Verankerungen.
+- [Einzelbild: Schichtwüsten-Fasertuch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL24_schichtwuesten_fasertuch.webp)
+
+## HAL-FL25 · Gewölbe-Deckschnur
+
+- **Größe und Nische:** 19–36 cm; mineralische Sickerkante in der lichtreichen Öffnungszone eines Wassergewölbes.
+- **Körperbau und Wuchs:** Eine einzige lange kräftige Rosaholz-Wurzel sitzt freiliegend in einer oberen Spalte. Daran hängen an feinen, verschieden langen Stielen mehrere flache blaugrüne Spateln. Die Stiele hängen gerade nach unten; die glatten Blattflügel weisen seitlich zur Öffnung.
+- **Ökologische Rolle und Grenze:** Nutzt Licht von außen; das dunkle Höhleninnere ist ungeeignet. Einzelne lange Stiele können bei Hochwasser verloren gehen.
+- [Einzelbild: Gewölbe-Deckschnur](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL25_gewoelbe_deckschnur.webp)
+
+## HAL-FL26 · Basalt-Schachtkamm
+
+- **Größe und Nische:** 31–49 cm; kühle Felsnischen auf schwarzen Hochplateaus, fern heißer Basaltflächen.
+- **Körperbau und Wuchs:** Aus einer sichtbaren gekrümmten Wurzelferse wächst ein flacher verholzter Leittrieb. Er trägt nur an einem Ende einen kurzen geschichteten Kamm aus breiten, an der Spitze zweifach eingerollten Blättern. Nackte Holzschäfte halten die gefalteten Blattköpfe einzeln auseinander.
+- **Ökologische Rolle und Grenze:** Die eingerollten Buchten bewahren den jungen Blattrand hinter einer dicken Wachsschicht. Bloßliegende heiße Plateaus sind zu trocken für neue Triebe.
+- [Einzelbild: Basalt-Schachtkamm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL26_basalt_schachtkamm.webp)

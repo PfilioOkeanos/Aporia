@@ -1,7 +1,7 @@
 // Gemeinsames Klangarchiv für Speziesseiten: ein Player, Suche, Kategorie-Chips und eine gruppierte Titelliste.
 // Markup: <section data-klangarchiv="<spezies>.audio" data-kategorien='[["schluessel","Bezeichnung"], …]'></section>
 // Die Titel kommen aus inhalte/medien/medien.json (Schlüssel „<spezies>.audio.<schluessel>.items“).
-import { getAporiaMediaCollection } from "../../../Men%C3%BCs/adapter/aporia-media.js";
+import { getAporiaMedia, getAporiaMediaCollection } from "../../../Men%C3%BCs/adapter/aporia-media.js";
 
 const el = (tag, klasse, text) => {
     const e = document.createElement(tag);
@@ -14,6 +14,14 @@ const normal = (s) => s.toLocaleLowerCase("de").normalize("NFD").replace(/[̀-ͯ
 async function mountKlangarchiv(wurzel) {
     const basis = wurzel.dataset.klangarchiv;
     const kategorien = JSON.parse(wurzel.dataset.kategorien || "[]");
+    // Weitere Kategorien, die in medien.json eingetragen sind, aber nicht im Markup stehen (z. B. neue Musik),
+    // erscheinen ebenfalls – neue Klänge brauchen dann nur einen Eintrag in medien.json, keinen Seitenumbau.
+    try {
+        const block = await getAporiaMedia(basis);
+        const bekannt = new Set(kategorien.map(([k]) => k));
+        const nameAus = (k) => k.replace(/^musik_/, "").replace(/_+/g, " ").replace(/(^|\s)\S/g, (c) => c.toLocaleUpperCase("de"));
+        for (const [k, v] of Object.entries(block ?? {})) if (!bekannt.has(k) && Array.isArray(v?.items) && v.items.length) kategorien.push([k, nameAus(k)]);
+    } catch { /* ohne medien.json bleibt es bei den Kategorien aus dem Markup */ }
     const status = el("p", "klang-status", "Klänge werden geladen …");
     status.setAttribute("role", "status");
     wurzel.append(status);

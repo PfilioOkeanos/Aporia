@@ -234,3 +234,39 @@ Hochlandschieber
 - **Körperbau und Fortbewegung:** Ein ockergelber, kurvig ansteigender Bauch steht auf zwei seitlich breiten dunklen Schalengleitern. Ein kurzer kegelförmiger kobaltblauer Ansaugfortsatz sitzt auf der niedrigeren Leeseite, nicht am höchsten Punkt.
 - **Nahrung, ökologische Rolle und Grenze:** Zieht weiche Kleinsttiere einzeln aus den Poren; seitliche Kurzbewegungen schonen den Einlass. Lockerer trockener Sand zerfällt und wird nicht durchsucht.
 - [Einzelbild: Sandtaschenschnarrer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/osselyr/Fauna/OSS-FA27_sandtaschenschnarrer.webp)
+
+
+## OSS-FA28 · Bastzahn-Heckhocker
+
+- **Größe und Nische:** 21–37 cm; kühle Feuchtgebietsinseln und die angrenzenden flachen, festen Uferplatten mit mürben Pflanzenfasern.
+- **Körperbau und Fortbewegung:** Ein niedriger wuchtiger Rumpf ruht auf zwei großen hinteren Lauffüßen und zwei erheblich kleineren seitlich angesetzten vorderen Stützfüßen. Der Pelz liegt dicht am Rücken. Über zwei nach innen ziehenden harten Bastmessern stehen zwei kleine helle, nach oben gerichtete Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Stemmt die großen Hinterfüße beim Ziehen ab. Die beiden Bastmesser schneiden abgestorbene Fasern los und legen die darin sitzenden Larven frei. In tiefem Schlamm fehlt der Gegenschub; zum Ruhen zieht es sich aufs Trockene zurück.
+- [Einzelbild: Bastzahn-Heckhocker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/osselyr/Fauna/OSS-FA28_bastzahn_heckhocker.webp)
+
+## OSS-FA29 · Schwemmbusen-Kerbruder
+
+- **Größe und Nische:** 0,55–0,86 m lang; gut gespülte brackige Wasserbecken hinter den Deltadämmen.
+- **Körperbau und Fortbewegung:** Ein gebogener Körper ist vorn kräftig und läuft hinten stumpf aus. Nur aus der tiefen seitlichen Kerbe schlagen zwei schmale, gegenläufig gestellte Ruderblätter aus gemeinsamer Ansatzregion. Der stufenartig unterschnittene Kopf trägt kleine Nahsichtaugen und einen senkrecht sitzenden Klammermund.
+- **Nahrung, ökologische Rolle und Grenze:** Die beiden kurzen Ruderschläge halten den Kopf beim Fressen an einer Sickerkante ausgerichtet. Dort greift der Klammermund kleine losgespülte Larven. In der offenen Strömung kann es die Ausrichtung nicht halten.
+- [Einzelbild: Schwemmbusen-Kerbruder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/osselyr/Fauna/OSS-FA29_schwemmbusen_kerbruder.webp)
+
+## OSS-FA30 · Sturmkies-Spreizhocker
+
+- **Größe und Nische:** 13–24 cm breit; exponierte Schotterflächen im hoch gelegenen Küstenhinterland.
+- **Körperbau und Fortbewegung:** Ein gedrungener hochkant gestellter, ockerfarbener Ovalkörper trägt links und rechts je zwei kräftige federnde Beine mit breiten Greifsohlen. Die kleinen schwarzen Augen sitzen weit außen. Zwei kurze, quer schließende Fressleisten unter dem Körper halten harte Samen.
+- **Nahrung, ökologische Rolle und Grenze:** Springt nur kurze Stücke und klemmt sich beim Landen mit allen vier Sohlen zwischen kantige Steine. Rundkies und Schlamm geben keinen Halt. Nahrhaftes Sameninnere wird nur bei Halt auf allen Sohlen gelöst.
+- [Einzelbild: Sturmkies-Spreizhocker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/osselyr/Fauna/OSS-FA30_sturmkies_spreizhocker.webp)
+
+## OSS-FA31 · Küstenwand-Schaumlinsenläufer
+
+- **Größe und Nische:** 7–13 cm; steile raue Felswände an schattigen Küstenschluchten über dem Gischtband.
+- **Körperbau und Fortbewegung:** Ein kurzer senkrecht ausgerichteter rauer Rücken sitzt auf sechs flachen Haftlaschen in zwei klar getrennten Längsreihen. Ein einziges kleines Linsenauge blickt aus einem vorstehenden Ring. Darunter liegt eine flexible seitlich auffaltbare Fressrosette.
+- **Nahrung, ökologische Rolle und Grenze:** Löst die Laschen einzeln, hält sich dabei mit den übrigen an der Wand fest und leckt den mikrobiellen Belag aus unregelmäßigen Gischttropfen. Auf Eis oder frisch geglättetem Fels versagen die Laschen.
+- [Einzelbild: Küstenwand-Schaumlinsenläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/osselyr/Fauna/OSS-FA31_kuestenwand_schaumlinsenlaeufer.webp)
+
+## OSS-FA32 · Deltasaum-Eierblattwacht
+
+- **Größe und Nische:** 36–62 cm; ruhige flache Süßwasserrinnen zwischen überhängenden Pflanzen der Deltas.
+- **Körperbau und Fortbewegung:** Ein länglicher sandfarbener Rumpf trägt auf kurzen geknickten Beinen vier breite Hafthufe. Ein langes, schmales Rückenblatt rollt sich über eine flache Reihe von Brutkammern. Zwei tief am Kopf liegende Augen und eine stumpfe weiche Dreizunge bleiben frei sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Legt das Rückenblatt nur bei niedrigem Wasserstand und ruhiger Strömung zurück, damit die Brut frisches Wasser erhält. Reißt der Strom Pflanzenmaterial los, wechselt das Tier unter Uferüberhänge.
+- [Einzelbild: Deltasaum-Eierblattwacht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/osselyr/Fauna/OSS-FA32_deltasaum_eierblattwacht.webp)

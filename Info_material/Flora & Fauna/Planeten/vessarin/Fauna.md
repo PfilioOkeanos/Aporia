@@ -232,3 +232,39 @@ Kieselkronenbohrer
 - **Körperbau und Fortbewegung:** Der kompakte ockergelbe, quer dreigeteilte Rumpf steckt unter einem elastischen, langen, violetten Zungendach mit verstärktem Seitenrand. Auf der Bauchseite stützen zwei breit versetzte, breite weiche Schreitplatten.
 - **Nahrung, ökologische Rolle und Grenze:** Lässt durch wechselndes Anpressen des Zungendachs einen Wasserfilm über die Fressfläche laufen und löst weichen Algenbelag. Bei kreuzenden Wellen verliert der vorgezogene Saum den Halt.
 - [Einzelbild: Wellenkehlrutscher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/vessarin/Fauna/VES-FA27_wellenkehlrutscher.webp)
+
+
+## VES-FA28 · Talwand-Nietweider
+
+- **Größe und Nische:** 26–42 cm; steile Kalkflächen dunkler Unterseetäler.
+- **Körperbau und Fortbewegung:** Ein kurzer querliegender Leib mit mattem kantigem Rücken trägt zwei lange, gebeugte Vorderarme und zwei kurze flache hintere Haftsohlen. An der Stirn bilden zwei nahe beieinander liegende Druckgruben ein schmales Tastfeld; darunter steht ein stumpfer schmaler Weidestempel.
+- **Nahrung, ökologische Rolle und Grenze:** Drückt weiche Aufwuchsflecken an der Wand zusammen und saugt ihren Inhalt ab. Auf lockerem Kalkschutt können die Sohlen das Gewicht nicht halten.
+- [Einzelbild: Talwand-Nietweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/vessarin/Fauna/VES-FA28_talwand_nietweider.webp)
+
+## VES-FA29 · Inselhang-Faltenpirscher
+
+- **Größe und Nische:** 27–45 cm; klares Wasser zwischen Felsrücken am flacheren Inselhang.
+- **Körperbau und Fortbewegung:** Ein schlanker, blaugrauer, vorn tief abwärts gekrümmter Schwimmkörper trägt am Hinterende genau zwei aufgefaltete Paddelflossen, deren breite Ansätze übereinander liegen. Die etwas nach unten gedrehte Stirn trägt ein einzelnes großes ovales Auge; darunter steht ein geteilter Schiebekiefer seitlich vor.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich mit versetzten Flossenhüben vor schmalen Felsspalten und schiebt den Kiefer seitlich hinein, um Kleinkrebse herauszuziehen. Bei turbulentem Rücklauf driftet es von der Spalte weg.
+- [Einzelbild: Inselhang-Faltenpirscher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/vessarin/Fauna/VES-FA29_inselhang_faltenpirscher.webp)
+
+## VES-FA30 · Sinterknick-Kehlrad
+
+- **Größe und Nische:** 25–37 cm; kühles Mischwasser in flachen Seitengassen von Hydrothermalfeldern.
+- **Körperbau und Fortbewegung:** Ein längerer, kompakter schief zum Boden gestellter Rumpf ruht auf zwei breiten niedrigen vorderen Kontaktgliedern. Hinten liegt ein einzelnes großes fleischiges Walzrad mit Querkerben; es drückt über den Boden und hebt das Vorderende nach. Vorn sitzt eine Gruppe kurzer bewimperter Mundröhrchen mit rauem Körnerrand.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt lose organische Körner zwischen abgekühlten Sinterstufen. In verschlämmten Rinnen blockieren die Kerben der Muskelwalze.
+- [Einzelbild: Sinterknick-Kehlrad](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/vessarin/Fauna/VES-FA30_sinterknick_kehlrad.webp)
+
+## VES-FA31 · Kavernen-Pendelfloh
+
+- **Größe und Nische:** 12–20 cm; hinter der Schwelle wasserführender Höhlen mit schwacher Strömung.
+- **Körperbau und Fortbewegung:** Ein kleiner, hoher, seitlich flachgedrückter Körper sitzt direkt auf einem Paar weit gespreizter geknickter Beine. Ein einzelner mittiger, stumpfer Pendelzapfen reicht vom Nacken schräg nach hinten, ohne den Boden zu berühren. Zwei seitliche Scheinaugen sind druckempfindliche Knötchen; ein kleiner faltiger Seitenschlitz zieht Nahrung ein.
+- **Nahrung, ökologische Rolle und Grenze:** Wechselt mit kurzen federnden Sprüngen zwischen festen Felsen. In Wasserwirbeln kann ihn der Pendelzapfen beim Drehen nicht stabilisieren.
+- [Einzelbild: Kavernen-Pendelfloh](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/vessarin/Fauna/VES-FA31_kavernen_pendelfloh.webp)
+
+## VES-FA32 · Riffbucht-Dreilappensieber
+
+- **Größe und Nische:** 33–51 cm; strömungsarme Riffbuchten nahe den vulkanischen Inselbögen.
+- **Körperbau und Fortbewegung:** Ein breiter, waagerechter, etwas kantiger Schwimmleib zieht sich vorn in drei deutlich getrennte niedrige Filterzotten auseinander. Ein blassgrünes Augenpaar sitzt darüber auf den Schläfen, nicht auf den Lappen. Den Schub liefert ein einzelner weicher, gerillter querstehender Flossenblock am Heck.
+- **Nahrung, ökologische Rolle und Grenze:** Kann drei kleine Wasserströme getrennt nach Partikeln absieben, reagiert dabei aber empfindlich auf lange Faserfracht im Wasser.
+- [Einzelbild: Riffbucht-Dreilappensieber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/vessarin/Fauna/VES-FA32_riffbucht_dreilappensieber.webp)
