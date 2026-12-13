@@ -151,7 +151,7 @@ const aufteilen = process.env.MEDIEN_AUFTEILEN !== "nein";
 const ZUSATZ = [
     { kennung: "SOUNDS", name: "Sounds-Seite", ordner: "_sounds", repo: "Aporia_Sounds", kurz: "[Sounds] ", inhalt: "alle Sounds und die Musik (Audiodateien unter assets/)",
       nimmt: (r) => r.startsWith("assets/") && AUDIO.test(r) },
-    { kennung: "FLORA", name: "Flora-&-Fauna-Seite", ordner: "_flora", repo: "aporia_flora", kurz: "[Flora] ", inhalt: "die Bilder von Flora & Fauna (assets/bilder/Flora & Fauna/)",
+    { kennung: "FLORA", name: "Flora-&-Fauna-Seite", ordner: "_flora", repo: "Aporia_flora__fauna", kurz: "[Flora] ", inhalt: "die Bilder von Flora & Fauna (assets/bilder/Flora & Fauna/)",
       nimmt: (r) => r.startsWith("assets/bilder/Flora & Fauna/") },
     { kennung: "HIMMEL", name: "Himmelskörper-Seite", ordner: "_himmel", repo: "aporia_himmelskoerper", kurz: "[Himmel] ", inhalt: "die Bilder der Himmelskörper (assets/bilder/Himmelskörper/)",
       nimmt: (r) => r.startsWith("assets/bilder/Himmelskörper/") },

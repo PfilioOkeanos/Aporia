@@ -90,6 +90,7 @@ export function medienAufteilen({ ziel, medienZiel, basis, medienBasis, zusatz =
     }
     const json = "inhalte/medien/medien.json";
     if (haupt.has(json)) {
+        medien.add(json);
         for (const v of verweise(fs.readFileSync(ab(ziel, json), "utf8"), json)) {
             if (SPEZIESBILDER.test(v.r) && MEDIENDATEI.test(v.r) && haupt.has(v.r)) medien.add(v.r);
         }
@@ -102,8 +103,11 @@ export function medienAufteilen({ ziel, medienZiel, basis, medienBasis, zusatz =
     for (const [menge, wohin] of [[medien, medienZiel], ...zusatz.map((z) => [z.menge, z.ziel])]) for (const r of menge) {
         const nach = ab(wohin, r);
         fs.mkdirSync(path.dirname(nach), { recursive: true });
-        fs.renameSync(ab(ziel, r), nach);
-        haupt.delete(r);
+        if (r === json) fs.copyFileSync(ab(ziel, r), nach);
+        else {
+            fs.renameSync(ab(ziel, r), nach);
+            haupt.delete(r);
+        }
     }
 
     // ---------- 3. Verweise umschreiben ----------
