@@ -153,7 +153,7 @@ const ZUSATZ = [
       nimmt: (r) => r.startsWith("assets/") && AUDIO.test(r) },
     { kennung: "FLORA", name: "Flora-&-Fauna-Seite", ordner: "_flora", repo: "Aporia_flora__fauna", kurz: "[Flora] ", inhalt: "die Bilder von Flora & Fauna (assets/bilder/Flora & Fauna/)",
       nimmt: (r) => r.startsWith("assets/bilder/Flora & Fauna/") },
-    { kennung: "HIMMEL", name: "Himmelskörper-Seite", ordner: "_himmel", repo: "aporia_himmelskoerper", kurz: "[Himmel] ", inhalt: "die Bilder der Himmelskörper (assets/bilder/Himmelskörper/)",
+    { kennung: "HIMMEL", name: "Himmelskörper-Seite", ordner: "_himmel", repo: "Aporia_planeten", kurz: "[Himmel] ", inhalt: "die Bilder der Himmelskörper (assets/bilder/Himmelskörper/)",
       nimmt: (r) => r.startsWith("assets/bilder/Himmelskörper/") },
 ].map((z) => { const repo = process.env[z.kennung + "_REPO"] ?? z.repo; return { ...z, repo, ziel: path.join(ROOT, z.ordner), basis: "/" + repo + "/", aktiv: aufteilen && process.env[z.kennung + "_AUFTEILEN"] !== "nein" }; });
 const zusatz = ZUSATZ.filter((z) => z.aktiv);

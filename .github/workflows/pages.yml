@@ -7,12 +7,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-    inputs:
-      publish_flora:
-        description: Flora-&-Fauna-Bilder ins separate Repository veröffentlichen
-        required: false
-        default: false
-        type: boolean
 
 permissions:
   contents: read
@@ -65,11 +59,11 @@ jobs:
           npm install --no-audit --no-fund
           npm install --no-save --no-audit --no-fund sharp
 
-      # Flora & Fauna nur bei manuellem Start mit publish_flora=true und gesetztem FLORA_TOKEN auslagern.
-      # Bei normalen Pushes bleibt die Flora-&-Fauna-Veröffentlichung aus.
+      # Flora & Fauna und Himmelskörper werden bei jedem Lauf ausgelagert, sobald das jeweilige Secret eingetragen ist.
+      # Ohne Secret bleiben die Bilder auf der Hauptseite (dort gilt die 1-GB-Grenze).
       - name: Webfassung bauen
         env:
-          FLORA_AUFTEILEN: ${{ secrets.FLORA_TOKEN != '' && github.event.inputs.publish_flora == 'true' && 'ja' || 'nein' }}
+          FLORA_AUFTEILEN: ${{ secrets.FLORA_TOKEN != '' && 'ja' || 'nein' }}
           HIMMEL_AUFTEILEN: ${{ secrets.HIMMEL_TOKEN != '' && 'ja' || 'nein' }}
         run: node scripts/web/webseite-bauen.mjs
 
@@ -92,9 +86,9 @@ jobs:
       # Zusatzseiten → eigene Repos (je eigene Pages-Seite, eigenes 1-GB-Kontingent). Repo-Namen setzt der Build (SOUNDS_REPO …).
       #   _sounds  → Aporia_Sounds          (Secret SOUNDS_TOKEN)  alle Audiodateien
       #   _flora   → Aporia_flora__fauna    (Secret FLORA_TOKEN)   Bilder unter assets/bilder/Flora & Fauna/
-      #   _himmel  → aporia_himmelskoerper  (Secret HIMMEL_TOKEN)  Bilder unter assets/bilder/Himmelskörper/
+      #   _himmel  → Aporia_planeten        (Secret HIMMEL_TOKEN)  Bilder unter assets/bilder/Himmelskörper/
       # Je ein Fine-grained Token mit „Contents: Read and write“ nur für das jeweilige Repo.
-      # Einmalig im Flora-Zielrepo Pages auf main /(root) als Veröffentlichungsquelle einstellen.
+      # Einmalig in jedem Zielrepo Pages auf main /(root) als Veröffentlichungsquelle einstellen.
       # Jeder Lauf ersetzt den Inhalt der Repos vollständig (ein einzelner Commit, keine Altlasten).
       - name: Zusatzseiten in ihre Repos
         env:
