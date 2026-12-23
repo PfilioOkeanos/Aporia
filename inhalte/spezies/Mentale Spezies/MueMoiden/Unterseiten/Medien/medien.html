@@ -9,7 +9,9 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../../../inhalte/spezies/_gemeinsam/medien-player.css">
     <link rel="stylesheet" href="../../muemoiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 <link rel="stylesheet" href="../../../../_gemeinsam/dossier-aufbau.css">
 </head>
@@ -43,121 +45,50 @@
                 <nav class="mue-panel mue-jumps" data-mue-jumps aria-label="Kapitel dieser Seite">
                     <p class="mue-kicker">Medienbereiche</p>
                     <a href="#bilder"><span class="mue-code">01</span>Bildgalerie</a>
-                    <a href="#bewegtbild"><span class="mue-code">02</span>Animationen und Video</a>
                     <a href="#audio"><span class="mue-code">03</span>Audio</a>
                     <a href="#ansicht"><span class="mue-code">04</span>3D-Modelle und 360°-Ansicht</a>
                     <a href="#assetverkauf"><span class="mue-code">05</span>Digitale Assets</a>
                 </nav>
-                <div class="mue-content">
-                    <section class="mue-panel mue-block mue-gallery" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 id="bilder-titel"><span class="mue-code">01</span>Bildgalerie</h2>
-                        <div class="mue-gallery-grid">
-                            <figure class="mue-gallery-feature">
-                                <button type="button" class="feature-open" aria-label="Motiv im Vollbild öffnen">
-                                    <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/APORIA%20%E2%80%93%20Muemoiden_%20Design%C3%BCbersicht-4.png" alt="APORIA – Muemoiden · Designübersicht" decoding="async">
-                                </button>
-                                <figcaption class="mue-gallery-controls">
-                                    <button class="control" type="button" data-preview="-1" aria-label="Vorheriges Motiv">←</button>
-                                    <output aria-live="polite"></output>
-                                    <button class="control" type="button" data-preview="1" aria-label="Nächstes Motiv">→</button>
-                                </figcaption>
-                            </figure>
-                            <div class="mue-gallery-side">
-                                <div class="mue-thumbnails">
-                                    <button type="button" data-gallery-index="9" aria-label="APORIA – Muemoiden · Designübersicht auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/APORIA%20%E2%80%93%20Muemoiden_%20Design%C3%BCbersicht-4.png" alt="APORIA – Muemoiden · Designübersicht" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="42" aria-label="Muemoiden-Kompendium · Zehn Manifestationen auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoiden-Kompendium_%20Zehn%20Manifestationen-2.png" alt="Muemoiden-Kompendium · Zehn Manifestationen" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="8" aria-label="Aporia – Muemoiden · Bestiarium-Tafeln auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Aporia%20%E2%80%93%20Muemoiden_%20Bestiarium-Tafeln-1.png" alt="Aporia – Muemoiden · Bestiarium-Tafeln" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="20" aria-label="Dunkles Muemoiden-Schreinritual im Sci-Fi-Fantasy-Tempel auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Dunkles%20Muemoiden-Schreinritual%20im%20Sci-Fi-Fantasy-Tempel-17.png" alt="Dunkles Muemoiden-Schreinritual im Sci-Fi-Fantasy-Tempel" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="32" aria-label="Muemoid · Archiv des Corvath auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoid_%20Archiv%20des%20Corvath-14.png" alt="Muemoid · Archiv des Corvath" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="47" aria-label="Okkulter Tempel unter zwei Monden auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Okkulter%20Tempel%20unter%20zwei%20Monden-10.png" alt="Okkulter Tempel unter zwei Monden" loading="lazy" decoding="async"></button>
-                                </div>
-                                <label>Alle 61 Bilder
-                                    <select data-gallery-select data-start="9">
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Antike%20Grimoire-Studie_%20Seraphar-Muemoid-10.png">Antike Grimoire-Studie · Seraphar-Muemoid</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Antikes%20Bestiarium%20der%20Muemoiden-4.png">Antikes Bestiarium der Muemoiden</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Antikes%20Bestiarium%20der%20Muemoiden-5.png">Antikes Bestiarium der Muemoiden</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Antikes%20Bestiarium%20der%20Muemoiden-7.png">Antikes Bestiarium der Muemoiden</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Antikes%20Bestiarium%20der%20Muemoiden-8.png">Antikes Bestiarium der Muemoiden</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Antikes%20Bestiarium%20des%20D%C3%A4monenwesens-11.png">Antikes Bestiarium des Dämonenwesens</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Antikes%20Grimoire_%20D%C3%A4monische%20Muemoid-Studie-13.png">Antikes Grimoire · Dämonische Muemoid-Studie</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/APORIA%20%E2%80%93%20Moimoiden-Enzyklop%C3%A4die-2.png">APORIA – Moimoiden-Enzyklopädie</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Aporia%20%E2%80%93%20Muemoiden_%20Bestiarium-Tafeln-1.png">Aporia – Muemoiden · Bestiarium-Tafeln</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/APORIA%20%E2%80%93%20Muemoiden_%20Design%C3%BCbersicht-4.png">APORIA – Muemoiden · Designübersicht</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/APORIA_%20Muemoiden%20Designkollektion-3.png">APORIA · Muemoiden Designkollektion</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Aporia_%20Muemoiden-Manifestationskatalog-3.png">Aporia · Muemoiden-Manifestationskatalog</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/APORIA_%20Ritual%20im%20Schattenring-20.png">APORIA · Ritual im Schattenring</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Astariel_%20Codex%20der%20Vielen%20Augen-10.png">Astariel · Codex der Vielen Augen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Astarothim%20%E2%80%93%20Der%20Wissensh%C3%BCter-5.png">Astarothim – Der Wissenshüter</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/D%C3%A4monische%20Erscheinung%20im%20Ritualkavernenschein-13.png">Dämonische Erscheinung im Ritualkavernenschein</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/D%C3%A4monisches%20Ritual%20im%20Ruinentempel-9.png">Dämonisches Ritual im Ruinentempel</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Der%20Botenf%C3%BCrst_%20Moimoid-Manifestation-1.png">Der Botenfürst · Moimoid-Manifestation</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Der%20Viel%C3%A4ugige%20Bote%20%E2%80%93%20Muemoiden-Kompendium-3.png">Der Vieläugige Bote – Muemoiden-Kompendium</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Dunkle%20Muemoid-Konzepttafel%20mit%20Ritualsymbolen-6.png">Dunkle Muemoid-Konzepttafel mit Ritualsymbolen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Dunkles%20Muemoiden-Schreinritual%20im%20Sci-Fi-Fantasy-Tempel-17.png">Dunkles Muemoiden-Schreinritual im Sci-Fi-Fantasy-Tempel</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Geistergott%20%C3%BCber%20den%20Ruinen-11.png">Geistergott über den Ruinen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Geisterhafte%20Nekropole%20im%20Sturmlicht-16.png">Geisterhafte Nekropole im Sturmlicht</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Goldene%20L%C3%B6wenbestie%20im%20Ruinentempel-1.png">Goldene Löwenbestie im Ruinentempel</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Gothisches%20Muemoid-Konzeptblatt%20auf%20Pergament-9.png">Gothisches Muemoid-Konzeptblatt auf Pergament</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Grimoire%20der%20vielgesichtigen%20Kerzenkr%C3%B6te-15.png">Grimoire der vielgesichtigen Kerzenkröte</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Grimoire%20des%20Vielgesichtigen%20Boten-8.png">Grimoire des Vielgesichtigen Boten</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Kronenbestie%20auf%20vergilbtem%20Pergament-5.png">Kronenbestie auf vergilbtem Pergament</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Moimoid%20%E2%80%93%20Manifestationstyp%20VII-11.png">Moimoid – Manifestationstyp VII</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Moimoid_%20Der%20Richter%20des%20Eides-12.png">Moimoid · Der Richter des Eides</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoid%20im%20Tempel%20S%E2%80%9147-8.png">Muemoid im Tempel S‑47</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoid%20Velkaran_%20Okkultes%20Bestiarium-Dossier-8.png">Muemoid Velkaran · Okkultes Bestiarium-Dossier</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoid_%20Archiv%20des%20Corvath-14.png">Muemoid · Archiv des Corvath</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoid_%20Wissensh%C3%BCter%20im%20Bestiarium-2.png">Muemoid · Wissenshüter im Bestiarium</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoid-Designblatt%20im%20Schattenkathedralen-Stil-21.png">Muemoid-Designblatt im Schattenkathedralen-Stil</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoid-Manifestation_%20Bestiarium%20des%20Wissens-4.png">Muemoid-Manifestation · Bestiarium des Wissens</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoid-Manifestationskatalog%20im%20HUD-Sti2323.png">Muemoid-Manifestationskatalog im HUD-Sti2323</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoid-Manifestationskatalog%20im%20HUD-Stil-1.png">Muemoid-Manifestationskatalog im HUD-Stil</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoid-Schrein%20zwischen%20Ritual%20und%20Forschung-14.png">Muemoid-Schrein zwischen Ritual und Forschung</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoiden_%20Manifestationen,%20Orte%20und%20Rituale-5.png">Muemoiden · Manifestationen, Orte und Rituale</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoiden-Dossier_%20Der%20Schreiber-6.png">Muemoiden-Dossier · Der Schreiber</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoiden-Kompendium%20der%20dunklen%20Mythologie-3.png">Muemoiden-Kompendium der dunklen Mythologie</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoiden-Kompendium_%20Zehn%20Manifestationen-2.png">Muemoiden-Kompendium · Zehn Manifestationen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoiden-Manifestation_%20Astarothis-9.png">Muemoiden-Manifestation · Astarothis</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Muemoiden-Manifestation_%20Der%20Veshkar-12.png">Muemoiden-Manifestation · Der Veshkar</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Mystische%20Kultzeremonie%20im%20Schrein-19.png">Mystische Kultzeremonie im Schrein</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Okkulte%20Bestienplatte%20der%20Muemoid-Manifestation-7.png">Okkulte Bestienplatte der Muemoid-Manifestation</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Okkulter%20Tempel%20unter%20zwei%20Monden-10.png">Okkulter Tempel unter zwei Monden</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Okkultes%20Bestiarium%20des%20Moimoiden-7.png">Okkultes Bestiarium des Moimoiden</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Okkultes%20Bestiarium_%20Moimoid-Manifestation-4.png">Okkultes Bestiarium · Moimoid-Manifestation</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Okkultes%20Bestiarium_%20Zehn%20Muemoiden-6.png">Okkultes Bestiarium · Zehn Muemoiden</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Ritual%20im%20Kristalltempel%20geschniegelt-15.png">Ritual im Kristalltempel geschniegelt</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Ritual%20im%20Schatten%20des%20Muemoiden-18.png">Ritual im Schatten des Muemoiden</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Schattenritual%20im%20zerfallenen%20Tempel-12.png">Schattenritual im zerfallenen Tempel</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Velrath%20%E2%80%93%20Muemoiden-Archiv%20M-07-6.png">Velrath – Muemoiden-Archiv M</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/Verdorbener%20Tempel%20der%20Schatten-7.png">Verdorbener Tempel der Schatten</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2016_29_58-1.png">Muemoiden-Konzeptbild 1</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2016_30_03-2.png">Muemoiden-Konzeptbild 2</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2016_30_07-3.png">Muemoiden-Konzeptbild 3</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2016_30_10-4.png">Muemoiden-Konzeptbild 4</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2016_30_13-5.png">Muemoiden-Konzeptbild 5</option>
-                                    </select>
-                                </label>
-                            </div>
-                        </div>
-                    </section>
+                <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="audio" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#audio">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="mue-content">
+                    
                     <div class="mue-media-grid">
-                        <section class="mue-panel mue-block mue-media-panel" id="bewegtbild" aria-labelledby="bewegtbild-titel">
-                            <h2 id="bewegtbild-titel"><span class="mue-code">02</span>Animationen und Video</h2>
-                        <article class="mue-panel media-player-card" data-kind="video" data-key="muemoiden.videos.animationen">
-                            <h3>Animationen</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        <article class="mue-panel media-player-card" data-kind="video" data-key="muemoiden.videos.videos">
-                            <h3>Videos</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        </section>
-                        <section class="mue-panel mue-block mue-media-panel" id="audio" aria-labelledby="audio-titel">
-                            <h2 id="audio-titel"><span class="mue-code">03</span>Audio</h2>
-                        <article class="mue-panel media-player-card" data-kind="audio" data-key="muemoiden.audio.klaenge">
-                            <h3>Klänge und Atmosphären</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        </section>
+
                         <section class="mue-panel mue-block mue-media-panel" id="ansicht" data-turntable="muemoiden.rundum" data-model="muemoiden.modell" aria-labelledby="ansicht-titel">
                             <h2 id="ansicht-titel"><span class="mue-code">04</span>3D-Modelle und 360°-Ansicht</h2>
                             <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
@@ -168,15 +99,7 @@
                             <p role="status">In Vorbereitung.</p>
                         </section>
                     </div>
-                    <dialog aria-label="Bild in Großansicht">
-                        <div class="controls">
-                            <button class="control" type="button" data-step="-1" aria-label="Vorheriges Motiv">←</button>
-                            <button class="control" type="button" data-step="1" aria-label="Nächstes Motiv">→</button>
-                        </div>
-                        <form method="dialog"><button class="control">Schließen</button></form>
-                        <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/MueMoiden/gesamtdarstellung/APORIA%20%E2%80%93%20Muemoiden_%20Design%C3%BCbersicht-4.png" alt="APORIA – Muemoiden · Designübersicht" decoding="async">
-                        <output aria-live="polite"></output>
-                    </dialog>
+                    
                     <nav class="mue-pager" aria-label="Weitere Hauptreiter">
                         <a href="../../Gameplay/gameplay.html" data-route="spezies-mental-2-gameplay">← <span class="mue-code">HR-08</span> Spielintegration</a>
                         <a href="../../hauptseite/Spezies.html" data-route="spezies-mental-2">Übersicht →</a>

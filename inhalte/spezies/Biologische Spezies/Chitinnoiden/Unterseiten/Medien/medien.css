@@ -25,3 +25,15 @@
 .ch-medien #ansicht img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 12px; }
 .ch-medien :is(video, audio) { width: 100%; }
 @container (max-width: 900px) { .ch-medien-raster { grid-template-columns: minmax(0, 1fr); } .ch-medien-vorschau { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Medienvorlage:anfang · Farben der Chitinnoiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #684907;
+    --nacht: #231500;
+    --tisch: #85d3c0;
+    --tinte: #081a16;
+    --akzent: #8aedd7;
+    --etikett: #61d2ba;
+    --zier: var(--ch-serif);
+}
+/* Medienvorlage:ende */

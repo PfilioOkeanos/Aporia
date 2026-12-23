@@ -51,3 +51,15 @@
     .syn-gallery-grid, .syn-media-grid { grid-template-columns: minmax(0, 1fr); }
     .syn-thumbnails { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* Medienvorlage:anfang · Farben der Syntheten für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #35536b;
+    --nacht: #101a22;
+    --tisch: #e8b776;
+    --tinte: #1d1409;
+    --akzent: #fece91;
+    --etikett: #edad52;
+    --zier: "Segoe UI", system-ui, sans-serif;
+}
+/* Medienvorlage:ende */

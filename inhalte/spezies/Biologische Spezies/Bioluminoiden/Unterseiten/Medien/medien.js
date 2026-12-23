@@ -1,6 +1,7 @@
-// Bioluminoiden – Medien (Medienseite)
-// Bildgalerie als Karussell (Basis), Klangarchiv aus _gemeinsam/klangarchiv.js, Video/3D/Assets aus dem gemeinsamen Medienplayer.
-// Alle Dateien sind in inhalte/medien/medien.json unter „bioluminoiden.*“ eingetragen.
+// Bioluminoiden – Medien · Vorlage: _gemeinsam/medienseite.js · Inhalte: medien-daten.js (scripts/spezies/medienseite-einbauen.mjs)
 import "../../bioluminoiden-basis.js";
 import "../../../../_gemeinsam/medien-player.js";
-import "../../../../_gemeinsam/klangarchiv.js";
+import { medienseiteZeigen } from "../../../../_gemeinsam/medienseite.js";
+import daten from "./medien-daten.js";
+
+medienseiteZeigen(daten);

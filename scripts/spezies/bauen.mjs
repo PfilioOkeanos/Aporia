@@ -23,5 +23,8 @@ for (const s of auswahl) {
         console.error("FEHLER", s.ordner, e.message);
     }
 }
+// Die Medienseiten bekommen danach die gemeinsame Medienvorlage (Schallplatte, Videoschiene, Bilderstapel).
+const { medienseitenEinbauen } = await import("./medienseite-einbauen.mjs");
+await medienseitenEinbauen(auswahl.filter((s) => !fehler.some((f) => f.startsWith(s.ordner + ":"))).map((s) => s.ordner));
 console.log(`\n${auswahl.length - fehler.length} von ${auswahl.length} Spezies gebaut.`);
 if (fehler.length) process.exitCode = 1;

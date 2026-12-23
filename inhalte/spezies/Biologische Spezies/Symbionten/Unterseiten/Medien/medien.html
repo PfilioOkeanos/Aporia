@@ -10,9 +10,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../symbionten-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="symbionten sy-medien" data-page="spezies-biological-12-medien" data-section="spezies">
@@ -42,180 +43,50 @@
                 <a href="../../Forschung/forschung.html" data-route="spezies-biological-12-forschung"><span aria-hidden="true">⚗</span>Forschung</a>
                 <a href="medien.html" data-route="spezies-biological-12-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="sy-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="musik" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#musik">Musik</a><a href="#bilder">Bilder</a><a href="#klangarchiv">Klangarchiv</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a><a href="#k-10-1-gestalterische-identitat">Gestaltung &amp; Sound</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="sy-layout">
                 <div class="sy-inhalt">
-                    <nav class="sy-panel sy-block sy-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>35 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>38 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                        <a href="#k-10-1-gestalterische-identitat"><span aria-hidden="true">✎</span>Gestaltung &amp; Sound <b>15 Kapitel</b></a>
-                    </nav>
-                    <section class="sy-panel sy-block sy-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="sy-h2" id="bilder-titel"><span class="sy-icon" aria-hidden="true">▣</span>Bildgalerie <small>35 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Symbionten">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (35)</button><button type="button" data-filter="Designtafel" aria-pressed="false">Designtafel (1)</button><button type="button" data-filter="Symbionten &amp; Wirte" aria-pressed="false">Symbionten &amp; Wirte (34)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Designtafel" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Symbionten im Weltenarchiv in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/Design/Symbionten%20im%20Weltenarchiv.png" alt="Symbionten im Weltenarchiv" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Symbionten im Weltenarchiv</strong><span>Designvorlage der Spezies</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszente Glasglocke über dem Tiefseewirt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Biolumineszente%20Glasglocke%20%C3%BCber%20dem%20Tiefseewirt-1.png" alt="Biolumineszente Glasglocke über dem Tiefseewirt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszente Glasglocke über dem Tiefseewirt</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Symbiont Seidenflügel in mondhellen Ruinen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Symbiont%20Seidenfl%C3%BCgel%20in%20mondhellen%20Ruinen-2.png" alt="Symbiont Seidenflügel in mondhellen Ruinen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Symbiont Seidenflügel in mondhellen Ruinen</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Knochenweber am Hornträger in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Knochenweber%20am%20Horntr%C3%A4ger-3.png" alt="Knochenweber am Hornträger" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Knochenweber am Hornträger</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Die Schattenfalte des Wanderers in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Die%20Schattenfalte%20des%20Wanderers-4.png" alt="Die Schattenfalte des Wanderers" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Die Schattenfalte des Wanderers</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Schwebende Dornenkrone über verhüllter Trägerin in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Schwebende%20Dornenkrone%20%C3%BCber%20verh%C3%BCllter%20Tr%C3%A4gerin-5.png" alt="Schwebende Dornenkrone über verhüllter Trägerin" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Schwebende Dornenkrone über verhüllter Trägerin</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Bernsteinauge auf dem Bergmannsmantel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Bernsteinauge%20auf%20dem%20Bergmannsmantel-6.png" alt="Bernsteinauge auf dem Bergmannsmantel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Bernsteinauge auf dem Bergmannsmantel</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Sternenlinse auf dem Raumhelm in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Sternenlinse%20auf%20dem%20Raumhelm-7.png" alt="Sternenlinse auf dem Raumhelm" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Sternenlinse auf dem Raumhelm</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Spiegelmaske aus flüssigem Chrom in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Spiegelmaske%20aus%20fl%C3%BCssigem%20Chrom-8.png" alt="Spiegelmaske aus flüssigem Chrom" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Spiegelmaske aus flüssigem Chrom</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Symbiontenband um die Archivarin in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Symbiontenband%20um%20die%20Archivarin-9.png" alt="Symbiontenband um die Archivarin" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Symbiontenband um die Archivarin</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Magmaherz im Basaltwirt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Magmaherz%20im%20Basaltwirt-10.png" alt="Magmaherz im Basaltwirt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Magmaherz im Basaltwirt</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Schlundgitter des dämmerigen Sumpfwirts in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Schlundgitter%20des%20d%C3%A4mmerigen%20Sumpfwirts-11.png" alt="Schlundgitter des dämmerigen Sumpfwirts" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Schlundgitter des dämmerigen Sumpfwirts</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Eisennaht – Symbiont der Bergungsmaschine in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Eisennaht%20%E2%80%93%20Symbiont%20der%20Bergungsmaschine-12.png" alt="Eisennaht – Symbiont der Bergungsmaschine" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Eisennaht – Symbiont der Bergungsmaschine</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Salzmantel auf dem Rücken des Wanderwesens in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Salzmantel%20auf%20dem%20R%C3%BCcken%20des%20Wanderwesens-13.png" alt="Salzmantel auf dem Rücken des Wanderwesens" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Salzmantel auf dem Rücken des Wanderwesens</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Schneefaden am Schneeläufer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Schneefaden%20am%20Schneel%C3%A4ufer-14.png" alt="Schneefaden am Schneeläufer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Schneefaden am Schneeläufer</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Orgelkiemen im Rücken des Musikers in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Orgelkiemen%20im%20R%C3%BCcken%20des%20Musikers-15.png" alt="Orgelkiemen im Rücken des Musikers" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Orgelkiemen im Rücken des Musikers</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Nebelwiege des jungen Symbionten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Nebelwiege%20des%20jungen%20Symbionten-16.png" alt="Nebelwiege des jungen Symbionten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Nebelwiege des jungen Symbionten</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Scherenmantel-Symbiont in Karmesin und Zinn in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Scherenmantel-Symbiont%20in%20Karmesin%20und%20Zinn-17.png" alt="Scherenmantel-Symbiont in Karmesin und Zinn" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Scherenmantel-Symbiont in Karmesin und Zinn</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Schwarze Perlen am Käferwirt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Schwarze%20Perlen%20am%20K%C3%A4ferwirt-18.png" alt="Schwarze Perlen am Käferwirt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Schwarze Perlen am Käferwirt</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Regenfänger zwischen den Hörnern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Regenf%C3%A4nger%20zwischen%20den%20H%C3%B6rnern-19.png" alt="Regenfänger zwischen den Hörnern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Regenfänger zwischen den Hörnern</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kupferner Staubsymbiont am Wüstenwirt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Kupferner%20Staubsymbiont%20am%20W%C3%BCstenwirt-20.png" alt="Kupferner Staubsymbiont am Wüstenwirt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kupferner Staubsymbiont am Wüstenwirt</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Totenleuchte an der Prozessionsfigur in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Totenleuchte%20an%20der%20Prozessionsfigur-21.png" alt="Totenleuchte an der Prozessionsfigur" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Totenleuchte an der Prozessionsfigur</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Donnerlot – Drucksymbiont auf amphibischem Wirt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Donnerlot%20%E2%80%93%20Drucksymbiont%20auf%20amphibischem%20Wirt-22.png" alt="Donnerlot – Drucksymbiont auf amphibischem Wirt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Donnerlot – Drucksymbiont auf amphibischem Wirt</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Nachtsegel des großen Flugwirts in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Nachtsegel%20des%20gro%C3%9Fen%20Flugwirts-23.png" alt="Nachtsegel des großen Flugwirts" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Nachtsegel des großen Flugwirts</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Porzellansichel am gepanzerten Finger in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Porzellansichel%20am%20gepanzerten%20Finger-24.png" alt="Porzellansichel am gepanzerten Finger" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Porzellansichel am gepanzerten Finger</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Neon-Horizontmund auf Knochenwirt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Neon-Horizontmund%20auf%20Knochenwirt-25.png" alt="Neon-Horizontmund auf Knochenwirt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Neon-Horizontmund auf Knochenwirt</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Faltenstern am grauen Ellbogen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Faltenstern%20am%20grauen%20Ellbogen-26.png" alt="Faltenstern am grauen Ellbogen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Faltenstern am grauen Ellbogen</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dämmerkragen am amphibischen Wirt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/D%C3%A4mmerkragen%20am%20amphibischen%20Wirt-27.png" alt="Dämmerkragen am amphibischen Wirt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dämmerkragen am amphibischen Wirt</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Riffschlüssel an der Schwanzflosse in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Riffschl%C3%BCssel%20an%20der%20Schwanzflosse-28.png" alt="Riffschlüssel an der Schwanzflosse" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Riffschlüssel an der Schwanzflosse</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Wolkenschild am steinernen Grat in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Wolkenschild%20am%20steinernen%20Grat-29.png" alt="Wolkenschild am steinernen Grat" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Wolkenschild am steinernen Grat</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kupferregen am Bauch des Wirts in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/Kupferregen%20am%20Bauch%20des%20Wirts-30.png" alt="Kupferregen am Bauch des Wirts" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kupferregen am Bauch des Wirts</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="symbionten_designA2(1) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/symbionten_designA2%281%29.png" alt="symbionten_designA2(1)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>symbionten_designA2(1)</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="symbionten_designA2(2) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/symbionten_designA2%282%29.png" alt="symbionten_designA2(2)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>symbionten_designA2(2)</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="symbionten_designA2(3) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/symbionten_designA2%283%29.png" alt="symbionten_designA2(3)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>symbionten_designA2(3)</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Symbionten &amp; Wirte" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="symbionten_designA2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/gesamtdarstellung/symbionten_designA2.png" alt="symbionten_designA2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>symbionten_designA2</strong><span>Symbiont und Wirt aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
+
                     <section class="sy-panel sy-block" id="klangarchiv" aria-labelledby="klang-titel">
                         <h2 class="sy-h2" id="klang-titel"><span class="sy-icon" aria-hidden="true">♪</span>Klangarchiv <small>38 Klänge in 6 Kategorien</small></h2>
                         <div data-klangarchiv="symbionten.audio" data-kategorien='[["kommunikation","Kommunikation"],["koerperbewegung","Körperbewegung"],["symbiose","Symbiose-Prozesse"],["zustaende","Zustände & Signale"],["umgebungen","Umgebungen"],["forschung","Forschung & Labor"]]'></div>
                     </section>
-                    <section class="sy-panel sy-block sy-medien-bereich" id="bewegtbild"><h2 class="sy-h2"><span class="sy-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="sy-medien-zwei">
-                            <article class="sy-panel media-player-card" data-kind="video" data-key="symbionten.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="sy-panel media-player-card" data-kind="video" data-key="symbionten.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+                    
                     <section class="sy-panel sy-block sy-medien-bereich" id="ansicht" data-turntable="symbionten.rundum" data-model="symbionten.modell"><h2 class="sy-h2"><span class="sy-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         <span class="sy-ausschnitt sy-medien-modell" style="--x:0.803;--y:0.622;--w:0.167;--h:0.17;--r:0.562799043062201"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Symbionten/Design/Symbionten%20im%20Weltenarchiv.png" alt="Symbionten aus der Designtafel" loading="lazy" decoding="async"></span>
@@ -387,9 +258,9 @@
                 <nav class="sy-panel sy-sprung" data-sy-sprung aria-label="Kapitel dieser Seite">
                     <p class="sy-kicker">Kapitel</p>
                     <button type="button" class="sy-klappen" data-sy-klappen aria-pressed="false">Alle aufklappen</button>
-                    <a href="#bilder"><span class="sy-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="sy-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="sy-nr">03</span>Video</a>
+                    <a href="#musik"><span class="sy-nr">01</span>Musik</a>
+                    <a href="#bilder"><span class="sy-nr">02</span>Bildgalerie</a>
+                    <a href="#klangarchiv"><span class="sy-nr">03</span>Klangarchiv</a>
                     <a href="#ansicht"><span class="sy-nr">04</span>3D und 360°</a>
                     <a href="#assetverkauf"><span class="sy-nr">05</span>Digitale Assets</a>
                     <a href="#k-10-1-gestalterische-identitat"><span class="sy-nr">10.1</span>Gestalterische Identität</a>

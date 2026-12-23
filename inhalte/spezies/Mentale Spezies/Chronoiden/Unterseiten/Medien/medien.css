@@ -1,3 +1,15 @@
 /* Chronoiden – Medien
    Gemeinsames Design: chronoiden-basis.css, Karussell: _gemeinsam/bilder-karussell.css, Klangarchiv: _gemeinsam/klangarchiv.css, Player: _gemeinsam/medien-player.css */
 .cn-medien-modell { max-height: 30rem; border: 1px solid var(--cn-linie); border-radius: 12px; }
+
+/* Medienvorlage:anfang · Farben der Chronoiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #6c4701;
+    --nacht: #241500;
+    --tisch: #82d2cc;
+    --tinte: #071a18;
+    --akzent: #82ede6;
+    --etikett: #5cd0c9;
+    --zier: var(--cn-serif);
+}
+/* Medienvorlage:ende */

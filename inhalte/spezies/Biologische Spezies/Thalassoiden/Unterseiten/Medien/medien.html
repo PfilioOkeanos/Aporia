@@ -9,7 +9,9 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../../../inhalte/spezies/_gemeinsam/medien-player.css">
     <link rel="stylesheet" href="../../thalassoiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="thalassoiden thl-unterseite thl-medien species-archive" data-page="spezies-biological-7-medien" data-section="spezies">
@@ -50,162 +52,51 @@
                     <a href="#assetverkauf"><span class="thl-code">05</span>Digitale Assets</a>
                     <a href="#medienkonzept"><span class="thl-code">06</span>Medienkonzept</a>
                 </nav>
-                <div class="thl-content">
-                    <section class="thl-panel thl-block thl-gallery" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 id="bilder-titel"><span class="thl-code">01</span>Bildgalerie</h2>
-                        <div class="thl-gallery-grid">
-                            <figure class="thl-gallery-feature">
-                                <button type="button" class="feature-open" aria-label="Motiv im Vollbild öffnen">
-                                    <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A1.png" alt="Hintergründe thalassoiden world A1" decoding="async">
-                                </button>
-                                <figcaption class="thl-gallery-controls">
-                                    <button class="control" type="button" data-preview="-1" aria-label="Vorheriges Motiv">←</button>
-                                    <output aria-live="polite"></output>
-                                    <button class="control" type="button" data-preview="1" aria-label="Nächstes Motiv">→</button>
-                                </figcaption>
-                            </figure>
-                            <div class="thl-gallery-side">
-                                <div class="thl-thumbnails">
-                                    <button type="button" data-gallery-index="83" aria-label="Hintergründe thalassoiden world A1 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A1.png" alt="Hintergründe thalassoiden world A1" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="0" aria-label="Thalassoid A1 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_A1_.png" alt="Thalassoid A1" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="26" aria-label="Thalassoid B1 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Das%20Konsortium/Thalassoid_B1.png" alt="Thalassoid B1" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="41" aria-label="Thalassoiden-Ordos · Tiefsee-Konzepttafel auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Ordos_design/Thalassoiden-Ordos_%20Tiefsee-Konzepttafel-5.png" alt="Thalassoiden-Ordos · Tiefsee-Konzepttafel" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="94" aria-label="Unterwasser-Thronsaal der Thalassoiden auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Unterwasser-Thronsaal%20der%20Thalassoiden-6.png" alt="Unterwasser-Thronsaal der Thalassoiden" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="96" aria-label="Unterwasserpalast im Smaragdlicht auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Unterwasserpalast%20im%20Smaragdlicht-7.png" alt="Unterwasserpalast im Smaragdlicht" loading="lazy" decoding="async"></button>
-                                </div>
-                                <label>Alle 97 Bilder
-                                    <select data-gallery-select data-start="83">
-                                        <optgroup label="Gesamtdarstellung (13)">
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_A1_.png">Thalassoid A1</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_A2_.png">Thalassoid A2</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_A3_.png">Thalassoid A3</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_A4_.png">Thalassoid A4</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_A5_.png">Thalassoid A5</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_A6_.png">Thalassoid A6</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_A7_.png">Thalassoid A7</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_A8_.png">Thalassoid A8</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_A9_.png">Thalassoid A9</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_A10_.png">Thalassoid A10</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_hai_design.jpg">Thalassoid hai design</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_KrakenDesign.jpg">Thalassoid KrakenDesign</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Thalassoid_Schlangendesign.jpg">Thalassoid Schlangendesign</option>
-                                        </optgroup>
-                                        <optgroup label="Konförderation (13)">
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_A1_.png">Thalassoid A1</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_A2_.png">Thalassoid A2</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_A3_.png">Thalassoid A3</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_A4_.png">Thalassoid A4</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_A5_.png">Thalassoid A5</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_A6_.png">Thalassoid A6</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_A7_.png">Thalassoid A7</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_A8_.png">Thalassoid A8</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_A9_.png">Thalassoid A9</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_A10_.png">Thalassoid A10</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_hai_design.jpg">Thalassoid hai design</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_KrakenDesign.jpg">Thalassoid KrakenDesign</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Konf%C3%B6rderation/Thalassoid_Schlangendesign.jpg">Thalassoid Schlangendesign</option>
-                                        </optgroup>
-                                        <optgroup label="Das Konsortium (10)">
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Das%20Konsortium/Thalassoid_B1.png">Thalassoid B1</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Das%20Konsortium/Thalassoid_B2.png">Thalassoid B2</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Das%20Konsortium/Thalassoid_B3.png">Thalassoid B3</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Das%20Konsortium/Thalassoid_B4.png">Thalassoid B4</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Das%20Konsortium/Thalassoid_B5.png">Thalassoid B5</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Das%20Konsortium/Thalassoid_B6.png">Thalassoid B6</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Das%20Konsortium/Thalassoid_B7.png">Thalassoid B7</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Das%20Konsortium/Thalassoid_B8.png">Thalassoid B8</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Das%20Konsortium/Thalassoid_B9.png">Thalassoid B9</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Das%20Konsortium/Thalassoid_B10.png">Thalassoid B10</option>
-                                        </optgroup>
-                                        <optgroup label="Ordos-Design (9)">
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Ordos_design/Giftige%20Meereshexe%20mit%20leuchtenden%20Phiolen-2.png">Giftige Meereshexe mit leuchtenden Phiolen</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Ordos_design/Giftige%20Thalassoid-Assassinin%20mit%20Leuchtglyphen-4.png">Giftige Thalassoid-Assassinin mit Leuchtglyphen</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Ordos_design/Giftige%20Tiefsee-Hexe%20%E2%80%93%20Charakterdesign-1.png">Giftige Tiefsee-Hexe – Charakterdesign</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Ordos_design/Leuchtende%20Tiefsee-Schattenzauberin-6.png">Leuchtende Tiefsee-Schattenzauberin</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Ordos_design/Thalassoiden%20%E2%80%93%20Ordos-Typus_%20Giftmeister%20der%20Tiefen-7.png">Thalassoiden – Ordos-Typus · Giftmeister der Tiefen</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Ordos_design/Thalassoiden-Ordos_%20Tiefsee-Konzepttafel-5.png">Thalassoiden-Ordos · Tiefsee-Konzepttafel</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Ordos_design/Thalassoidische%20Giftk%C3%B6nigin%20im%20Unterwasserreich-8.png">Thalassoidische Giftkönigin im Unterwasserreich</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Ordos_design/Toxische%20K%C3%B6nigin%20der%20Tiefsee-3.png">Toxische Königin der Tiefsee</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Ordos_design/Unterwasserf%C3%BCrst%20mit%20giftigem%20Leuchten-9.png">Unterwasserfürst mit giftigem Leuchten</option>
-                                        </optgroup>
-                                        <optgroup label="Designvorschläge (52)">
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Biolumineszenter%20Garten%20von%20Haus%20Vhaurak-8.png">Biolumineszenter Garten von Haus Vhaurak</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Nerevar%20%E2%80%93%20Wissen%20und%20Weite.png">Haus Nerevar – Wissen und Weite</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Nerevar_%20Abyssale%20Bastion-7.png">Haus Nerevar · Abyssale Bastion</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Thalak_%20Biotechnologisches%20Imperium-6.png">Haus Thalak · Biotechnologisches Imperium</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Thalak_%20Biotechnologisches%20Imperium-9.png">Haus Thalak · Biotechnologisches Imperium</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Thalak_%20Jagdflosse%20im%20Tiefenraum-3.png">Haus Thalak · Jagdflosse im Tiefenraum</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Thalak_%20Macht%20unter%20Wasser-1.png">Haus Thalak · Macht unter Wasser</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Thalak_%20Tiefenkomplex%20Vharel-9-5.png">Haus Thalak · Tiefenkomplex Vharel</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Thalak_%20Tiefenlegionen%20und%20Macht-2.png">Haus Thalak · Tiefenlegionen und Macht</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Thalak_%20TKR-7%20Nereid%20Dossier-4.png">Haus Thalak · TKR-7 Nereid Dossier</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Thalak_%20Versorgung%20und%20Medizin-12.png">Haus Thalak · Versorgung und Medizin</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Thalak_%20Zentrum%20Nereith-11.png">Haus Thalak · Zentrum Nereith</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Thalaks%20Biotechnologischer%20Forschungskomplex-10.png">Haus Thalaks Biotechnologischer Forschungskomplex</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Thalaks%20Unterwasser-Milit%C3%A4rkomplex-8.png">Haus Thalaks Unterwasser-Militärkomplex</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Vhaurak_%20Reich%20der%20Giftregentin-2.png">Haus Vhaurak · Reich der Giftregentin</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Vhaurak_%20Thalakoide%20Macht%20und%20Intrigen-4.png">Haus Vhaurak · Thalakoide Macht und Intrigen</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Vhaurak_%20Thalassoide%20Machtchronik-5.png">Haus Vhaurak · Thalassoide Machtchronik</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus%20Vhaurak_%20Unterseeisches%20Reich-3.png">Haus Vhaurak · Unterseeisches Reich</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/haus_nerevarA1.png">haus nerevarA1</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/haus_nerevarA2.png">haus nerevarA2</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/haus_nerevarA3.png">haus nerevarA3</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/haus_nerevarA4.png">haus nerevarA4</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/haus_nerevarA5.png">haus nerevarA5</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/haus_nerevarA6.png">haus nerevarA6</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/haus_nerevarA7.png">haus nerevarA7</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/haus_nerevarA8.png">haus nerevarA8</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/haus_nerevarA9.png">haus nerevarA9</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Haus_thalak_A1.png">Haus thalak A1</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/HausThalak_B1.png">HausThalak B1</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/HausThalak_B2.png">HausThalak B2</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/HausThalak_B3.png">HausThalak B3</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/HausThalak_B4.png">HausThalak B4</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/HausThalak_B5.png">HausThalak B5</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/HausThalak_B6.png">HausThalak B6</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/HausThalak_B7.png">HausThalak B7</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/HausThalak_B8.png">HausThalak B8</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/HausThalak_B9.png">HausThalak B9</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/HausThalak_B10.png">HausThalak B10</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A1.png">Hintergründe thalassoiden world A1</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A2.png">Hintergründe thalassoiden world A2</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A3.png">Hintergründe thalassoiden world A3</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A4.png">Hintergründe thalassoiden world A4</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A5.png">Hintergründe thalassoiden world A5</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A6.png">Hintergründe thalassoiden world A6</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A7.png">Hintergründe thalassoiden world A7</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A8.png">Hintergründe thalassoiden world A8</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A9.png">Hintergründe thalassoiden world A9</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A10.png">Hintergründe thalassoiden world A10</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Unterwasser-Laboratorium%20mit%20Alien-Spezimen-9.png">Unterwasser-Laboratorium mit Alien-Spezimen</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Unterwasser-Thronsaal%20der%20Thalassoiden-6.png">Unterwasser-Thronsaal der Thalassoiden</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Unterwasserarchiv%20des%20Vhaurak-Hauses-10.png">Unterwasserarchiv des Vhaurak-Hauses</option>
-                                            <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Unterwasserpalast%20im%20Smaragdlicht-7.png">Unterwasserpalast im Smaragdlicht</option>
-                                        </optgroup>
-                                    </select>
-                                </label>
-                            </div>
-                        </div>
-                    </section>
+                <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite">
+<section class="musik" data-ms="musik" id="audio" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#audio">Musik</a><a href="#bewegtbild">Videos</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="videos" id="bewegtbild" aria-labelledby="ms-video-titel">
+<h2 id="ms-video-titel">Videos</h2>
+<div class="schiene" data-ms="schiene" tabindex="0" role="group" aria-label="Videos auf der Schiene. Mit den Pfeiltasten blätterst du."></div>
+<div class="regie" data-ms="regie"></div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="thl-content">
+                    
                     <div class="thl-media-grid">
-                        <section class="thl-panel thl-block thl-media-panel" id="bewegtbild" aria-labelledby="bewegtbild-titel">
-                            <h2 id="bewegtbild-titel"><span class="thl-code">02</span>Animationen und Video</h2>
-                        <article class="thl-panel media-player-card" data-kind="video" data-key="thalassoiden.videos.animationen">
-                            <h3>Animationen</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        <article class="thl-panel media-player-card" data-kind="video" data-key="thalassoiden.videos.videos">
-                            <h3>Videos</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        </section>
-                        <section class="thl-panel thl-block thl-media-panel" id="audio" aria-labelledby="audio-titel">
-                            <h2 id="audio-titel"><span class="thl-code">03</span>Audio</h2>
-                        <article class="thl-panel media-player-card" data-kind="audio" data-key="thalassoiden.audio.klaenge">
-                            <h3>Klänge und Kommunikation</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        </section>
+
                         <section class="thl-panel thl-block thl-media-panel" id="ansicht" data-turntable="thalassoiden.rundum" data-model="thalassoiden.modell" aria-labelledby="ansicht-titel">
                             <h2 id="ansicht-titel"><span class="thl-code">04</span>3D-Modelle und 360°-Ansicht</h2>
                             <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
@@ -341,15 +232,7 @@
                         </div>
                     </details>
                     </section>
-                    <dialog aria-label="Bild in Großansicht">
-                        <div class="controls">
-                            <button class="control" type="button" data-step="-1" aria-label="Vorheriges Motiv">←</button>
-                            <button class="control" type="button" data-step="1" aria-label="Nächstes Motiv">→</button>
-                        </div>
-                        <form method="dialog"><button class="control">Schließen</button></form>
-                        <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Thalassoiden/gesamtdarstellung/Designvorschl%C3%A4ge/Hintergr%C3%BCnde_thalassoiden_world_A1.png" alt="Hintergründe thalassoiden world A1" decoding="async">
-                        <output aria-live="polite"></output>
-                    </dialog>
+                    
                     <nav class="thl-pager" aria-label="Weitere Hauptreiter">
                         <a href="../../Gameplay/gameplay.html" data-route="spezies-biological-7-gameplay">← <span class="thl-code">HR-09</span> Spielintegration</a>
                         <a href="../../hauptseite/Spezies.html" data-route="spezies-biological-7">Übersicht →</a>

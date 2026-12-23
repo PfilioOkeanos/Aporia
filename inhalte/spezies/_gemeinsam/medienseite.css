@@ -1,0 +1,297 @@
+/* Medienseite einer Spezies: gemeinsames Aussehen für alle Spezies.
+   Farben und Schrift je Spezies stehen in deren medien.css (Block „Medienvorlage“), Inhalte in medien-daten.js.
+   Alles gilt nur innerhalb von .ms, damit Vorlage und Speziesdesign sich nicht in die Quere kommen
+   (.ms.ms hebt die Regeln über die Regeln der Speziesseite). Breiten beziehen sich auf .ms, nicht auf das Fenster:
+   neben der Seitenleiste ist weniger Platz. Leitform ist der Kreisbogen der Schallplatte. */
+.ms {
+  --feld: #17607a;      /* Grund der Musik */
+  --nacht: #0a2432;     /* Grund der Videos */
+  --tisch: #efae6d;     /* Grund der Bilder */
+  --tinte: #20140a;     /* Schrift auf hellem Grund */
+  --akzent: #ffc78a;    /* aktive Stelle, gespielte Rillen */
+  --etikett: #efae6d;   /* Etikett der Platte, Startknopf */
+  --hell: #fff8ef;
+  --vinyl: #0b0c0d;
+  --papier: #ead7ab;    /* altes Notizblatt hinter dem Liedtext, für alle Spezies gleich */
+  --bogen: clamp(2.5rem, 7cqi, 7rem);
+  --rand: clamp(1rem, 4cqi, 4rem);
+  --zier: Georgia, serif;
+  --fliess: system-ui, "Segoe UI", sans-serif;
+}
+.ms.ms { position: relative; display: block; width: 100%; min-width: 0; max-width: none; margin: 0; padding: 0; color: var(--hell); font-size: 1.125rem; line-height: 1.5; text-align: left; }
+.ms.ms-seite { container: ms / inline-size; grid-column: 1 / -1; margin-block: 1rem 1.5rem; overflow: clip; border-radius: 1rem; background: color-mix(in srgb, var(--nacht) 72%, #000); scroll-margin-top: 8rem; }
+.ms.ms-ebene { position: static; display: contents; }
+.ms.ms :where(*) { box-sizing: border-box; min-width: 0; }
+.ms.ms :where(section, header, nav, div, dialog) { max-width: none; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; }
+.ms.ms :where(section) { scroll-margin-top: 8rem; }
+.ms.ms :where(h2, h3, p) { margin: 0; padding: 0; max-width: none; border: 0; background: none; color: inherit; font: inherit; letter-spacing: normal; text-transform: none; text-shadow: none; }
+.ms.ms :where(h2, h3) { font-family: var(--zier); font-weight: 400; text-wrap: balance; }
+.ms.ms :where(h2, h3)::before, .ms.ms :where(h2, h3)::after { content: none; }
+.ms.ms.ms :where(button) { min-width: 0; min-height: 0; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; color: inherit; font: inherit; letter-spacing: normal; text-transform: none; cursor: pointer; }
+.ms.ms :where(table, thead, tbody, tr, th, td) { border: 0; background: none; color: inherit; font-size: inherit; letter-spacing: normal; text-transform: none; }
+.ms.ms :where(button:disabled) { opacity: .35; cursor: default; }
+.ms.ms :where(:focus-visible) { outline: 3px solid var(--akzent); outline-offset: 4px; }
+.ms.ms [hidden] { display: none !important; }
+
+/* Fließender Farbverlauf hinter Musik und Bildern, gezeichnet in medienseite.js */
+.ms.ms .grund { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; border-radius: inherit; pointer-events: none; }
+
+/* ---------- Musik ---------- */
+.ms.ms .musik { position: relative; z-index: 2; padding: 1.4rem var(--rand) calc(var(--bogen) * .9); background: linear-gradient(160deg, var(--nacht), var(--feld) 45%, var(--nacht)); border-radius: 0 0 50% 50% / 0 0 var(--bogen) var(--bogen); transition: background-color .6s; }
+.ms.ms .kopf { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .3rem 2rem; }
+.ms.ms .kopf h2 { font-size: 1.6rem; line-height: 1.2; }
+.ms.ms .kopf nav { display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; }
+.ms.ms .kopf nav a { white-space: nowrap; }
+.ms.ms .kopf a { color: inherit; text-underline-offset: .35em; text-decoration-thickness: 1px; padding: .3rem 0; }
+.ms.ms .kopf a:hover { color: var(--akzent); }
+
+.ms.ms .buehne { --d: clamp(20rem, min(50cqi, 74vh), 50rem); position: relative; height: var(--d); margin-top: 1rem; }
+.ms.ms .platte { position: absolute; left: 0; top: 0; width: var(--d); height: var(--d); }
+.ms.ms .platte > * { position: absolute; inset: 0; }
+.ms.ms .scheibe { border-radius: 50%; background: repeating-radial-gradient(circle, #ffffff09 0 1px, transparent 1px 3px), radial-gradient(circle, #1c1e20 0 26%, var(--vinyl) 27% 97%, #26292b 98.5%, #0008 100%); box-shadow: 0 1.6rem 3.5rem -.8rem #0009; cursor: pointer; }
+.ms.ms .dreher { will-change: transform; pointer-events: none; }
+.ms.ms .platte svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.ms.ms .rille { fill: none; stroke: var(--hell); stroke-width: .75; opacity: .34; }
+.ms.ms .rille.gespielt { stroke: var(--akzent); opacity: .95; }
+.ms.ms .rille.aktiv { stroke: var(--akzent); stroke-width: 2.4; opacity: 1; }
+.ms.ms .etikett { fill: var(--etikett); }
+.ms.ms .etikett-schrift { fill: var(--tinte); font: 400 9.4px var(--zier); }
+.ms.ms .loch { fill: var(--feld); }
+/* Das Licht steht still, während sich die Platte darunter dreht. */
+.ms.ms .glanz { border-radius: 50%; pointer-events: none; background: conic-gradient(from 28deg, transparent 0 4%, #ffffff1f 9%, transparent 15% 50%, #ffffff17 58%, transparent 65%); -webkit-mask: radial-gradient(circle, transparent 26%, #000 26.5%); mask: radial-gradient(circle, transparent 26%, #000 26.5%); }
+.ms.ms .arm { pointer-events: none; filter: drop-shadow(0 .5rem .5rem #0007); }
+.ms.ms .arm .rohr { fill: none; stroke: #e9ecec; stroke-width: 5; stroke-linecap: round; }
+.ms.ms .arm .gewicht { fill: #a9b2b4; }
+.ms.ms .arm .kopfstueck { fill: var(--etikett); }
+.ms.ms .arm .sockel { fill: #00000040; }
+.ms.ms .arm .lager { fill: #e9ecec; }
+
+/* Liedtext ohne Aufnahme: ungepresste Platte, nur die Rillen der Zeilen sind vorgezeichnet */
+.ms.ms .nurtext .scheibe { background: radial-gradient(circle, #0003 0 26%, #00000026 27%); box-shadow: inset 0 0 0 2px #ffffff59; }
+.ms.ms .nurtext .glanz { display: none; }
+.ms.ms .nurtext .rille { stroke-width: 1; opacity: .5; }
+.ms.ms .nurtext .rille.aktiv { stroke-width: 3.2; opacity: 1; }
+.ms.ms .nurtext .etikett { fill: none; stroke: #ffffff80; stroke-width: 1.4; stroke-dasharray: 4 4; }
+.ms.ms .nurtext .etikett-schrift { fill: var(--hell); }
+
+.ms.ms .liedkopf { position: absolute; left: calc(var(--d) * 1.18); right: 0; top: 0; z-index: 1; pointer-events: none; }
+.ms.ms .liedkopf h2 { font-size: clamp(2.2rem, 4.4cqi, 4.6rem); line-height: 1.02; }
+.ms.ms .liedkopf p { max-width: 46ch; margin-top: .6rem; line-height: 1.35; }
+/* Altes Notizblatt. Eine Notizzeile ist 2rem hoch, alles im Liedtext steht in diesem Raster. */
+.ms.ms .papier { position: absolute; pointer-events: none; }
+.ms.ms .buehne .papier { left: calc(var(--d) * .5); right: calc(var(--rand) * -.4); top: calc(var(--oben, 31%) - 1rem); bottom: -.7rem; }
+.ms.ms .papier > svg { position: absolute; }
+.ms.ms .blatt { position: absolute; inset: 0; background: linear-gradient(transparent 53.4%, #6b451c40 53.7%, #fff6 54%, transparent 54.8%), linear-gradient(100deg, #fff3 10%, transparent 45%, #6b451c1f) var(--papier); filter: url(#ms-altpapier) drop-shadow(0 .7rem .9rem #0006); }
+.ms.ms .blatt.unten { --papier: #dcc48f; transform: rotate(1.3deg); transform-origin: 20% 60%; }
+/* Ohne Aufnahme ist die Platte durchsichtig: dort ist das Blatt rund ausgeschnitten. Der leere Rahmen lässt Platz für Schatten und Rand. */
+@container ms (min-width: 860.02px) {
+  .ms.ms .nurtext .papier { --kreis: radial-gradient(circle at 3rem calc(var(--d) * .5 - var(--oben, 31%) + 4rem), transparent calc(var(--d) * .5), #000 calc(var(--d) * .5 + 1px)) border-box; border: 3rem solid transparent; margin: -3rem; -webkit-mask: var(--kreis); mask: var(--kreis); }
+}
+.ms.ms .linien { position: absolute; inset: 14px 16px; background: linear-gradient(transparent calc(2rem - 1px), #3f5a6b59 0) 0 calc(1.6rem - 14px - var(--roll, 0px)) / 100% 2rem; }
+
+.ms.ms .text { position: absolute; left: calc(var(--d) * .5); right: 0; top: var(--oben, 31%); bottom: 0; overflow-y: auto; overscroll-behavior: contain; padding: 1rem 0 calc(var(--d) * .4); color: var(--tinte); scrollbar-width: thin; scrollbar-color: #20140a80 transparent; pointer-events: none; -webkit-mask: linear-gradient(transparent, #000 7%, #000 84%, transparent); mask: linear-gradient(transparent, #000 7%, #000 84%, transparent); }
+.ms.ms .text > * { width: fit-content; max-width: calc(100% - var(--d) * .67); pointer-events: auto; will-change: transform; }
+.ms.ms .text h3 { padding-top: 2rem; font-size: 1.25rem; line-height: 2rem; color: color-mix(in srgb, var(--feld) 80%, var(--tinte)); }
+.ms.ms .text h3 span { font-family: var(--fliess); font-size: 1rem; color: var(--tinte); margin-left: .7rem; }
+.ms.ms .text .zeile { display: block; margin-left: -.4rem; padding: 0 .4rem; font-size: 1.35rem; line-height: 2rem; text-align: left; }
+.ms.ms .text button.zeile:hover { background: #20140a1a; }
+/* Die gesungene Zeile ist wie mit dem Textmarker angestrichen. */
+.ms.ms .text .zeile.aktiv { font-weight: 700; background: linear-gradient(transparent .25rem, var(--etikett) .25rem 1.75rem, transparent 1.75rem) 0 0 / 100% 2rem; border-radius: .5rem .2rem .6rem .3rem; }
+.ms.ms .text .luft { height: 2rem; }
+.ms.ms .text .ohne { font-size: 1.35rem; line-height: 2rem; padding-top: 2rem; }
+.ms.ms .text :focus-visible { outline-color: var(--tinte); outline-offset: -2px; }
+
+.ms.ms .pult { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.6rem; margin-top: 1.3rem; min-height: 4.4rem; }
+.ms.ms .tasten { display: flex; align-items: center; gap: .5rem; }
+.ms.ms .taste { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; }
+.ms.ms .taste svg { width: 1.5rem; height: 1.5rem; fill: currentColor; }
+.ms.ms .taste:hover:not(:disabled) { background: #ffffff24; }
+.ms.ms .start { width: 4.4rem; height: 4.4rem; background: var(--etikett); color: var(--tinte); }
+.ms.ms .start svg { width: 2rem; height: 2rem; }
+.ms.ms .start:hover:not(:disabled) { background: var(--akzent); }
+.ms.ms .zeit { font-variant-numeric: tabular-nums; min-width: 6.4rem; }
+.ms.ms input[type="range"] { -webkit-appearance: none; appearance: none; height: 2.4rem; margin: 0; background: linear-gradient(90deg, var(--akzent) var(--stand, 0%), #ffffff45 var(--stand, 0%)) center / 100% 4px no-repeat; cursor: pointer; }
+.ms.ms input::-webkit-slider-thumb { -webkit-appearance: none; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--akzent); }
+.ms.ms input::-moz-range-thumb { width: 1.1rem; height: 1.1rem; border: 0; border-radius: 50%; background: var(--akzent); }
+.ms.ms .pult .stelle { flex: 1 1 14rem; }
+.ms.ms .pult label { display: flex; align-items: center; gap: .7rem; }
+.ms.ms .pult label input { width: 7rem; }
+.ms.ms .pult .hinweis { flex: 1 1 20rem; max-width: 60ch; }
+
+.ms.ms .auswahl { margin-bottom: 1.6rem; --b: clamp(9.5rem, 14cqi, 13rem); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.4rem clamp(2rem, 5cqi, 5rem); margin-top: 1.8rem; }
+.ms.ms .auswahl h3 { font-size: 1.5rem; margin-bottom: .8rem; }
+.ms.ms .filter { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .4rem 2rem; }
+.ms.ms .genres { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.ms.ms .genres .wort { min-height: 2.75rem; }
+.ms.ms .genres .wort[aria-pressed="true"] { color: var(--akzent); font-weight: 700; text-decoration-thickness: 3px; }
+.ms.ms .suche { display: flex; align-items: center; gap: .7rem; }
+.ms.ms .suche input { width: 13rem; height: 2.75rem; padding: 0 .9rem; border: 0; border-radius: 1.4rem; background: #0000003d; color: var(--hell); font: inherit; }
+
+/* Plattenstapel: bedruckte Platten liegen in gerader Reihe übereinander, die gewählte zieht sich nach oben heraus.
+   Oben bleibt dafür Platz: 1,76 Plattenhöhen. */
+.ms.ms .kiste { position: relative; height: calc(var(--b) * 1.76); margin-bottom: 1rem; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.ms.ms .pressung { position: absolute; left: 0; bottom: 0; width: var(--b); aspect-ratio: 1; border-radius: 50%; background: repeating-radial-gradient(circle, #ffffff0b 0 1px, transparent 1px 3px), radial-gradient(circle, var(--vinyl) 0 96%, #34383b 98%, #0b0c0d 100%); box-shadow: -.25rem .35rem .9rem #0009; will-change: transform; }
+.ms.ms .pressung svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ms.ms .pressung[aria-current] svg { animation: ms-drehen 4s linear infinite paused; }
+.ms.ms .pressung.dreht svg { animation-play-state: running; }
+@keyframes ms-drehen { to { transform: rotate(1turn); } }
+.ms.ms .pressung .rillen { fill: none; stroke: var(--hell); stroke-width: 1.6; opacity: .3; }
+.ms.ms .pressung .loch { fill: var(--feld); }
+.ms.ms .pressung text { fill: var(--tinte); font-family: var(--zier); }
+.ms.ms .pressung::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 28deg, transparent 0 4%, #ffffff24 9%, transparent 15% 50%, #ffffff1c 58%, transparent 65%); -webkit-mask: radial-gradient(circle, transparent 36%, #000 36.5%); mask: radial-gradient(circle, transparent 36%, #000 36.5%); }
+.ms.ms .pressung[aria-current] { outline: 3px solid var(--akzent); outline-offset: 2px; }
+.ms.ms .pressung:focus-visible { outline: 3px solid var(--hell); outline-offset: 3px; }
+.ms.ms .kistentext { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem 1.5rem; min-height: 3.4rem; line-height: 1.35; }
+.ms.ms .kistentext .auflegen { min-height: 2.75rem; padding: 0 1.4rem; border-radius: 1.4rem; background: var(--etikett); color: var(--tinte); font-weight: 700; }
+.ms.ms .kistentext .auflegen:hover { background: var(--akzent); }
+.ms.ms .kistentext b { display: block; font: 400 1.35rem/1.2 var(--zier); }
+
+/* Notizliste: Liedtexte auf dem alten Notizblatt, jede Zeile sitzt auf einer Notizlinie */
+.ms.ms .notizliste { position: relative; padding: 1.1rem 1.1rem 1.3rem 1.5rem; color: var(--tinte); }
+.ms.ms .notizliste .papier { inset: -.3rem -.5rem -.3rem -.3rem; }
+.ms.ms .notizliste .linien { top: calc(1.4rem + 2.75rem); background: linear-gradient(transparent calc(3rem - 1px), #3f5a6b73 0) 0 calc(-1 * var(--roll, 0px)) / 100% 3rem; }
+.ms.ms .tabelle { position: relative; height: calc(var(--b) * 1.76 + 2rem); min-height: 17.75rem; overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #20140a80 transparent; }
+.ms.ms .tabelle table { position: relative; width: calc(100% - 1.8rem); border-collapse: separate; border-spacing: 0; }
+.ms.ms .tabelle thead { position: sticky; top: 0; z-index: 2; }
+.ms.ms .tabelle th { height: 2.75rem; vertical-align: middle; padding: 0 .7rem; text-align: left; font-weight: 400; border-bottom: 2px solid color-mix(in srgb, var(--feld) 70%, transparent); }
+.ms.ms .tabelle th button { min-height: 2.6rem; color: color-mix(in srgb, var(--feld) 80%, var(--tinte)); font: 400 1.15rem/1 var(--zier); }
+.ms.ms .tabelle th button::after { content: ""; display: inline-block; width: .5rem; height: .5rem; margin-left: .5rem; border: solid currentColor; border-width: 0 2px 2px 0; opacity: 0; transform: translateY(-.15rem) rotate(45deg); transition: transform .25s, opacity .25s; }
+.ms.ms .tabelle th[aria-sort="ascending"] button::after { opacity: 1; transform: translateY(.1rem) rotate(-135deg); }
+.ms.ms .tabelle th[aria-sort="descending"] button::after { opacity: 1; }
+.ms.ms .tabelle th button:hover { color: var(--tinte); }
+.ms.ms .tabelle td { height: 3rem; vertical-align: middle; padding: 0 .7rem; line-height: 1.15; }
+.ms.ms .tabelle td:first-child { width: 60%; font-weight: 500; }
+.ms.ms .tabelle td button { text-align: left; font-weight: inherit; line-height: inherit; }
+.ms.ms .tabelle :is(th, td):last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.ms.ms .tabelle tbody tr { cursor: pointer; transform-origin: 0 50%; }
+.ms.ms .tabelle tbody tr.leer { cursor: default; }
+.ms.ms .tabelle tr:has([aria-current]) td { font-weight: 700; }
+.ms.ms .tabelle :focus-visible { outline-color: var(--tinte); outline-offset: 0; }
+.ms.ms .notiz { display: inline-block; width: 1.35rem; height: 1.35rem; margin: -.2rem 0 -.2rem .5rem; vertical-align: middle; transform: rotate(6deg); fill: #fffaf0; stroke: color-mix(in srgb, var(--feld) 85%, var(--tinte)); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; transition: transform .25s; }
+.ms.ms tr:hover .notiz { transform: rotate(-6deg) scale(1.2); }
+.ms.ms .gleiter { position: absolute; left: 0; right: 0; top: 0; height: 3rem; border-radius: .5rem .2rem .6rem .3rem; background: color-mix(in srgb, var(--etikett) 75%, transparent); opacity: 0; pointer-events: none; }
+
+/* ---------- Videos ---------- */
+.ms.ms .videos { position: relative; margin-top: calc(var(--bogen) * -1); padding: calc(var(--bogen) + clamp(2.5rem, 5cqi, 4.5rem)) 0 calc(var(--bogen) + 2.5rem); background: radial-gradient(60% 46% at 50% 42%, color-mix(in srgb, var(--feld) 55%, var(--nacht)), transparent), radial-gradient(45% 40% at 88% 92%, color-mix(in srgb, var(--akzent) 16%, transparent), transparent), color-mix(in srgb, var(--nacht) 72%, #000); overflow: hidden; }
+.ms.ms .videos > h2 { padding-inline: var(--rand); }
+.ms.ms .videos > h2, .ms.ms .bilder h2 { font-size: clamp(2.2rem, 4.4cqi, 4rem); line-height: 1.05; }
+.ms.ms .schiene { position: relative; margin-top: -1.5rem; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.ms.ms .schiene.zieht { cursor: grabbing; }
+.ms.ms .schiene:focus-visible { outline-offset: -6px; }
+.ms.ms .schiene > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ms.ms .band { fill: none; stroke: #000; stroke-opacity: .55; }
+.ms.ms .kante { fill: none; stroke: var(--akzent); stroke-width: 2; }
+.ms.ms .lochung { fill: none; stroke: var(--hell); stroke-opacity: .75; stroke-width: 7; stroke-dasharray: 10 12; }
+.ms.ms .clip { position: absolute; left: 0; top: 0; display: block; overflow: hidden; background: #000; transform-origin: 50% 100%; border-radius: 50% / 7%; box-shadow: 0 1rem 2.5rem -.5rem #000b; will-change: transform; }
+.ms.ms .clip :is(img, video) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.ms.ms .clip.hoch img { filter: blur(22px) brightness(.55); transform: scale(1.2); }
+.ms.ms .clip.hoch video { object-fit: contain; }
+.ms.ms .clip:not(.vorn)::after { content: ""; position: absolute; inset: 0; background: var(--nacht); opacity: .28; transition: opacity .25s; }
+.ms.ms .clip:hover::after { opacity: 0; }
+.ms.ms .clip .an { position: absolute; left: 50%; top: 50%; display: grid; place-items: center; width: 13.4%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; background: var(--etikett); color: var(--tinte); opacity: 0; transition: opacity .25s; }
+.ms.ms .clip .an svg { width: 48%; height: 48%; fill: currentColor; }
+.ms.ms .clip.vorn:not(.spielt) .an { opacity: 1; }
+.ms.ms .einzel { position: absolute; left: 0; top: 0; background-size: 1200% 100%; cursor: ew-resize; transition: opacity .2s; }
+.ms.ms .einzel.aus { opacity: .22; }
+.ms.ms .marke, .ms.ms .kopfmarke { position: absolute; left: 0; top: 0; touch-action: none; cursor: ew-resize; }
+.ms.ms .marke::before { content: ""; position: absolute; inset: 0 .55rem; border-radius: .3rem; background: var(--etikett); }
+.ms.ms .marke::after { content: ""; position: absolute; left: 50%; top: 32%; bottom: 32%; width: 2px; margin-left: -1px; background: var(--tinte); }
+.ms.ms .kopfmarke { pointer-events: none; }
+.ms.ms .kopfmarke::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 4px; margin-left: -2px; border-radius: 2px; background: var(--hell); box-shadow: 0 0 0 1.5px #000a; }
+.ms.ms .regie { position: relative; display: grid; justify-items: center; gap: .5rem; padding-inline: var(--rand); text-align: center; }
+.ms.ms .regie h3 { font-size: clamp(1.7rem, 2.8cqi, 2.6rem); line-height: 1.1; }
+.ms.ms .regie .reihe { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .5rem 1.4rem; }
+.ms.ms .regie .schnitt { font-variant-numeric: tabular-nums; }
+.ms.ms .wort { padding: .5rem 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
+.ms.ms .wort:hover { color: var(--akzent); }
+
+.ms.ms .ton { display: flex; align-items: center; gap: .3rem; }
+.ms.ms .ton input { width: 6.5rem; }
+
+/* Vollbild */
+.ms.ms .kino { position: fixed; inset: 0; z-index: 5000; background: #000; cursor: none; outline: 0; }
+.ms.ms .kino.wach { cursor: default; }
+.ms.ms .leinwand, .ms.ms .leinwand video { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ms.ms .leinwand video { object-fit: contain; }
+.ms.ms .menue { position: absolute; left: 0; right: 0; padding: 1.2rem max(1.2rem, 3vw); opacity: 0; visibility: hidden; transition: opacity .3s, transform .3s, visibility .3s; }
+.ms.ms .menue.oben { top: 0; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-bottom: 3.5rem; background: linear-gradient(#000c, transparent); transform: translateY(-1rem); }
+.ms.ms .menue.oben p { font: 400 1.6rem/1.15 var(--zier); }
+.ms.ms .menue.oben .wort { display: flex; align-items: center; gap: .5rem; min-height: 3rem; text-decoration: none; }
+.ms.ms .menue.oben .wort svg { width: 1.6rem; height: 1.6rem; fill: currentColor; }
+.ms.ms .menue.unten { bottom: 0; padding-top: 4rem; background: linear-gradient(transparent, #000d); transform: translateY(1rem); }
+.ms.ms .wach .menue { opacity: 1; visibility: visible; transform: none; }
+.ms.ms .menue .stelle { display: block; width: 100%; }
+.ms.ms .kino .reihe { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.6rem; }
+.ms.ms .kino .ende { margin-left: auto; }
+
+/* ---------- Bilder ---------- */
+.ms.ms .bilder { position: relative; z-index: 1; margin-top: calc(var(--bogen) * -1); padding: calc(var(--bogen) * .8) 0 4rem; background: linear-gradient(160deg, var(--tisch), color-mix(in srgb, var(--tisch) 60%, #fff)); color: var(--tinte); border-radius: 50% 50% 0 0 / var(--bogen) var(--bogen) 0 0; transition: background-color .6s; overflow: hidden; }
+.ms.ms .bilder :focus-visible { outline-color: var(--tinte); }
+.ms.ms .bilder header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: .8rem 2rem; padding-inline: var(--rand); }
+.ms.ms .gruppen { display: flex; flex-wrap: wrap; gap: .2rem 1.5rem; }
+.ms.ms .gruppen .wort[aria-pressed="true"] { font-weight: 700; text-decoration-thickness: 3px; }
+.ms.ms .gruppen .wort:hover { color: inherit; text-decoration-thickness: 3px; }
+.ms.ms .tisch { position: relative; height: clamp(30rem, 68vh, 44rem); touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.ms.ms .tisch.zieht { cursor: grabbing; }
+.ms.ms .schild { position: absolute; left: 50%; top: 50%; z-index: 30; width: 11rem; margin-left: -5.5rem; min-height: 2.75rem; text-align: center; font: 400 1.25rem/1.15 var(--zier); }
+@media (max-width: 640px) {
+  .ms.ms .schild { width: 9.5rem; margin-left: -4.75rem; font-size: 1rem; }
+  .ms.ms .grossfuss p { order: -1; flex-basis: 100%; }
+}
+.ms.ms .schild span { display: block; font: 400 1rem/1.3 var(--fliess); }
+.ms.ms .tisch:focus-visible { outline-offset: -8px; }
+.ms.ms .karte { position: absolute; left: 50%; top: 50%; display: block; padding: 0; border: .4rem solid #fffdf9; background: #fffdf9; box-shadow: 0 .35rem 1rem -.1rem #0007; will-change: transform; }
+.ms.ms .karte img { display: block; background: var(--nacht); width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.ms.ms .unterschrift { min-height: 3.6rem; padding-inline: var(--rand); text-align: center; font: 400 clamp(1.4rem, 2.2cqi, 2rem)/1.2 var(--zier); }
+.ms.ms .unterschrift span { display: block; font: 400 1.125rem/1.5 var(--fliess); }
+
+.ms.ms dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: clamp(.6rem, 2vw, 1.6rem); border: 0; background: var(--nacht); color: var(--hell); }
+.ms.ms dialog[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 1rem; }
+.ms.ms dialog img { width: 100%; height: 100%; object-fit: contain; }
+.ms.ms .grossfuss { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .4rem 1.8rem; }
+.ms.ms .grossfuss p { min-width: min(20rem, 50vw); text-align: center; font: 400 1.5rem/1.2 var(--zier); }
+.ms.ms .grossfuss button { min-height: 2.75rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
+
+/* Nicht jede Spezies hat Aufnahmen, Liedtexte und Videos. */
+.ms.ms .einleitung { max-width: 70ch; margin-top: .6rem; }
+.ms.ms .ohne-platten .lieder, .ms.ms .ohne-texte .texte { display: none; }
+.ms.ms :is(.ohne-platten, .ohne-texte) .auswahl { grid-template-columns: minmax(0, 1fr); }
+.ms.ms.ohne-videos .bilder { margin-top: calc(var(--bogen) * -.55); }
+
+/* ---------- Tablet und Handy ---------- */
+@container ms (max-width: 860px) {
+  .ms.ms .buehne { --d: min(82cqi, 30rem); height: auto; display: grid; justify-items: start; gap: 1.2rem; }
+  .ms.ms .platte { position: relative; }
+  .ms.ms .liedkopf, .ms.ms .text, .ms.ms .buehne .papier { position: relative; inset: auto; }
+  .ms.ms .liedkopf { grid-area: 1 / 1; }
+  .ms.ms .platte { grid-area: 2 / 1; }
+  .ms.ms .text, .ms.ms .buehne .papier { grid-area: 3 / 1; }
+  .ms.ms .buehne .papier { justify-self: stretch; margin: -1rem calc(var(--rand) * -.5) -1rem; }
+  .ms.ms .text { width: 100%; max-height: 22rem; padding: 1rem .9rem 3rem; pointer-events: auto; }
+  .ms.ms .text > * { max-width: 100%; transform: none !important; }
+  .ms.ms .pult .stelle { order: -1; flex-basis: 100%; }
+  .ms.ms .auswahl { grid-template-columns: minmax(0, 1fr); }
+  .ms.ms .suche { width: 100%; }
+  .ms.ms .suche input { flex: 1; }
+  .ms.ms .auswahl { --b: clamp(9.5rem, 44cqi, 13rem); }
+  .ms.ms .notizliste { margin-inline: calc(var(--rand) * -.5); padding: 1.1rem .6rem 1.3rem .9rem; }
+  .ms.ms .notizliste .papier { inset: -.3rem 0; }
+  .ms.ms .tabelle { height: 23.75rem; }
+  .ms.ms .tabelle table { width: calc(100% - 1.2rem); }
+  .ms.ms .tabelle :is(th, td):last-child { display: none; }
+  .ms.ms .tabelle :is(th, td) { padding-inline: .6rem; }
+  .ms.ms .schiene { margin-top: 0; }
+  .ms.ms .karte { border-width: .25rem; }
+}
+@media (max-width: 860px) {
+  .ms.ms .kino .reihe { justify-content: center; }
+  .ms.ms .kino .ende { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ms.ms *, .ms.ms ::before, .ms.ms ::after { transition: none !important; animation: none !important; }
+}
+
+/* Seiten mit fest benannten Rasterflächen: Die Vorlage steht direkt unter dem Seitenkopf, darunter Sprungliste und übriger Inhalt */
+[class*="-layout--reiter"]:has(> .ms-seite) > :is([class*="-jumps"], [class*="-content"]) { grid-area: auto; order: 1; }
+[class*="-layout--reiter"]:has(> .ms-seite) > [class*="-jumps"] { grid-column: 1; }
+[class*="-layout--reiter"]:has(> .ms-seite) > [class*="-content"] { grid-column: -2; }

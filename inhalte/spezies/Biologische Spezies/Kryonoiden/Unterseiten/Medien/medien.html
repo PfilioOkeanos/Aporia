@@ -10,9 +10,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../kryonoiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="kryonoiden kr-medien" data-page="spezies-biological-14-medien" data-section="spezies">
@@ -41,172 +42,50 @@
                 <a href="../../Forschung/forschung.html" data-route="spezies-biological-14-forschung"><span aria-hidden="true">⚗</span>Forschung</a>
                 <a href="medien.html" data-route="spezies-biological-14-medien" aria-current="page"><span aria-hidden="true">▣</span>Archiv</a>
             </nav>
-            <div class="kr-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="musik" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#musik">Musik</a><a href="#bilder">Bilder</a><a href="#klangarchiv">Klangarchiv</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a><a href="#k-7-animationen">Gestaltung &amp; Sound</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="kr-layout">
                 <div class="kr-inhalt">
-                    <nav class="kr-panel kr-block kr-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>33 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>69 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                        <a href="#k-7-animationen"><span aria-hidden="true">✎</span>Gestaltung &amp; Sound <b>4 Kapitel</b></a>
-                    </nav>
-                    <section class="kr-panel kr-block kr-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="kr-h2" id="bilder-titel"><span class="kr-icon" aria-hidden="true">▣</span>Bildgalerie <small>33 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Kryonoiden">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (33)</button><button type="button" data-filter="Designtafel" aria-pressed="false">Designtafel (1)</button><button type="button" data-filter="Szenen &amp; Porträts" aria-pressed="false">Szenen &amp; Porträts (13)</button><button type="button" data-filter="Dossiertafeln" aria-pressed="false">Dossiertafeln (15)</button><button type="button" data-filter="Charakterentwürfe" aria-pressed="false">Charakterentwürfe (4)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Designtafel" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoiden – Archiv des Eisplaneten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/Design/Kryonoiden%20%E2%80%93%20Archiv%20des%20Eisplaneten.png" alt="Kryonoiden – Archiv des Eisplaneten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoiden – Archiv des Eisplaneten</strong><span>Designvorlage der Spezies</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Eisiger Kryonoid mit leuchtenden Augen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Eisiger%20Kryonoid%20mit%20leuchtenden%20Augen-5.png" alt="Eisiger Kryonoid mit leuchtenden Augen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Eisiger Kryonoid mit leuchtenden Augen</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Frostiger Kryonoid in der Eishöhle in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Frostiger%20Kryonoid%20in%20der%20Eish%C3%B6hle-2.png" alt="Frostiger Kryonoid in der Eishöhle" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Frostiger Kryonoid in der Eishöhle</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kristalliner Kryonoid im Studio-Licht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kristalliner%20Kryonoid%20im%20Studio-Licht-16.png" alt="Kristalliner Kryonoid im Studio-Licht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kristalliner Kryonoid im Studio-Licht</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kristallwesen im ewigen Eis in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kristallwesen%20im%20ewigen%20Eis-15.png" alt="Kristallwesen im ewigen Eis" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kristallwesen im ewigen Eis</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoid – Eisige Alien-Silhouette in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoid%20%E2%80%93%20Eisige%20Alien-Silhouette-11.png" alt="Kryonoid – Eisige Alien-Silhouette" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoid – Eisige Alien-Silhouette</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoid: Aetheris-Typ im Eisnebel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoid_%20Aetheris-Typ%20im%20Eisnebel-3.png" alt="Kryonoid: Aetheris-Typ im Eisnebel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoid: Aetheris-Typ im Eisnebel</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoid: Eisiger Kristallwächter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoid_%20Eisiger%20Kristallw%C3%A4chter-10.png" alt="Kryonoid: Eisiger Kristallwächter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoid: Eisiger Kristallwächter</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoid: Kristallines Wesen im Eis in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoid_%20Kristallines%20Wesen%20im%20Eis-4.png" alt="Kryonoid: Kristallines Wesen im Eis" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoid: Kristallines Wesen im Eis</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoid-Wächter in eisiger Wildnis in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoid-W%C3%A4chter%20in%20eisiger%20Wildnis-9.png" alt="Kryonoid-Wächter in eisiger Wildnis" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoid-Wächter in eisiger Wildnis</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoiden Synaptorat in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden_Synaptorat.png" alt="Kryonoiden Synaptorat" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoiden Synaptorat</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoiden Synaptorat(1) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden_Synaptorat%281%29.png" alt="Kryonoiden Synaptorat(1)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoiden Synaptorat(1)</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoiden Synaptorat(2) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden_Synaptorat%282%29.png" alt="Kryonoiden Synaptorat(2)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoiden Synaptorat(2)</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Szenen &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoiden Synaptorat(3) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden_Synaptorat%283%29.png" alt="Kryonoiden Synaptorat(3)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoiden Synaptorat(3)</strong><span>Szene aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoid: Eisige Alien-Spezies-Studie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoid_%20Eisige%20Alien-Spezies-Studie-6.png" alt="Kryonoid: Eisige Alien-Spezies-Studie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoid: Eisige Alien-Spezies-Studie</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoid: Eiswelten-Spezies-Dossier in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoid_%20Eiswelten-Spezies-Dossier-13.png" alt="Kryonoid: Eiswelten-Spezies-Dossier" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoid: Eiswelten-Spezies-Dossier</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoid: Kristalline Eiswesen-Studie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoid_%20Kristalline%20Eiswesen-Studie-12.png" alt="Kryonoid: Kristalline Eiswesen-Studie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoid: Kristalline Eiswesen-Studie</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoid A1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoid_A1.png" alt="Kryonoid A1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoid A1</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoid A2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoid_A2.png" alt="Kryonoid A2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoid A2</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoid A3 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoid_A3.png" alt="Kryonoid A3" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoid A3</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoid-Spezies-Dossier im Eisdesign in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoid-Spezies-Dossier%20im%20Eisdesign-2.png" alt="Kryonoid-Spezies-Dossier im Eisdesign" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoid-Spezies-Dossier im Eisdesign</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoide – Spezieskonzept im Eisdesign in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoide%20%E2%80%93%20Spezieskonzept%20im%20Eisdesign-17.png" alt="Kryonoide – Spezieskonzept im Eisdesign" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoide – Spezieskonzept im Eisdesign</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoide: Frostwandler-Speziesprofil in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoide_%20Frostwandler-Speziesprofil-1.png" alt="Kryonoide: Frostwandler-Speziesprofil" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoide: Frostwandler-Speziesprofil</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoiden Spezies-Dossier in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden%20Spezies-Dossier-14.png" alt="Kryonoiden Spezies-Dossier" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoiden Spezies-Dossier</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoiden: Enzyklopädie der Eiswelten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden_%20Enzyklop%C3%A4die%20der%20Eiswelten-7.png" alt="Kryonoiden: Enzyklopädie der Eiswelten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoiden: Enzyklopädie der Eiswelten</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoiden: Spezies-Dossier der Eiswelt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden_%20Spezies-Dossier%20der%20Eiswelt-1.png" alt="Kryonoiden: Spezies-Dossier der Eiswelt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoiden: Spezies-Dossier der Eiswelt</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoiden: Speziesdatenblatt der Eiswelten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden_%20Speziesdatenblatt%20der%20Eiswelten-3.png" alt="Kryonoiden: Speziesdatenblatt der Eiswelten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoiden: Speziesdatenblatt der Eiswelten</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoiden-Dossier: Lebensform der Kälte in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden-Dossier_%20Lebensform%20der%20K%C3%A4lte-18.png" alt="Kryonoiden-Dossier: Lebensform der Kälte" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoiden-Dossier: Lebensform der Kälte</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryonoiden-Spezies-Dossier: Glacieras Eiswesen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden-Spezies-Dossier_%20Glacieras%20Eiswesen-8.png" alt="Kryonoiden-Spezies-Dossier: Glacieras Eiswesen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryonoiden-Spezies-Dossier: Glacieras Eiswesen</strong><span>Dossiertafel aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Charakterentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Charakterentwurf 1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden_designi_charactercharacter.png" alt="Charakterentwurf 1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Charakterentwurf 1</strong><span>Charakterentwurf aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Charakterentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Charakterentwurf 2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden_designi_charactercharacter%281%29.png" alt="Charakterentwurf 2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Charakterentwurf 2</strong><span>Charakterentwurf aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Charakterentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Charakterentwurf 3 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden_designi_charactercharacter%282%29.png" alt="Charakterentwurf 3" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Charakterentwurf 3</strong><span>Charakterentwurf aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Charakterentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Charakterentwurf 4 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/gesamtdarstellung/Kryonoiden_designi_charactercharacter%283%29.png" alt="Charakterentwurf 4" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Charakterentwurf 4</strong><span>Charakterentwurf aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
+
                     <section class="kr-panel kr-block" id="klangarchiv" aria-labelledby="klang-titel">
                         <h2 class="kr-h2" id="klang-titel"><span class="kr-icon" aria-hidden="true">♪</span>Klangarchiv <small>69 Klänge in 7 Kategorien</small></h2>
-                        <div data-klangarchiv="kryonoiden.audio" data-kategorien='[["kommunikation","Kommunikation"],["koerper","Körper"],["bewegung","Bewegung"],["warnung","Warnung & Emotion"],["technik","Technik & Interaktion"],["atmosphaere","Atmosphäre"],["kurzsignale","Kurzsignale"]]'></div>
+                        <div data-klangarchiv="kryonoiden.audio" data-kategorien='[["kommunikation","Kommunikation"],["koerper","Körper"],["bewegung","Bewegung"],["warnung","Warnung & Emotion"],["technik","Technik & Interaktion"],["atmosphaere","Atmosphäre"],["kurzsignale","Kurzsignale"]]' data-ohne="kulturelle_musik"></div>
                     </section>
-                    <section class="kr-panel kr-block kr-medien-bereich" id="bewegtbild"><h2 class="kr-h2"><span class="kr-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="kr-medien-zwei">
-                            <article class="kr-panel media-player-card" data-kind="video" data-key="kryonoiden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="kr-panel media-player-card" data-kind="video" data-key="kryonoiden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+                    
                     <section class="kr-panel kr-block kr-medien-bereich" id="ansicht" data-turntable="kryonoiden.rundum" data-model="kryonoiden.modell"><h2 class="kr-h2"><span class="kr-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         <span class="kr-ausschnitt kr-medien-modell" style="--x:0.29;--y:0.06;--w:0.3;--h:0.7;--r:0.562799043062201"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Kryonoiden/Design/Kryonoiden%20%E2%80%93%20Archiv%20des%20Eisplaneten.png" alt="Kryonoiden aus der Designtafel" loading="lazy" decoding="async"></span>
@@ -270,15 +149,15 @@
                 <nav class="kr-panel kr-sprung" data-kr-sprung aria-label="Kapitel dieser Seite">
                     <p class="kr-kicker">Kapitel</p>
                     <button type="button" class="kr-klappen" data-kr-klappen aria-pressed="false">Alle aufklappen</button>
-                    <a href="#bilder"><span class="kr-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="kr-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="kr-nr">03</span>Video</a>
+                    <a href="#musik"><span class="kr-nr">01</span>Musik</a>
+                    <a href="#bilder"><span class="kr-nr">02</span>Bildgalerie</a>
+                    <a href="#klangarchiv"><span class="kr-nr">03</span>Klangarchiv</a>
                     <a href="#ansicht"><span class="kr-nr">04</span>3D und 360°</a>
                     <a href="#assetverkauf"><span class="kr-nr">05</span>Digitale Assets</a>
                     <a href="#k-7-animationen"><span class="kr-nr">7</span>Animationen</a>
-                    <a href="#k-17-sounddesign"><span class="kr-nr">17</span>Sounddesign</a>
-                    <a href="#k-18-musik"><span class="kr-nr">18</span>Musik</a>
-                    <a href="#k-19-medienmaterial"><span class="kr-nr">19</span>Medienmaterial</a>
+                    <a href="#k-17-sounddesign"><span class="kr-nr">06</span>Sounddesign</a>
+                    <a href="#k-18-musik"><span class="kr-nr">07</span>Musik</a>
+                    <a href="#k-19-medienmaterial"><span class="kr-nr">08</span>Medienmaterial</a>
                 </nav>
             </div>
             <dialog class="kr-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

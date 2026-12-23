@@ -9,10 +9,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../bioluminoiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="bioluminoiden bl-medien" data-page="spezies-biological-17-medien" data-section="spezies">
@@ -42,163 +42,45 @@
                 <a href="../../Forschung/forschung.html" data-route="spezies-biological-17-forschung"><span aria-hidden="true">⚗</span>Forschung</a>
                 <a href="medien.html" data-route="spezies-biological-17-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="bl-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="klangarchiv" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#klangarchiv">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="bl-layout">
                 <div class="bl-inhalt">
-                    <nav class="bl-panel bl-block bl-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>31 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>0 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="bl-panel bl-block bl-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="bl-h2" id="bilder-titel"><span class="bl-icon" aria-hidden="true">▣</span>Bildgalerie <small>31 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Bioluminoiden">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (31)</button><button type="button" data-filter="Körperformen &amp; Lebensräume" aria-pressed="false">Körperformen &amp; Lebensräume (10)</button><button type="button" data-filter="Designentwürfe" aria-pressed="false">Designentwürfe (17)</button><button type="button" data-filter="Übersichten" aria-pressed="false">Übersichten (1)</button><button type="button" data-filter="Referenzen" aria-pressed="false">Referenzen (3)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Körperformen &amp; Lebensräume" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dreibeiniger Bioluminoid im Zwielicht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Dreibeiniger%20Bioluminoid%20im%20Zwielicht-1.png" alt="Dreibeiniger Bioluminoid im Zwielicht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dreibeiniger Bioluminoid im Zwielicht</strong><span>Bildarchiv · Nhalyss</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Körperformen &amp; Lebensräume" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Bioluminoider Sechsläufer im Zwielicht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoider%20Sechsl%C3%A4ufer%20im%20Zwielicht-2.png" alt="Bioluminoider Sechsläufer im Zwielicht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Bioluminoider Sechsläufer im Zwielicht</strong><span>Bildarchiv · Nhalyss</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Körperformen &amp; Lebensräume" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Bioluminoid überquert die Mineralbrücke in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoid%20%C3%BCberquert%20die%20Mineralbr%C3%BCcke-3.png" alt="Bioluminoid überquert die Mineralbrücke" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Bioluminoid überquert die Mineralbrücke</strong><span>Bildarchiv · Nhalyss</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Körperformen &amp; Lebensräume" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszenter Lichtläufer im Zwielicht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Biolumineszenter%20Lichtl%C3%A4ufer%20im%20Zwielicht-4.png" alt="Biolumineszenter Lichtläufer im Zwielicht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszenter Lichtläufer im Zwielicht</strong><span>Bildarchiv · Nhalyss</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Körperformen &amp; Lebensräume" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszentes Bandwesen an schwebender Felsnadel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Biolumineszentes%20Bandwesen%20an%20schwebender%20Felsnadel-5.png" alt="Biolumineszentes Bandwesen an schwebender Felsnadel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszentes Bandwesen an schwebender Felsnadel</strong><span>Bildarchiv · Nhalyss</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Körperformen &amp; Lebensräume" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszentes Wesen unter dem Steinbogen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Biolumineszentes%20Wesen%20unter%20dem%20Steinbogen-6.png" alt="Biolumineszentes Wesen unter dem Steinbogen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszentes Wesen unter dem Steinbogen</strong><span>Bildarchiv · Nhalyss</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Körperformen &amp; Lebensräume" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Bioluminoid im fremden Zwielicht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoid%20im%20fremden%20Zwielicht-7.png" alt="Bioluminoid im fremden Zwielicht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Bioluminoid im fremden Zwielicht</strong><span>Bildarchiv · Nhalyss</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Körperformen &amp; Lebensräume" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Bioluminoid im Zwielicht der Basaltwände in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoid%20im%20Zwielicht%20der%20Basaltw%C3%A4nde-8.png" alt="Bioluminoid im Zwielicht der Basaltwände" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Bioluminoid im Zwielicht der Basaltwände</strong><span>Bildarchiv · Nhalyss</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Körperformen &amp; Lebensräume" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszentes Alien im Gezeitenbecken in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Biolumineszentes%20Alien%20im%20Gezeitenbecken-9.png" alt="Biolumineszentes Alien im Gezeitenbecken" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszentes Alien im Gezeitenbecken</strong><span>Bildarchiv · Nhalyss</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Körperformen &amp; Lebensräume" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Bioluminoider Kelchläufer im violetten Nebel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoider%20Kelchl%C3%A4ufer%20im%20violetten%20Nebel-10.png" alt="Bioluminoider Kelchläufer im violetten Nebel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Bioluminoider Kelchläufer im violetten Nebel</strong><span>Bildarchiv · Nhalyss</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A2 · 1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA2.png" alt="Entwurf A2 · 1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A2 · 1</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A2 · 2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA2%281%29.png" alt="Entwurf A2 · 2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A2 · 2</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A2 · 3 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA2%282%29.png" alt="Entwurf A2 · 3" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A2 · 3</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A2 · 4 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA2%283%29.png" alt="Entwurf A2 · 4" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A2 · 4</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A2 · 5 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA2%284%29.png" alt="Entwurf A2 · 5" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A2 · 5</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A2 · 6 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA2%285%29.png" alt="Entwurf A2 · 6" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A2 · 6</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A2 · 7 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA2%286%29.png" alt="Entwurf A2 · 7" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A2 · 7</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A2 · 8 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA2%287%29.png" alt="Entwurf A2 · 8" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A2 · 8</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A2 · 9 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA2%288%29.png" alt="Entwurf A2 · 9" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A2 · 9</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A3 · 1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA3.png" alt="Entwurf A3 · 1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A3 · 1</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A3 · 2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA3%281%29.png" alt="Entwurf A3 · 2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A3 · 2</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A3 · 3 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA3%282%29.png" alt="Entwurf A3 · 3" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A3 · 3</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A3 · 4 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA3%283%29.png" alt="Entwurf A3 · 4" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A3 · 4</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A3 · 5 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA3%284%29.png" alt="Entwurf A3 · 5" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A3 · 5</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A3 · 6 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA3%285%29.png" alt="Entwurf A3 · 6" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A3 · 6</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A3 · 7 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA3%286%29.png" alt="Entwurf A3 · 7" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A3 · 7</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Designentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwurf A3 · 8 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminoiden_designA3%287%29.png" alt="Entwurf A3 · 8" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwurf A3 · 8</strong><span>Frühe Gestaltungsentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Übersichten" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Vier Formen der Bioluminoiden in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Aporia_%20Vier%20Formen%20der%20Bioluminoiden.png" alt="Vier Formen der Bioluminoiden" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Vier Formen der Bioluminoiden</strong><span>Übersichten</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Referenzen" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Stimmungsreferenz 1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Bioluminescent%20creature%20__%20Behance.jpg" alt="Stimmungsreferenz 1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Stimmungsreferenz 1</strong><span>Stimmungsreferenz</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Referenzen" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Stimmungsreferenz 2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/Glowing%20Crystal%20Alien%20in%20Jungle%20in%202025%20_%20Mythical%20creatures%2C%20Fantasy%20creatures%2C%20Mythical%20creatures%20fantasy.jpg" alt="Stimmungsreferenz 2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Stimmungsreferenz 2</strong><span>Stimmungsreferenz</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Referenzen" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Stimmungsreferenz 3 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Bioluminoiden/gesamtdarstellung/_giant%20bioluminescent%20creature%20glowing..._%20_%20Gallery%20_%20Stablecog.jpg" alt="Stimmungsreferenz 3" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Stimmungsreferenz 3</strong><span>Stimmungsreferenz</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
-                    <section class="bl-panel bl-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="bl-h2" id="klang-titel"><span class="bl-icon" aria-hidden="true">♪</span>Klangarchiv <small>0 Klänge in 0 Kategorien</small></h2>
-                        <div data-klangarchiv="bioluminoiden.audio" data-kategorien='[]'></div>
-                    </section>
-                    <section class="bl-panel bl-block bl-medien-bereich" id="bewegtbild"><h2 class="bl-h2"><span class="bl-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="bl-medien-zwei">
-                            <article class="bl-panel media-player-card" data-kind="video" data-key="bioluminoiden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="bl-panel media-player-card" data-kind="video" data-key="bioluminoiden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+
                     <section class="bl-panel bl-block bl-medien-bereich" id="ansicht"><h2 class="bl-h2"><span class="bl-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         
@@ -221,10 +103,9 @@
                     <p class="bl-kicker">Kapitel</p>
                     <button type="button" class="bl-klappen" data-bl-klappen aria-pressed="false">Alle aufklappen</button>
                     <a href="#bilder"><span class="bl-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="bl-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="bl-nr">03</span>Video</a>
-                    <a href="#ansicht"><span class="bl-nr">04</span>3D und 360°</a>
-                    <a href="#assetverkauf"><span class="bl-nr">05</span>Digitale Assets</a>
+                    <a href="#klangarchiv"><span class="bl-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="bl-nr">03</span>3D und 360°</a>
+                    <a href="#assetverkauf"><span class="bl-nr">04</span>Digitale Assets</a>
                 </nav>
             </div>
             <dialog class="bl-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

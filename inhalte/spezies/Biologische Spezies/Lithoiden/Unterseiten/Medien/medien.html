@@ -10,7 +10,9 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
     <link rel="stylesheet" href="../../lithoiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="lithoiden li-medien" data-page="spezies-biological-6-medien" data-section="spezies">
@@ -40,57 +42,49 @@
                 <a href="../../Forschung/forschung.html" data-route="spezies-biological-6-forschung"><span aria-hidden="true">⚗</span>Forschung</a>
                 <a href="medien.html" data-route="spezies-biological-6-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="li-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="musik" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#musik">Musik</a><a href="#bilder">Bilder</a><a href="#audio">Klänge</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="li-layout">
                 <div class="li-inhalt">
-                    <section class="li-panel li-block li-medien-galerie" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="li-h2" id="bilder-titel">Bildgalerie <small>18 Bilder</small></h2>
-                        <div class="li-medien-raster">
-                            <figure class="li-medien-feature">
-                                <button type="button" class="feature-open" aria-label="Motiv im Vollbild öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/ChatGPT-Bild%2021.%20Nov.%202026%2C%2014_58_42-2.png" alt="ChatGPT-Bild 21. Nov. 2026, 14 58 42-2" decoding="async"></button>
-                                <figcaption class="li-medien-steuerung"><button class="control" type="button" data-preview="-1" aria-label="Vorheriges Motiv">←</button><output aria-live="polite"></output><button class="control" type="button" data-preview="1" aria-label="Nächstes Motiv">→</button></figcaption>
-                            </figure>
-                            <div class="li-medien-seite">
-                                <div class="li-medien-vorschau">
-                                    <button type="button" data-gallery-index="0" aria-label="ChatGPT-Bild 21. Nov. 2026, 14 58 42-2 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/ChatGPT-Bild%2021.%20Nov.%202026%2C%2014_58_42-2.png" alt="" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="1" aria-label="Kristallbesetztes Lithoidenwesen-3 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/Kristallbesetztes%20Lithoidenwesen-3.png" alt="" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="2" aria-label="Kristallbestie am Dampfbecken-2 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/Kristallbestie%20am%20Dampfbecken-2.png" alt="" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="3" aria-label="Kristallbestie im leuchtenden Höhlendom-4 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/Kristallbestie%20im%20leuchtenden%20H%C3%B6hlendom-4.png" alt="" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="4" aria-label="Kristallrat der steinernen Weisen auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/Kristallrat%20der%20steinernen%20Weisen.png" alt="" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="5" aria-label="Lithoid Mineralische Lebensform-1 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/Lithoid_%20Mineralische%20Lebensform-1.png" alt="" loading="lazy" decoding="async"></button>
-                                </div>
-                                <label>Alle 18 Bilder
-                                    <select data-gallery-select data-start="0">
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/ChatGPT-Bild%2021.%20Nov.%202026%2C%2014_58_42-2.png">ChatGPT-Bild 21. Nov. 2026, 14 58 42-2</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/Kristallbesetztes%20Lithoidenwesen-3.png">Kristallbesetztes Lithoidenwesen-3</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/Kristallbestie%20am%20Dampfbecken-2.png">Kristallbestie am Dampfbecken-2</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/Kristallbestie%20im%20leuchtenden%20H%C3%B6hlendom-4.png">Kristallbestie im leuchtenden Höhlendom-4</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/Kristallrat%20der%20steinernen%20Weisen.png">Kristallrat der steinernen Weisen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/Lithoid_%20Mineralische%20Lebensform-1.png">Lithoid Mineralische Lebensform-1</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/lithoiden_designA1.png">lithoiden designA1</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/lithoiden_designA2.png">lithoiden designA2</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/lithoiden_designA3.png">lithoiden designA3</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/gesamtdarstellung/lithoiden_designA4.png">lithoiden designA4</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/entwicklungsstadien/lithoiden_design_character.png">lithoiden design character</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/entwicklungsstadien/lithoiden_design_character%281%29.png">lithoiden design character(1)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/entwicklungsstadien/lithoiden_design_character%282%29.png">lithoiden design character(2)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/entwicklungsstadien/lithoiden_design_character%283%29.png">lithoiden design character(3)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/entwicklungsstadien/lithoiden_design_character%284%29.png">lithoiden design character(4)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/entwicklungsstadien/lithoiden_design_character%285%29.png">lithoiden design character(5)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/entwicklungsstadien/lithoiden_design_character%286%29.png">lithoiden design character(6)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Lithoiden/entwicklungsstadien/lithoiden_design_character%287%29.png">lithoiden design character(7)</option>
-                                    </select>
-                                </label>
-                            </div>
-                        </div>
-                    </section>
-                    <section class="li-panel li-block li-medien-bereich" id="bewegtbild"><h2 class="li-h2">Animationen und Video</h2>
-                        <article class="li-panel media-player-card" data-kind="video" data-key="lithoiden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        <article class="li-panel media-player-card" data-kind="video" data-key="lithoiden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                    </section>
+
                     <section class="li-panel li-block li-medien-bereich" id="audio"><h2 class="li-h2">Audio</h2>
                         <article class="li-panel media-player-card" data-kind="audio" data-key="lithoiden.audio.kommunikation"><h3>Kommunikation</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
                         <article class="li-panel media-player-card" data-kind="audio" data-key="lithoiden.audio.koerpergeraeusche"><h3>Körpergeräusche</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        <article class="li-panel media-player-card" data-kind="audio" data-key="lithoiden.audio.hintergrundmusik"><h3>Hintergrundmusik</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
+                        
                     </section>
                     <section class="li-panel li-block li-medien-bereich" id="ansicht" data-turntable="lithoiden.rundum" data-model="lithoiden.modell"><h2 class="li-h2">3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
@@ -174,8 +168,8 @@
                 </div>
                 <nav class="li-panel li-sprung" data-li-sprung aria-label="Kapitel dieser Seite">
                     <p class="li-kicker">Kapitel</p>
-                    <a href="#bilder"><span class="li-nr">01</span>Bildgalerie</a>
-                    <a href="#bewegtbild"><span class="li-nr">02</span>Animationen und Video</a>
+                    <a href="#musik"><span class="li-nr">01</span>Musik</a>
+                    <a href="#bilder"><span class="li-nr">02</span>Bildgalerie</a>
                     <a href="#audio"><span class="li-nr">03</span>Audio</a>
                     <a href="#ansicht"><span class="li-nr">04</span>3D-Modelle und 360°-Ansicht</a>
                     <a href="#assetverkauf"><span class="li-nr">05</span>Digitale Assets</a>

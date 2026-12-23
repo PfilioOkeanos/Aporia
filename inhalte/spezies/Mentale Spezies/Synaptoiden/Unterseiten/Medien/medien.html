@@ -9,10 +9,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../synaptoiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="synaptoiden sy-medien" data-page="spezies-mental-4-medien" data-section="spezies">
@@ -42,139 +42,45 @@
                 <a href="../../Forschung/forschung.html" data-route="spezies-mental-4-forschung"><span aria-hidden="true">⚗</span>Forschung</a>
                 <a href="medien.html" data-route="spezies-mental-4-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="sy-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="klangarchiv" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#klangarchiv">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="sy-layout">
                 <div class="sy-inhalt">
-                    <nav class="sy-panel sy-block sy-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>25 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>0 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="sy-panel sy-block sy-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="sy-h2" id="bilder-titel"><span class="sy-icon" aria-hidden="true">▣</span>Bildgalerie <small>25 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Synaptoiden">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (25)</button><button type="button" data-filter="Kontakt" aria-pressed="false">Kontakt (1)</button><button type="button" data-filter="Gestalt" aria-pressed="false">Gestalt (2)</button><button type="button" data-filter="Marschen" aria-pressed="false">Marschen (6)</button><button type="button" data-filter="Nerath" aria-pressed="false">Nerath (5)</button><button type="button" data-filter="Technik und Forschung" aria-pressed="false">Technik und Forschung (5)</button><button type="button" data-filter="Entwicklung" aria-pressed="false">Entwicklung (6)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Kontakt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Zwei Tavari im Kontakt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA7.png" alt="Zwei Tavari im Kontakt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Zwei Tavari im Kontakt</strong><span>Neuronale Verbindung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gestalt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Grundgestalt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA1.png" alt="Grundgestalt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Grundgestalt</strong><span>Körperbau</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gestalt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Grundgestalt mit offenen Fächern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA2.png" alt="Grundgestalt mit offenen Fächern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Grundgestalt mit offenen Fächern</strong><span>Körperbau</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Marschen" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Wanderer in den Schalenmarschen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA3.png" alt="Wanderer in den Schalenmarschen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Wanderer in den Schalenmarschen</strong><span>Lebensraum Nerath</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Marschen" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Am Ufer unter Ivera in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA6.png" alt="Am Ufer unter Ivera" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Am Ufer unter Ivera</strong><span>Lebensraum Nerath</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Marschen" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dossiertafel Feuchtgebiet in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA11.png" alt="Dossiertafel Feuchtgebiet" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dossiertafel Feuchtgebiet</strong><span>Lebensraum Nerath</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Marschen" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dossiertafel Nebelmarsch in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA13.png" alt="Dossiertafel Nebelmarsch" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dossiertafel Nebelmarsch</strong><span>Lebensraum Nerath</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Marschen" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="An der Brandungsküste in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA14.png" alt="An der Brandungsküste" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>An der Brandungsküste</strong><span>Lebensraum Nerath</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Marschen" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Heller Morgen im Nebel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA15.png" alt="Heller Morgen im Nebel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Heller Morgen im Nebel</strong><span>Lebensraum Nerath</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Nerath" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Schalenmarschen unter Ivera in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/Heimatwelt/Heimatwelt_Synaptoriden-A1.png" alt="Schalenmarschen unter Ivera" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Schalenmarschen unter Ivera</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Nerath" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Abend über dem Silven-Becken in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/Heimatwelt/Heimatwelt_Synaptoriden-A2.png" alt="Abend über dem Silven-Becken" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Abend über dem Silven-Becken</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Nerath" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Sturm über den Marschen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/Heimatwelt/Heimatwelt_Synaptoriden-A3.png" alt="Sturm über den Marschen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Sturm über den Marschen</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Nerath" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Varkal-Archipel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/Heimatwelt/Heimatwelt_Synaptoriden-A4.png" alt="Varkal-Archipel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Varkal-Archipel</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Nerath" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Nebelrücken in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/Heimatwelt/Heimatwelt_Synaptoriden-A5.png" alt="Nebelrücken" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Nebelrücken</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technik und Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Arbeit am Kontaktpult in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA4.png" alt="Arbeit am Kontaktpult" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Arbeit am Kontaktpult</strong><span>Zivilisation</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technik und Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Im Archivsaal in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA5.png" alt="Im Archivsaal" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Im Archivsaal</strong><span>Zivilisation</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technik und Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Im Raumhafen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA8.png" alt="Im Raumhafen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Im Raumhafen</strong><span>Zivilisation</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technik und Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Im Neurolabor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA9.png" alt="Im Neurolabor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Im Neurolabor</strong><span>Zivilisation</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technik und Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="In der Werkstatt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/gesamtdarstellung/SynaptoidA10.png" alt="In der Werkstatt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>In der Werkstatt</strong><span>Zivilisation</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Embryonalstadium in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/entwicklungsstadien/APORIA_%20Synaptoid%20im%20Embryonalstadium-1.png" alt="Embryonalstadium" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Embryonalstadium</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Schlüpfling in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/entwicklungsstadien/APORIA%20Synaptoid-Schl%C3%BCpfling%20Dossier-2.png" alt="Schlüpfling" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Schlüpfling</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Impulsphase in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/entwicklungsstadien/Synaptoid_%20Impulsphase%20im%20APORIA-Dossier-3.png" alt="Impulsphase" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Impulsphase</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Jugendentwicklung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/entwicklungsstadien/APORIA_%20Synaptoid-Entwicklungsdossier-4.png" alt="Jugendentwicklung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Jugendentwicklung</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Fächerreife in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/entwicklungsstadien/Synaptoid_%20F%C3%A4cherreife%20%E2%80%93%20Spezies-Dossier-5.png" alt="Fächerreife" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Fächerreife</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Entwicklungsübersicht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Synaptoiden/entwicklungsstadien/Synaptoiden_%20Biologische%20Entwicklungs%C3%BCbersicht-6.png" alt="Entwicklungsübersicht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Entwicklungsübersicht</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
-                    <section class="sy-panel sy-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="sy-h2" id="klang-titel"><span class="sy-icon" aria-hidden="true">♪</span>Klangarchiv <small>0 Klänge in 0 Kategorien</small></h2>
-                        <div data-klangarchiv="synaptoiden.audio" data-kategorien='[]'></div>
-                    </section>
-                    <section class="sy-panel sy-block sy-medien-bereich" id="bewegtbild"><h2 class="sy-h2"><span class="sy-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="sy-medien-zwei">
-                            <article class="sy-panel media-player-card" data-kind="video" data-key="synaptoiden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="sy-panel media-player-card" data-kind="video" data-key="synaptoiden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+
                     <section class="sy-panel sy-block sy-medien-bereich" id="ansicht"><h2 class="sy-h2"><span class="sy-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         
@@ -198,10 +104,9 @@
                     <p class="sy-kicker">Kapitel</p>
                     <button type="button" class="sy-klappen" data-sy-klappen aria-pressed="false">Alle aufklappen</button>
                     <a href="#bilder"><span class="sy-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="sy-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="sy-nr">03</span>Video</a>
-                    <a href="#ansicht"><span class="sy-nr">04</span>3D und 360°</a>
-                    <a href="#assetverkauf"><span class="sy-nr">05</span>Digitale Assets</a>
+                    <a href="#klangarchiv"><span class="sy-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="sy-nr">03</span>3D und 360°</a>
+                    <a href="#assetverkauf"><span class="sy-nr">04</span>Digitale Assets</a>
                 </nav>
             </div>
             <dialog class="sy-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

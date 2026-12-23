@@ -1,3 +1,15 @@
 /* Synaptoiden – Medien
    Gemeinsames Design: synaptoiden-basis.css, Karussell: _gemeinsam/bilder-karussell.css, Klangarchiv: _gemeinsam/klangarchiv.css, Player: _gemeinsam/medien-player.css */
 .sy-medien-modell { max-height: 30rem; border: 1px solid var(--sy-linie); border-radius: 12px; }
+
+/* Medienvorlage:anfang · Farben der Synaptoiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #724304;
+    --nacht: #261301;
+    --tisch: #ccb3f5;
+    --tinte: #181320;
+    --akzent: #dfcdff;
+    --etikett: #c9a7fe;
+    --zier: var(--sy-serif);
+}
+/* Medienvorlage:ende */

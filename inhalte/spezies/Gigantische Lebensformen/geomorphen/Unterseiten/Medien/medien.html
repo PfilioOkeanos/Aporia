@@ -10,7 +10,9 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
     <link rel="stylesheet" href="../../geomorphen-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="geomorphen geo-medien" data-page="spezies-gigantic-6-medien" data-section="spezies">
@@ -39,10 +41,9 @@
                 <p class="geo-leiste-titel geo-leiste-titel--klein">Medien</p>
                 <nav class="geo-sprung" data-geo-sprung aria-label="Kapitel dieser Seite">
                     <a href="#bilder"><span class="geo-nr">01</span>Bildgalerie</a>
-                    <a href="#bewegtbild"><span class="geo-nr">02</span>Animationen und Video</a>
-                    <a href="#audio"><span class="geo-nr">03</span>Audio</a>
-                    <a href="#ansicht"><span class="geo-nr">04</span>3D-Modelle und 360°-Ansicht</a>
-                    <a href="#assetverkauf"><span class="geo-nr">05</span>Digitale Assets</a>
+                    <a href="#audio"><span class="geo-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="geo-nr">03</span>3D-Modelle und 360°-Ansicht</a>
+                    <a href="#assetverkauf"><span class="geo-nr">04</span>Digitale Assets</a>
                 </nav>
                 </div>
             </aside>
@@ -56,56 +57,44 @@
                 <p class="geo-unterzeile">Bilder, Bewegtbild, Audio und Modelle</p>
             </header>
 
-                <div class="geo-inhalt">
-                    <section class="geo-panel geo-block geo-medien-galerie geo-karte--breit" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="geo-h2" id="bilder-titel">Bildgalerie <small>14 Bilder</small></h2>
-                        <div class="geo-medien-raster">
-                            <figure class="geo-medien-feature">
-                                <button type="button" class="feature-open" aria-label="Motiv im Vollbild öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorphen_%20Aporias%20lebender%20Planetenkern.png" alt="Geomorphen Aporias lebender Planetenkern" decoding="async"></button>
-                                <figcaption class="geo-medien-steuerung">
-                                    <button class="control" type="button" data-preview="-1" aria-label="Vorheriges Motiv">←</button>
-                                    <output aria-live="polite"></output>
-                                    <button class="control" type="button" data-preview="1" aria-label="Nächstes Motiv">→</button>
-                                </figcaption>
-                            </figure>
-                            <div class="geo-medien-seite">
-                                <div class="geo-medien-vorschau">
-                                    <button type="button" data-gallery-index="10" aria-label="Geomorphen Aporias lebender Planetenkern auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorphen_%20Aporias%20lebender%20Planetenkern.png" alt="" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="0" aria-label="Geologischer Kokon mit schlafender Alienin auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geologischer%20Kokon%20mit%20schlafender%20Alienin.png" alt="" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="3" aria-label="Geomorpf design charac423ter(2) auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorpf_design_charac423ter%282%29.png" alt="" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="12" aria-label="Leuchtender Kristallkern in der Höhle auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Leuchtender%20Kristallkern%20in%20der%20H%C3%B6hle.png" alt="" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="13" aria-label="Schlafende Hüterin im Weltenkokon auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Schlafende%20H%C3%BCterin%20im%20Weltenkokon.png" alt="" loading="lazy" decoding="async"></button>
-                                </div>
-                                <label>Alle 14 Bilder
-                                    <select data-gallery-select data-start="10">
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geologischer%20Kokon%20mit%20schlafender%20Alienin.png">Geologischer Kokon mit schlafender Alienin</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorpf_797design_character.png">Geomorpf 797design character</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorpf_design_chara747cter%283%29.png">Geomorpf design chara747cter(3)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorpf_design_charac423ter%282%29.png">Geomorpf design charac423ter(2)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorpf_design_charac43ter%281%29.png">Geomorpf design charac43ter(1)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorpf_design_character.png">Geomorpf design character</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorpf_design_character%281%29.png">Geomorpf design character(1)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorpf_design_character%282%29.png">Geomorpf design character(2)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorpf_design_character%283%29.png">Geomorpf design character(3)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorpf_design_character%284%29.png">Geomorpf design character(4)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Geomorphen_%20Aporias%20lebender%20Planetenkern.png">Geomorphen Aporias lebender Planetenkern</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Kosmischer%20Kokon%20im%20Sturmlicht.png">Kosmischer Kokon im Sturmlicht</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Leuchtender%20Kristallkern%20in%20der%20H%C3%B6hle.png">Leuchtender Kristallkern in der Höhle</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/geomorphen/gesamtdarstellung/Schlafende%20H%C3%BCterin%20im%20Weltenkokon.png">Schlafende Hüterin im Weltenkokon</option>
-                                    </select>
-                                </label>
-                            </div>
-                        </div>
-                    </section>
-                    <section class="geo-panel geo-block geo-medien-bereich" id="bewegtbild" aria-labelledby="bewegtbild-titel">
-                        <h2 class="geo-h2" id="bewegtbild-titel">Animationen und Video</h2>
-                        <article class="geo-panel media-player-card" data-kind="video" data-key="geomorphen.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        <article class="geo-panel media-player-card" data-kind="video" data-key="geomorphen.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                    </section>
-                    <section class="geo-panel geo-block geo-medien-bereich" id="audio" aria-labelledby="audio-titel">
-                        <h2 class="geo-h2" id="audio-titel">Audio</h2>
-                        <article class="geo-panel media-player-card" data-kind="audio" data-key="geomorphen.audio.klaenge"><h3>Klänge und Atmosphären</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                    </section>
+                <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="audio" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#audio">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="geo-inhalt">
+
                     <section class="geo-panel geo-block geo-medien-bereich" id="ansicht" data-turntable="geomorphen.rundum" data-model="geomorphen.modell" aria-labelledby="ansicht-titel">
                         <h2 class="geo-h2" id="ansicht-titel">3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>

@@ -40,3 +40,15 @@
 
 @container (max-width: 1000px) { .geo-medien-raster { grid-template-columns: minmax(0, 1fr); } .geo-medien-vorschau { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @container (max-width: 700px) { .geo-medien .geo-schleier { left: 0; } .geo-medien .geo-hero { padding-left: 0; } }
+
+/* Medienvorlage:anfang · Farben der geomorphen für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #583c8d;
+    --nacht: #1a132a;
+    --tisch: #dbbb8e;
+    --tinte: #1d1409;
+    --akzent: #fbd091;
+    --etikett: #ddb375;
+    --zier: var(--geo-serif);
+}
+/* Medienvorlage:ende */

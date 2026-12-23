@@ -10,9 +10,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../floranoiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="floranoiden fl-medien" data-page="spezies-biological-11-medien" data-section="spezies">
@@ -42,139 +43,50 @@
                 <a href="../../Forschung/forschung.html" data-route="spezies-biological-11-forschung"><span aria-hidden="true">⚗</span>Forschung</a>
                 <a href="medien.html" data-route="spezies-biological-11-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="fl-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="musik" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#musik">Musik</a><a href="#bilder">Bilder</a><a href="#klangarchiv">Klangarchiv</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="fl-layout">
                 <div class="fl-inhalt">
-                    <nav class="fl-panel fl-block fl-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>25 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>32 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="fl-panel fl-block fl-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="fl-h2" id="bilder-titel"><span class="fl-icon" aria-hidden="true">▣</span>Bildgalerie <small>25 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Floranoiden">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (25)</button><button type="button" data-filter="Designtafel" aria-pressed="false">Designtafel (1)</button><button type="button" data-filter="Lebensräume &amp; Porträts" aria-pressed="false">Lebensräume &amp; Porträts (20)</button><button type="button" data-filter="Fraktionsentwürfe" aria-pressed="false">Fraktionsentwürfe (4)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Designtafel" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszentes Weltarchiv in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/Design/Floranoiden_%20Biolumineszentes%20Weltarchiv.png" alt="Biolumineszentes Weltarchiv" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszentes Weltarchiv</strong><span>Designvorlage der Spezies</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dreistieliger Floranoid im seichten Bach in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Dreistieliger%20Floranoid%20im%20seichten%20Bach-1.png" alt="Dreistieliger Floranoid im seichten Bach" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dreistieliger Floranoid im seichten Bach</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kriechende Floranoide auf morschem Ast in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Kriechende%20Floranoide%20auf%20morschem%20Ast-2.png" alt="Kriechende Floranoide auf morschem Ast" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kriechende Floranoide auf morschem Ast</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Floranoid im Lavendelgras bei Sonnenaufgang in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Floranoid%20im%20Lavendelgras%20bei%20Sonnenaufgang-3.png" alt="Floranoid im Lavendelgras bei Sonnenaufgang" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Floranoid im Lavendelgras bei Sonnenaufgang</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Junger Floranoid zwischen Seerosenblättern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Junger%20Floranoid%20zwischen%20Seerosenbl%C3%A4ttern-4.png" alt="Junger Floranoid zwischen Seerosenblättern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Junger Floranoid zwischen Seerosenblättern</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Achtbeiniger Floranoid im Dämmerungsmoor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Achtbeiniger%20Floranoid%20im%20D%C3%A4mmerungsmoor-5.png" alt="Achtbeiniger Floranoid im Dämmerungsmoor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Achtbeiniger Floranoid im Dämmerungsmoor</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Bernsteinäugiger Floranoid unter dem Felsüberhang in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Bernstein%C3%A4ugiger%20Floranoid%20unter%20dem%20Fels%C3%BCberhang-6.png" alt="Bernsteinäugiger Floranoid unter dem Felsüberhang" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Bernsteinäugiger Floranoid unter dem Felsüberhang</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Floranoider Keimling mit bernsteinfarbenen Sinnesspitzen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Floranoider%20Keimling%20mit%20bernsteinfarbenen%20Sinnesspitzen-7.png" alt="Floranoider Keimling mit bernsteinfarbenen Sinnesspitzen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Floranoider Keimling mit bernsteinfarbenen Sinnesspitzen</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Silberblättriger Floranoid im Eiswind in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Silberbl%C3%A4ttriger%20Floranoid%20im%20Eiswind-8.png" alt="Silberblättriger Floranoid im Eiswind" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Silberblättriger Floranoid im Eiswind</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Windgleitender Floranoid über goldener Grasrippe in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Windgleitender%20Floranoid%20%C3%BCber%20goldener%20Grasrippe-9.png" alt="Windgleitender Floranoid über goldener Grasrippe" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Windgleitender Floranoid über goldener Grasrippe</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Epiphytischer Floranoid im Baumkronenlicht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Epiphytischer%20Floranoid%20im%20Baumkronenlicht-10.png" alt="Epiphytischer Floranoid im Baumkronenlicht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Epiphytischer Floranoid im Baumkronenlicht</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Floranoid klettert ins Sonnenlicht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Floranoid%20klettert%20ins%20Sonnenlicht-11.png" alt="Floranoid klettert ins Sonnenlicht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Floranoid klettert ins Sonnenlicht</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Bernsteinauge im verkohlten Neuaustrieb in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Bernsteinauge%20im%20verkohlten%20Neuaustrieb-12.png" alt="Bernsteinauge im verkohlten Neuaustrieb" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Bernsteinauge im verkohlten Neuaustrieb</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Floranoid im magentafarbenen Blütenfächer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Floranoid%20im%20magentafarbenen%20Bl%C3%BCtenf%C3%A4cher-13.png" alt="Floranoid im magentafarbenen Blütenfächer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Floranoid im magentafarbenen Blütenfächer</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Klippenrosette über den Wolken in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Klippenrosette%20%C3%BCber%20den%20Wolken-14.png" alt="Klippenrosette über den Wolken" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Klippenrosette über den Wolken</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Schlafende Floranoide im trockenen Flussbett in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Schlafende%20Floranoide%20im%20trockenen%20Flussbett-15.png" alt="Schlafende Floranoide im trockenen Flussbett" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Schlafende Floranoide im trockenen Flussbett</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Goldene Fruchthüllen im Nachtregen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Goldene%20Fruchth%C3%BCllen%20im%20Nachtregen-16.png" alt="Goldene Fruchthüllen im Nachtregen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Goldene Fruchthüllen im Nachtregen</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Alter Floranoid am windigen Erosionshang in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Alter%20Floranoid%20am%20windigen%20Erosionshang-17.png" alt="Alter Floranoid am windigen Erosionshang" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Alter Floranoid am windigen Erosionshang</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Salzmoor-Floranoid im Küstenlicht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Salzmoor-Floranoid%20im%20K%C3%BCstenlicht-18.png" alt="Salzmoor-Floranoid im Küstenlicht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Salzmoor-Floranoid im Küstenlicht</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Floranoid im mondhellen Farnravin in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Floranoid%20im%20mondhellen%20Farnravin-19.png" alt="Floranoid im mondhellen Farnravin" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Floranoid im mondhellen Farnravin</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensräume &amp; Porträts" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Uralter Korkholzring im Abendnebel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Uralter%20Korkholzring%20im%20Abendnebel-20.png" alt="Uralter Korkholzring im Abendnebel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Uralter Korkholzring im Abendnebel</strong><span>Motiv aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Fraktionsentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Synaptorat-Entwurf 1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Floranoiden_Synaptorat.png" alt="Synaptorat-Entwurf 1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Synaptorat-Entwurf 1</strong><span>Fraktionsentwurf aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Fraktionsentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Synaptorat-Entwurf 2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Floranoiden_Synaptorat%281%29.png" alt="Synaptorat-Entwurf 2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Synaptorat-Entwurf 2</strong><span>Fraktionsentwurf aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Fraktionsentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Protektorat-Entwurf 1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Floranoiden-protektorat.png" alt="Protektorat-Entwurf 1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Protektorat-Entwurf 1</strong><span>Fraktionsentwurf aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Fraktionsentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Protektorat-Entwurf 2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/gesamtdarstellung/Floranoiden-protektorat%281%29.png" alt="Protektorat-Entwurf 2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Protektorat-Entwurf 2</strong><span>Fraktionsentwurf aus dem Bildarchiv</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
+
                     <section class="fl-panel fl-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="fl-h2" id="klang-titel"><span class="fl-icon" aria-hidden="true">♪</span>Klangarchiv <small>32 Klänge in 3 Kategorien</small></h2>
-                        <div data-klangarchiv="floranoiden.audio" data-kategorien='[["kommunikation","Kommunikation"],["koerper","Körper & Bewegung"],["musiksignale","Musiksignale"]]'></div>
+                        <h2 class="fl-h2" id="klang-titel"><span class="fl-icon" aria-hidden="true">♪</span>Klangarchiv <small>26 Klänge in 2 Kategorien</small></h2>
+                        <div data-klangarchiv="floranoiden.audio" data-kategorien='[["kommunikation","Kommunikation"],["koerper","Körper & Bewegung"]]' data-ohne="musiksignale"></div>
                     </section>
-                    <section class="fl-panel fl-block fl-medien-bereich" id="bewegtbild"><h2 class="fl-h2"><span class="fl-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="fl-medien-zwei">
-                            <article class="fl-panel media-player-card" data-kind="video" data-key="floranoiden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="fl-panel media-player-card" data-kind="video" data-key="floranoiden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+                    
                     <section class="fl-panel fl-block fl-medien-bereich" id="ansicht" data-turntable="floranoiden.rundum" data-model="floranoiden.modell"><h2 class="fl-h2"><span class="fl-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         <span class="fl-ausschnitt fl-medien-modell" style="--x:0.47;--y:0.065;--w:0.53;--h:0.345;--r:0.7075788061703555"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Floranoiden/Design/Floranoiden_%20Biolumineszentes%20Weltarchiv.png" alt="Floranoiden aus der Designtafel" loading="lazy" decoding="async"></span>
@@ -196,9 +108,9 @@
                 <nav class="fl-panel fl-sprung" data-fl-sprung aria-label="Kapitel dieser Seite">
                     <p class="fl-kicker">Kapitel</p>
                     <button type="button" class="fl-klappen" data-fl-klappen aria-pressed="false">Alle aufklappen</button>
-                    <a href="#bilder"><span class="fl-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="fl-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="fl-nr">03</span>Video</a>
+                    <a href="#musik"><span class="fl-nr">01</span>Musik</a>
+                    <a href="#bilder"><span class="fl-nr">02</span>Bildgalerie</a>
+                    <a href="#klangarchiv"><span class="fl-nr">03</span>Klangarchiv</a>
                     <a href="#ansicht"><span class="fl-nr">04</span>3D und 360°</a>
                     <a href="#assetverkauf"><span class="fl-nr">05</span>Digitale Assets</a>
                 </nav>

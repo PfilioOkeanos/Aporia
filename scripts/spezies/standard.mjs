@@ -120,8 +120,10 @@ export function baueStandard(cfg) {
     if (!cfg.titelmotiv) BILDER.sort((a, b) => istGesamt(b) - istGesamt(a));
     if (cfg.titelmotiv) BILDER.sort((a, b) => Number(b.datei.endsWith("/" + cfg.titelmotiv)) - Number(a.datei.endsWith("/" + cfg.titelmotiv)));
     const KLANG = klaengeFinden(AUDIO);
-    const videos = walk(path.join(ROOT, VIDEO)).filter((f) => /\.(mp4|webm|mov)$/i.test(f)).map((f) => ({ title: path.basename(f).replace(/\.\w+$/, "").replace(/[_]+/g, " "), src: "../../" + path.relative(ROOT, f).replace(/\\/g, "/") }));
-    if (KLANG.length || videos.length) medienSetzen(KLASSE, { videos: { animationen: { items: [] }, videos: { items: videos } }, audio: Object.fromEntries(KLANG.map((k) => [k.schluessel, { items: k.items }])) });
+    // Von Hand betitelte Videos (Kategorie „werbung“) bleiben; Originale über 95 MB nimmt GitHub nicht an, dafür gibt es die Webfassung.
+    const werbung = JSON.parse(fs.readFileSync(path.join(ROOT, "inhalte/medien/medien.json"), "utf8")).media[KLASSE]?.videos?.werbung;
+    const videos = walk(path.join(ROOT, VIDEO)).filter((f) => /\.(mp4|webm|mov)$/i.test(f) && fs.statSync(f).size < 95 * 1048576 && !werbung?.items.some((i) => decodeURIComponent(i.src).endsWith("/" + path.basename(f)))).map((f) => ({ title: path.basename(f).replace(/\.\w+$/, "").replace(/[_]+/g, " "), src: "../../" + path.relative(ROOT, f).replace(/\\/g, "/") }));
+    if (KLANG.length || videos.length || werbung) medienSetzen(KLASSE, { videos: { ...(werbung ? { werbung } : {}), animationen: { items: [] }, videos: { items: videos } }, audio: Object.fromEntries(KLANG.map((k) => [k.schluessel, { items: k.items }])) });
 
     // Bilder als Gestaltung, nicht als Archiv: Hauptseite und Reiter bekommen ein Kopfbild und höchstens zwei
     // Einschübe zwischen den Kapiteln; jedes Bild erscheint dort nur einmal. Das vollständige Bildarchiv steht

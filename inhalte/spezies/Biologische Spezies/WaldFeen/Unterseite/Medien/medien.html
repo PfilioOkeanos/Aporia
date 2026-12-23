@@ -2,7 +2,9 @@
 <html lang="de"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Waldfeen · Medien · APORIA</title>
-<link rel="stylesheet" href="medien.css"><script type="module" src="medien.js"></script>
+<link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
+<link rel="stylesheet" href="medien.css"><script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
+<script type="module" src="medien.js"></script>
 
   <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
   <link rel="stylesheet" href="../../../../_gemeinsam/spezies-navigation.css">
@@ -44,54 +46,49 @@
     <img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/hauptseite/weltenbaum_panorama.jpg" alt="" decoding="async">
     <div><span class="seal" aria-hidden="true">▷</span><div><h1>Waldfeen – Medien</h1><p>Bilder · Videos · Audio · 360°-Ansicht</p></div></div>
 </header>
+<!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="audio" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#audio">Musik</a><a href="#galerie">Bilder</a><a href="#assetverkauf">Digitale Assets</a><a href="#ansicht">3D und 360°</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="galerie" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
 <div class="shell">
 <nav class="crumb" aria-label="Archivpfad"><a href="../../hauptseite/Spezies.html" data-route="spezies-biological-2">Waldfeen</a><span aria-hidden="true">›</span><span>Medien</span></nav>
 <div class="media-stack">
-<section class="panel" id="galerie"><h2>Bilder</h2><p>Gesamtdarstellungen · 33 Motive</p>
-<div class="gallery-layout"><figure class="gallery-feature"><button class="feature-open" type="button" aria-label="Aktuelles Bild vergrößern"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px).png" alt="Waldfeen-Motiv 1" decoding="async"></button><div class="feature-controls"><button class="control" type="button" data-preview="-1" aria-label="Vorheriges Motiv">←</button><output aria-live="polite"></output><button class="control" type="button" data-preview="1" aria-label="Nächstes Motiv">→</button></div></figure>
-<div class="rail" aria-label="Alle Galeriebilder"><button class="tile" type="button" aria-label="Waldfeen-Motiv 1 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px).png" alt="Waldfeen-Motiv 1" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 2 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(1).png" alt="Waldfeen-Motiv 2" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 3 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(2).png" alt="Waldfeen-Motiv 3" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 4 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(3).png" alt="Waldfeen-Motiv 4" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 5 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(4).png" alt="Waldfeen-Motiv 5" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 6 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(5).png" alt="Waldfeen-Motiv 6" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 7 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(6).png" alt="Waldfeen-Motiv 7" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 8 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(7).png" alt="Waldfeen-Motiv 8" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 9 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(8).png" alt="Waldfeen-Motiv 9" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 10 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(9).png" alt="Waldfeen-Motiv 10" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 11 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(10).png" alt="Waldfeen-Motiv 11" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 12 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(11).png" alt="Waldfeen-Motiv 12" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 13 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(12).png" alt="Waldfeen-Motiv 13" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 14 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(13).png" alt="Waldfeen-Motiv 14" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 15 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(14).png" alt="Waldfeen-Motiv 15" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 16 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(15).png" alt="Waldfeen-Motiv 16" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 17 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(16).png" alt="Waldfeen-Motiv 17" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 18 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(17).png" alt="Waldfeen-Motiv 18" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 19 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(18).png" alt="Waldfeen-Motiv 19" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 20 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(19).png" alt="Waldfeen-Motiv 20" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 21 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(20).png" alt="Waldfeen-Motiv 21" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 22 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(21).png" alt="Waldfeen-Motiv 22" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 23 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(22).png" alt="Waldfeen-Motiv 23" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 24 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(23).png" alt="Waldfeen-Motiv 24" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 25 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(24).png" alt="Waldfeen-Motiv 25" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 26 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(25).png" alt="Waldfeen-Motiv 26" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 27 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(26).png" alt="Waldfeen-Motiv 27" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 28 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(27).png" alt="Waldfeen-Motiv 28" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 29 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(28).png" alt="Waldfeen-Motiv 29" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 30 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(29).png" alt="Waldfeen-Motiv 30" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 31 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px)(30).png" alt="Waldfeen-Motiv 31" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 32 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Fauna/Reittier%20Fauna%20Waldfeen%20(1).png" alt="Reittier Fauna Waldfeen (1)" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfeen-Motiv 33 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Fauna/Reittier%20Fauna%20Waldfeen%20.png" alt="Reittier Fauna Waldfeen" loading="lazy" decoding="async"></button></div></div></section>
-<section class="panel" id="videos"><h2>Videos</h2><div class="media-cards videos"><article class="media-entry media-player-card" data-kind="video" data-key="waldfeen.videos.fortbewegung"><h3>Fortbewegung</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-<article class="media-entry media-player-card" data-kind="video" data-key="waldfeen.videos.verhalten"><h3>Verhalten</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-<article class="media-entry media-player-card" data-kind="video" data-key="waldfeen.videos.mimik"><h3>Mimik &amp; Ausdruck</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-</div></section>
+
 <section class="panel asset-catalog" id="assetverkauf" data-asset-catalog="waldfeen"><h2>Digitale Assets</h2><p role="status">Produktübersicht wird geladen …</p></section>
-<section class="panel" id="audio"><h2>Audio</h2><div class="media-cards audio"><article class="media-entry media-player-card" data-kind="audio" data-key="waldfeen.audio.kommunikation"><h3>Kommunikation</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-<article class="media-entry media-player-card" data-kind="audio" data-key="waldfeen.audio.koerpergeraeusche"><h3>Körpergeräusche</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-<article class="media-entry media-player-card" data-kind="audio" data-key="waldfeen.audio.hintergrundmusik"><h3>Hintergrundmusik</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-<article class="media-entry media-player-card" data-kind="audio" data-key="waldfeen.audio.kulturelle_musik"><h3>Kulturelle Musik</h3><p class="media-status" role="status">Medien werden geladen …</p></article></div></section>
+
 <section class="panel model" id="ansicht" data-turntable="waldfeen.rundum" data-model="waldfeen.modell"><div><h2>360°-Modellansicht</h2><p class="media-status" role="status">Modellansicht in Vorbereitung.</p></div><img src="../../../../../../assets/bilder/Alle%20Spezies+%C3%9Cbersicht/Biologische%20Spezies/WaldFeen/Unterseite/Medien/Waldfeen%20(1080%20x%201620%20px)%20(1080%20x%20546%20px)%20(546%20x%20546%20px).png" alt="Statische Waldfeen-Vorschau" decoding="async"></section>
 </div>
-<dialog aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Motiv">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Motiv">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>
+
 </div></main></body></html>

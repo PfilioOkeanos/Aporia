@@ -9,11 +9,11 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../kryotharen-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
     <link rel="stylesheet" href="../../hauptseite/kryotharen-marke.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="kryotharen st-medien" data-page="spezies-gigantic-14-medien" data-section="spezies">
@@ -44,291 +44,45 @@
                 <a href="../Technologien/technologien.html" data-route="spezies-gigantic-14-technologien"><span aria-hidden="true">⚙</span>Technologien</a>
                 <a href="medien.html" data-route="spezies-gigantic-14-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="st-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="klangarchiv" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#klangarchiv">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="st-layout">
                 <div class="st-inhalt">
-                    <nav class="st-panel st-block st-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>63 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>0 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="st-panel st-block st-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="st-h2" id="bilder-titel"><span class="st-icon" aria-hidden="true">▣</span>Bildgalerie <small>63 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Kryotharen">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (63)</button><button type="button" data-filter="Gesamtdarstellung" aria-pressed="false">Gesamtdarstellung (25)</button><button type="button" data-filter="Entwicklungsstadien" aria-pressed="false">Entwicklungsstadien (8)</button><button type="button" data-filter="Forschung" aria-pressed="false">Forschung (9)</button><button type="button" data-filter="Heimatplanet" aria-pressed="false">Heimatplanet (1)</button><button type="button" data-filter="Technologie" aria-pressed="false">Technologie (20)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Majestätischer Kryothan im Eis-Ozean in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Majest%C3%A4tischer%20Kryothan%20im%20Eis-Ozean.png" alt="Majestätischer Kryothan im Eis-Ozean" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Majestätischer Kryothan im Eis-Ozean</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Alien-Labor Das erfolgreiche Exemplar in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/entwicklungsstadien/Alien-Labor_%20Das%20erfolgreiche%20Exemplar.png" alt="Alien-Labor Das erfolgreiche Exemplar" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Alien-Labor Das erfolgreiche Exemplar</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszente Leviathan-Ansichten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/entwicklungsstadien/Biolumineszente%20Leviathan-Ansichten-1.png" alt="Biolumineszente Leviathan-Ansichten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszente Leviathan-Ansichten</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszenter Tiefsee-Leviathan Konzepttafel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/entwicklungsstadien/Biolumineszenter%20Tiefsee-Leviathan_%20Konzepttafel-2.png" alt="Biolumineszenter Tiefsee-Leviathan Konzepttafel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszenter Tiefsee-Leviathan Konzepttafel</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszenter Tiefsee-Leviathan Konzepttafel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/entwicklungsstadien/Biolumineszenter%20Tiefsee-Leviathan_%20Konzepttafel-3.png" alt="Biolumineszenter Tiefsee-Leviathan Konzepttafel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszenter Tiefsee-Leviathan Konzepttafel</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothan-Leviathan Anatomische Ansichten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/entwicklungsstadien/Kryothan-Leviathan_%20Anatomische%20Ansichten-1.png" alt="Kryothan-Leviathan Anatomische Ansichten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothan-Leviathan Anatomische Ansichten</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothan-Leviathan Anatomische Ansichten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/entwicklungsstadien/Kryothan-Leviathan_%20Anatomische%20Ansichten-2.png" alt="Kryothan-Leviathan Anatomische Ansichten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothan-Leviathan Anatomische Ansichten</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothanen Entwicklung und Materialwandel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/entwicklungsstadien/Kryothanen_%20Entwicklung%20und%20Materialwandel.png" alt="Kryothanen Entwicklung und Materialwandel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothanen Entwicklung und Materialwandel</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothanen Entwicklungszyklus der Tiefsee-Leviathanen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/entwicklungsstadien/Kryothanen_%20Entwicklungszyklus%20der%20Tiefsee-Leviathanen.png" alt="Kryothanen Entwicklungszyklus der Tiefsee-Leviathanen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothanen Entwicklungszyklus der Tiefsee-Leviathanen</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="forschungeinrichtungB1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Forschung/forschungeinrichtungB1.png" alt="forschungeinrichtungB1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>forschungeinrichtungB1</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="forschungeinrichtungB2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Forschung/forschungeinrichtungB2.png" alt="forschungeinrichtungB2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>forschungeinrichtungB2</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="forschungeinrichtungB3 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Forschung/forschungeinrichtungB3.png" alt="forschungeinrichtungB3" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>forschungeinrichtungB3</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="forschungeinrichtungB4 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Forschung/forschungeinrichtungB4.png" alt="forschungeinrichtungB4" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>forschungeinrichtungB4</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="forschungeinrichtungB5 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Forschung/forschungeinrichtungB5.png" alt="forschungeinrichtungB5" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>forschungeinrichtungB5</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="forschungeinrichtungB6 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Forschung/forschungeinrichtungB6.png" alt="forschungeinrichtungB6" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>forschungeinrichtungB6</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="forschungsbilda3 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Forschung/forschungsbilda3.png" alt="forschungsbilda3" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>forschungsbilda3</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="foschungsbildA2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Forschung/foschungsbildA2.png" alt="foschungsbildA2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>foschungsbildA2</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="phasenschluseA1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Forschung/phasenschluseA1.png" alt="phasenschluseA1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>phasenschluseA1</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszenter Leviathan 7678in der Tiefsee in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Biolumineszenter%20Leviathan%207678in%20der%20Tiefsee.png" alt="Biolumineszenter Leviathan 7678in der Tiefsee" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszenter Leviathan 7678in der Tiefsee</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszenter Leviathan in der Eishöhle in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Biolumineszenter%20Leviathan%20in%20der%20Eish%C3%B6hle.png" alt="Biolumineszenter Leviathan in der Eishöhle" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszenter Leviathan in der Eishöhle</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszenter Leviathan in der Tiefsee in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Biolumineszenter%20Leviathan%20in%20der%20Tiefsee.png" alt="Biolumineszenter Leviathan in der Tiefsee" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszenter Leviathan in der Tiefsee</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszenter Leviathan unter dem Eis in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Biolumineszenter%20Leviathan%20unter%20dem%20Eis.png" alt="Biolumineszenter Leviathan unter dem Eis" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszenter Leviathan unter dem Eis</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszenter Leviathan unter Eis in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Biolumineszenter%20Leviathan%20unter%20Eis.png" alt="Biolumineszenter Leviathan unter Eis" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszenter Leviathan unter Eis</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dreifache Kryothan im Eissturm in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Dreifache%20Kryothan%20im%20Eissturm-1.png" alt="Dreifache Kryothan im Eissturm" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dreifache Kryothan im Eissturm</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dreiteiliges Kryothan-Dunkelwesen im Eisnebel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Dreiteiliges%20Kryothan-Dunkelwesen%20im%20Eisnebel-2.png" alt="Dreiteiliges Kryothan-Dunkelwesen im Eisnebel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dreiteiliges Kryothan-Dunkelwesen im Eisnebel</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Eisgeborene Herrscher im Mondlicht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Eisgeborene%20Herrscher%20im%20Mondlicht-3.png" alt="Eisgeborene Herrscher im Mondlicht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Eisgeborene Herrscher im Mondlicht</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Eisiger Leviathan aus der Tiefsee in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Eisiger%20Leviathan%20aus%20der%20Tiefsee.png" alt="Eisiger Leviathan aus der Tiefsee" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Eisiger Leviathan aus der Tiefsee</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothan – Eisweltriese im Tiefenozean in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Kryothan%20%E2%80%93%20Eisweltriese%20im%20Tiefenozean-1.png" alt="Kryothan – Eisweltriese im Tiefenozean" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothan – Eisweltriese im Tiefenozean</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothan Anatomie der Hecksegmente in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Kryothan_%20Anatomie%20der%20Hecksegmente-2.png" alt="Kryothan Anatomie der Hecksegmente" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothan Anatomie der Hecksegmente</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothane im biolumineszenten Tiefsee-Kavernenschatten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Kryothane%20im%20biolumineszenten%20Tiefsee-Kavernenschatten.png" alt="Kryothane im biolumineszenten Tiefsee-Kavernenschatten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothane im biolumineszenten Tiefsee-Kavernenschatten</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothanen Evolutionsform – Anatomiekompendium in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Kryothanen%20Evolutionsform%20%E2%80%93%20Anatomiekompendium-1.png" alt="Kryothanen Evolutionsform – Anatomiekompendium" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothanen Evolutionsform – Anatomiekompendium</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothanen Biokristalline Spezies-Referenz in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Kryothanen_%20Biokristalline%20Spezies-Referenz-5.png" alt="Kryothanen Biokristalline Spezies-Referenz" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothanen Biokristalline Spezies-Referenz</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothanen Fortgeschrittene Form – Design-Dossier in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Kryothanen_%20Fortgeschrittene%20Form%20%E2%80%93%20Design-Dossier-3.png" alt="Kryothanen Fortgeschrittene Form – Design-Dossier" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothanen Fortgeschrittene Form – Design-Dossier</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothanen Höhere Evolutionsform in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Kryothanen_%20H%C3%B6here%20Evolutionsform-4.png" alt="Kryothanen Höhere Evolutionsform" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothanen Höhere Evolutionsform</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="kryothanen designa1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/kryothanen_designa1.png" alt="kryothanen designa1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>kryothanen designa1</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="kryothanen designa1(1) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/kryothanen_designa1%281%29.png" alt="kryothanen designa1(1)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>kryothanen designa1(1)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="kryothanen designa1(2) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/kryothanen_designa1%282%29.png" alt="kryothanen designa1(2)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>kryothanen designa1(2)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="kryothanen designa1(3) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/kryothanen_designa1%283%29.png" alt="kryothanen designa1(3)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>kryothanen designa1(3)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothanen-Leviathan unter dem Eis in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Kryothanen-Leviathan%20unter%20dem%20Eis.png" alt="Kryothanen-Leviathan unter dem Eis" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothanen-Leviathan unter dem Eis</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothanen-LeviathanLochimbauch unter dem Eis in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Kryothanen-LeviathanLochimbauch%20unter%20dem%20Eis.png" alt="Kryothanen-LeviathanLochimbauch unter dem Eis" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothanen-LeviathanLochimbauch unter dem Eis</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kryothanische Kreaturen – Konzeptstudie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Kryothanische%20Kreaturen%20%E2%80%93%20Konzeptstudie-2.png" alt="Kryothanische Kreaturen – Konzeptstudie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kryothanische Kreaturen – Konzeptstudie</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Majestätischer Leviathan unter dem Eis in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/gesamtdarstellung/Majest%C3%A4tischer%20Leviathan%20unter%20dem%20Eis.png" alt="Majestätischer Leviathan unter dem Eis" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Majestätischer Leviathan unter dem Eis</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Arktische Eislandschaft im Sonnenlicht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Heimatplanet/Arktische%20Eislandschaft%20im%20Sonnenlicht.png" alt="Arktische Eislandschaft im Sonnenlicht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Arktische Eislandschaft im Sonnenlicht</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T01-A Kryothanen Grenzflaechenweber in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T01-A_Kryothanen_Grenzflaechenweber.webp" alt="KY-T01-A Kryothanen Grenzflaechenweber" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T01-A Kryothanen Grenzflaechenweber</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T02-A Kryothanen Kristallverriegelungsanker in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T02-A_Kryothanen_Kristallverriegelungsanker.webp" alt="KY-T02-A Kryothanen Kristallverriegelungsanker" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T02-A Kryothanen Kristallverriegelungsanker</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T03-A Kryothanen Phasenschleuse in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T03-A_Kryothanen_Phasenschleuse.webp" alt="KY-T03-A Kryothanen Phasenschleuse" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T03-A Kryothanen Phasenschleuse</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T04-A Kryothanen Motorakustischer Eigenrausch-Analysator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T04-A_Kryothanen_Motorakustischer_Eigenrausch-Analysator.webp" alt="KY-T04-A Kryothanen Motorakustischer Eigenrausch-Analysator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T04-A Kryothanen Motorakustischer Eigenrausch-Analysator</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T05-A Kryothanen Sinneskronen-Referenzkalibrator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T05-A_Kryothanen_Sinneskronen-Referenzkalibrator.webp" alt="KY-T05-A Kryothanen Sinneskronen-Referenzkalibrator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T05-A Kryothanen Sinneskronen-Referenzkalibrator</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T06-A Kryothanen Wahrnehmungsfenster-Taktgeber in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T06-A_Kryothanen_Wahrnehmungsfenster-Taktgeber.webp" alt="KY-T06-A Kryothanen Wahrnehmungsfenster-Taktgeber" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T06-A Kryothanen Wahrnehmungsfenster-Taktgeber</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T07-A Kryothanen Sinneskronen-Schwingungsentkoppler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T07-A_Kryothanen_Sinneskronen-Schwingungsentkoppler.webp" alt="KY-T07-A Kryothanen Sinneskronen-Schwingungsentkoppler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T07-A Kryothanen Sinneskronen-Schwingungsentkoppler</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T08-A Kryothanen Mehrwegeecho-Differenzierer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T08-A_Kryothanen_Mehrwegeecho-Differenzierer.webp" alt="KY-T08-A Kryothanen Mehrwegeecho-Differenzierer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T08-A Kryothanen Mehrwegeecho-Differenzierer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T09-A Kryothanen Segmentdruck-Uebergangsbegleiter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T09-A_Kryothanen_Segmentdruck-Uebergangsbegleiter.webp" alt="KY-T09-A Kryothanen Segmentdruck-Uebergangsbegleiter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T09-A Kryothanen Segmentdruck-Uebergangsbegleiter</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T10-A Kryothanen Dreipaar-Schwimmphasen-Koordinator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T10-A_Kryothanen_Dreipaar-Schwimmphasen-Koordinator.webp" alt="KY-T10-A Kryothanen Dreipaar-Schwimmphasen-Koordinator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T10-A Kryothanen Dreipaar-Schwimmphasen-Koordinator</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T11-A Kryothanen Hydrostatischer Trimmprofil-Regler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T11-A_Kryothanen_Hydrostatischer_Trimmprofil-Regler.webp" alt="KY-T11-A Kryothanen Hydrostatischer Trimmprofil-Regler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T11-A Kryothanen Hydrostatischer Trimmprofil-Regler</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T12-A Kryothanen Akustisch koordinierter Vierglied-Arbeitsdock in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T12-A_Kryothanen_Akustisch_koordinierter_Vierglied-Arbeitsdock.webp" alt="KY-T12-A Kryothanen Akustisch koordinierter Vierglied-Arbeitsdock" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T12-A Kryothanen Akustisch koordinierter Vierglied-Arbeitsdock</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T13-A Kryothanen Mehrkontakt-Greifast-Adapter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T13-A_Kryothanen_Mehrkontakt-Greifast-Adapter.webp" alt="KY-T13-A Kryothanen Mehrkontakt-Greifast-Adapter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T13-A Kryothanen Mehrkontakt-Greifast-Adapter</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T14-A Kryothanen Symbionten-Druckprofil-Konditionierer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T14-A_Kryothanen_Symbionten-Druckprofil-Konditionierer.webp" alt="KY-T14-A Kryothanen Symbionten-Druckprofil-Konditionierer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T14-A Kryothanen Symbionten-Druckprofil-Konditionierer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T15-A Kryothanen Kapsel-Druckentwicklungsbegleiter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T15-A_Kryothanen_Kapsel-Druckentwicklungsbegleiter.webp" alt="KY-T15-A Kryothanen Kapsel-Druckentwicklungsbegleiter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T15-A Kryothanen Kapsel-Druckentwicklungsbegleiter</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T16-A Kryothanen Mehrmassstabs-Organfunktionspruefer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T16-A_Kryothanen_Mehrmassstabs-Organfunktionspruefer.webp" alt="KY-T16-A Kryothanen Mehrmassstabs-Organfunktionspruefer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T16-A Kryothanen Mehrmassstabs-Organfunktionspruefer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T17-A Kryothanen Dreipunkt-Stuetzhaltungsassistent in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T17-A_Kryothanen_Dreipunkt-Stuetzhaltungsassistent.webp" alt="KY-T17-A Kryothanen Dreipunkt-Stuetzhaltungsassistent" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T17-A Kryothanen Dreipunkt-Stuetzhaltungsassistent</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T18-A Kryothanen Funktionaler Hoerraum-Vertraeglichkeitsplaner in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T18-A_Kryothanen_Funktionaler_Hoerraum-Vertraeglichkeitsplaner.webp" alt="KY-T18-A Kryothanen Funktionaler Hoerraum-Vertraeglichkeitsplaner" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T18-A Kryothanen Funktionaler Hoerraum-Vertraeglichkeitsplaner</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T19-A Kryothanen Eigenrausch-Partiturformer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T19-A_Kryothanen_Eigenrausch-Partiturformer.webp" alt="KY-T19-A Kryothanen Eigenrausch-Partiturformer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T19-A Kryothanen Eigenrausch-Partiturformer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="KY-T20-A Kryothanen Reversibler Kryopassagen-Verbund in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kryotharen/Technologie/KY-T20-A_Kryothanen_Reversibler_Kryopassagen-Verbund.webp" alt="KY-T20-A Kryothanen Reversibler Kryopassagen-Verbund" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>KY-T20-A Kryothanen Reversibler Kryopassagen-Verbund</strong><span>Technologie</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
-                    <section class="st-panel st-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="st-h2" id="klang-titel"><span class="st-icon" aria-hidden="true">♪</span>Klangarchiv <small>0 Klänge in 0 Kategorien</small></h2>
-                        <div data-klangarchiv="kryotharen.audio" data-kategorien='[]'></div>
-                    </section>
-                    <section class="st-panel st-block st-medien-bereich" id="bewegtbild"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="st-medien-zwei">
-                            <article class="st-panel media-player-card" data-kind="video" data-key="kryotharen.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="st-panel media-player-card" data-kind="video" data-key="kryotharen.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+
                     <section class="st-panel st-block st-medien-bereich" id="ansicht"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         
@@ -351,10 +105,9 @@
                     <p class="st-kicker">Kapitel</p>
                     <button type="button" class="st-klappen" data-st-klappen aria-pressed="false">Alle aufklappen</button>
                     <a href="#bilder"><span class="st-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="st-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="st-nr">03</span>Video</a>
-                    <a href="#ansicht"><span class="st-nr">04</span>3D und 360°</a>
-                    <a href="#assetverkauf"><span class="st-nr">05</span>Digitale Assets</a>
+                    <a href="#klangarchiv"><span class="st-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="st-nr">03</span>3D und 360°</a>
+                    <a href="#assetverkauf"><span class="st-nr">04</span>Digitale Assets</a>
                 </nav>
             </div>
             <dialog class="st-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

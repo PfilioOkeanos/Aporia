@@ -9,10 +9,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../planetaroiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="planetaroiden st-medien" data-page="spezies-cosmic-9-medien" data-section="spezies">
@@ -43,239 +43,45 @@
                 <a href="../Technologien/technologien.html" data-route="spezies-cosmic-9-technologien"><span aria-hidden="true">⚙</span>Technologien</a>
                 <a href="medien.html" data-route="spezies-cosmic-9-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="st-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="klangarchiv" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#klangarchiv">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="st-layout">
                 <div class="st-inhalt">
-                    <nav class="st-panel st-block st-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>50 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>0 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="st-panel st-block st-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="st-h2" id="bilder-titel"><span class="st-icon" aria-hidden="true">▣</span>Bildgalerie <small>50 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Planetaroiden">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (50)</button><button type="button" data-filter="Gesamtdarstellung" aria-pressed="false">Gesamtdarstellung (12)</button><button type="button" data-filter="Forschung" aria-pressed="false">Forschung (15)</button><button type="button" data-filter="Heimatplanet" aria-pressed="false">Heimatplanet (7)</button><button type="button" data-filter="Technologie" aria-pressed="false">Technologie (16)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-G01 Planetaroiden Chemische Urmembran in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/gesamtdarstellung/PL-G01_Planetaroiden_Chemische_Urmembran.webp" alt="PL-G01 Planetaroiden Chemische Urmembran" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-G01 Planetaroiden Chemische Urmembran</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-G02 Planetaroiden Mineralkeim in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/gesamtdarstellung/PL-G02_Planetaroiden_Mineralkeim.webp" alt="PL-G02 Planetaroiden Mineralkeim" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-G02 Planetaroiden Mineralkeim</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-G03 Planetaroiden Adernest in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/gesamtdarstellung/PL-G03_Planetaroiden_Adernest.webp" alt="PL-G03 Planetaroiden Adernest" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-G03 Planetaroiden Adernest</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-G04 Planetaroiden Regionalorganismus in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/gesamtdarstellung/PL-G04_Planetaroiden_Regionalorganismus.webp" alt="PL-G04 Planetaroiden Regionalorganismus" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-G04 Planetaroiden Regionalorganismus</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-G05 Planetaroiden Kontinentalorganismus in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/gesamtdarstellung/PL-G05_Planetaroiden_Kontinentalorganismus.webp" alt="PL-G05 Planetaroiden Kontinentalorganismus" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-G05 Planetaroiden Kontinentalorganismus</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-G06 Planetaroiden Hochform Krustensaum in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/gesamtdarstellung/PL-G06_Planetaroiden_Hochform_Krustensaum.webp" alt="PL-G06 Planetaroiden Hochform Krustensaum" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-G06 Planetaroiden Hochform Krustensaum</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F01 Planetaroiden Lithobiologie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F01_Planetaroiden_Lithobiologie.webp" alt="PL-F01 Planetaroiden Lithobiologie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F01 Planetaroiden Lithobiologie</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F02 Planetaroiden Geothermische Forschung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F02_Planetaroiden_Geothermische_Forschung.webp" alt="PL-F02 Planetaroiden Geothermische Forschung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F02 Planetaroiden Geothermische Forschung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F03 Planetaroiden Elektrochemische Biologie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F03_Planetaroiden_Elektrochemische_Biologie.webp" alt="PL-F03 Planetaroiden Elektrochemische Biologie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F03 Planetaroiden Elektrochemische Biologie</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F04 Planetaroiden Seismische Wahrnehmung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F04_Planetaroiden_Seismische_Wahrnehmung.webp" alt="PL-F04 Planetaroiden Seismische Wahrnehmung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F04 Planetaroiden Seismische Wahrnehmung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F05 Planetaroiden Dezentrale Bewusstseinsforschung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F05_Planetaroiden_Dezentrale_Bewusstseinsforschung.webp" alt="PL-F05 Planetaroiden Dezentrale Bewusstseinsforschung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F05 Planetaroiden Dezentrale Bewusstseinsforschung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F06 Planetaroiden Mineralische Speicherforschung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F06_Planetaroiden_Mineralische_Speicherforschung.webp" alt="PL-F06 Planetaroiden Mineralische Speicherforschung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F06 Planetaroiden Mineralische Speicherforschung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F07 Planetaroiden Hydrogeologische Forschung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F07_Planetaroiden_Hydrogeologische_Forschung.webp" alt="PL-F07 Planetaroiden Hydrogeologische Forschung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F07 Planetaroiden Hydrogeologische Forschung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F08 Planetaroiden Mineralische Werkstoffe in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F08_Planetaroiden_Mineralische_Werkstoffe.webp" alt="PL-F08 Planetaroiden Mineralische Werkstoffe" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F08 Planetaroiden Mineralische Werkstoffe</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F09 Planetaroiden Geomechanik in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F09_Planetaroiden_Geomechanik.webp" alt="PL-F09 Planetaroiden Geomechanik" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F09 Planetaroiden Geomechanik</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F10 Planetaroiden Umwelt und Biosphaere in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F10_Planetaroiden_Umwelt_und_Biosphaere.webp" alt="PL-F10 Planetaroiden Umwelt und Biosphaere" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F10 Planetaroiden Umwelt und Biosphaere</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F11 Planetaroiden Planetare Klimaforschung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F11_Planetaroiden_Planetare_Klimaforschung.webp" alt="PL-F11 Planetaroiden Planetare Klimaforschung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F11 Planetaroiden Planetare Klimaforschung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F12 Planetaroiden Astronomische Forschung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F12_Planetaroiden_Astronomische_Forschung.webp" alt="PL-F12 Planetaroiden Astronomische Forschung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F12 Planetaroiden Astronomische Forschung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F13 Planetaroiden Regenerationsforschung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F13_Planetaroiden_Regenerationsforschung.webp" alt="PL-F13 Planetaroiden Regenerationsforschung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F13 Planetaroiden Regenerationsforschung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F14 Planetaroiden Reproduktionsforschung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F14_Planetaroiden_Reproduktionsforschung.webp" alt="PL-F14 Planetaroiden Reproduktionsforschung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F14 Planetaroiden Reproduktionsforschung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-F15 Planetaroiden Interplanetare Lebensraumforschung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Forschung/PL-F15_Planetaroiden_Interplanetare_Lebensraumforschung.webp" alt="PL-F15 Planetaroiden Interplanetare Lebensraumforschung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-F15 Planetaroiden Interplanetare Lebensraumforschung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Planetaroiden designA1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/gesamtdarstellung/Planetaroiden%20_designA1.png" alt="Planetaroiden designA1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Planetaroiden designA1</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Planetaroiden designA1(1) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/gesamtdarstellung/Planetaroiden%20_designA1%281%29.png" alt="Planetaroiden designA1(1)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Planetaroiden designA1(1)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Planetaroiden designA1(2) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/gesamtdarstellung/Planetaroiden%20_designA1%282%29.png" alt="Planetaroiden designA1(2)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Planetaroiden designA1(2)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Planetaroiden designA1(3) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/gesamtdarstellung/Planetaroiden%20_designA1%283%29.png" alt="Planetaroiden designA1(3)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Planetaroiden designA1(3)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Planetaroiden designA1(4) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/gesamtdarstellung/Planetaroiden%20_designA1%284%29.png" alt="Planetaroiden designA1(4)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Planetaroiden designA1(4)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Planetaroiden designA1(5) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/gesamtdarstellung/Planetaroiden%20_designA1%285%29.png" alt="Planetaroiden designA1(5)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Planetaroiden designA1(5)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-H01 Planetaroiden Krustenspalte mit Traufrippen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Heimatplanet/PL-H01_Planetaroiden_Krustenspalte_mit_Traufrippen.webp" alt="PL-H01 Planetaroiden Krustenspalte mit Traufrippen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-H01 Planetaroiden Krustenspalte mit Traufrippen</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-H02 Planetaroiden Tiefseegraben mit Austauschsaum in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Heimatplanet/PL-H02_Planetaroiden_Tiefseegraben_mit_Austauschsaum.webp" alt="PL-H02 Planetaroiden Tiefseegraben mit Austauschsaum" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-H02 Planetaroiden Tiefseegraben mit Austauschsaum</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-H03 Planetaroiden Kryowelt Reservoir unter Eis in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Heimatplanet/PL-H03_Planetaroiden_Kryowelt_Reservoir_unter_Eis.webp" alt="PL-H03 Planetaroiden Kryowelt Reservoir unter Eis" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-H03 Planetaroiden Kryowelt Reservoir unter Eis</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-H04 Planetaroiden Trockenwelt Feuchtsenke in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Heimatplanet/PL-H04_Planetaroiden_Trockenwelt_Feuchtsenke.webp" alt="PL-H04 Planetaroiden Trockenwelt Feuchtsenke" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-H04 Planetaroiden Trockenwelt Feuchtsenke</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-H05 Planetaroiden Gezeitenwelt Elastische Bruchzone in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Heimatplanet/PL-H05_Planetaroiden_Gezeitenwelt_Elastische_Bruchzone.webp" alt="PL-H05 Planetaroiden Gezeitenwelt Elastische Bruchzone" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-H05 Planetaroiden Gezeitenwelt Elastische Bruchzone</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-H06 Planetaroiden Sedimentbecken Reaktionsringe in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Heimatplanet/PL-H06_Planetaroiden_Sedimentbecken_Reaktionsringe.webp" alt="PL-H06 Planetaroiden Sedimentbecken Reaktionsringe" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-H06 Planetaroiden Sedimentbecken Reaktionsringe</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-H07 Planetaroiden Fremdbiosphaere auf Mineralfalten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Heimatplanet/PL-H07_Planetaroiden_Fremdbiosphaere_auf_Mineralfalten.webp" alt="PL-H07 Planetaroiden Fremdbiosphaere auf Mineralfalten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-H07 Planetaroiden Fremdbiosphaere auf Mineralfalten</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T01 Planetaroiden Kontinental Relaiskamm in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T01_Planetaroiden_Kontinental_Relaiskamm.webp" alt="PL-T01 Planetaroiden Kontinental Relaiskamm" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T01 Planetaroiden Kontinental Relaiskamm</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T02 Planetaroiden Geothermischer Tiefenwandler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T02_Planetaroiden_Geothermischer_Tiefenwandler.webp" alt="PL-T02 Planetaroiden Geothermischer Tiefenwandler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T02 Planetaroiden Geothermischer Tiefenwandler</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T03 Planetaroiden Lithofaser Formanlage in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T03_Planetaroiden_Lithofaser_Formanlage.webp" alt="PL-T03 Planetaroiden Lithofaser Formanlage" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T03 Planetaroiden Lithofaser Formanlage</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T04 Planetaroiden Bruchlinien Stabilisator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T04_Planetaroiden_Bruchlinien_Stabilisator.webp" alt="PL-T04 Planetaroiden Bruchlinien Stabilisator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T04 Planetaroiden Bruchlinien Stabilisator</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T05 Planetaroiden Mineralfilter Kaskade in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T05_Planetaroiden_Mineralfilter_Kaskade.webp" alt="PL-T05 Planetaroiden Mineralfilter Kaskade" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T05 Planetaroiden Mineralfilter Kaskade</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T06 Planetaroiden Lithoarchiv Kammer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T06_Planetaroiden_Lithoarchiv_Kammer.webp" alt="PL-T06 Planetaroiden Lithoarchiv Kammer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T06 Planetaroiden Lithoarchiv Kammer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T07 Planetaroiden Seismischer Dialoghafen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T07_Planetaroiden_Seismischer_Dialoghafen.webp" alt="PL-T07 Planetaroiden Seismischer Dialoghafen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T07 Planetaroiden Seismischer Dialoghafen</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T08 Planetaroiden Hydrothermisches Verteilerwerk in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T08_Planetaroiden_Hydrothermisches_Verteilerwerk.webp" alt="PL-T08 Planetaroiden Hydrothermisches Verteilerwerk" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T08 Planetaroiden Hydrothermisches Verteilerwerk</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T09 Planetaroiden Kristalliner Strukturformer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T09_Planetaroiden_Kristalliner_Strukturformer.webp" alt="PL-T09 Planetaroiden Kristalliner Strukturformer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T09 Planetaroiden Kristalliner Strukturformer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T10 Planetaroiden Geologisches Fruehwarnraster in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T10_Planetaroiden_Geologisches_Fruehwarnraster.webp" alt="PL-T10 Planetaroiden Geologisches Fruehwarnraster" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T10 Planetaroiden Geologisches Fruehwarnraster</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T11 Planetaroiden Kontinentaler Waermespeicher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T11_Planetaroiden_Kontinentaler_Waermespeicher.webp" alt="PL-T11 Planetaroiden Kontinentaler Waermespeicher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T11 Planetaroiden Kontinentaler Waermespeicher</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T12 Planetaroiden Keimkapsel Werft in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T12_Planetaroiden_Keimkapsel_Werft.webp" alt="PL-T12 Planetaroiden Keimkapsel Werft" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T12 Planetaroiden Keimkapsel Werft</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T13 Planetaroiden Organische Regenerationsstation in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T13_Planetaroiden_Organische_Regenerationsstation.webp" alt="PL-T13 Planetaroiden Organische Regenerationsstation" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T13 Planetaroiden Organische Regenerationsstation</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T14 Planetaroiden Mineralische Kuestenschleuse in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T14_Planetaroiden_Mineralische_Kuestenschleuse.webp" alt="PL-T14 Planetaroiden Mineralische Kuestenschleuse" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T14 Planetaroiden Mineralische Kuestenschleuse</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T15 Planetaroiden Tiefenresonanz Tomograph in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T15_Planetaroiden_Tiefenresonanz_Tomograph.webp" alt="PL-T15 Planetaroiden Tiefenresonanz Tomograph" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T15 Planetaroiden Tiefenresonanz Tomograph</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PL-T16 Planetaroiden Atmosphaere Boden Austauscher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Planetaroiden/Technologie/PL-T16_Planetaroiden_Atmosphaere_Boden_Austauscher.webp" alt="PL-T16 Planetaroiden Atmosphaere Boden Austauscher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PL-T16 Planetaroiden Atmosphaere Boden Austauscher</strong><span>Technologie</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
-                    <section class="st-panel st-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="st-h2" id="klang-titel"><span class="st-icon" aria-hidden="true">♪</span>Klangarchiv <small>0 Klänge in 0 Kategorien</small></h2>
-                        <div data-klangarchiv="planetaroiden.audio" data-kategorien='[]'></div>
-                    </section>
-                    <section class="st-panel st-block st-medien-bereich" id="bewegtbild"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="st-medien-zwei">
-                            <article class="st-panel media-player-card" data-kind="video" data-key="planetaroiden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="st-panel media-player-card" data-kind="video" data-key="planetaroiden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+
                     <section class="st-panel st-block st-medien-bereich" id="ansicht"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         
@@ -298,10 +104,9 @@
                     <p class="st-kicker">Kapitel</p>
                     <button type="button" class="st-klappen" data-st-klappen aria-pressed="false">Alle aufklappen</button>
                     <a href="#bilder"><span class="st-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="st-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="st-nr">03</span>Video</a>
-                    <a href="#ansicht"><span class="st-nr">04</span>3D und 360°</a>
-                    <a href="#assetverkauf"><span class="st-nr">05</span>Digitale Assets</a>
+                    <a href="#klangarchiv"><span class="st-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="st-nr">03</span>3D und 360°</a>
+                    <a href="#assetverkauf"><span class="st-nr">04</span>Digitale Assets</a>
                 </nav>
             </div>
             <dialog class="st-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

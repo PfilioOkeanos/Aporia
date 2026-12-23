@@ -1,3 +1,15 @@
 /* Oneiroiden – Medien
    Gemeinsames Design: oneiroiden-basis.css, Karussell: _gemeinsam/bilder-karussell.css, Klangarchiv: _gemeinsam/klangarchiv.css, Player: _gemeinsam/medien-player.css */
 .on-medien-modell { max-height: 30rem; border: 1px solid var(--on-linie); border-radius: 12px; }
+
+/* Medienvorlage:anfang · Farben der Oneiroiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #603a87;
+    --nacht: #1d1229;
+    --tisch: #dfb991;
+    --tinte: #1e1409;
+    --akzent: #ffcd99;
+    --etikett: #e2af79;
+    --zier: var(--on-serif);
+}
+/* Medienvorlage:ende */

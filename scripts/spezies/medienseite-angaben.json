@@ -1,0 +1,686 @@
+{
+ "_hinweis": "Angaben je Spezies für scripts/spezies/medienseite-einbauen.mjs. farben: entweder fertige Farben der Vorlage oder „grund“ [Hintergrund, Akzent, zweite Farbe], aus denen das Skript die Farben ableitet (ohne Eintrag: aus <spezies>-basis.css). lieder: Genre und Beschreibung nach Titel, teile nur bei Liedern mit Zeitmarken oder ohne eigene Markdown-Datei.",
+ "Humanoide": {
+  "farben": {
+   "feld": "#17607a",
+   "nacht": "#0a2432",
+   "tisch": "#efae6d",
+   "tinte": "#20140a",
+   "akzent": "#ffc78a",
+   "etikett": "#efae6d"
+  },
+  "zier": "Georgia, serif",
+  "einleitung": "Lieder der Menschen: Sie erzählen von Busfahrten und Mieten, von einem Tisch auf Titan und von einer späten Reise zum Mond.",
+  "lieder": {
+   "Humanoide Song": {
+    "genre": "Hip-Hop",
+    "stil": "Von der Schulzeit bis zum Titan"
+   },
+   "Trip-Hop-Stück": {
+    "genre": "Trip-Hop",
+    "stil": "Instrumental, Arbeitstitel"
+   },
+   "Nu-Jazz-Stück": {
+    "genre": "Nu Jazz",
+    "stil": "Instrumental, Arbeitstitel"
+   },
+   "Electronic-Stück": {
+    "genre": "Electronic",
+    "stil": "Mit Gesang, Arbeitstitel"
+   },
+   "Ambient-Stück": {
+    "genre": "Ambient",
+    "stil": "Mit Gesang, Arbeitstitel"
+   },
+   "Die Schicht unter dem Bild": {
+    "genre": "Trip-Hop",
+    "stil": "Tiefer Alt und Bassbariton. Trockene Kick, gestrichener Bass, Flimmern zwischen den Strophen. Der Refrain bleibt nah am Sprechton."
+   },
+   "Der Tisch steht nicht im Plan": {
+    "genre": "Kammerpop",
+    "stil": "Niedriger Bariton und tiefer Alt. Hebende Viertel auf gedämpftem Bass, eine trockene Hand auf Sperrholz. Kein Hall auf der letzten Stimme."
+   },
+   "Die letzte öffentliche Stimme": {
+    "genre": "Trip-Hop",
+    "stil": "Bassbariton am Saalmikrofon und tiefer Alt aus dem Schichtbüro. Trockener Bass, ein einzelner Schlag nach jeder abgegebenen Stimme."
+   },
+   "Das Siegel und meine Mutter": {
+    "genre": "Kammerpop",
+    "stil": "Tiefer Alt und Bassbariton, trockenes Cello, einzelne Schläge auf Gummi."
+   },
+   "Punkte für den leeren Stuhl": {
+    "genre": "Trip-Hop",
+    "stil": "Bassbariton knapp vor der Kick, tiefer Alt mit langem Ausklang. Im Refrain nur Kontrabass und gedämpfte Trommel."
+   },
+   "Bärbel und Erich reisen zum Mond": {
+    "genre": "Ballade",
+    "teile": [
+     {
+      "name": "Auftakt",
+      "stimme": "Gesprochen",
+      "strophen": [
+       [
+        { "z": "Ein altes Foto auf dem Tisch," },
+        { "z": "zwei junge Menschen, ein Versprechen." },
+        { "z": "Die Jahre haben es nicht gebrochen," },
+        { "z": "nur ein paar Seiten weitergeschrieben." }
+       ],
+       [
+        { "z": "Und heute sitzt sie neben ihm," },
+        { "z": "mit einem Lächeln wie damals." }
+       ],
+       [
+        { "z": "„Erich … ich hab da etwas gefunden.“" }
+       ]
+      ]
+     },
+     {
+      "name": "Strophe 1",
+      "stimme": "Erzählstimme",
+      "strophen": [
+       [
+        { "z": "Der Morgen malt goldene Streifen ins Zimmer," },
+        { "z": "der alte Kaffee dampft wie immer." },
+        { "z": "Erich liest die Zeitung, die Brille sitzt schief," },
+        { "z": "Bärbel blättert durch etwas, das sie nicht mehr schlief." }
+       ],
+       [
+        { "z": "„Du, Erich, schau mal, die fliegen zum Mond," },
+        { "z": "ein ganzer Monat, ein Hotel dort oben." },
+        { "z": "Mit Blick auf die Erde, auf Sterne und Licht," },
+        { "z": "ich glaube, so etwas vergisst man nicht.“" }
+       ],
+       [
+        { "z": "Er legt seine Zeitung langsam beiseite:" },
+        { "z": "„Zum Mond? Bärbel, wir sind doch nicht mehr die beiden" },
+        { "z": "von damals, als wir barfuß durch den Regen gerannt" },
+        { "z": "und nachts ohne Ziel durch die Straßen gefahren sind.“" }
+       ],
+       [
+        { "z": "Sie lächelt und streicht ihm übers Haar:" },
+        { "z": "„Nein, mein Lieber, das sind wir nicht mehr." },
+        { "z": "Doch weißt du, was wir auch nicht verloren haben?" },
+        { "z": "Die Träume von damals. Die sind immer noch da.“" }
+       ]
+      ]
+     },
+     {
+      "name": "Strophe 2",
+      "stimme": "Erzählstimme",
+      "strophen": [
+       [
+        { "z": "Weißt du noch die kleine Wohnung im ersten Stock?" },
+        { "z": "Das alte Radio, der undichte Balkon?" },
+        { "z": "Die Nächte, in denen wir nicht schlafen konnten," },
+        { "z": "weil draußen die Sommergewitter tobten." }
+       ],
+       [
+        { "z": "Dein erster Kuss an der Haltestelle," },
+        { "z": "mein weißes Kleid, die Kirchenglocken." },
+        { "z": "Zwei alte Ringe, ein kleines Zuhause," },
+        { "z": "und tausend Geschichten zwischen Tür und Pause." }
+       ],
+       [
+        { "z": "Wir haben gelacht und manchmal geweint," },
+        { "z": "uns manchmal verloren und wieder vereint." },
+        { "z": "Es gab leere Taschen und volle Jahre," },
+        { "z": "und immer dieselben vertrauten Arme." }
+       ],
+       [
+        { "z": "Du hast meine Hand gehalten, wenn ich nicht mehr weiterwusste," },
+        { "z": "ich hab deine, wenn die Welt zu schwer geworden ist." },
+        { "z": "Und wenn ich heute deine Falten berühre," },
+        { "z": "seh ich darin all die Wege, die wir gemeinsam gingen." }
+       ]
+      ]
+     },
+     {
+      "name": "Vor dem Refrain",
+      "stimme": "Frauenstimme",
+      "strophen": [
+       [
+        { "z": "Und sieh uns an," },
+        { "z": "wie die Zeit verflogen ist." },
+        { "z": "Doch wenn du mich ansiehst," },
+        { "z": "bin ich wieder das Mädchen von damals." }
+       ],
+       [
+        { "z": "Vielleicht ist es verrückt," },
+        { "z": "vielleicht ist es viel zu spät." },
+        { "z": "Doch ich möchte noch einmal sehen," },
+        { "z": "wie die Welt von oben aussieht." }
+       ]
+      ]
+     },
+     {
+      "name": "Refrain",
+      "stimme": "Gesang",
+      "strophen": [
+       [
+        { "z": "Nimm meine Hand, wir fliegen zum Mond," },
+        { "z": "dorthin, wo das Licht auf der Erde wohnt." },
+        { "z": "Und wenn wir dort oben die Sterne berühr'n," },
+        { "z": "wird uns kein einziger Augenblick verlier'n." }
+       ],
+       [
+        { "z": "Denn ich will nicht ohne dich träumen," },
+        { "z": "ich will mit dir noch die Wunder seh'n." },
+        { "z": "Solang unsere Herzen füreinander schlagen," },
+        { "z": "ist es niemals zu spät, neue Wege zu geh'n." }
+       ],
+       [
+        { "z": "Und wenn die Erde unter uns liegt," },
+        { "z": "so blau und wunderschön," },
+        { "z": "dann weiß ich, mein Liebster," },
+        { "z": "ich würde mit dir immer wieder geh'n." }
+       ]
+      ]
+     },
+     {
+      "name": "Strophe 3",
+      "stimme": "Erzählstimme",
+      "strophen": [
+       [
+        { "z": "Am nächsten Morgen liegt die Buchung bereit," },
+        { "z": "zwei Plätze nebeneinander, ein Monat Zeit." },
+        { "z": "Erich schaut auf den Preis und schüttelt den Kopf:" },
+        { "z": "„Bärbel, dafür kriegen wir 'nen neuen Dachstock!“" }
+       ],
+       [
+        { "z": "Sie lacht so herzlich wie früher einmal:" },
+        { "z": "„Ach, Erich, das Leben ist doch keine Zahl.“" },
+        { "z": "Er schaut sie an, dann unterschreibt er ganz sacht," },
+        { "z": "als hätte er etwas sehr Wichtiges gemacht." }
+       ],
+       [
+        { "z": "Zwei kleine Koffer, ein altes Foto," },
+        { "z": "die Sonntagsjacke und Bärbels rotes Tuch." },
+        { "z": "Er packt seine Uhr, sie die Lieblingsgeschichten," },
+        { "z": "die man auch nach hundert Jahren nicht vergisst." }
+       ],
+       [
+        { "z": "Am Abend sitzen sie wieder zu zweit," },
+        { "z": "die Hände verschränkt, die Gedanken so weit." },
+        { "z": "Er fragt: „Hast du Angst, wenn wir wirklich dort sind?“" },
+        { "z": "Sie sagt: „Ein bisschen. Doch ich bin dein Kind.“" }
+       ],
+       [
+        { "z": "Er lacht: „Mein Kind? Du bist meine Frau!“" },
+        { "z": "Sie sagt: „Na siehst du, du weißt es genau.“" },
+        { "z": "Dann lehnt sie den Kopf an seine Schulter zurück," },
+        { "z": "und für einen Moment ist die Zeit wieder Glück." }
+       ]
+      ]
+     },
+     {
+      "name": "Vor dem Refrain",
+      "stimme": "Frauenstimme",
+      "strophen": [
+       [
+        { "z": "Und all die Jahre," },
+        { "z": "sie liegen hinter uns." },
+        { "z": "Doch irgendwo tief in uns beiden" },
+        { "z": "brennt noch immer dieselbe Glut." }
+       ],
+       [
+        { "z": "Wir müssen nicht jung sein," },
+        { "z": "um noch zu träumen." },
+        { "z": "Wir müssen nur wissen," },
+        { "z": "mit wem wir weitergeh'n." }
+       ]
+      ]
+     },
+     {
+      "name": "Refrain",
+      "stimme": "Gesang",
+      "strophen": [
+       [
+        { "z": "Nimm meine Hand, wir fliegen zum Mond," },
+        { "z": "dorthin, wo das Licht auf der Erde wohnt." },
+        { "z": "Und wenn wir dort oben die Sterne berühr'n," },
+        { "z": "wird uns kein einziger Augenblick verlier'n." }
+       ],
+       [
+        { "z": "Denn ich will nicht ohne dich träumen," },
+        { "z": "ich will mit dir noch die Wunder seh'n." },
+        { "z": "Solang unsere Herzen füreinander schlagen," },
+        { "z": "ist es niemals zu spät, neue Wege zu geh'n." }
+       ]
+      ]
+     },
+     {
+      "name": "Brücke",
+      "stimme": "Gesprochen",
+      "strophen": [
+       [
+        { "z": "Erich:" },
+        { "z": "„Bärbel, darf ich dich etwas fragen?“" }
+       ],
+       [
+        { "z": "Bärbel:" },
+        { "z": "„Natürlich, mein Schatz.“" }
+       ],
+       [
+        { "z": "Erich:" },
+        { "z": "„Wenn wir damals gewusst hätten," },
+        { "z": "was das Leben alles mit uns vorhat …" },
+        { "z": "hättest du mich trotzdem genommen?“" }
+       ],
+       [
+        { "z": "Kurze Stille." }
+       ],
+       [
+        { "z": "Bärbel:" },
+        { "z": "„Jeden einzelnen Tag, Erich." },
+        { "z": "Auch die schweren." },
+        { "z": "Gerade die schweren.“" }
+       ],
+       [
+        { "z": "Erich:" },
+        { "z": "„Dann würde ich dich wohl wieder fragen.“" }
+       ],
+       [
+        { "z": "Bärbel:" },
+        { "z": "„Worauf wartest du denn?“" }
+       ]
+      ]
+     },
+     {
+      "name": "Strophe 4",
+      "stimme": "Gesang",
+      "strophen": [
+       [
+        { "z": "Die große Halle, ein silbernes Licht," },
+        { "z": "Menschen mit Träumen in ihren Gesichtern." },
+        { "z": "Ein letzter Blick auf die Welt, die sie kennen," },
+        { "z": "auf Straßen und Häuser, die sie Heimat nennen." }
+       ],
+       [
+        { "z": "Erich geht langsam, Bärbel an seiner Seite," },
+        { "z": "kein Wort muss fallen, sie kennen die Zeichen." },
+        { "z": "Er reicht ihr den Arm, sie lächelt ihn an," },
+        { "z": "so wie sie es seit Jahrzehnten kann." }
+       ],
+       [
+        { "z": "Vor ihnen wartet das Shuttle im Licht," },
+        { "z": "die Zukunft beginnt, doch die Vergangenheit weicht nicht." },
+        { "z": "Sie dreht sich noch einmal zur Erde zurück," },
+        { "z": "so viele Erinnerungen, so viel gemeinsames Glück." }
+       ],
+       [
+        { "z": "„Erich, schau mal, wie weit wir gekommen sind.“" },
+        { "z": "Er drückt ihre Hand:" },
+        { "z": "„Und immer noch bist du mein Lieblingsmensch.“" }
+       ]
+      ]
+     },
+     {
+      "name": "Letzter Refrain",
+      "stimme": "Gesang",
+      "strophen": [
+       [
+        { "z": "Nimm meine Hand, wir fliegen zum Mond," },
+        { "z": "dorthin, wo das Licht auf der Erde wohnt." },
+        { "z": "Und wenn wir dort oben die Sterne berühr'n," },
+        { "z": "wird uns kein einziger Augenblick verlier'n." }
+       ],
+       [
+        { "z": "Wir haben ein Leben gemeinsam geschrieben," },
+        { "z": "mit all seinen Farben, mit allem, was blieb." },
+        { "z": "Und wenn uns die Welt von oben erscheint," },
+        { "z": "dann weiß ich, mein Schatz, wir sind niemals allein." }
+       ],
+       [
+        { "z": "Nimm meine Hand, ich bleib bei dir," },
+        { "z": "egal, wie weit die Reise führt." },
+        { "z": "Denn all die Sterne am Himmelszelt" },
+        { "z": "sind nichts gegen das, was uns zusammenhält." }
+       ]
+      ]
+     },
+     {
+      "name": "Ausklang",
+      "stimme": "Gesprochen",
+      "strophen": [
+       [
+        { "z": "Sie setzen sich nebeneinander." },
+        { "z": "Erich hilft ihr mit dem Sicherheitsgurt." },
+        { "z": "Sie legt ihre Hand auf seine." }
+       ],
+       [
+        { "z": "Erich flüstert:" },
+        { "z": "„Na, meine Liebe … bereit?“" }
+       ],
+       [
+        { "z": "Bärbel lächelt:" },
+        { "z": "„Mit dir? Immer.“" }
+       ],
+       [
+        { "z": "Die Türen schließen sich." }
+       ],
+       [
+        { "z": "Zwei alte Herzen." },
+        { "z": "Ein neuer Himmel." }
+       ],
+       [
+        { "z": "Und auf einem kleinen Bildschirm" },
+        { "z": "wird die Erde langsam heller." }
+       ]
+      ]
+     }
+    ],
+    "nurText": true
+   }
+  }
+ },
+ "Pyronoiden": {
+  "farben": {
+   "feld": "#8c2614",
+   "nacht": "#21110e",
+   "tisch": "#c3b8b0",
+   "tinte": "#1f1210",
+   "akzent": "#ffb763",
+   "etikett": "#f08a35"
+  },
+  "lieder": {
+   "Wenn Kharuun erwacht": {
+    "genre": "Hardrock",
+    "stil": "Epischer Hardrock",
+    "teile": [
+     {
+      "name": "Auftakt",
+      "stimme": "",
+      "strophen": [
+       [
+        { "z": "Tief unter Stein, wo kein Himmel scheint," },
+        { "z": "wo Feuer schläft und Dunkelheit weint." },
+        { "z": "Dort schlägt ein Herz aus glühendem Gestein," },
+        { "z": "und wir sind niemals wirklich allein." }
+       ],
+       [
+        { "z": "Die alten Hallen, vom Leben erfüllt," },
+        { "z": "die Wärme der Erde, die Hunger und Kälte stillt." },
+        { "z": "Wir hören den Fels, wir kennen sein Lied," },
+        { "z": "ein Flüstern, das tief durch die Wände zieht." }
+       ]
+      ]
+     },
+     {
+      "name": "Strophe 1",
+      "stimme": "",
+      "strophen": [
+       [
+        { "z": "Aus schwarzer Asche entstand unser Land,", "t": 29.5 },
+        { "z": "aus Feuer und Fels mit eigener Hand.", "t": 31.9 },
+        { "z": "Wir bauten die Städte tief in den Stein,", "t": 33.9 },
+        { "z": "und schworen: Hier wird unser Zuhause sein.", "t": 35.9 }
+       ],
+       [
+        { "z": "Doch tiefer und tiefer trieb uns die Gier,", "t": 37.9 },
+        { "z": "wir nahmen der Erde mehr als sie gab.", "t": 40.9 },
+        { "z": "Ein Zittern durchfuhr die Fundamente,", "t": 43.2 },
+        { "z": "ein Warnruf, der durch alle Schächte lief.", "t": 45.2 }
+       ]
+      ]
+     },
+     {
+      "name": "Vor dem Refrain",
+      "stimme": "",
+      "strophen": [
+       [
+        { "z": "Hörst du das Beben? Spürst du den Grund?", "t": 47.6 },
+        { "z": "Die Erde erhebt ihre donnernde Stimm’.", "t": 50 },
+        { "z": "Die Mauern erzittern, der Himmel wird rot,", "t": 52 },
+        { "z": "wir stehen zusammen, trotz Feuer und Not!", "t": 54.4 }
+       ]
+      ]
+     },
+     {
+      "name": "Refrain",
+      "stimme": "",
+      "strophen": [
+       [
+        { "z": "Wenn Kharuun erwacht, dann stehen wir auf!", "t": 60 },
+        { "z": "Durch Asche und Feuer, wir geben nicht auf!", "t": 64 },
+        { "z": "Wir sind aus dem Feuer, wir sind aus dem Stein,", "t": 68 },
+        { "z": "doch niemand von uns wird alleine sein!", "t": 72 }
+       ],
+       [
+        { "z": "Wenn alles zerbricht und die Erde erbebt,", "t": 76 },
+        { "z": "ist es unser Zusammenhalt, der weiterlebt!", "t": 80.5 },
+        { "z": "Kein Feuer zu groß, kein Abgrund zu tief!", "t": 85 },
+        { "z": "Solange unser Herz noch zusammen schlägt!", "t": 90 }
+       ]
+      ]
+     },
+     {
+      "name": "Strophe 2",
+      "stimme": "",
+      "strophen": [
+       [
+        { "z": "Die Stollen versinken im glühenden Licht,", "t": 95 },
+        { "z": "der Staub nimmt die Sicht, doch wir weichen nicht.", "t": 98 },
+        { "z": "Die Förderer schweigen, die Tore sind schwer,", "t": 100 },
+        { "z": "doch niemand bleibt zurück, niemand bleibt leer.", "t": 102.2 }
+       ],
+       [
+        { "z": "Ein Ruf durch den Felsen, ein Echo im Gang,", "t": 104.3 },
+        { "z": "wir antworten gemeinsam, der Weg ist noch lang.", "t": 106.5 },
+        { "z": "Die Alten erinnern, was einst uns verband:", "t": 108.7 },
+        { "z": "Nicht Macht über Feuer, nur Leben im Land.", "t": 110.8 }
+       ]
+      ]
+     },
+     {
+      "name": "Vor dem Refrain",
+      "stimme": "",
+      "strophen": [
+       [
+        { "z": "Hörst du die Stimmen? Sie tragen uns fort!", "t": 113.1 },
+        { "z": "Von Schacht zu Schacht, von Ort zu Ort.", "t": 115.1 },
+        { "z": "Wir haben gelernt, was der Preis uns gelehrt:", "t": 117.3 },
+        { "z": "Kein Reichtum ist wert, was das Leben zerstört!", "t": 119.4 }
+       ]
+      ]
+     },
+     {
+      "name": "Refrain",
+      "stimme": "",
+      "strophen": [
+       [
+        { "z": "Wenn Kharuun erwacht, dann stehen wir auf!", "t": 124.1 },
+        { "z": "Durch Asche und Feuer, wir geben nicht auf!", "t": 128.9 },
+        { "z": "Wir sind aus dem Feuer, wir sind aus dem Stein,", "t": 133.1 },
+        { "z": "doch niemand von uns wird alleine sein!", "t": 137.1 }
+       ],
+       [
+        { "z": "Wenn alles zerbricht und die Erde erbebt,", "t": 142 },
+        { "z": "ist es unser Zusammenhalt, der weiterlebt!", "t": 146.5 },
+        { "z": "Kein Feuer zu groß, kein Abgrund zu tief!", "t": 150.9 },
+        { "z": "Solange unser Herz noch zusammen schlägt!", "t": 155 }
+       ]
+      ]
+     },
+     {
+      "name": "Brücke",
+      "stimme": "",
+      "strophen": [
+       [
+        { "z": "Vielleicht sind wir Kinder einer Welt,", "t": 164 },
+        { "z": "die niemals stillsteht, die niemals hält.", "t": 166.4 },
+        { "z": "Vielleicht ist das Feuer nicht unser Feind,", "t": 168.8 },
+        { "z": "wenn jeder versteht, dass es uns vereint.", "t": 171 }
+       ],
+       [
+        { "z": "Leg deine Hand auf den warmen Stein,", "t": 173.5 },
+        { "z": "hörst du die Erde? Wir sind nicht allein.", "t": 175.7 },
+        { "z": "Nicht jede Narbe muss eine Niederlage sein,", "t": 178 },
+        { "z": "aus jedem Ende kann ein Anfang gedeih’n.", "t": 180.5 }
+       ]
+      ]
+     },
+     {
+      "name": "Letzter Refrain",
+      "stimme": "",
+      "strophen": [
+       [
+        { "z": "Wenn Kharuun erwacht, dann stehen wir auf!", "t": 190.9 },
+        { "z": "Die Flammen erheben sich, niemand hält sie auf!", "t": 194.9 },
+        { "z": "Wir sind aus dem Feuer, wir sind aus dem Stein,", "t": 199.9 },
+        { "z": "und keine Dunkelheit bricht unseren Kreis entzwei!", "t": 203.5 }
+       ],
+       [
+        { "z": "Wenn alles zerbricht und die Erde erbebt,", "t": 208.3 },
+        { "z": "wird unser Vermächtnis das sein, was weiterlebt!", "t": 212.2 },
+        { "z": "Kein Feuer zu groß, kein Abgrund zu tief!", "t": 216.8 },
+        { "z": "Wir sind die Stimme, die durch diese Erde rief!", "t": 222 }
+       ]
+      ]
+     },
+     {
+      "name": "Ausklang",
+      "stimme": "",
+      "strophen": [
+       [
+        { "z": "Tief unter Stein, wo kein Himmel scheint,", "t": 226.9 },
+        { "z": "schlägt weiter das Herz, das uns alle vereint.", "t": 230.5 }
+       ],
+       [
+        { "z": "Kharuun lebt …" },
+        { "z": "und wir leben mit ihm." }
+       ]
+      ]
+     }
+    ]
+   },
+   "Ein Glimmen reicht": {
+    "genre": "Ballade",
+    "stil": "Tiefer Alt und Bassbariton, 68 BPM, gedämpfte Platte. Der letzte Ruf bleibt ohne Schlag."
+   },
+   "Der Schlüssel bleibt bei uns": {
+    "genre": "Industrial",
+    "stil": "Tiefer Alt und Bassbariton, 81 BPM, trockener Fünferschlag auf Mineralplatten, tiefer Grundton. Keine hohen Einsätze."
+   },
+   "Die blanke Seite der Kelle": {
+    "genre": "Arbeiterlied",
+    "stil": "Tiefer Alt und Bassbariton, 68 BPM, gedämpfte Trommel in ungleichen Abständen"
+   },
+   "Der leere Wagen": {
+    "genre": "Industrial",
+    "stil": "84 BPM, tiefer Alt und Bassbariton, schwerer rollender Beat; jeder Refrain beginnt ohne Schlagzeug"
+   },
+   "Unten fehlt ein Schlag": {
+    "genre": "Arbeiterlied",
+    "stil": "Tiefer Alt und Bassbariton, schwerer Siebenertakt; dumpfe Platten, eine gestrichene tiefe Saite."
+   }
+  }
+ },
+ "Aeromorphen": {
+  "grund": [
+   "#04141e",
+   "#5fc4e0",
+   "#ffc98e"
+  ],
+  "zier": "Georgia, serif"
+ },
+ "Astralizes": {
+  "grund": [
+   "#0b0a0f",
+   "#7a55bd",
+   "#d9b878"
+  ]
+ },
+ "Technoiden": {
+  "grund": [
+   "#141015",
+   "#b0683a",
+   "#f7cd92"
+  ],
+  "zier": "Georgia, serif"
+ },
+ "Mykonoiden": {
+  "grund": [
+   "#0b0a12",
+   "#c069b0",
+   "#ffc996"
+  ],
+  "zier": "Georgia, serif"
+ },
+ "WaldFeen": {
+  "grund": [
+   "#101b14",
+   "#4f9a63",
+   "#f1d7a0"
+  ],
+  "zier": "Georgia, serif"
+ },
+ "Aerothanen": {
+  "grund": [
+   "#0b0d1c",
+   "#9a76e0",
+   "#e8b48a"
+  ]
+ },
+ "Architektoiden": {
+  "grund": [
+   "#191526",
+   "#9d75bd",
+   "#f0d5a1"
+  ],
+  "zier": "Georgia, serif"
+ },
+ "Thalassoiden": {
+  "grund": [
+   "#020b14",
+   "#35c9bd",
+   "#d9b56a"
+  ],
+  "zier": "\"Segoe UI\", system-ui, sans-serif"
+ },
+ "geomorphen": {
+  "grund": [
+   "#08050c",
+   "#a77bff",
+   "#e8bd7f"
+  ]
+ },
+ "Stellaroiden": {
+  "grund": [
+   "#03040a",
+   "#4fd8a0",
+   "#d9a85c"
+  ],
+  "zier": "\"Segoe UI\", system-ui, sans-serif"
+ },
+ "MueMoiden": {
+  "grund": [
+   "#0a0809",
+   "#d8434f",
+   "#e0b464"
+  ],
+  "zier": "Georgia, serif"
+ },
+ "Noetiden": {
+  "grund": [
+   "#04030a",
+   "#a98bff",
+   "#ffbf6b"
+  ],
+  "zier": "\"Segoe UI\", system-ui, sans-serif"
+ },
+ "Syntheten": {
+  "grund": [
+   "#090b0e",
+   "#5f7f99",
+   "#ffb547"
+  ],
+  "zier": "\"Segoe UI\", system-ui, sans-serif"
+ },
+ "Biomechnoiden": {
+  "grund": [
+   "#070406",
+   "#e3263f",
+   "#d9c8bd"
+  ]
+ }
+}

@@ -11,7 +11,7 @@
 // Was nach _medien/ wandert:
 //   - jede Spezies-Medienseite: inhalte/spezies/<Gruppe>/<Spezies>/**/Medien/<Datei> (HTML/CSS/JS)
 //   - alle Dateien unter assets/audio/, assets/videos/ und assets/Modelle/ (3D, FBX über Git LFS)
-//   - jede Bilddatei unter assets/, die eine Medienseite verwendet (HTML/CSS)
+//   - jede Bilddatei unter assets/, die eine Medienseite verwendet (HTML/CSS/JS, auch medien-daten.js)
 //   - Spezies-Bilder, die in inhalte/medien/medien.json eingetragen sind (Bildarchive der Medienseiten)
 // Zusatzseiten (Liste „zusatz“, festgelegt in webseite-bauen.mjs) nehmen reine Dateiordner ab, z. B.
 //   https://pfiliookeanos.github.io/Aporia_Sounds/   ← alle Audiodateien unter assets/ (_sounds/)
@@ -83,7 +83,7 @@ export function medienAufteilen({ ziel, medienZiel, basis, medienBasis, zusatz =
     const seiten = [...haupt].filter((r) => MEDIEN_SEITE.test(r));
     for (const r of seiten) medien.add(r);
     for (const r of haupt) if (MEDIENORDNER.test(r)) medien.add(r);
-    for (const r of seiten.filter((r) => /\.(html?|css)$/i.test(r))) {
+    for (const r of seiten.filter((r) => /\.(html?|css|js)$/i.test(r))) {
         for (const v of verweise(fs.readFileSync(ab(ziel, r), "utf8"), r)) {
             if (v.r.startsWith("assets/") && MEDIENDATEI.test(v.r) && haupt.has(v.r)) medien.add(v.r);
         }

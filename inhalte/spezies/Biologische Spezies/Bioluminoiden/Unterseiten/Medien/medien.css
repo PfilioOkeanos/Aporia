@@ -1,3 +1,15 @@
 /* Bioluminoiden – Medien
    Gemeinsames Design: bioluminoiden-basis.css, Karussell: _gemeinsam/bilder-karussell.css, Klangarchiv: _gemeinsam/klangarchiv.css, Player: _gemeinsam/medien-player.css */
 .bl-medien-modell { max-height: 30rem; border: 1px solid var(--bl-linie); border-radius: 12px; }
+
+/* Medienvorlage:anfang · Farben der Bioluminoiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #015d54;
+    --nacht: #001e1a;
+    --tisch: #e9b777;
+    --tinte: #1d1409;
+    --akzent: #ffce91;
+    --etikett: #eeac53;
+    --zier: var(--bl-serif);
+}
+/* Medienvorlage:ende */

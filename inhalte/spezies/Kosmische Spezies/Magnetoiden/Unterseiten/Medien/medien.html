@@ -9,10 +9,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../magnetoiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="magnetoiden st-medien" data-page="spezies-cosmic-3-medien" data-section="spezies">
@@ -43,199 +43,45 @@
                 <a href="../Technologien/technologien.html" data-route="spezies-cosmic-3-technologien"><span aria-hidden="true">⚙</span>Technologien</a>
                 <a href="medien.html" data-route="spezies-cosmic-3-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="st-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="klangarchiv" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#klangarchiv">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="st-layout">
                 <div class="st-inhalt">
-                    <nav class="st-panel st-block st-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>40 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>0 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="st-panel st-block st-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="st-h2" id="bilder-titel"><span class="st-icon" aria-hidden="true">▣</span>Bildgalerie <small>40 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Magnetoiden">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (40)</button><button type="button" data-filter="Gesamtdarstellung" aria-pressed="false">Gesamtdarstellung (14)</button><button type="button" data-filter="Forschung" aria-pressed="false">Forschung (10)</button><button type="button" data-filter="Heimatplanet" aria-pressed="false">Heimatplanet (6)</button><button type="button" data-filter="Technologie" aria-pressed="false">Technologie (10)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-G01 Magnetoiden Keimkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/MG-G01_Magnetoiden_Keimkern.webp" alt="MG-G01 Magnetoiden Keimkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-G01 Magnetoiden Keimkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-G02 Magnetoiden Feldkeim in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/MG-G02_Magnetoiden_Feldkeim.webp" alt="MG-G02 Magnetoiden Feldkeim" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-G02 Magnetoiden Feldkeim</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-G03 Magnetoiden Segmenttraeger in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/MG-G03_Magnetoiden_Segmenttraeger.webp" alt="MG-G03 Magnetoiden Segmenttraeger" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-G03 Magnetoiden Segmenttraeger</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-G04 Magnetoiden Feldformer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/MG-G04_Magnetoiden_Feldformer.webp" alt="MG-G04 Magnetoiden Feldformer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-G04 Magnetoiden Feldformer</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-G05 Magnetoiden Vollentwickelter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/MG-G05_Magnetoiden_Vollentwickelter.webp" alt="MG-G05 Magnetoiden Vollentwickelter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-G05 Magnetoiden Vollentwickelter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-G06 Magnetoiden Hochform Leitergrat in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/MG-G06_Magnetoiden_Hochform_Leitergrat.webp" alt="MG-G06 Magnetoiden Hochform Leitergrat" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-G06 Magnetoiden Hochform Leitergrat</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-F01 Magnetoiden Hochfeldlabor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Forschung/MG-F01_Magnetoiden_Hochfeldlabor.webp" alt="MG-F01 Magnetoiden Hochfeldlabor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-F01 Magnetoiden Hochfeldlabor</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-F02 Magnetoiden Plasmaforschungsstation in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Forschung/MG-F02_Magnetoiden_Plasmaforschungsstation.webp" alt="MG-F02 Magnetoiden Plasmaforschungsstation" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-F02 Magnetoiden Plasmaforschungsstation</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-F03 Magnetoiden Magnetischer Materialpruefstand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Forschung/MG-F03_Magnetoiden_Magnetischer_Materialpruefstand.webp" alt="MG-F03 Magnetoiden Magnetischer Materialpruefstand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-F03 Magnetoiden Magnetischer Materialpruefstand</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-F04 Magnetoiden Bewusstseinskern Labor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Forschung/MG-F04_Magnetoiden_Bewusstseinskern_Labor.webp" alt="MG-F04 Magnetoiden Bewusstseinskern Labor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-F04 Magnetoiden Bewusstseinskern Labor</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-F05 Magnetoiden Energieversuchsanlage in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Forschung/MG-F05_Magnetoiden_Energieversuchsanlage.webp" alt="MG-F05 Magnetoiden Energieversuchsanlage" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-F05 Magnetoiden Energieversuchsanlage</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-F06 Magnetoiden Magnetosphaerenobservatorium in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Forschung/MG-F06_Magnetoiden_Magnetosphaerenobservatorium.webp" alt="MG-F06 Magnetoiden Magnetosphaerenobservatorium" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-F06 Magnetoiden Magnetosphaerenobservatorium</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-F07 Magnetoiden Regenerationszentrum in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Forschung/MG-F07_Magnetoiden_Regenerationszentrum.webp" alt="MG-F07 Magnetoiden Regenerationszentrum" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-F07 Magnetoiden Regenerationszentrum</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-F08 Magnetoiden Grossraumkonstruktionswerft in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Forschung/MG-F08_Magnetoiden_Grossraumkonstruktionswerft.webp" alt="MG-F08 Magnetoiden Grossraumkonstruktionswerft" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-F08 Magnetoiden Grossraumkonstruktionswerft</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-F09 Magnetoiden Kommunikationsforschung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Forschung/MG-F09_Magnetoiden_Kommunikationsforschung.webp" alt="MG-F09 Magnetoiden Kommunikationsforschung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-F09 Magnetoiden Kommunikationsforschung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-F10 Magnetoiden Brut und Entwicklungsstation in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Forschung/MG-F10_Magnetoiden_Brut_und_Entwicklungsstation.webp" alt="MG-F10 Magnetoiden Brut und Entwicklungsstation" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-F10 Magnetoiden Brut und Entwicklungsstation</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Magnetoiden designA1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/Magnetoiden_designA1.png" alt="Magnetoiden designA1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Magnetoiden designA1</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Magnetoiden designA1(1) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/Magnetoiden_designA1%281%29.png" alt="Magnetoiden designA1(1)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Magnetoiden designA1(1)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Magnetoiden designA1(2) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/Magnetoiden_designA1%282%29.png" alt="Magnetoiden designA1(2)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Magnetoiden designA1(2)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Magnetoiden designA1(3) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/Magnetoiden_designA1%283%29.png" alt="Magnetoiden designA1(3)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Magnetoiden designA1(3)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Magnetoiden designA1(4) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/Magnetoiden_designA1%284%29.png" alt="Magnetoiden designA1(4)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Magnetoiden designA1(4)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Magnetoiden designA1(5) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/Magnetoiden_designA1%285%29.png" alt="Magnetoiden designA1(5)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Magnetoiden designA1(5)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Magnetoiden designA1(6) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/Magnetoiden_designA1%286%29.png" alt="Magnetoiden designA1(6)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Magnetoiden designA1(6)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Magnetoiden designA1(7) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/gesamtdarstellung/Magnetoiden_designA1%287%29.png" alt="Magnetoiden designA1(7)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Magnetoiden designA1(7)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-H01 Magnetoiden Feldgarten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Heimatplanet/MG-H01_Magnetoiden_Feldgarten.webp" alt="MG-H01 Magnetoiden Feldgarten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-H01 Magnetoiden Feldgarten</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-H02 Magnetoiden Leiterklippen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Heimatplanet/MG-H02_Magnetoiden_Leiterklippen.webp" alt="MG-H02 Magnetoiden Leiterklippen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-H02 Magnetoiden Leiterklippen</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-H03 Magnetoiden Kernkammer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Heimatplanet/MG-H03_Magnetoiden_Kernkammer.webp" alt="MG-H03 Magnetoiden Kernkammer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-H03 Magnetoiden Kernkammer</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-H04 Magnetoiden Resonanzfeld in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Heimatplanet/MG-H04_Magnetoiden_Resonanzfeld.webp" alt="MG-H04 Magnetoiden Resonanzfeld" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-H04 Magnetoiden Resonanzfeld</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-H05 Magnetoiden Stromschleifen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Heimatplanet/MG-H05_Magnetoiden_Stromschleifen.webp" alt="MG-H05 Magnetoiden Stromschleifen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-H05 Magnetoiden Stromschleifen</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-H06 Magnetoiden Flussschlauch in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Heimatplanet/MG-H06_Magnetoiden_Flussschlauch.webp" alt="MG-H06 Magnetoiden Flussschlauch" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-H06 Magnetoiden Flussschlauch</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-T01 Magnetoiden Magnetischer Schwerlastkran in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Technologie/MG-T01_Magnetoiden_Magnetischer_Schwerlastkran.webp" alt="MG-T01 Magnetoiden Magnetischer Schwerlastkran" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-T01 Magnetoiden Magnetischer Schwerlastkran</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-T02 Magnetoiden Induktiver Energiesammler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Technologie/MG-T02_Magnetoiden_Induktiver_Energiesammler.webp" alt="MG-T02 Magnetoiden Induktiver Energiesammler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-T02 Magnetoiden Induktiver Energiesammler</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-T03 Magnetoiden Magnetoplasma Antrieb in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Technologie/MG-T03_Magnetoiden_Magnetoplasma_Antrieb.webp" alt="MG-T03 Magnetoiden Magnetoplasma Antrieb" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-T03 Magnetoiden Magnetoplasma Antrieb</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-T04 Magnetoiden Magnetischer Materialseparator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Technologie/MG-T04_Magnetoiden_Magnetischer_Materialseparator.webp" alt="MG-T04 Magnetoiden Magnetischer Materialseparator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-T04 Magnetoiden Magnetischer Materialseparator</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-T05 Magnetoiden Feldstabilisierter Reparaturrahmen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Technologie/MG-T05_Magnetoiden_Feldstabilisierter_Reparaturrahmen.webp" alt="MG-T05 Magnetoiden Feldstabilisierter Reparaturrahmen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-T05 Magnetoiden Feldstabilisierter Reparaturrahmen</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-T06 Magnetoiden Magnetische Transportschiene in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Technologie/MG-T06_Magnetoiden_Magnetische_Transportschiene.webp" alt="MG-T06 Magnetoiden Magnetische Transportschiene" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-T06 Magnetoiden Magnetische Transportschiene</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-T07 Magnetoiden Hochfeld Materialpresse in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Technologie/MG-T07_Magnetoiden_Hochfeld_Materialpresse.webp" alt="MG-T07 Magnetoiden Hochfeld Materialpresse" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-T07 Magnetoiden Hochfeld Materialpresse</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-T08 Magnetoiden Magnetosphaeren Kartograf in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Technologie/MG-T08_Magnetoiden_Magnetosphaeren_Kartograf.webp" alt="MG-T08 Magnetoiden Magnetosphaeren Kartograf" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-T08 Magnetoiden Magnetosphaeren Kartograf</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-T09 Magnetoiden Elektromagnetischer Schutzschirm in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Technologie/MG-T09_Magnetoiden_Elektromagnetischer_Schutzschirm.webp" alt="MG-T09 Magnetoiden Elektromagnetischer Schutzschirm" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-T09 Magnetoiden Elektromagnetischer Schutzschirm</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="MG-T10 Magnetoiden Magnetische Montagewerft in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Magnetoiden/Technologie/MG-T10_Magnetoiden_Magnetische_Montagewerft.webp" alt="MG-T10 Magnetoiden Magnetische Montagewerft" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>MG-T10 Magnetoiden Magnetische Montagewerft</strong><span>Technologie</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
-                    <section class="st-panel st-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="st-h2" id="klang-titel"><span class="st-icon" aria-hidden="true">♪</span>Klangarchiv <small>0 Klänge in 0 Kategorien</small></h2>
-                        <div data-klangarchiv="magnetoiden.audio" data-kategorien='[]'></div>
-                    </section>
-                    <section class="st-panel st-block st-medien-bereich" id="bewegtbild"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="st-medien-zwei">
-                            <article class="st-panel media-player-card" data-kind="video" data-key="magnetoiden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="st-panel media-player-card" data-kind="video" data-key="magnetoiden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+
                     <section class="st-panel st-block st-medien-bereich" id="ansicht"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         
@@ -258,10 +104,9 @@
                     <p class="st-kicker">Kapitel</p>
                     <button type="button" class="st-klappen" data-st-klappen aria-pressed="false">Alle aufklappen</button>
                     <a href="#bilder"><span class="st-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="st-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="st-nr">03</span>Video</a>
-                    <a href="#ansicht"><span class="st-nr">04</span>3D und 360°</a>
-                    <a href="#assetverkauf"><span class="st-nr">05</span>Digitale Assets</a>
+                    <a href="#klangarchiv"><span class="st-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="st-nr">03</span>3D und 360°</a>
+                    <a href="#assetverkauf"><span class="st-nr">04</span>Digitale Assets</a>
                 </nav>
             </div>
             <dialog class="st-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

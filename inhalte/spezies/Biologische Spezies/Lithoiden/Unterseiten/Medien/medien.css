@@ -25,3 +25,15 @@
 .li-medien #ansicht img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 12px; }
 .li-medien :is(video, audio) { width: 100%; }
 @container (max-width: 900px) { .li-medien-raster { grid-template-columns: minmax(0, 1fr); } .li-medien-vorschau { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Medienvorlage:anfang · Farben der Lithoiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #5a3b8c;
+    --nacht: #1b132a;
+    --tisch: #7fcfe3;
+    --tinte: #07191d;
+    --akzent: #8fe7fd;
+    --etikett: #56cce8;
+    --zier: var(--li-serif);
+}
+/* Medienvorlage:ende */

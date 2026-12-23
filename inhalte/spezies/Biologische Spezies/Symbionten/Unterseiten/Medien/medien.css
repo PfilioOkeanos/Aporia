@@ -1,3 +1,15 @@
 /* Symbionten – Medien
    Gemeinsames Design: symbionten-basis.css, Karussell: _gemeinsam/bilder-karussell.css, Klangarchiv: _gemeinsam/klangarchiv.css, Player: _gemeinsam/medien-player.css */
 .sy-medien-modell { max-height: 30rem; border: 1px solid var(--sy-linie); border-radius: 12px; }
+
+/* Medienvorlage:anfang · Farben der Symbionten für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #6f4602;
+    --nacht: #231503;
+    --tisch: #d9b4cf;
+    --tinte: #1d121a;
+    --akzent: #f7c6ea;
+    --etikett: #d9a9cd;
+    --zier: var(--sy-serif);
+}
+/* Medienvorlage:ende */

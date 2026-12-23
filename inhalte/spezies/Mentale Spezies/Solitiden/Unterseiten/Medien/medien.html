@@ -9,10 +9,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../solitiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="solitiden st-medien" data-page="spezies-mental-8-medien" data-section="spezies">
@@ -43,463 +43,45 @@
                 <a href="../Technologien/technologien.html" data-route="spezies-mental-8-technologien"><span aria-hidden="true">⚙</span>Technologien</a>
                 <a href="medien.html" data-route="spezies-mental-8-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="st-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="klangarchiv" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#klangarchiv">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="st-layout">
                 <div class="st-inhalt">
-                    <nav class="st-panel st-block st-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>106 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>0 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="st-panel st-block st-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="st-h2" id="bilder-titel"><span class="st-icon" aria-hidden="true">▣</span>Bildgalerie <small>106 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Solitiden">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (106)</button><button type="button" data-filter="Heimatplanet" aria-pressed="false">Heimatplanet (11)</button><button type="button" data-filter="Entwicklungsstadien" aria-pressed="false">Entwicklungsstadien (3)</button><button type="button" data-filter="Forschung" aria-pressed="false">Forschung (22)</button><button type="button" data-filter="Gesamtdarstellung" aria-pressed="false">Gesamtdarstellung (19)</button><button type="button" data-filter="Technologie" aria-pressed="false">Technologie (51)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Heimat a1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Heimatplanet/Heimat_a1.png" alt="Heimat a1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Heimat a1</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Evolution der Solitide Stadien 1–10 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/entwicklungsstadien/Evolution%20der%20Solitide_%20Stadien%201%E2%80%9310.png" alt="Evolution der Solitide Stadien 1–10" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Evolution der Solitide Stadien 1–10</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden Zehn Evolutionsstufen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/entwicklungsstadien/Solitiden_%20Zehn%20Evolutionsstufen.png" alt="Solitiden Zehn Evolutionsstufen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden Zehn Evolutionsstufen</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Zehn mineralische Kreaturenstadien im Höhlenraster in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/entwicklungsstadien/Zehn%20mineralische%20Kreaturenstadien%20im%20H%C3%B6hlenraster.png" alt="Zehn mineralische Kreaturenstadien im Höhlenraster" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Zehn mineralische Kreaturenstadien im Höhlenraster</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F01 Solitiden Bindungsfreie Kognitionsforschung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F01_Solitiden_Bindungsfreie_Kognitionsforschung.webp" alt="SO-R02-F01 Solitiden Bindungsfreie Kognitionsforschung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F01 Solitiden Bindungsfreie Kognitionsforschung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F02 Solitiden Mineralische Bewusstseinsentstehung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F02_Solitiden_Mineralische_Bewusstseinsentstehung.webp" alt="SO-R02-F02 Solitiden Mineralische Bewusstseinsentstehung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F02 Solitiden Mineralische Bewusstseinsentstehung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F03 Solitiden Langzeitstabilitaet des Bewusstseins in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F03_Solitiden_Langzeitstabilitaet_des_Bewusstseins.webp" alt="SO-R02-F03 Solitiden Langzeitstabilitaet des Bewusstseins" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F03 Solitiden Langzeitstabilitaet des Bewusstseins</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F04 Solitiden Substratmedizin in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F04_Solitiden_Substratmedizin.webp" alt="SO-R02-F04 Solitiden Substratmedizin" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F04 Solitiden Substratmedizin</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F05 Solitiden Forschung an kognitiver Isolation in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F05_Solitiden_Forschung_an_kognitiver_Isolation.webp" alt="SO-R02-F05 Solitiden Forschung an kognitiver Isolation" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F05 Solitiden Forschung an kognitiver Isolation</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F06 Solitiden Autonome Robotik in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F06_Solitiden_Autonome_Robotik.webp" alt="SO-R02-F06 Solitiden Autonome Robotik" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F06 Solitiden Autonome Robotik</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F07 Solitiden Informationsspeicherung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F07_Solitiden_Informationsspeicherung.webp" alt="SO-R02-F07 Solitiden Informationsspeicherung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F07 Solitiden Informationsspeicherung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F08 Solitiden Kognitive Erweiterung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F08_Solitiden_Kognitive_Erweiterung.webp" alt="SO-R02-F08 Solitiden Kognitive Erweiterung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F08 Solitiden Kognitive Erweiterung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F09 Solitiden Forschungsfelder mit anderen Spezies in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F09_Solitiden_Forschungsfelder_mit_anderen_Spezies.webp" alt="SO-R02-F09 Solitiden Forschungsfelder mit anderen Spezies" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F09 Solitiden Forschungsfelder mit anderen Spezies</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F10 Solitiden Iskara-Planetologie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F10_Solitiden_Iskara-Planetologie.webp" alt="SO-R02-F10 Solitiden Iskara-Planetologie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F10 Solitiden Iskara-Planetologie</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F11 Solitiden Astronomie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F11_Solitiden_Astronomie.webp" alt="SO-R02-F11 Solitiden Astronomie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F11 Solitiden Astronomie</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F12 Solitiden Gefaehrliche Forschung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F12_Solitiden_Gefaehrliche_Forschung.webp" alt="SO-R02-F12 Solitiden Gefaehrliche Forschung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F12 Solitiden Gefaehrliche Forschung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F13 Solitiden Teryn Sternbeobachtung und Energieumgebung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F13_Solitiden_Teryn_Sternbeobachtung_und_Energieumgebung.webp" alt="SO-R02-F13 Solitiden Teryn Sternbeobachtung und Energieumgebung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F13 Solitiden Teryn Sternbeobachtung und Energieumgebung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F14 Solitiden Dareth Hochtemperatur-Mineralogie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F14_Solitiden_Dareth_Hochtemperatur-Mineralogie.webp" alt="SO-R02-F14 Solitiden Dareth Hochtemperatur-Mineralogie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F14 Solitiden Dareth Hochtemperatur-Mineralogie</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F15 Solitiden Nura dichte Atmosphaere und chemische Kreislaeufe in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F15_Solitiden_Nura_dichte_Atmosphaere_und_chemische_Kreislaeufe.webp" alt="SO-R02-F15 Solitiden Nura dichte Atmosphaere und chemische Kreislaeufe" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F15 Solitiden Nura dichte Atmosphaere und chemische Kreislaeufe</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F16 Solitiden Iskara Entstehungsstaetten und aktive Geochemie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F16_Solitiden_Iskara_Entstehungsstaetten_und_aktive_Geochemie.webp" alt="SO-R02-F16 Solitiden Iskara Entstehungsstaetten und aktive Geochemie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F16 Solitiden Iskara Entstehungsstaetten und aktive Geochemie</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F17 Solitiden Thenn und Elvar Monde und Gezeitenkopplung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F17_Solitiden_Thenn_und_Elvar_Monde_und_Gezeitenkopplung.webp" alt="SO-R02-F17 Solitiden Thenn und Elvar Monde und Gezeitenkopplung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F17 Solitiden Thenn und Elvar Monde und Gezeitenkopplung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F18 Solitiden Veldros Tovek und Phel kalte Minerale und unterirdische Reservoire in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F18_Solitiden_Veldros_Tovek_und_Phel_kalte_Minerale_und_unterirdische_Reservoire.webp" alt="SO-R02-F18 Solitiden Veldros Tovek und Phel kalte Minerale und unterirdische Reservoire" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F18 Solitiden Veldros Tovek und Phel kalte Minerale und unterirdische Reservoire</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F19 Solitiden Veylan-Guertel Rohstoffkartierung und autonome Feldtechnik in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F19_Solitiden_Veylan-Guertel_Rohstoffkartierung_und_autonome_Feldtechnik.webp" alt="SO-R02-F19 Solitiden Veylan-Guertel Rohstoffkartierung und autonome Feldtechnik" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F19 Solitiden Veylan-Guertel Rohstoffkartierung und autonome Feldtechnik</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F20 Solitiden Saevor und seine Monde Magnetosphaere Ringe und Strahlung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F20_Solitiden_Saevor_und_seine_Monde_Magnetosphaere_Ringe_und_Strahlung.webp" alt="SO-R02-F20 Solitiden Saevor und seine Monde Magnetosphaere Ringe und Strahlung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F20 Solitiden Saevor und seine Monde Magnetosphaere Ringe und Strahlung</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F21 Solitiden Ynderal und seine Monde Eisriesen und aeussere Dynamik in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F21_Solitiden_Ynderal_und_seine_Monde_Eisriesen_und_aeussere_Dynamik.webp" alt="SO-R02-F21 Solitiden Ynderal und seine Monde Eisriesen und aeussere Dynamik" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F21 Solitiden Ynderal und seine Monde Eisriesen und aeussere Dynamik</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-F22 Solitiden Aeussere Kleinkoerperregion Ursprungsmaterial des Systems in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Forschung/SO-R02-F22_Solitiden_Aeussere_Kleinkoerperregion_Ursprungsmaterial_des_Systems.webp" alt="SO-R02-F22 Solitiden Aeussere Kleinkoerperregion Ursprungsmaterial des Systems" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-F22 Solitiden Aeussere Kleinkoerperregion Ursprungsmaterial des Systems</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G01 Solitiden Urform Vahr Porenkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G01_Solitiden_Urform_Vahr_Porenkern.webp" alt="SO-R02-G01 Solitiden Urform Vahr Porenkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G01 Solitiden Urform Vahr Porenkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G02 Solitiden Urform Othun Schichtkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G02_Solitiden_Urform_Othun_Schichtkern.webp" alt="SO-R02-G02 Solitiden Urform Othun Schichtkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G02 Solitiden Urform Othun Schichtkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G03 Solitiden Urform Silan Randkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G03_Solitiden_Urform_Silan_Randkern.webp" alt="SO-R02-G03 Solitiden Urform Silan Randkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G03 Solitiden Urform Silan Randkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G04 Solitiden Urform Schwarzterrassen Stufenkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G04_Solitiden_Urform_Schwarzterrassen_Stufenkern.webp" alt="SO-R02-G04 Solitiden Urform Schwarzterrassen Stufenkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G04 Solitiden Urform Schwarzterrassen Stufenkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G05 Solitiden Urform Eryth Bruchkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G05_Solitiden_Urform_Eryth_Bruchkern.webp" alt="SO-R02-G05 Solitiden Urform Eryth Bruchkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G05 Solitiden Urform Eryth Bruchkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G06 Solitiden HoehereForm Vahr Porenkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G06_Solitiden_HoehereForm_Vahr_Porenkern.webp" alt="SO-R02-G06 Solitiden HoehereForm Vahr Porenkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G06 Solitiden HoehereForm Vahr Porenkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G07 Solitiden HoehereForm Othun Schichtkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G07_Solitiden_HoehereForm_Othun_Schichtkern.webp" alt="SO-R02-G07 Solitiden HoehereForm Othun Schichtkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G07 Solitiden HoehereForm Othun Schichtkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G08 Solitiden HoehereForm Silan Randkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G08_Solitiden_HoehereForm_Silan_Randkern.webp" alt="SO-R02-G08 Solitiden HoehereForm Silan Randkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G08 Solitiden HoehereForm Silan Randkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G09 Solitiden HoehereForm Schwarzterrassen Stufenkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G09_Solitiden_HoehereForm_Schwarzterrassen_Stufenkern.webp" alt="SO-R02-G09 Solitiden HoehereForm Schwarzterrassen Stufenkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G09 Solitiden HoehereForm Schwarzterrassen Stufenkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G10 Solitiden HoehereForm Eryth Bruchkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G10_Solitiden_HoehereForm_Eryth_Bruchkern.webp" alt="SO-R02-G10 Solitiden HoehereForm Eryth Bruchkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G10 Solitiden HoehereForm Eryth Bruchkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G11 Solitiden Hoechstform Vahr Porenkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G11_Solitiden_Hoechstform_Vahr_Porenkern.webp" alt="SO-R02-G11 Solitiden Hoechstform Vahr Porenkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G11 Solitiden Hoechstform Vahr Porenkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G12 Solitiden Hoechstform Othun Schichtkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G12_Solitiden_Hoechstform_Othun_Schichtkern.webp" alt="SO-R02-G12 Solitiden Hoechstform Othun Schichtkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G12 Solitiden Hoechstform Othun Schichtkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G13 Solitiden Hoechstform Silan Randkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G13_Solitiden_Hoechstform_Silan_Randkern.webp" alt="SO-R02-G13 Solitiden Hoechstform Silan Randkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G13 Solitiden Hoechstform Silan Randkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G14 Solitiden Hoechstform Schwarzterrassen Stufenkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G14_Solitiden_Hoechstform_Schwarzterrassen_Stufenkern.webp" alt="SO-R02-G14 Solitiden Hoechstform Schwarzterrassen Stufenkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G14 Solitiden Hoechstform Schwarzterrassen Stufenkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-G15 Solitiden Hoechstform Eryth Bruchkern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/SO-R02-G15_Solitiden_Hoechstform_Eryth_Bruchkern.webp" alt="SO-R02-G15 Solitiden Hoechstform Eryth Bruchkern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-G15 Solitiden Hoechstform Eryth Bruchkern</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="solitedA1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/solitedA1.png" alt="solitedA1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>solitedA1</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden design A1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/Solitiden%20design%20_A1.png" alt="Solitiden design A1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden design A1</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden design A2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/Solitiden%20design%20_A2.png" alt="Solitiden design A2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden design A2</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden design A3 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/gesamtdarstellung/Solitiden%20design%20_A3.png" alt="Solitiden design A3" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden design A3</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Heimat a2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Heimatplanet/Heimat_a2.png" alt="Heimat a2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Heimat a2</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Heimat a3 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Heimatplanet/Heimat_a3.png" alt="Heimat a3" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Heimat a3</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Heimat a4 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Heimatplanet/Heimat_a4.png" alt="Heimat a4" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Heimat a4</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Heimat a5 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Heimatplanet/Heimat_a5.png" alt="Heimat a5" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Heimat a5</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Iskara im warmen Licht einer K-Sonne in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Heimatplanet/Iskara%20im%20warmen%20Licht%20einer%20K-Sonne.png" alt="Iskara im warmen Licht einer K-Sonne" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Iskara im warmen Licht einer K-Sonne</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-H01 Solitiden Vahr-Kluft in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Heimatplanet/SO-R02-H01_Solitiden_Vahr-Kluft.webp" alt="SO-R02-H01 Solitiden Vahr-Kluft" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-H01 Solitiden Vahr-Kluft</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-H02 Solitiden Neun Becken von Othun in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Heimatplanet/SO-R02-H02_Solitiden_Neun_Becken_von_Othun.webp" alt="SO-R02-H02 Solitiden Neun Becken von Othun" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-H02 Solitiden Neun Becken von Othun</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-H03 Solitiden Silan Salzmeer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Heimatplanet/SO-R02-H03_Solitiden_Silan_Salzmeer.webp" alt="SO-R02-H03 Solitiden Silan Salzmeer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-H03 Solitiden Silan Salzmeer</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-H04 Solitiden Schwarze Terrassen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Heimatplanet/SO-R02-H04_Solitiden_Schwarze_Terrassen.webp" alt="SO-R02-H04 Solitiden Schwarze Terrassen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-H04 Solitiden Schwarze Terrassen</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-H05 Solitiden Eryth-Graben in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Heimatplanet/SO-R02-H05_Solitiden_Eryth-Graben.webp" alt="SO-R02-H05 Solitiden Eryth-Graben" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-H05 Solitiden Eryth-Graben</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Gothischer Resonanzkern – Technischer Bauplan in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Gothischer%20Resonanzkern%20%E2%80%93%20Technischer%20Bauplan-3.png" alt="Gothischer Resonanzkern – Technischer Bauplan" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Gothischer Resonanzkern – Technischer Bauplan</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T01 Solitiden Isolationskern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T01_Solitiden_Isolationskern.webp" alt="SO-R02-T01 Solitiden Isolationskern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T01 Solitiden Isolationskern</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T02 Solitiden Ionische Stabilisatormatrix in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T02_Solitiden_Ionische_Stabilisatormatrix.webp" alt="SO-R02-T02 Solitiden Ionische Stabilisatormatrix" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T02 Solitiden Ionische Stabilisatormatrix</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T03 Solitiden Kognitive Schutzkeramik in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T03_Solitiden_Kognitive_Schutzkeramik.webp" alt="SO-R02-T03 Solitiden Kognitive Schutzkeramik" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T03 Solitiden Kognitive Schutzkeramik</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T04 Solitiden Abstands- und Isolationsgitter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T04_Solitiden_Abstands-_und_Isolationsgitter.webp" alt="SO-R02-T04 Solitiden Abstands- und Isolationsgitter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T04 Solitiden Abstands- und Isolationsgitter</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T05 Solitiden Mobiler Kerntraeger in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T05_Solitiden_Mobiler_Kerntraeger.webp" alt="SO-R02-T05 Solitiden Mobiler Kerntraeger" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T05 Solitiden Mobiler Kerntraeger</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T06 Solitiden Multisensorische Uebersetzungseinheit in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T06_Solitiden_Multisensorische_Uebersetzungseinheit.webp" alt="SO-R02-T06 Solitiden Multisensorische Uebersetzungseinheit" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T06 Solitiden Multisensorische Uebersetzungseinheit</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T07 Solitiden Mineralischer Informationsspeicher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T07_Solitiden_Mineralischer_Informationsspeicher.webp" alt="SO-R02-T07 Solitiden Mineralischer Informationsspeicher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T07 Solitiden Mineralischer Informationsspeicher</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T08 Solitiden Gedaechtnisdiagnostischer Scanner in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T08_Solitiden_Gedaechtnisdiagnostischer_Scanner.webp" alt="SO-R02-T08 Solitiden Gedaechtnisdiagnostischer Scanner" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T08 Solitiden Gedaechtnisdiagnostischer Scanner</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T09 Solitiden Kognitive Notfallversorgung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T09_Solitiden_Kognitive_Notfallversorgung.webp" alt="SO-R02-T09 Solitiden Kognitive Notfallversorgung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T09 Solitiden Kognitive Notfallversorgung</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T10 Solitiden Autonomer Wartungsschwarm in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T10_Solitiden_Autonomer_Wartungsschwarm.webp" alt="SO-R02-T10 Solitiden Autonomer Wartungsschwarm" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T10 Solitiden Autonomer Wartungsschwarm</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T11 Solitiden Fernsteuerungsnetz in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T11_Solitiden_Fernsteuerungsnetz.webp" alt="SO-R02-T11 Solitiden Fernsteuerungsnetz" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T11 Solitiden Fernsteuerungsnetz</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T12 Solitiden Geochemischer Energieextraktor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T12_Solitiden_Geochemischer_Energieextraktor.webp" alt="SO-R02-T12 Solitiden Geochemischer Energieextraktor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T12 Solitiden Geochemischer Energieextraktor</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T13 Solitiden Transportable Forschungsdenkkammer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T13_Solitiden_Transportable_Forschungsdenkkammer.webp" alt="SO-R02-T13 Solitiden Transportable Forschungsdenkkammer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T13 Solitiden Transportable Forschungsdenkkammer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T14 Solitiden Verteiltes Vertragsarchiv in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T14_Solitiden_Verteiltes_Vertragsarchiv.webp" alt="SO-R02-T14 Solitiden Verteiltes Vertragsarchiv" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T14 Solitiden Verteiltes Vertragsarchiv</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T15 Solitiden Archivrekonstruktionssystem in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T15_Solitiden_Archivrekonstruktionssystem.webp" alt="SO-R02-T15 Solitiden Archivrekonstruktionssystem" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T15 Solitiden Archivrekonstruktionssystem</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T16 Solitiden Isolierte Verteidigungsplattform in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T16_Solitiden_Isolierte_Verteidigungsplattform.webp" alt="SO-R02-T16 Solitiden Isolierte Verteidigungsplattform" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T16 Solitiden Isolierte Verteidigungsplattform</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T17 Solitiden Kognitives Erweiterungsmodul in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T17_Solitiden_Kognitives_Erweiterungsmodul.webp" alt="SO-R02-T17 Solitiden Kognitives Erweiterungsmodul" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T17 Solitiden Kognitives Erweiterungsmodul</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T18 Solitiden Solitidisches Forschungsschiff in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T18_Solitiden_Solitidisches_Forschungsschiff.webp" alt="SO-R02-T18 Solitiden Solitidisches Forschungsschiff" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T18 Solitiden Solitidisches Forschungsschiff</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T19 Solitiden Langzeit-Substratregenerator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T19_Solitiden_Langzeit-Substratregenerator.webp" alt="SO-R02-T19 Solitiden Langzeit-Substratregenerator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T19 Solitiden Langzeit-Substratregenerator</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T20 Solitiden Jahrhundert-Wartungssystem in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T20_Solitiden_Jahrhundert-Wartungssystem.webp" alt="SO-R02-T20 Solitiden Jahrhundert-Wartungssystem" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T20 Solitiden Jahrhundert-Wartungssystem</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SO-R02-T21 Solitiden Autonomes Forschungsarchiv in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SO-R02-T21_Solitiden_Autonomes_Forschungsarchiv.webp" alt="SO-R02-T21 Solitiden Autonomes Forschungsarchiv" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SO-R02-T21 Solitiden Autonomes Forschungsarchiv</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitid Nexus der schwebenden Energie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitid_%20Nexus%20der%20schwebenden%20Energie-5.png" alt="Solitid Nexus der schwebenden Energie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitid Nexus der schwebenden Energie</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden – Dossier einer mentalen Spezies in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden%20%E2%80%93%20Dossier%20einer%20mentalen%20Spezies-1.png" alt="Solitiden – Dossier einer mentalen Spezies" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden – Dossier einer mentalen Spezies</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden – Futuristische Transporttechnologie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden%20%E2%80%93%20Futuristische%20Transporttechnologie-9.png" alt="Solitiden – Futuristische Transporttechnologie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden – Futuristische Transporttechnologie</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden – Mentales Arbeitsgerät in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden%20%E2%80%93%20Mentales%20Arbeitsger%C3%A4t-3.png" alt="Solitiden – Mentales Arbeitsgerät" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden – Mentales Arbeitsgerät</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden – Technikdossier der Iskara-Plattform in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden%20%E2%80%93%20Technikdossier%20der%20Iskara-Plattform-6.png" alt="Solitiden – Technikdossier der Iskara-Plattform" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden – Technikdossier der Iskara-Plattform</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden – Technologisches Design in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden%20%E2%80%93%20Technologisches%20Design-8.png" alt="Solitiden – Technologisches Design" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden – Technologisches Design</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden Dossier Das Memoriatrik in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden%20Dossier_%20Das%20Memoriatrik-10.png" alt="Solitiden Dossier Das Memoriatrik" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden Dossier Das Memoriatrik</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden EWT-4 Technischer Energieplan in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden%20EWT-4_%20Technischer%20Energieplan-5.png" alt="Solitiden EWT-4 Technischer Energieplan" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden EWT-4 Technischer Energieplan</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden Iskara-Denkdomäne in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden_%20Iskara-Denkdom%C3%A4ne-7.png" alt="Solitiden Iskara-Denkdomäne" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden Iskara-Denkdomäne</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden Nexus des leuchtenden Gehirnkerns in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden_%20Nexus%20des%20leuchtenden%20Gehirnkerns-2.png" alt="Solitiden Nexus des leuchtenden Gehirnkerns" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden Nexus des leuchtenden Gehirnkerns</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden-AE-7 Technische Blaupause in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden-AE-7%20Technische%20Blaupause-9.png" alt="Solitiden-AE-7 Technische Blaupause" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden-AE-7 Technische Blaupause</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden-Archivmodul A-17 – Technisches Dossier in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden-Archivmodul%20A-17%20%E2%80%93%20Technisches%20Dossier-11.png" alt="Solitiden-Archivmodul A-17 – Technisches Dossier" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden-Archivmodul A-17 – Technisches Dossier</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden-Energiespeicher ES-7 – Technisches Dossier in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden-Energiespeicher%20ES-7%20%E2%80%93%20Technisches%20Dossier-8.png" alt="Solitiden-Energiespeicher ES-7 – Technisches Dossier" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden-Energiespeicher ES-7 – Technisches Dossier</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden-Kernweber Technischer Reparaturbauplan in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden-Kernweber_%20Technischer%20Reparaturbauplan-13.png" alt="Solitiden-Kernweber Technischer Reparaturbauplan" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden-Kernweber Technischer Reparaturbauplan</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden-Nexus im leuchtenden Felsental in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden-Nexus%20im%20leuchtenden%20Felsental-4.png" alt="Solitiden-Nexus im leuchtenden Felsental" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden-Nexus im leuchtenden Felsental</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden-Reaktor Technisches Resonanz-Dossier in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden-Reaktor_%20Technisches%20Resonanz-Dossier-7.png" alt="Solitiden-Reaktor Technisches Resonanz-Dossier" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden-Reaktor Technisches Resonanz-Dossier</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden-Reparaturdrohne SRD-7 Technischer Bauplan in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden-Reparaturdrohne%20SRD-7_%20Technischer%20Bauplan-12.png" alt="Solitiden-Reparaturdrohne SRD-7 Technischer Bauplan" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden-Reparaturdrohne SRD-7 Technischer Bauplan</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden-Technologiebauplan Tragbares Kommunikationsrelais in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden-Technologiebauplan_%20Tragbares%20Kommunikationsrelais-5.png" alt="Solitiden-Technologiebauplan Tragbares Kommunikationsrelais" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden-Technologiebauplan Tragbares Kommunikationsrelais</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden-Technologien 10 Sci-Fi-Baupläne in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden-Technologien_%2010%20Sci-Fi-Baupl%C3%A4ne-2.png" alt="Solitiden-Technologien 10 Sci-Fi-Baupläne" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden-Technologien 10 Sci-Fi-Baupläne</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitiden-Technologien Zehn technische Baupläne in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitiden-Technologien_%20Zehn%20technische%20Baupl%C3%A4ne-2.png" alt="Solitiden-Technologien Zehn technische Baupläne" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitiden-Technologien Zehn technische Baupläne</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitidische Bohr- und Probenentnahmeeinheit in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitidische%20Bohr-%20und%20Probenentnahmeeinheit-6.png" alt="Solitidische Bohr- und Probenentnahmeeinheit" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitidische Bohr- und Probenentnahmeeinheit</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitidische Schutz- und Unterstandseinheit in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitidische%20Schutz-%20und%20Unterstandseinheit-7.png" alt="Solitidische Schutz- und Unterstandseinheit" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitidische Schutz- und Unterstandseinheit</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Solitidische Wasseraufbereitungsanlage – Technischer Bauplan in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Solitidische%20Wasseraufbereitungsanlage%20%E2%80%93%20Technischer%20Bauplan-4.png" alt="Solitidische Wasseraufbereitungsanlage – Technischer Bauplan" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Solitidische Wasseraufbereitungsanlage – Technischer Bauplan</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="SRE-7 Solitiden-Erkundungsgerät Blueprint in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/SRE-7%20Solitiden-Erkundungsger%C3%A4t%20Blueprint-10.png" alt="SRE-7 Solitiden-Erkundungsgerät Blueprint" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>SRE-7 Solitiden-Erkundungsgerät Blueprint</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Technische Blaupause eines Sci-Fi-Fertigungsgeräts in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Technische%20Blaupause%20eines%20Sci-Fi-Fertigungsger%C3%A4ts-1.png" alt="Technische Blaupause eines Sci-Fi-Fertigungsgeräts" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Technische Blaupause eines Sci-Fi-Fertigungsgeräts</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Technischer Bauplan der Solitiden-Kommunikationsstation in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Technischer%20Bauplan%20der%20Solitiden-Kommunikationsstation-6.png" alt="Technischer Bauplan der Solitiden-Kommunikationsstation" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Technischer Bauplan der Solitiden-Kommunikationsstation</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Technischer Bauplan des Resonanzkerns in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Technischer%20Bauplan%20des%20Resonanzkerns-4.png" alt="Technischer Bauplan des Resonanzkerns" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Technischer Bauplan des Resonanzkerns</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Technischer Bauplan des Solitiden Modulararms in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Technischer%20Bauplan%20des%20Solitiden%20Modulararms-1.png" alt="Technischer Bauplan des Solitiden Modulararms" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Technischer Bauplan des Solitiden Modulararms</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Technischer Bauplan des Solitiden STV-7 Iskara in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Solitiden/Technologie/Technischer%20Bauplan%20des%20Solitiden%20STV-7%20Iskara-3.png" alt="Technischer Bauplan des Solitiden STV-7 Iskara" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Technischer Bauplan des Solitiden STV-7 Iskara</strong><span>Technologie</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
-                    <section class="st-panel st-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="st-h2" id="klang-titel"><span class="st-icon" aria-hidden="true">♪</span>Klangarchiv <small>0 Klänge in 0 Kategorien</small></h2>
-                        <div data-klangarchiv="solitiden.audio" data-kategorien='[]'></div>
-                    </section>
-                    <section class="st-panel st-block st-medien-bereich" id="bewegtbild"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="st-medien-zwei">
-                            <article class="st-panel media-player-card" data-kind="video" data-key="solitiden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="st-panel media-player-card" data-kind="video" data-key="solitiden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+
                     <section class="st-panel st-block st-medien-bereich" id="ansicht"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         
@@ -522,10 +104,9 @@
                     <p class="st-kicker">Kapitel</p>
                     <button type="button" class="st-klappen" data-st-klappen aria-pressed="false">Alle aufklappen</button>
                     <a href="#bilder"><span class="st-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="st-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="st-nr">03</span>Video</a>
-                    <a href="#ansicht"><span class="st-nr">04</span>3D und 360°</a>
-                    <a href="#assetverkauf"><span class="st-nr">05</span>Digitale Assets</a>
+                    <a href="#klangarchiv"><span class="st-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="st-nr">03</span>3D und 360°</a>
+                    <a href="#assetverkauf"><span class="st-nr">04</span>Digitale Assets</a>
                 </nav>
             </div>
             <dialog class="st-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

@@ -9,7 +9,9 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../../../inhalte/spezies/_gemeinsam/medien-player.css">
     <link rel="stylesheet" href="../../stellaroiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 <link rel="stylesheet" href="../../../../_gemeinsam/dossier-aufbau.css">
 </head>
@@ -43,72 +45,50 @@
                 <nav class="ste-panel ste-jumps" data-ste-jumps aria-label="Kapitel dieser Seite">
                     <p class="ste-kicker">Medienbereiche</p>
                     <a href="#bilder"><span class="ste-code">01</span>Bildgalerie</a>
-                    <a href="#bewegtbild"><span class="ste-code">02</span>Animationen und Video</a>
                     <a href="#audio"><span class="ste-code">03</span>Audio</a>
                     <a href="#ansicht"><span class="ste-code">04</span>3D-Modelle und 360°-Ansicht</a>
                     <a href="#assetverkauf"><span class="ste-code">05</span>Digitale Assets</a>
                 </nav>
-                <div class="ste-content">
-                    <section class="ste-panel ste-block ste-gallery" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 id="bilder-titel"><span class="ste-code">01</span>Bildgalerie</h2>
-                        <div class="ste-gallery-grid">
-                            <figure class="ste-gallery-feature">
-                                <button type="button" class="feature-open" aria-label="Motiv im Vollbild öffnen">
-                                    <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_10_55-1.png" alt="Stellaroiden-Konzeptbild 1" decoding="async">
-                                </button>
-                                <figcaption class="ste-gallery-controls">
-                                    <button class="control" type="button" data-preview="-1" aria-label="Vorheriges Motiv">←</button>
-                                    <output aria-live="polite"></output>
-                                    <button class="control" type="button" data-preview="1" aria-label="Nächstes Motiv">→</button>
-                                </figcaption>
-                            </figure>
-                            <div class="ste-gallery-side">
-                                <div class="ste-thumbnails">
-                                    <button type="button" data-gallery-index="2" aria-label="Stellaroiden-Konzeptbild 1 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_10_55-1.png" alt="Stellaroiden-Konzeptbild 1" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="3" aria-label="Stellaroiden-Konzeptbild 2 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_11-2.png" alt="Stellaroiden-Konzeptbild 2" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="4" aria-label="Stellaroiden-Konzeptbild 3 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_15-3.png" alt="Stellaroiden-Konzeptbild 3" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="5" aria-label="Stellaroiden-Konzeptbild 4 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_18-4.png" alt="Stellaroiden-Konzeptbild 4" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="6" aria-label="Stellaroiden-Konzeptbild 5 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_22-5.png" alt="Stellaroiden-Konzeptbild 5" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="11" aria-label="Stellaroiden-Konzeptbild 10 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_37-10.png" alt="Stellaroiden-Konzeptbild 10" loading="lazy" decoding="async"></button>
-                                </div>
-                                <label>Alle 12 Bilder
-                                    <select data-gallery-select data-start="2">
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/Speculative%20Xenobiology%20Designs%20Gemini%20Image%20Prompt%20_%20PromptBase.jpg">Speculative Xenobiology Designs Gemini Image Prompt  · PromptBase</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%20%D0%B6%D0%B8%D1%82%D1%82%D1%8F%20%D1%83%20%D1%82%D1%83%D0%BC%D0%B0%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%96%20-%2026%20%D0%9B%D0%B8%D1%81%D1%82%D0%BE%D0%BF%D0%B0%D0%B4%D0%B0%202025%20-%20%D0%91%D0%BB%D0%BE%D0%B3%20-%20%D0%A5%D1%80%D0%BE%D0%BD%D1%96%D0%BA%D0%B8%20%D0%97%D0%B0%D0%B1%D1%83%D1%82%D0%B8%D1%85%20%D0%93%D0%B0%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA.jpg">Народження життя у туманності - 26 Листопада 2025 - Блог - Хроніки Забутих Галактик</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_10_55-1.png">Stellaroiden-Konzeptbild 1</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_11-2.png">Stellaroiden-Konzeptbild 2</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_15-3.png">Stellaroiden-Konzeptbild 3</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_18-4.png">Stellaroiden-Konzeptbild 4</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_22-5.png">Stellaroiden-Konzeptbild 5</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_25-6.png">Stellaroiden-Konzeptbild 6</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_28-7.png">Stellaroiden-Konzeptbild 7</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_31-8.png">Stellaroiden-Konzeptbild 8</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_34-9.png">Stellaroiden-Konzeptbild 9</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_11_37-10.png">Stellaroiden-Konzeptbild 10</option>
-                                    </select>
-                                </label>
-                            </div>
-                        </div>
-                    </section>
+                <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="audio" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#audio">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="ste-content">
+                    
                     <div class="ste-media-grid">
-                        <section class="ste-panel ste-block ste-media-panel" id="bewegtbild" aria-labelledby="bewegtbild-titel">
-                            <h2 id="bewegtbild-titel"><span class="ste-code">02</span>Animationen und Video</h2>
-                        <article class="ste-panel media-player-card" data-kind="video" data-key="stellaroiden.videos.animationen">
-                            <h3>Animationen</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        <article class="ste-panel media-player-card" data-kind="video" data-key="stellaroiden.videos.videos">
-                            <h3>Videos</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        </section>
-                        <section class="ste-panel ste-block ste-media-panel" id="audio" aria-labelledby="audio-titel">
-                            <h2 id="audio-titel"><span class="ste-code">03</span>Audio</h2>
-                        <article class="ste-panel media-player-card" data-kind="audio" data-key="stellaroiden.audio.klaenge">
-                            <h3>Klänge und Atmosphären</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        </section>
+
                         <section class="ste-panel ste-block ste-media-panel" id="ansicht" data-turntable="stellaroiden.rundum" data-model="stellaroiden.modell" aria-labelledby="ansicht-titel">
                             <h2 id="ansicht-titel"><span class="ste-code">04</span>3D-Modelle und 360°-Ansicht</h2>
                             <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
@@ -119,15 +99,7 @@
                             <p role="status">In Vorbereitung.</p>
                         </section>
                     </div>
-                    <dialog aria-label="Bild in Großansicht">
-                        <div class="controls">
-                            <button class="control" type="button" data-step="-1" aria-label="Vorheriges Motiv">←</button>
-                            <button class="control" type="button" data-step="1" aria-label="Nächstes Motiv">→</button>
-                        </div>
-                        <form method="dialog"><button class="control">Schließen</button></form>
-                        <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Stellaroiden/gesamtdarstellung/ChatGPT-Bild%2019.%20Nov.%202026,%2019_10_55-1.png" alt="Stellaroiden-Konzeptbild 1" decoding="async">
-                        <output aria-live="polite"></output>
-                    </dialog>
+                    
                     <nav class="ste-pager" aria-label="Weitere Hauptreiter">
                         <a href="../../Gameplay/gameplay.html" data-route="spezies-cosmic-1-gameplay">← <span class="ste-code">HR-08</span> Spielintegration</a>
                         <a href="../../hauptseite/Spezies.html" data-route="spezies-cosmic-1">Übersicht →</a>

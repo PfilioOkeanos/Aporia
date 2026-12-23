@@ -51,3 +51,15 @@
     .thl-gallery-grid, .thl-media-grid { grid-template-columns: minmax(0, 1fr); }
     .thl-thumbnails { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* Medienvorlage:anfang · Farben der Thalassoiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #095c56;
+    --nacht: #001e1b;
+    --tisch: #d8bd87;
+    --tinte: #1b1508;
+    --akzent: #f6d389;
+    --etikett: #d9b56a;
+    --zier: "Segoe UI", system-ui, sans-serif;
+}
+/* Medienvorlage:ende */

@@ -7,6 +7,7 @@ main?.querySelectorAll("details[open]").forEach(chapter => { chapter.open = fals
 const mediaPanels = new Map();
 if (/\/medien\.html$/i.test(location.pathname)) {
     for (const panel of main?.querySelectorAll("section:is(#videos,#bewegtbild,#audio,#klangarchiv)") ?? []) {
+        if (panel.closest(".ms")) continue;   // Medienvorlage: Musik und Videos stehen offen
         const heading = panel.querySelector(":scope > h2");
         if (!heading) continue;
         const button = document.createElement("button");
@@ -20,7 +21,7 @@ if (/\/medien\.html$/i.test(location.pathname)) {
             panel.classList.toggle("dossier-medien-zu", !open);
             if (!open) panel.querySelectorAll("video,audio").forEach(player => player.pause());
         };
-        setOpen(false);
+        setOpen(panel.hasAttribute("data-dossier-offen"));
         button.addEventListener("click", () => setOpen(button.getAttribute("aria-expanded") !== "true"));
         mediaPanels.set(panel, setOpen);
     }

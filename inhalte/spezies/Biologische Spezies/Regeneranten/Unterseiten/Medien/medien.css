@@ -1,3 +1,15 @@
 /* Regeneranten – Medien
    Gemeinsames Design: regeneranten-basis.css, Karussell: _gemeinsam/bilder-karussell.css, Klangarchiv: _gemeinsam/klangarchiv.css, Player: _gemeinsam/medien-player.css */
 .rg-medien-modell { max-height: 30rem; border: 1px solid var(--rg-linie); border-radius: 12px; }
+
+/* Medienvorlage:anfang · Farben der Regeneranten für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #7a3d00;
+    --nacht: #281203;
+    --tisch: #adcba1;
+    --tinte: #11190d;
+    --akzent: #bce6ac;
+    --etikett: #a0c890;
+    --zier: var(--rg-serif);
+}
+/* Medienvorlage:ende */

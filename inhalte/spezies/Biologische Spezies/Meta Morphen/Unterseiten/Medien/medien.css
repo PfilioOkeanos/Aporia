@@ -1,3 +1,15 @@
 /* Metamorphen – Medien
    Gemeinsames Design: metamorphen-basis.css, Karussell: _gemeinsam/bilder-karussell.css, Klangarchiv: _gemeinsam/klangarchiv.css, Player: _gemeinsam/medien-player.css */
 .mm-medien-modell { max-height: 30rem; border: 1px solid var(--mm-linie); border-radius: 12px; }
+
+/* Medienvorlage:anfang · Farben der Meta Morphen für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #862943;
+    --nacht: #290e14;
+    --tisch: #cfbfa0;
+    --tinte: #1b1508;
+    --akzent: #ead5aa;
+    --etikett: #cdb88e;
+    --zier: var(--mm-serif);
+}
+/* Medienvorlage:ende */

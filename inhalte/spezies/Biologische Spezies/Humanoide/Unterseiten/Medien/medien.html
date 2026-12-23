@@ -2,7 +2,9 @@
 <html lang="de"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Humanoide · Medien · APORIA</title>
-<link rel="stylesheet" href="medien.css"><script type="module" src="medien.js"></script>
+<link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
+<link rel="stylesheet" href="medien.css"><script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
+<script type="module" src="medien.js"></script>
 
   <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
   <link rel="stylesheet" href="../../../../_gemeinsam/spezies-navigation.css">
@@ -31,65 +33,55 @@
     <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(1).png" alt="" fetchpriority="high">
     <div><span class="seal" aria-hidden="true">▷</span><div><h1>Humanoide – Medien</h1><p>Bilder · Videos · Audio · 360°-Ansicht</p></div></div>
 </header>
+<!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite">
+<section class="musik" data-ms="musik" id="audio" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#audio">Musik</a><a href="#videos">Videos</a><a href="#galerie">Bilder</a><a href="#assetverkauf">Digitale Assets</a><a href="#ansicht">3D und 360°</a></nav></header>
+<p class="einleitung">Lieder der Menschen: Sie erzählen von Busfahrten und Mieten, von einem Tisch auf Titan und von einer späten Reise zum Mond.</p>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="videos" id="videos" aria-labelledby="ms-video-titel">
+<h2 id="ms-video-titel">Videos</h2>
+<div class="schiene" data-ms="schiene" tabindex="0" role="group" aria-label="Videos auf der Schiene. Mit den Pfeiltasten blätterst du."></div>
+<div class="regie" data-ms="regie"></div>
+</section>
+<section class="bilder" data-ms="bilder" id="galerie" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
 <div class="shell">
 <nav class="crumb" aria-label="Archivpfad"><a href="../../Hauptseite/Spezies.html" data-route="spezies-biological-1">Humanoide</a><span aria-hidden="true">›</span><span>Medien</span></nav>
 <div class="media-stack">
-<section class="panel" id="galerie"><h2>Bilder</h2><p>Gesamtdarstellungen · 43 Motive</p>
-<div class="gallery-layout"><figure class="gallery-feature"><button class="feature-open" type="button" aria-label="Aktuelles Bild vergrößern"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/waldfee.png" alt="Waldfee von vorne" decoding="async"></button><div class="feature-controls"><button class="control" type="button" data-preview="-1" aria-label="Vorheriges Motiv">←</button><output aria-live="polite"></output><button class="control" type="button" data-preview="1" aria-label="Nächstes Motiv">→</button></div></figure>
-<div class="rail" aria-label="Alle Galeriebilder">
-<button class="tile" type="button" aria-label="Waldfee von vorne auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/waldfee.png" alt="Waldfee von vorne" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfee von rechts auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/waldfeerightview.png" alt="Waldfee von rechts" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Waldfee von hinten auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/waldfeeBackview.png" alt="Waldfee von hinten" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 1 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/ChatGPT-Bild%2014.%20Nov.%202026%2C%2014_19_33-1.png" alt="Gesamtdarstellung 1" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 2 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoid-00.png" alt="Gesamtdarstellung 2" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 3 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoid.0004.png" alt="Gesamtdarstellung 3" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 4 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/Humanoid.009234.png" alt="Gesamtdarstellung 4" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 5 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/Humanoid.009235.png" alt="Gesamtdarstellung 5" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 6 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px).png" alt="Gesamtdarstellung 6" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 7 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(1).png" alt="Gesamtdarstellung 7" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 8 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(2).png" alt="Gesamtdarstellung 8" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 9 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(3).png" alt="Gesamtdarstellung 9" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 10 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(4).png" alt="Gesamtdarstellung 10" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 11 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(5).png" alt="Gesamtdarstellung 11" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 12 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(6).png" alt="Gesamtdarstellung 12" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 13 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(7).png" alt="Gesamtdarstellung 13" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 14 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(8).png" alt="Gesamtdarstellung 14" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 15 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(9).png" alt="Gesamtdarstellung 15" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 16 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(10).png" alt="Gesamtdarstellung 16" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 17 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(11).png" alt="Gesamtdarstellung 17" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 18 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(12).png" alt="Gesamtdarstellung 18" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 19 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(13).png" alt="Gesamtdarstellung 19" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 20 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(14).png" alt="Gesamtdarstellung 20" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 21 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(15).png" alt="Gesamtdarstellung 21" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 22 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(16).png" alt="Gesamtdarstellung 22" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 23 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(17).png" alt="Gesamtdarstellung 23" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 24 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(18).png" alt="Gesamtdarstellung 24" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 25 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(19).png" alt="Gesamtdarstellung 25" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 26 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(20).png" alt="Gesamtdarstellung 26" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 27 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(21).png" alt="Gesamtdarstellung 27" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 28 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(22).png" alt="Gesamtdarstellung 28" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 29 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(23).png" alt="Gesamtdarstellung 29" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 30 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(24).png" alt="Gesamtdarstellung 30" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 31 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(25).png" alt="Gesamtdarstellung 31" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 32 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(26).png" alt="Gesamtdarstellung 32" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 33 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(27).png" alt="Gesamtdarstellung 33" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 34 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(28).png" alt="Gesamtdarstellung 34" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 35 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(29).png" alt="Gesamtdarstellung 35" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 36 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(30).png" alt="Gesamtdarstellung 36" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 37 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(31).png" alt="Gesamtdarstellung 37" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 38 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(32).png" alt="Gesamtdarstellung 38" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 39 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(33).png" alt="Gesamtdarstellung 39" loading="lazy" decoding="async"></button>
-<button class="tile" type="button" aria-label="Gesamtdarstellung 40 auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(34).png" alt="Gesamtdarstellung 40" loading="lazy" decoding="async"></button></div></div></section>
-<section class="panel" id="videos"><h2>Videos</h2><div class="media-cards videos"><article class="media-entry media-player-card" data-kind="video" data-key="humanoide.videos.fortbewegung"><h3>Fortbewegung</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-<article class="media-entry media-player-card" data-kind="video" data-key="humanoide.videos.verhalten"><h3>Verhalten</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-<article class="media-entry media-player-card" data-kind="video" data-key="humanoide.videos.mimik"><h3>Mimik &amp; Ausdruck</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-</div></section>
+
 <section class="panel asset-catalog" id="assetverkauf" data-asset-catalog="humanoide"><h2>Digitale Assets</h2><p role="status">Produktübersicht wird geladen …</p></section>
-<section class="panel" id="audio"><h2>Audio</h2><div class="media-cards audio"><article class="media-entry media-player-card" data-kind="audio" data-key="humanoide.audio.kommunikation"><h3>Kommunikation</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-<article class="media-entry media-player-card" data-kind="audio" data-key="humanoide.audio.koerpergeraeusche"><h3>Körpergeräusche</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-<article class="media-entry media-player-card" data-kind="audio" data-key="humanoide.audio.hintergrundmusik"><h3>Hintergrundmusik</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-<article class="media-entry media-player-card" data-kind="audio" data-key="humanoide.audio.kulturelle_musik"><h3>Kulturelle Musik</h3><p class="media-status" role="status">Medien werden geladen …</p></article></div></section>
+
 <section class="panel model" id="ansicht" data-turntable="humanoide.rundum" data-model="humanoide.modell"><div><h2>360°-Modellansicht</h2><p class="media-status" role="status">Modellansicht in Vorbereitung.</p></div><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Humanoide/Unterseiten/Medien/humanoiden%20(1080%20x%201620%20px)(1).png" alt="Statische Vorschau eines Humanoiden" decoding="async"></section>
 </div>
-<dialog aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Motiv">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Motiv">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>
+
 </div></main></body></html>

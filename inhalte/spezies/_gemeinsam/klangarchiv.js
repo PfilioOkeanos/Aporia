@@ -18,7 +18,7 @@ async function mountKlangarchiv(wurzel) {
     // erscheinen ebenfalls – neue Klänge brauchen dann nur einen Eintrag in medien.json, keinen Seitenumbau.
     try {
         const block = await getAporiaMedia(basis);
-        const bekannt = new Set(kategorien.map(([k]) => k));
+        const bekannt = new Set([...kategorien.map(([k]) => k), ...(wurzel.dataset.ohne ?? "").split(" ")]);   // data-ohne: Musik, die auf der Schallplatte liegt
         const nameAus = (k) => k.replace(/^musik_/, "").replace(/_+/g, " ").replace(/(^|\s)\S/g, (c) => c.toLocaleUpperCase("de"));
         for (const [k, v] of Object.entries(block ?? {})) if (!bekannt.has(k) && Array.isArray(v?.items) && v.items.length) kategorien.push([k, nameAus(k)]);
     } catch { /* ohne medien.json bleibt es bei den Kategorien aus dem Markup */ }
@@ -142,8 +142,9 @@ async function mountKlangarchiv(wurzel) {
 
     // Direktsprung über #klang-<kategorie>
     const ziel = location.hash.match(/^#klang-(.+)$/);
-    if (ziel) {
-        chips.querySelector(`[data-kategorie="${CSS.escape(ziel[1])}"]`)?.click();
+    const zielChip = ziel && chips.querySelector(`[data-kategorie="${CSS.escape(ziel[1])}"]`);
+    if (zielChip) {
+        zielChip.click();
         wurzel.closest("section")?.scrollIntoView({ block: "start" });
     }
     filtern();

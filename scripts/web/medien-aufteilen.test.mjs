@@ -60,3 +60,27 @@ test("kopiert den Medienkatalog zu Aporia-Medien und behält ihn auf Aporia", ()
         fs.rmSync(root, { recursive: true, force: true });
     }
 });
+
+test("nimmt Bilder mit, die nur in medien-daten.js stehen", () => {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "aporia-medien-test-"));
+    const site = path.join(root, "site");
+    const medien = path.join(root, "medien");
+    const ordner = "inhalte/spezies/Gruppe/Probe/Unterseiten/Medien";
+    const bild = "assets/bilder/Alle Spezies+Übersicht/Gruppe/Probe/bild eins.webp";
+    for (const [datei, inhalt] of [
+        [`${ordner}/medien.html`, "<!doctype html><script type=\"module\" src=\"medien.js\"></script>"],
+        [`${ordner}/medien-daten.js`, `export default { bilder: [{ src:\n"../../../../../../${encodeURI(bild)}"\n}] };`],
+        [bild, "bild"],
+        ["inhalte/medien/medien.json", JSON.stringify({ version: 1, media: {} })],
+    ]) {
+        fs.mkdirSync(path.dirname(path.join(site, datei)), { recursive: true });
+        fs.writeFileSync(path.join(site, datei), inhalt);
+    }
+    try {
+        medienAufteilen({ ziel: site, medienZiel: medien, basis: "/Aporia/", medienBasis: "/Aporia-Medien/" });
+        assert.equal(fs.existsSync(path.join(medien, bild)), true);
+        assert.equal(fs.existsSync(path.join(medien, ordner, "medien-daten.js")), true);
+    } finally {
+        fs.rmSync(root, { recursive: true, force: true });
+    }
+});

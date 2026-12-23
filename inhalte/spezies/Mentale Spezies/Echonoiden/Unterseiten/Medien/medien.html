@@ -9,10 +9,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../echonoiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="echonoiden ec-medien" data-page="spezies-mental-5-medien" data-section="spezies">
@@ -43,135 +43,45 @@
                 <a href="../Technologien/technologien.html" data-route="spezies-mental-5-technologien"><span aria-hidden="true">⚙</span>Technologien</a>
                 <a href="medien.html" data-route="spezies-mental-5-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="ec-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="klangarchiv" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#klangarchiv">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="ec-layout">
                 <div class="ec-inhalt">
-                    <nav class="ec-panel ec-block ec-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>24 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>0 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="ec-panel ec-block ec-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="ec-h2" id="bilder-titel"><span class="ec-icon" aria-hidden="true">▣</span>Bildgalerie <small>24 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Echonoiden">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (24)</button><button type="button" data-filter="Lebensbilder" aria-pressed="false">Lebensbilder (6)</button><button type="button" data-filter="Veyruna" aria-pressed="false">Veyruna (10)</button><button type="button" data-filter="Dossiertafeln" aria-pressed="false">Dossiertafeln (6)</button><button type="button" data-filter="Exosuit- und Designstudien" aria-pressed="false">Exosuit- und Designstudien (2)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Lebensbilder" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Durchscheinender Echonoid in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/gesamtdarstellung/A%20photo%20of%20an%20extraterrestial%20animal%20looking%20like%20combination%20of%20a%20translusent%20s%20-%20SeaArt%20AI.jpg" alt="Durchscheinender Echonoid" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Durchscheinender Echonoid</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensbilder" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Echonoid im Küstenwald in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/entwicklungsstadien/Echonoid_ent_A1.png" alt="Echonoid im Küstenwald" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Echonoid im Küstenwald</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensbilder" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Lauschender Echonoid in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/entwicklungsstadien/Echonoid_ent_A2.png" alt="Lauschender Echonoid" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Lauschender Echonoid</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensbilder" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Echonoid mit geöffneten Resonanzlappen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/entwicklungsstadien/Echonoid_ent_A3.png" alt="Echonoid mit geöffneten Resonanzlappen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Echonoid mit geöffneten Resonanzlappen</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensbilder" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Echonoid auf der Felskante in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/entwicklungsstadien/Echonoid_ent_A4.png" alt="Echonoid auf der Felskante" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Echonoid auf der Felskante</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Lebensbilder" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Echonoid im Sprühregen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/entwicklungsstadien/Echonoid_ent_A5.png" alt="Echonoid im Sprühregen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Echonoid im Sprühregen</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Veyruna" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EC-R02-H01_Echonoiden_Mirael-Boegen.webp in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/Heimatplanet/EC-R02-H01_Echonoiden_Mirael-Boegen.webp" alt="EC-R02-H01_Echonoiden_Mirael-Boegen.webp" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EC-R02-H01_Echonoiden_Mirael-Boegen.webp</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Veyruna" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EC-R02-H02_Echonoiden_Ihsarek-Spalten.webp in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/Heimatplanet/EC-R02-H02_Echonoiden_Ihsarek-Spalten.webp" alt="EC-R02-H02_Echonoiden_Ihsarek-Spalten.webp" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EC-R02-H02_Echonoiden_Ihsarek-Spalten.webp</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Veyruna" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EC-R02-H03_Echonoiden_Norrat-Becken.webp in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/Heimatplanet/EC-R02-H03_Echonoiden_Norrat-Becken.webp" alt="EC-R02-H03_Echonoiden_Norrat-Becken.webp" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EC-R02-H03_Echonoiden_Norrat-Becken.webp</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Veyruna" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EC-R02-H04_Echonoiden_Talarkueste.webp in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/Heimatplanet/EC-R02-H04_Echonoiden_Talarkueste.webp" alt="EC-R02-H04_Echonoiden_Talarkueste.webp" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EC-R02-H04_Echonoiden_Talarkueste.webp</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Veyruna" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EC-R02-H05_Echonoiden_Khavyr-Hochlaender.webp in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/Heimatplanet/EC-R02-H05_Echonoiden_Khavyr-Hochlaender.webp" alt="EC-R02-H05_Echonoiden_Khavyr-Hochlaender.webp" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EC-R02-H05_Echonoiden_Khavyr-Hochlaender.webp</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Veyruna" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Talarküste im Abendlicht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/Heimatplanet/Echonoiden_welt-A1.png" alt="Talarküste im Abendlicht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Talarküste im Abendlicht</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Veyruna" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Küstenhöhlen der Mirael-Bögen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/Heimatplanet/Echonoiden_welt-A2.png" alt="Küstenhöhlen der Mirael-Bögen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Küstenhöhlen der Mirael-Bögen</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Veyruna" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Vulkanische Inselbögen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/Heimatplanet/Echonoiden_welt-A3.png" alt="Vulkanische Inselbögen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Vulkanische Inselbögen</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Veyruna" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Gezeitenbecken in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/Heimatplanet/Echonoiden_welt-A4.png" alt="Gezeitenbecken" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Gezeitenbecken</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Veyruna" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Ihsarek-Spalten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/Heimatplanet/Echonoiden_welt-A5.png" alt="Ihsarek-Spalten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Ihsarek-Spalten</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Resonanz-Dossiertafel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/gesamtdarstellung/Echonoiden_%20Resonanz-Spezies-Dossier-3.png" alt="Resonanz-Dossiertafel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Resonanz-Dossiertafel</strong><span>Dossiertafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dossiertafel der Resonanzreichen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/gesamtdarstellung/Echonoiden_%20Spezies-Dossier%20der%20Resonanzreichen-2.png" alt="Dossiertafel der Resonanzreichen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dossiertafel der Resonanzreichen</strong><span>Dossiertafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dossiertafel in Resonanzfarben in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/gesamtdarstellung/Echonoiden-Speziesdossier%20in%20Resonanzfarben-1.png" alt="Dossiertafel in Resonanzfarben" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dossiertafel in Resonanzfarben</strong><span>Dossiertafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biologische Designvarianten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/entwicklungsstadien/ECHONOIDE_%20Biologische%20Design-Varianten-3.png" alt="Biologische Designvarianten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biologische Designvarianten</strong><span>Dossiertafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Designvarianten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/entwicklungsstadien/Echonoiden%20%E2%80%93%20Designvarianten-2.png" alt="Designvarianten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Designvarianten</strong><span>Dossiertafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Dossiertafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Spezies-Dossier in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/entwicklungsstadien/Echonoiden-Spezies-Dossier-5.png" alt="Spezies-Dossier" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Spezies-Dossier</strong><span>Dossiertafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Exosuit- und Designstudien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Futuristisches Designblatt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/entwicklungsstadien/Echonoiden_%20Futuristisches%20Humanoid-Designblatt-4.png" alt="Futuristisches Designblatt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Futuristisches Designblatt</strong><span>Technische Designstudie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Exosuit- und Designstudien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dossier und Exosuit-Studien in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Echonoiden/entwicklungsstadien/Echonoiden_%20Spezies-Dossier%20und%20Exosuit-Studien-1.png" alt="Dossier und Exosuit-Studien" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dossier und Exosuit-Studien</strong><span>Technische Designstudie</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
-                    <section class="ec-panel ec-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="ec-h2" id="klang-titel"><span class="ec-icon" aria-hidden="true">♪</span>Klangarchiv <small>0 Klänge in 0 Kategorien</small></h2>
-                        <div data-klangarchiv="echonoiden.audio" data-kategorien='[]'></div>
-                    </section>
-                    <section class="ec-panel ec-block ec-medien-bereich" id="bewegtbild"><h2 class="ec-h2"><span class="ec-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="ec-medien-zwei">
-                            <article class="ec-panel media-player-card" data-kind="video" data-key="echonoiden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="ec-panel media-player-card" data-kind="video" data-key="echonoiden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+
                     <section class="ec-panel ec-block ec-medien-bereich" id="ansicht"><h2 class="ec-h2"><span class="ec-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         
@@ -196,10 +106,9 @@
                     <p class="ec-kicker">Kapitel</p>
                     <button type="button" class="ec-klappen" data-ec-klappen aria-pressed="false">Alle aufklappen</button>
                     <a href="#bilder"><span class="ec-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="ec-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="ec-nr">03</span>Video</a>
-                    <a href="#ansicht"><span class="ec-nr">04</span>3D und 360°</a>
-                    <a href="#assetverkauf"><span class="ec-nr">05</span>Digitale Assets</a>
+                    <a href="#klangarchiv"><span class="ec-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="ec-nr">03</span>3D und 360°</a>
+                    <a href="#assetverkauf"><span class="ec-nr">04</span>Digitale Assets</a>
                 </nav>
             </div>
             <dialog class="ec-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

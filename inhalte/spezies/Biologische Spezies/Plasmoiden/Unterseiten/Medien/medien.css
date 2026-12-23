@@ -9,3 +9,15 @@
 .pl-medien .media-status, .pl-medien .asset-catalog [role="status"] { color: var(--pl-leise); font-style: italic; font-size: .88rem; }
 .pl-medien-modell { border: 1px solid var(--pl-linie); border-radius: 12px; max-height: 30rem; }
 .pl-medien :is(video, audio) { width: 100%; }
+
+/* Medienvorlage:anfang · Farben der Plasmoiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #533e90;
+    --nacht: #19142b;
+    --tisch: #8ccdda;
+    --tinte: #07191c;
+    --akzent: #8ce8f9;
+    --etikett: #6fcbdb;
+    --zier: var(--pl-serif);
+}
+/* Medienvorlage:ende */

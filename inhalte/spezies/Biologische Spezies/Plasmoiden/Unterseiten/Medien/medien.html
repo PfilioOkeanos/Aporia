@@ -9,9 +9,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../plasmoiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="plasmoiden pl-medien" data-page="spezies-biological-10-medien" data-section="spezies">
@@ -41,115 +42,51 @@
                 <a href="../../Forschung/forschung.html" data-route="spezies-biological-10-forschung"><span aria-hidden="true">⚗</span>Forschung</a>
                 <a href="medien.html" data-route="spezies-biological-10-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="pl-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="musik" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#musik">Musik</a><a href="#bilder">Bilder</a><a href="#audio">Klänge</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="pl-layout">
                 <div class="pl-inhalt">
-                    <section class="pl-panel pl-block pl-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="pl-h2" id="bilder-titel">Bildgalerie <small>21 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Plasmoiden">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (21)</button><button type="button" data-filter="Designtafel" aria-pressed="false">Designtafel (1)</button><button type="button" data-filter="Konzepttafeln" aria-pressed="false">Konzepttafeln (16)</button><button type="button" data-filter="Piratenentwürfe" aria-pressed="false">Piratenentwürfe (4)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Designtafel" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Designtafel „Form im Fluss“ in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/Designs/Plasmoiden%20%E2%80%93%20Form%20im%20Fluss.png" alt="Designtafel „Form im Fluss“" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Designtafel „Form im Fluss“</strong><span>Designtafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter.png" alt="Konzepttafel 1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 1</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%281%29.png" alt="Konzepttafel 2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 2</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 3 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%282%29.png" alt="Konzepttafel 3" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 3</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 4 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%283%29.png" alt="Konzepttafel 4" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 4</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 5 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%284%29.png" alt="Konzepttafel 5" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 5</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 6 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%285%29.png" alt="Konzepttafel 6" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 6</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 7 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%286%29.png" alt="Konzepttafel 7" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 7</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 8 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%287%29.png" alt="Konzepttafel 8" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 8</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 9 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%288%29.png" alt="Konzepttafel 9" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 9</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 10 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%289%29.png" alt="Konzepttafel 10" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 10</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 11 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%2810%29.png" alt="Konzepttafel 11" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 11</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 12 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%2811%29.png" alt="Konzepttafel 12" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 12</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 13 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%2812%29.png" alt="Konzepttafel 13" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 13</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 14 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%2813%29.png" alt="Konzepttafel 14" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 14</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 15 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%2814%29.png" alt="Konzepttafel 15" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 15</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Konzepttafeln" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Konzepttafel 16 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_design_charactercharacter%2815%29.png" alt="Konzepttafel 16" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Konzepttafel 16</strong><span>Konzepttafeln</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Piratenentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Piratenentwurf 1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_designPirat_charactercharacter.png" alt="Piratenentwurf 1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Piratenentwurf 1</strong><span>Piratenentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Piratenentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Piratenentwurf 2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_designPirat_charactercharacter%281%29.png" alt="Piratenentwurf 2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Piratenentwurf 2</strong><span>Piratenentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Piratenentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Piratenentwurf 3 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_designPirat_charactercharacter%282%29.png" alt="Piratenentwurf 3" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Piratenentwurf 3</strong><span>Piratenentwürfe</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Piratenentwürfe" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Piratenentwurf 4 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/gesamtdarstellung/Plasmoiden_designPirat_charactercharacter%283%29.png" alt="Piratenentwurf 4" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Piratenentwurf 4</strong><span>Piratenentwürfe</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
+                    
                     <section class="pl-panel pl-block pl-medien-bereich" id="audio"><h2 class="pl-h2">Audio</h2>
                         <article class="pl-panel media-player-card" data-kind="audio" data-key="plasmoiden.audio.kommunikation"><h3>Kommunikation</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
                         <article class="pl-panel media-player-card" data-kind="audio" data-key="plasmoiden.audio.koerpergeraeusche"><h3>Körpergeräusche</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        <article class="pl-panel media-player-card" data-kind="audio" data-key="plasmoiden.audio.hintergrundmusik"><h3>Hintergrundmusik</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
+                        
                     </section>
-                    <section class="pl-panel pl-block pl-medien-bereich" id="bewegtbild"><h2 class="pl-h2">Animationen und Video</h2>
-                        <article class="pl-panel media-player-card" data-kind="video" data-key="plasmoiden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        <article class="pl-panel media-player-card" data-kind="video" data-key="plasmoiden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                    </section>
+                    
                     <section class="pl-panel pl-block pl-medien-bereich" id="ansicht" data-turntable="plasmoiden.rundum" data-model="plasmoiden.modell"><h2 class="pl-h2">3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         <span class="pl-ausschnitt pl-medien-modell" style="--x:0;--y:0.33;--w:0.485;--h:0.6"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Plasmoiden/Designs/Plasmoiden%20%E2%80%93%20Form%20im%20Fluss.png" alt="Plasmoid aus der Designtafel „Form im Fluss“" loading="lazy" decoding="async"></span>
@@ -171,9 +108,9 @@
                 <nav class="pl-panel pl-sprung" data-pl-sprung aria-label="Kapitel dieser Seite">
                     <p class="pl-kicker">Kapitel</p>
                     <button type="button" class="pl-klappen" data-pl-klappen aria-pressed="false">Alle aufklappen</button>
-                    <a href="#bilder"><span class="pl-nr">01</span>Bildgalerie</a>
-                    <a href="#audio"><span class="pl-nr">02</span>Audio</a>
-                    <a href="#bewegtbild"><span class="pl-nr">03</span>Animationen und Video</a>
+                    <a href="#musik"><span class="pl-nr">01</span>Musik</a>
+                    <a href="#bilder"><span class="pl-nr">02</span>Bildgalerie</a>
+                    <a href="#audio"><span class="pl-nr">03</span>Audio</a>
                     <a href="#ansicht"><span class="pl-nr">04</span>3D-Modelle und 360°-Ansicht</a>
                     <a href="#assetverkauf"><span class="pl-nr">05</span>Digitale Assets</a>
                 </nav>

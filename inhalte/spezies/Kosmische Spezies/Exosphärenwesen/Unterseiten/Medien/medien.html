@@ -9,10 +9,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../exospharenwesen-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="exospharenwesen st-medien" data-page="spezies-cosmic-8-medien" data-section="spezies">
@@ -43,235 +43,45 @@
                 <a href="../Technologien/technologien.html" data-route="spezies-cosmic-8-technologien"><span aria-hidden="true">⚙</span>Technologien</a>
                 <a href="medien.html" data-route="spezies-cosmic-8-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="st-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="klangarchiv" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#klangarchiv">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="st-layout">
                 <div class="st-inhalt">
-                    <nav class="st-panel st-block st-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>49 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>0 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="st-panel st-block st-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="st-h2" id="bilder-titel"><span class="st-icon" aria-hidden="true">▣</span>Bildgalerie <small>49 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Exosphärenwesen">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (49)</button><button type="button" data-filter="Gesamtdarstellung" aria-pressed="false">Gesamtdarstellung (11)</button><button type="button" data-filter="Forschung" aria-pressed="false">Forschung (7)</button><button type="button" data-filter="Heimatplanet" aria-pressed="false">Heimatplanet (7)</button><button type="button" data-filter="Technologie" aria-pressed="false">Technologie (24)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-G01 Exosphaerenwesen Membranverband Ursprung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/gesamtdarstellung/EX-G01_Exosphaerenwesen_Membranverband_Ursprung.webp" alt="EX-G01 Exosphaerenwesen Membranverband Ursprung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-G01 Exosphaerenwesen Membranverband Ursprung</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-G02 Exosphaerenwesen Keimkoerper in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/gesamtdarstellung/EX-G02_Exosphaerenwesen_Keimkoerper.webp" alt="EX-G02 Exosphaerenwesen Keimkoerper" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-G02 Exosphaerenwesen Keimkoerper</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-G03 Exosphaerenwesen Erste Sammelfaecher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/gesamtdarstellung/EX-G03_Exosphaerenwesen_Erste_Sammelfaecher.webp" alt="EX-G03 Exosphaerenwesen Erste Sammelfaecher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-G03 Exosphaerenwesen Erste Sammelfaecher</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-G04 Exosphaerenwesen Jungphase in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/gesamtdarstellung/EX-G04_Exosphaerenwesen_Jungphase.webp" alt="EX-G04 Exosphaerenwesen Jungphase" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-G04 Exosphaerenwesen Jungphase</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-G05 Exosphaerenwesen Reifephase Membranfaecher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/gesamtdarstellung/EX-G05_Exosphaerenwesen_Reifephase_Membranfaecher.webp" alt="EX-G05 Exosphaerenwesen Reifephase Membranfaecher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-G05 Exosphaerenwesen Reifephase Membranfaecher</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-G06 Exosphaerenwesen Spaetes Wachstum in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/gesamtdarstellung/EX-G06_Exosphaerenwesen_Spaetes_Wachstum.webp" alt="EX-G06 Exosphaerenwesen Spaetes Wachstum" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-G06 Exosphaerenwesen Spaetes Wachstum</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-G07 Exosphaerenwesen Hochform Ladungssaum Chronist in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/gesamtdarstellung/EX-G07_Exosphaerenwesen_Hochform_Ladungssaum_Chronist.webp" alt="EX-G07 Exosphaerenwesen Hochform Ladungssaum Chronist" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-G07 Exosphaerenwesen Hochform Ladungssaum Chronist</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-F01 Exosphaerenwesen Exobasenobservatorium in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Forschung/EX-F01_Exosphaerenwesen_Exobasenobservatorium.webp" alt="EX-F01 Exosphaerenwesen Exobasenobservatorium" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-F01 Exosphaerenwesen Exobasenobservatorium</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-F02 Exosphaerenwesen Membrankulturlabor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Forschung/EX-F02_Exosphaerenwesen_Membrankulturlabor.webp" alt="EX-F02 Exosphaerenwesen Membrankulturlabor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-F02 Exosphaerenwesen Membrankulturlabor</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-F03 Exosphaerenwesen Elektrodynamische Versuchsstation in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Forschung/EX-F03_Exosphaerenwesen_Elektrodynamische_Versuchsstation.webp" alt="EX-F03 Exosphaerenwesen Elektrodynamische Versuchsstation" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-F03 Exosphaerenwesen Elektrodynamische Versuchsstation</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-F04 Exosphaerenwesen Spurengas Analysestation in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Forschung/EX-F04_Exosphaerenwesen_Spurengas_Analysestation.webp" alt="EX-F04 Exosphaerenwesen Spurengas Analysestation" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-F04 Exosphaerenwesen Spurengas Analysestation</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-F05 Exosphaerenwesen Keimkoerper Entwicklungsstation in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Forschung/EX-F05_Exosphaerenwesen_Keimkoerper_Entwicklungsstation.webp" alt="EX-F05 Exosphaerenwesen Keimkoerper Entwicklungsstation" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-F05 Exosphaerenwesen Keimkoerper Entwicklungsstation</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-F06 Exosphaerenwesen Grenzschicht Simulator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Forschung/EX-F06_Exosphaerenwesen_Grenzschicht_Simulator.webp" alt="EX-F06 Exosphaerenwesen Grenzschicht Simulator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-F06 Exosphaerenwesen Grenzschicht Simulator</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-F07 Exosphaerenwesen Biologisches Signalarchiv in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Forschung/EX-F07_Exosphaerenwesen_Biologisches_Signalarchiv.webp" alt="EX-F07 Exosphaerenwesen Biologisches Signalarchiv" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-F07 Exosphaerenwesen Biologisches Signalarchiv</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Exosphärenwesen designA1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/gesamtdarstellung/Exosph%C3%A4renwesen_designA1.png" alt="Exosphärenwesen designA1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Exosphärenwesen designA1</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Exosphärenwesen designA1(1) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/gesamtdarstellung/Exosph%C3%A4renwesen_designA1%281%29.png" alt="Exosphärenwesen designA1(1)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Exosphärenwesen designA1(1)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Exosphärenwesen designA1(2) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/gesamtdarstellung/Exosph%C3%A4renwesen_designA1%282%29.png" alt="Exosphärenwesen designA1(2)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Exosphärenwesen designA1(2)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Exosphärenwesen designA1(3) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/gesamtdarstellung/Exosph%C3%A4renwesen_designA1%283%29.png" alt="Exosphärenwesen designA1(3)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Exosphärenwesen designA1(3)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-H01 Exosphaerenwesen Teilchensaum in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Heimatplanet/EX-H01_Exosphaerenwesen_Teilchensaum.webp" alt="EX-H01 Exosphaerenwesen Teilchensaum" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-H01 Exosphaerenwesen Teilchensaum</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-H02 Exosphaerenwesen Ladungskorridor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Heimatplanet/EX-H02_Exosphaerenwesen_Ladungskorridor.webp" alt="EX-H02 Exosphaerenwesen Ladungskorridor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-H02 Exosphaerenwesen Ladungskorridor</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-H03 Exosphaerenwesen Lichtkante in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Heimatplanet/EX-H03_Exosphaerenwesen_Lichtkante.webp" alt="EX-H03 Exosphaerenwesen Lichtkante" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-H03 Exosphaerenwesen Lichtkante</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-H04 Exosphaerenwesen Auroraler Rand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Heimatplanet/EX-H04_Exosphaerenwesen_Auroraler_Rand.webp" alt="EX-H04 Exosphaerenwesen Auroraler Rand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-H04 Exosphaerenwesen Auroraler Rand</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-H05 Exosphaerenwesen Staubfangzone in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Heimatplanet/EX-H05_Exosphaerenwesen_Staubfangzone.webp" alt="EX-H05 Exosphaerenwesen Staubfangzone" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-H05 Exosphaerenwesen Staubfangzone</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-H06 Exosphaerenwesen Ruhesaum in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Heimatplanet/EX-H06_Exosphaerenwesen_Ruhesaum.webp" alt="EX-H06 Exosphaerenwesen Ruhesaum" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-H06 Exosphaerenwesen Ruhesaum</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-H07 Exosphaerenwesen Keimzone in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Heimatplanet/EX-H07_Exosphaerenwesen_Keimzone.webp" alt="EX-H07 Exosphaerenwesen Keimzone" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-H07 Exosphaerenwesen Keimzone</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T01 Exosphaerenwesen Exosphaerenkollektor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T01_Exosphaerenwesen_Exosphaerenkollektor.webp" alt="EX-T01 Exosphaerenwesen Exosphaerenkollektor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T01 Exosphaerenwesen Exosphaerenkollektor</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T02 Exosphaerenwesen Ionensortieranlage in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T02_Exosphaerenwesen_Ionensortieranlage.webp" alt="EX-T02 Exosphaerenwesen Ionensortieranlage" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T02 Exosphaerenwesen Ionensortieranlage</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T03 Exosphaerenwesen Mikrostaubfaenger in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T03_Exosphaerenwesen_Mikrostaubfaenger.webp" alt="EX-T03 Exosphaerenwesen Mikrostaubfaenger" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T03 Exosphaerenwesen Mikrostaubfaenger</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T04 Exosphaerenwesen Spurengasverdichter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T04_Exosphaerenwesen_Spurengasverdichter.webp" alt="EX-T04 Exosphaerenwesen Spurengasverdichter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T04 Exosphaerenwesen Spurengasverdichter</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T05 Exosphaerenwesen Elektrodynamischer Bahnsegler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T05_Exosphaerenwesen_Elektrodynamischer_Bahnsegler.webp" alt="EX-T05 Exosphaerenwesen Elektrodynamischer Bahnsegler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T05 Exosphaerenwesen Elektrodynamischer Bahnsegler</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T06 Exosphaerenwesen Exobasen-Navigationskranz in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T06_Exosphaerenwesen_Exobasen-Navigationskranz.webp" alt="EX-T06 Exosphaerenwesen Exobasen-Navigationskranz" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T06 Exosphaerenwesen Exobasen-Navigationskranz</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T07 Exosphaerenwesen Ladungskorridor-Markierer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T07_Exosphaerenwesen_Ladungskorridor-Markierer.webp" alt="EX-T07 Exosphaerenwesen Ladungskorridor-Markierer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T07 Exosphaerenwesen Ladungskorridor-Markierer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T08 Exosphaerenwesen Sanftfang-Schlepprahmen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T08_Exosphaerenwesen_Sanftfang-Schlepprahmen.webp" alt="EX-T08 Exosphaerenwesen Sanftfang-Schlepprahmen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T08 Exosphaerenwesen Sanftfang-Schlepprahmen</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T09 Exosphaerenwesen Exosphaeren-Entladungsableiter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T09_Exosphaerenwesen_Exosphaeren-Entladungsableiter.webp" alt="EX-T09 Exosphaerenwesen Exosphaeren-Entladungsableiter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T09 Exosphaerenwesen Exosphaeren-Entladungsableiter</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T10 Exosphaerenwesen Membran-Schutzschirm in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T10_Exosphaerenwesen_Membran-Schutzschirm.webp" alt="EX-T10 Exosphaerenwesen Membran-Schutzschirm" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T10 Exosphaerenwesen Membran-Schutzschirm</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T11 Exosphaerenwesen Mikroeinschlag-Warnnetz in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T11_Exosphaerenwesen_Mikroeinschlag-Warnnetz.webp" alt="EX-T11 Exosphaerenwesen Mikroeinschlag-Warnnetz" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T11 Exosphaerenwesen Mikroeinschlag-Warnnetz</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T12 Exosphaerenwesen Strahlungs-Lamellenschild in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T12_Exosphaerenwesen_Strahlungs-Lamellenschild.webp" alt="EX-T12 Exosphaerenwesen Strahlungs-Lamellenschild" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T12 Exosphaerenwesen Strahlungs-Lamellenschild</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T13 Exosphaerenwesen Photomembran-Energiefaecher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T13_Exosphaerenwesen_Photomembran-Energiefaecher.webp" alt="EX-T13 Exosphaerenwesen Photomembran-Energiefaecher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T13 Exosphaerenwesen Photomembran-Energiefaecher</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T14 Exosphaerenwesen Nachtseiten-Energiespeicher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T14_Exosphaerenwesen_Nachtseiten-Energiespeicher.webp" alt="EX-T14 Exosphaerenwesen Nachtseiten-Energiespeicher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T14 Exosphaerenwesen Nachtseiten-Energiespeicher</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T15 Exosphaerenwesen Biologischer Membranweber in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T15_Exosphaerenwesen_Biologischer_Membranweber.webp" alt="EX-T15 Exosphaerenwesen Biologischer Membranweber" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T15 Exosphaerenwesen Biologischer Membranweber</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T16 Exosphaerenwesen Faser-Regenerationskammer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T16_Exosphaerenwesen_Faser-Regenerationskammer.webp" alt="EX-T16 Exosphaerenwesen Faser-Regenerationskammer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T16 Exosphaerenwesen Faser-Regenerationskammer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T17 Exosphaerenwesen Exosphaeren-Tomograf in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T17_Exosphaerenwesen_Exosphaeren-Tomograf.webp" alt="EX-T17 Exosphaerenwesen Exosphaeren-Tomograf" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T17 Exosphaerenwesen Exosphaeren-Tomograf</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T18 Exosphaerenwesen Atmosphaerenverlust-Monitor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T18_Exosphaerenwesen_Atmosphaerenverlust-Monitor.webp" alt="EX-T18 Exosphaerenwesen Atmosphaerenverlust-Monitor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T18 Exosphaerenwesen Atmosphaerenverlust-Monitor</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T19 Exosphaerenwesen Bioelektrischer Signaldolmetscher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T19_Exosphaerenwesen_Bioelektrischer_Signaldolmetscher.webp" alt="EX-T19 Exosphaerenwesen Bioelektrischer Signaldolmetscher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T19 Exosphaerenwesen Bioelektrischer Signaldolmetscher</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T20 Exosphaerenwesen Exobasen-Umweltprobennehmer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T20_Exosphaerenwesen_Exobasen-Umweltprobennehmer.webp" alt="EX-T20 Exosphaerenwesen Exobasen-Umweltprobennehmer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T20 Exosphaerenwesen Exobasen-Umweltprobennehmer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T21 Exosphaerenwesen Exosphaerische Forschungsplattform in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T21_Exosphaerenwesen_Exosphaerische_Forschungsplattform.webp" alt="EX-T21 Exosphaerenwesen Exosphaerische Forschungsplattform" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T21 Exosphaerenwesen Exosphaerische Forschungsplattform</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T22 Exosphaerenwesen Keimkoerper-Schutzwiege in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T22_Exosphaerenwesen_Keimkoerper-Schutzwiege.webp" alt="EX-T22 Exosphaerenwesen Keimkoerper-Schutzwiege" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T22 Exosphaerenwesen Keimkoerper-Schutzwiege</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T23 Exosphaerenwesen Grenzschicht-Transferstation in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T23_Exosphaerenwesen_Grenzschicht-Transferstation.webp" alt="EX-T23 Exosphaerenwesen Grenzschicht-Transferstation" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T23 Exosphaerenwesen Grenzschicht-Transferstation</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="EX-T24 Exosphaerenwesen Atmosphaerischer Partikelstrom-Deflektor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Exosph%C3%A4renwesen/Technologie/EX-T24_Exosphaerenwesen_Atmosphaerischer_Partikelstrom-Deflektor.webp" alt="EX-T24 Exosphaerenwesen Atmosphaerischer Partikelstrom-Deflektor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>EX-T24 Exosphaerenwesen Atmosphaerischer Partikelstrom-Deflektor</strong><span>Technologie</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
-                    <section class="st-panel st-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="st-h2" id="klang-titel"><span class="st-icon" aria-hidden="true">♪</span>Klangarchiv <small>0 Klänge in 0 Kategorien</small></h2>
-                        <div data-klangarchiv="exospharenwesen.audio" data-kategorien='[]'></div>
-                    </section>
-                    <section class="st-panel st-block st-medien-bereich" id="bewegtbild"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="st-medien-zwei">
-                            <article class="st-panel media-player-card" data-kind="video" data-key="exospharenwesen.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="st-panel media-player-card" data-kind="video" data-key="exospharenwesen.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+
                     <section class="st-panel st-block st-medien-bereich" id="ansicht"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         
@@ -294,10 +104,9 @@
                     <p class="st-kicker">Kapitel</p>
                     <button type="button" class="st-klappen" data-st-klappen aria-pressed="false">Alle aufklappen</button>
                     <a href="#bilder"><span class="st-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="st-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="st-nr">03</span>Video</a>
-                    <a href="#ansicht"><span class="st-nr">04</span>3D und 360°</a>
-                    <a href="#assetverkauf"><span class="st-nr">05</span>Digitale Assets</a>
+                    <a href="#klangarchiv"><span class="st-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="st-nr">03</span>3D und 360°</a>
+                    <a href="#assetverkauf"><span class="st-nr">04</span>Digitale Assets</a>
                 </nav>
             </div>
             <dialog class="st-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

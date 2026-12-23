@@ -9,7 +9,9 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../../../inhalte/spezies/_gemeinsam/medien-player.css">
     <link rel="stylesheet" href="../../syntheten-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 <link rel="stylesheet" href="../../../../_gemeinsam/dossier-aufbau.css">
 </head>
@@ -43,126 +45,50 @@
                 <nav class="syn-panel syn-jumps" data-syn-jumps aria-label="Kapitel dieser Seite">
                     <p class="syn-kicker">Medienbereiche</p>
                     <a href="#bilder"><span class="syn-code">01</span>Bildgalerie</a>
-                    <a href="#bewegtbild"><span class="syn-code">02</span>Animationen und Video</a>
                     <a href="#audio"><span class="syn-code">03</span>Audio</a>
                     <a href="#ansicht"><span class="syn-code">04</span>3D-Modelle und 360°-Ansicht</a>
                     <a href="#assetverkauf"><span class="syn-code">05</span>Digitale Assets</a>
                 </nav>
-                <div class="syn-content">
-                    <section class="syn-panel syn-block syn-gallery" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 id="bilder-titel"><span class="syn-code">01</span>Bildgalerie</h2>
-                        <div class="syn-gallery-grid">
-                            <figure class="syn-gallery-feature">
-                                <button type="button" class="feature-open" aria-label="Motiv im Vollbild öffnen">
-                                    <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20Gen%20I_%20Konsortium-Fabrikrollen.png" alt="Syntheten Gen I · Konsortium-Fabrikrollen" decoding="async">
-                                </button>
-                                <figcaption class="syn-gallery-controls">
-                                    <button class="control" type="button" data-preview="-1" aria-label="Vorheriges Motiv">←</button>
-                                    <output aria-live="polite"></output>
-                                    <button class="control" type="button" data-preview="1" aria-label="Nächstes Motiv">→</button>
-                                </figcaption>
-                            </figure>
-                            <div class="syn-gallery-side">
-                                <div class="syn-thumbnails">
-                                    <button type="button" data-gallery-index="0" aria-label="Syntheten Gen I · Konsortium-Fabrikrollen auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20Gen%20I_%20Konsortium-Fabrikrollen.png" alt="Syntheten Gen I · Konsortium-Fabrikrollen" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="1" aria-label="APORIA Syntheten in der Fabrikhalle auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/APORIA%20Syntheten%20in%20der%20Fabrikhalle.png" alt="APORIA Syntheten in der Fabrikhalle" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="2" aria-label="Futuristische Bergbauplattform im Neonregen auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Futuristische%20Bergbauplattform%20im%20Neonregen-22.png" alt="Futuristische Bergbauplattform im Neonregen" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="3" aria-label="Futuristische Insektenmechs auf dem Minenplaneten auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Futuristische%20Insektenmechs%20auf%20dem%20Minenplaneten-1.png" alt="Futuristische Insektenmechs auf dem Minenplaneten" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="4" aria-label="Futuristischer Minenposten auf einem Alienplaneten auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Futuristischer%20Minenposten%20auf%20einem%20Alienplaneten-16.png" alt="Futuristischer Minenposten auf einem Alienplaneten" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="5" aria-label="Futuristischer Spinnenbohrer im Alienbergwerk auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Futuristischer%20Spinnenbohrer%20im%20Alienbergwerk-21.png" alt="Futuristischer Spinnenbohrer im Alienbergwerk" loading="lazy" decoding="async"></button>
-                                </div>
-                                <label>Alle 66 Bilder
-                                    <select data-gallery-select>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20Gen%20I_%20Konsortium-Fabrikrollen.png">Syntheten Gen I · Konsortium-Fabrikrollen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/APORIA%20Syntheten%20in%20der%20Fabrikhalle.png">APORIA Syntheten in der Fabrikhalle</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Futuristische%20Bergbauplattform%20im%20Neonregen-22.png">Futuristische Bergbauplattform im Neonregen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Futuristische%20Insektenmechs%20auf%20dem%20Minenplaneten-1.png">Futuristische Insektenmechs auf dem Minenplaneten</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Futuristischer%20Minenposten%20auf%20einem%20Alienplaneten-16.png">Futuristischer Minenposten auf einem Alienplaneten</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Futuristischer%20Spinnenbohrer%20im%20Alienbergwerk-21.png">Futuristischer Spinnenbohrer im Alienbergwerk</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Generation%20II_%20Ferrum-Prime-Sicherheitsdrohnen-7.png">Generation II · Ferrum-Prime-Sicherheitsdrohnen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Industrielle%20Mechs%20im%20Minenlicht-6.png">Industrielle Mechs im Minenlicht</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Insektoide%20Roboterkolonie%20im%20Bergbaukomplex-11.png">Insektoide Roboterkolonie im Bergbaukomplex</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Insektoider%20Bergbau-Mech%20auf%20Koloniewelt-26.png">Insektoider Bergbau-Mech auf Koloniewelt</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/K-PRX-07%20im%20Cyberpunk-Sturm-27.png">K-PRX-07 im Cyberpunk-Sturm</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortium%20der%20f%C3%BCnf%20Synthesen-9.png">Konsortium der fünf Synthesen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortium%20Syntheten%20im%20Wartungseinsatz-25.png">Konsortium Syntheten im Wartungseinsatz</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortium%20Syntheten_%20Industrielle%20Roboterkolonie-8.png">Konsortium Syntheten · Industrielle Roboterkolonie</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortium%20Syntheten_%20Kolonisationsflotte-20.png">Konsortium Syntheten · Kolonisationsflotte</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortium_%20Syntheseten%20auf%20Ferrum%20Prime-5.png">Konsortium · Syntheseten auf Ferrum Prime</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortium_%20Syntheten%20der%20Generation%20II-3.png">Konsortium · Syntheten der Generation II</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortium_%20Syntheten%20der%20Industrie%20II-6.png">Konsortium · Syntheten der Industrie II</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortium_%20Syntheten%20der%20Kolonie-19.png">Konsortium · Syntheten der Kolonie</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortium_%20Syntheten-Modell%C3%BCbersicht.png">Konsortium · Syntheten-Modellübersicht</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortium_%20Synth%C2%ADtenen%20in%20der%20Erzverarbeitung-14.png">Konsortium · Synthtenen in der Erzverarbeitung</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortium-Mantis%20im%20Bergbau-Einsatz-17.png">Konsortium-Mantis im Bergbau-Einsatz</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortium-Syntheten%20im%20Sturmkoloniekomplex-30.png">Konsortium-Syntheten im Sturmkoloniekomplex</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Konsortiums%20Roboter%20der%20Kolonie-24.png">Konsortiums Roboter der Kolonie</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Synthenen_%20Bergbaukolonie%20Ferrum%20Prime-15.png">Synthenen · Bergbaukolonie Ferrum Prime</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Synthesen-Generation%20II_%20Industrie-Kolonie-29.png">Synthesen-Generation II · Industrie-Kolonie</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Synthet%20M-EXC-07%20%E2%80%9ETalon%E2%80%9C%20%E2%80%93%20Industrieeinheit-18.png">Synthet M-EXC-07 „Talon“ – Industrieeinheit</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20%E2%80%93%20Kolonieaufbau%20auf%20Ferrum%20Prime-10.png">Syntheten – Kolonieaufbau auf Ferrum Prime</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20%E2%80%93%20Operationsflotte%20Gen%20II-7.png">Syntheten – Operationsflotte Gen II</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20B-17%20%E2%80%9ECarapax%E2%80%9C%20%E2%80%93%20Bergbau-Mech-12.png">Syntheten B-17 „Carapax“ – Bergbau-Mech</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20Gen%20II_%20Bergbau%20auf%20Ferrum%20Prime-5.png">Syntheten Gen II · Bergbau auf Ferrum Prime</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20Gen%20II_%20Infrastrukturkonstruktion%20auf%20Ferrum%20Prime-1.png">Syntheten Gen II · Infrastrukturkonstruktion auf Ferrum Prime</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20II_%20Kolonisationsrobotik-2.png">Syntheten II · Kolonisationsrobotik</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20II_%20Logistik%20auf%20Ferrum%20Prime-4.png">Syntheten II · Logistik auf Ferrum Prime</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20im%20Industriekoloniensturm-4.png">Syntheten im Industriekoloniensturm</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20K-7A_%20Industrieller%20Insektenmech-28.png">Syntheten K-7A · Industrieller Insektenmech</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten_%20Maschinenflotte%20f%C3%BCr%20Planetenkolonisation-2.png">Syntheten · Maschinenflotte für Planetenkolonisation</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten-Generation%20II_%20Ferrum%20Prime-3.png">Syntheten-Generation II · Ferrum Prime</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten-Spezialmodelle%20von%20Ferrum%20Prime-13.png">Syntheten-Spezialmodelle von Ferrum Prime</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten-%C3%9Cbersicht%20der%20Kolonieeinheiten-23.png">Syntheten-Übersicht der Kolonieeinheiten</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_36_16-1.png">Syntheten-Konzeptbild 1</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_36_19-2.png">Syntheten-Konzeptbild 2</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_36_23-3.png">Syntheten-Konzeptbild 3</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_36_26-4.png">Syntheten-Konzeptbild 4</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_36_29-5.png">Syntheten-Konzeptbild 5</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_36_32-6.png">Syntheten-Konzeptbild 6</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_36_36-7.png">Syntheten-Konzeptbild 7</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_36_39-8.png">Syntheten-Konzeptbild 8</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_36_42-9.png">Syntheten-Konzeptbild 9</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_36_46-10.png">Syntheten-Konzeptbild 10</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_41_01-1.png">Syntheten-Konzeptbild 11</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_41_05-2.png">Syntheten-Konzeptbild 12</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_41_08-3.png">Syntheten-Konzeptbild 13</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_41_11-4.png">Syntheten-Konzeptbild 14</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_41_14-5.png">Syntheten-Konzeptbild 15</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_41_17-6.png">Syntheten-Konzeptbild 16</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_41_20-7.png">Syntheten-Konzeptbild 17</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_41_23-8.png">Syntheten-Konzeptbild 18</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_41_26-9.png">Syntheten-Konzeptbild 19</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/ChatGPT-Bild%2020.%20Nov.%202026,%2000_41_29-10.png">Syntheten-Konzeptbild 20</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/Technologie/Maschinen/Design%20ohne%20Titel(1).png">Design ohne Titel(1)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/Technologie/Maschinen/Design%20ohne%20Titel(2).png">Design ohne Titel(2)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/Technologie/Maschinen/Design%20ohne%20Titel(3).png">Design ohne Titel(3)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/Technologie/Maschinen/Design%20ohne%20Titel.png">Design ohne Titel</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/Technologie/Maschinen/MaschineBergbau%20(1).png">MaschineBergbau (1)</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/Technologie/Maschinen/MaschineBergbau%20.png">MaschineBergbau</option>
-                                    </select>
-                                </label>
-                            </div>
-                        </div>
-                    </section>
+                <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="audio" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#audio">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="syn-content">
+                    
                     <div class="syn-media-grid">
-                        <section class="syn-panel syn-block syn-media-panel" id="bewegtbild" aria-labelledby="bewegtbild-titel">
-                            <h2 id="bewegtbild-titel"><span class="syn-code">02</span>Animationen und Video</h2>
-                        <article class="syn-panel media-player-card" data-kind="video" data-key="syntheten.videos.animationen">
-                            <h3>Animationen</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        <article class="syn-panel media-player-card" data-kind="video" data-key="syntheten.videos.videos">
-                            <h3>Videos</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        </section>
-                        <section class="syn-panel syn-block syn-media-panel" id="audio" aria-labelledby="audio-titel">
-                            <h2 id="audio-titel"><span class="syn-code">03</span>Audio</h2>
-                        <article class="syn-panel media-player-card" data-kind="audio" data-key="syntheten.audio.klaenge">
-                            <h3>Klänge und Atmosphären</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        </section>
+
                         <section class="syn-panel syn-block syn-media-panel" id="ansicht" data-turntable="syntheten.rundum" data-model="syntheten.modell" aria-labelledby="ansicht-titel">
                             <h2 id="ansicht-titel"><span class="syn-code">04</span>3D-Modelle und 360°-Ansicht</h2>
                             <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
@@ -173,15 +99,7 @@
                             <p role="status">In Vorbereitung.</p>
                         </section>
                     </div>
-                    <dialog aria-label="Bild in Großansicht">
-                        <div class="controls">
-                            <button class="control" type="button" data-step="-1" aria-label="Vorheriges Motiv">←</button>
-                            <button class="control" type="button" data-step="1" aria-label="Nächstes Motiv">→</button>
-                        </div>
-                        <form method="dialog"><button class="control">Schließen</button></form>
-                        <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Syntheten/gesamtdarstellung/gesamtdarstellung/Syntheten%20Gen%20I_%20Konsortium-Fabrikrollen.png" alt="Syntheten Gen I · Konsortium-Fabrikrollen" decoding="async">
-                        <output aria-live="polite"></output>
-                    </dialog>
+                    
                     <nav class="syn-pager" aria-label="Weitere Hauptreiter">
                         <a href="../Gameplay/gameplay.html" data-route="spezies-technological-1-gameplay">← <span class="syn-code">HR-08</span> Spielintegration</a>
                         <a href="../../hauptseite/Spezies.html" data-route="spezies-technological-1">Übersicht →</a>

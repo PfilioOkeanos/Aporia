@@ -1,3 +1,15 @@
 /* Echonoiden – Medien
    Gemeinsames Design: echonoiden-basis.css, Karussell: _gemeinsam/bilder-karussell.css, Klangarchiv: _gemeinsam/klangarchiv.css, Player: _gemeinsam/medien-player.css */
 .ec-medien-modell { max-height: 30rem; border: 1px solid var(--ec-linie); border-radius: 12px; }
+
+/* Medienvorlage:anfang · Farben der Echonoiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #0b5c56;
+    --nacht: #001e1b;
+    --tisch: #c6b4fb;
+    --tinte: #171420;
+    --akzent: #dad0fd;
+    --etikett: #c0abfe;
+    --zier: var(--ec-serif);
+}
+/* Medienvorlage:ende */

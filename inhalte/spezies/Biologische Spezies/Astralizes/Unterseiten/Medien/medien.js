@@ -1,3 +1,6 @@
-import { bewegungErlaubt } from "../../astralizes-basis.js";
-const knoepfe = [...document.querySelectorAll(".az-filter button")], werke = [...document.querySelectorAll(".az-salon-werk")];
-knoepfe.forEach((b) => b.addEventListener("click", () => { knoepfe.forEach((x) => x.setAttribute("aria-pressed", String(x === b))); werke.forEach((w) => { w.hidden = !!b.dataset.saal && w.dataset.saal !== b.dataset.saal; }); }));
+// Astralizes – Medien · Vorlage: _gemeinsam/medienseite.js · Inhalte: medien-daten.js (scripts/spezies/medienseite-einbauen.mjs)
+
+import { medienseiteZeigen } from "../../../../_gemeinsam/medienseite.js";
+import daten from "./medien-daten.js";
+
+medienseiteZeigen(daten);

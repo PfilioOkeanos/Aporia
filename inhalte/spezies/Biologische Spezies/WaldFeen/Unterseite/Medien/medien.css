@@ -45,3 +45,15 @@
 
 .hm-layout .hm-banner > img { object-position: center; filter: saturate(.78); }
 .hm-layout .media-cards.audio { grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
+
+/* Medienvorlage:anfang · Farben der WaldFeen für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #0a602d;
+    --nacht: #061e0d;
+    --tisch: #d2bf97;
+    --tinte: #1b1508;
+    --akzent: #eed49e;
+    --etikett: #d1b782;
+    --zier: Georgia, serif;
+}
+/* Medienvorlage:ende */

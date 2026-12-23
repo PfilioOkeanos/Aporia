@@ -9,11 +9,11 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../megakolonien-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
     <link rel="stylesheet" href="../../hauptseite/megakolonien-marke.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="megakolonien st-medien" data-page="spezies-gigantic-10-medien" data-section="spezies">
@@ -44,487 +44,45 @@
                 <a href="../Technologien/technologien.html" data-route="spezies-gigantic-10-technologien"><span aria-hidden="true">⚙</span>Technologien</a>
                 <a href="medien.html" data-route="spezies-gigantic-10-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="st-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="klangarchiv" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#klangarchiv">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="st-layout">
                 <div class="st-inhalt">
-                    <nav class="st-panel st-block st-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>112 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>0 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="st-panel st-block st-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="st-h2" id="bilder-titel"><span class="st-icon" aria-hidden="true">▣</span>Bildgalerie <small>112 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Megakolonien">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (112)</button><button type="button" data-filter="Gesamtdarstellung" aria-pressed="false">Gesamtdarstellung (52)</button><button type="button" data-filter="Biologie" aria-pressed="false">Biologie (4)</button><button type="button" data-filter="Entwicklungsstadien" aria-pressed="false">Entwicklungsstadien (6)</button><button type="button" data-filter="Forschung" aria-pressed="false">Forschung (20)</button><button type="button" data-filter="Heimatplanet" aria-pressed="false">Heimatplanet (10)</button><button type="button" data-filter="Technologie" aria-pressed="false">Technologie (20)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Gesamt 07 Perlmuttbecken-Kolonialkoerper in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Megakolonien_Gesamt_07_Perlmuttbecken-Kolonialkoerper.webp" alt="Megakolonien Gesamt 07 Perlmuttbecken-Kolonialkoerper" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Gesamt 07 Perlmuttbecken-Kolonialkoerper</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Anatomie 01 E10 Front in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/biologie/Megakolonien_Anatomie_01_E10_Front.webp" alt="Megakolonien Anatomie 01 E10 Front" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Anatomie 01 E10 Front</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Anatomie 02 E10 Linke Seite in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/biologie/Megakolonien_Anatomie_02_E10_Linke_Seite.webp" alt="Megakolonien Anatomie 02 E10 Linke Seite" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Anatomie 02 E10 Linke Seite</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Anatomie 03 E10 Ruecken in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/biologie/Megakolonien_Anatomie_03_E10_Ruecken.webp" alt="Megakolonien Anatomie 03 E10 Ruecken" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Anatomie 03 E10 Ruecken</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Anatomie 04 E10 Greifer Gelenk Haftflaeche in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/biologie/Megakolonien_Anatomie_04_E10_Greifer_Gelenk_Haftflaeche.webp" alt="Megakolonien Anatomie 04 E10 Greifer Gelenk Haftflaeche" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Anatomie 04 E10 Greifer Gelenk Haftflaeche</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Entwicklung 01 E01 Feuchtigkeitsgebundene Urform in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/entwicklungsstadien/Megakolonien_Entwicklung_01_E01_Feuchtigkeitsgebundene_Urform.webp" alt="Megakolonien Entwicklung 01 E01 Feuchtigkeitsgebundene Urform" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Entwicklung 01 E01 Feuchtigkeitsgebundene Urform</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Entwicklung 02 E03 Biologischer Kammerbildner in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/entwicklungsstadien/Megakolonien_Entwicklung_02_E03_Biologischer_Kammerbildner.webp" alt="Megakolonien Entwicklung 02 E03 Biologischer Kammerbildner" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Entwicklung 02 E03 Biologischer Kammerbildner</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Entwicklung 03 E05 Gemeinschaftsgewebebildner in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/entwicklungsstadien/Megakolonien_Entwicklung_03_E05_Gemeinschaftsgewebebildner.webp" alt="Megakolonien Entwicklung 03 E05 Gemeinschaftsgewebebildner" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Entwicklung 03 E05 Gemeinschaftsgewebebildner</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Entwicklung 04 E06 Differenzierter Gewebearchitekt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/entwicklungsstadien/Megakolonien_Entwicklung_04_E06_Differenzierter_Gewebearchitekt.webp" alt="Megakolonien Entwicklung 04 E06 Differenzierter Gewebearchitekt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Entwicklung 04 E06 Differenzierter Gewebearchitekt</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Entwicklung 05 E08 Protointelligenter Gestalter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/entwicklungsstadien/Megakolonien_Entwicklung_05_E08_Protointelligenter_Gestalter.webp" alt="Megakolonien Entwicklung 05 E08 Protointelligenter Gestalter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Entwicklung 05 E08 Protointelligenter Gestalter</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Entwicklung 06 E09 Intelligenter Gemeinschaftsarchitekt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/entwicklungsstadien/Megakolonien_Entwicklung_06_E09_Intelligenter_Gemeinschaftsarchitekt.webp" alt="Megakolonien Entwicklung 06 E09 Intelligenter Gemeinschaftsarchitekt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Entwicklung 06 E09 Intelligenter Gemeinschaftsarchitekt</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F01 R01 Kolonialgewebe-Differenzierungspruefstand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F01_R01_Kolonialgewebe-Differenzierungspruefstand.webp" alt="Megakolonien Forschung F01 R01 Kolonialgewebe-Differenzierungspruefstand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F01 R01 Kolonialgewebe-Differenzierungspruefstand</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F02 R01 Mehrspender-Kompatibilitaetsmatrix in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F02_R01_Mehrspender-Kompatibilitaetsmatrix.webp" alt="Megakolonien Forschung F02 R01 Mehrspender-Kompatibilitaetsmatrix" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F02 R01 Mehrspender-Kompatibilitaetsmatrix</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F03 R01 Selektiver Gewebefugen-Pruefstand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F03_R01_Selektiver_Gewebefugen-Pruefstand.webp" alt="Megakolonien Forschung F03 R01 Selektiver Gewebefugen-Pruefstand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F03 R01 Selektiver Gewebefugen-Pruefstand</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F04 R01 Mosaik-Konkurrenzobservatorium in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F04_R01_Mosaik-Konkurrenzobservatorium.webp" alt="Megakolonien Forschung F04 R01 Mosaik-Konkurrenzobservatorium" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F04 R01 Mosaik-Konkurrenzobservatorium</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F05 R01 Gewebefunktions-Vergleichskarussell in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F05_R01_Gewebefunktions-Vergleichskarussell.webp" alt="Megakolonien Forschung F05 R01 Gewebefunktions-Vergleichskarussell" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F05 R01 Gewebefunktions-Vergleichskarussell</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F06 R01 Kontinuierlicher Gewebewechsel-Pruefverbund in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F06_R01_Kontinuierlicher_Gewebewechsel-Pruefverbund.webp" alt="Megakolonien Forschung F06 R01 Kontinuierlicher Gewebewechsel-Pruefverbund" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F06 R01 Kontinuierlicher Gewebewechsel-Pruefverbund</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F07 R01 Mehrfront-Wachstumspruefstand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F07_R01_Mehrfront-Wachstumspruefstand.webp" alt="Megakolonien Forschung F07 R01 Mehrfront-Wachstumspruefstand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F07 R01 Mehrfront-Wachstumspruefstand</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F08 R01 Biologischer Doppeltragwerks-Pruefrahmen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F08_R01_Biologischer_Doppeltragwerks-Pruefrahmen.webp" alt="Megakolonien Forschung F08 R01 Biologischer Doppeltragwerks-Pruefrahmen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F08 R01 Biologischer Doppeltragwerks-Pruefrahmen</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F09 R01 Kolonialer Stoffpfad-Kartierungspruefstand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F09_R01_Kolonialer_Stoffpfad-Kartierungspruefstand.webp" alt="Megakolonien Forschung F09 R01 Kolonialer Stoffpfad-Kartierungspruefstand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F09 R01 Kolonialer Stoffpfad-Kartierungspruefstand</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F10 R01 Biologisch-mechanischer Entflechtungspruefverbund in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F10_R01_Biologisch-mechanischer_Entflechtungspruefverbund.webp" alt="Megakolonien Forschung F10 R01 Biologisch-mechanischer Entflechtungspruefverbund" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F10 R01 Biologisch-mechanischer Entflechtungspruefverbund</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F11 R01 Materiallinien-Referenzarchiv in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F11_R01_Materiallinien-Referenzarchiv.webp" alt="Megakolonien Forschung F11 R01 Materiallinien-Referenzarchiv" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F11 R01 Materiallinien-Referenzarchiv</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F12 R01 Serienkultur-Driftpruefanlage in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F12_R01_Serienkultur-Driftpruefanlage.webp" alt="Megakolonien Forschung F12 R01 Serienkultur-Driftpruefanlage" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F12 R01 Serienkultur-Driftpruefanlage</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F13 R01 Selektiver Geweberueckbildungs-Pruefstand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F13_R01_Selektiver_Geweberueckbildungs-Pruefstand.webp" alt="Megakolonien Forschung F13 R01 Selektiver Geweberueckbildungs-Pruefstand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F13 R01 Selektiver Geweberueckbildungs-Pruefstand</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F14 R01 Altgewebe-Rekultivierungspruefhalle in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F14_R01_Altgewebe-Rekultivierungspruefhalle.webp" alt="Megakolonien Forschung F14 R01 Altgewebe-Rekultivierungspruefhalle" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F14 R01 Altgewebe-Rekultivierungspruefhalle</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F15 R01 Kolonialer Mindestbetriebs-Pruefverbund in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F15_R01_Kolonialer_Mindestbetriebs-Pruefverbund.webp" alt="Megakolonien Forschung F15 R01 Kolonialer Mindestbetriebs-Pruefverbund" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F15 R01 Kolonialer Mindestbetriebs-Pruefverbund</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F16 R01 Kolonialer Funktionspathologie-Pruefstand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F16_R01_Kolonialer_Funktionspathologie-Pruefstand.webp" alt="Megakolonien Forschung F16 R01 Kolonialer Funktionspathologie-Pruefstand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F16 R01 Kolonialer Funktionspathologie-Pruefstand</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F17 R01 Segmentaerer Gewebesicherheits-Pruefverbund in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F17_R01_Segmentaerer_Gewebesicherheits-Pruefverbund.webp" alt="Megakolonien Forschung F17 R01 Segmentaerer Gewebesicherheits-Pruefverbund" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F17 R01 Segmentaerer Gewebesicherheits-Pruefverbund</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F18 R01 Gewebemosaik-Resonanzpruefstand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F18_R01_Gewebemosaik-Resonanzpruefstand.webp" alt="Megakolonien Forschung F18 R01 Gewebemosaik-Resonanzpruefstand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F18 R01 Gewebemosaik-Resonanzpruefstand</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F19 R01 Mehrspender-Verbundtransport-Simulator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F19_R01_Mehrspender-Verbundtransport-Simulator.webp" alt="Megakolonien Forschung F19 R01 Mehrspender-Verbundtransport-Simulator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F19 R01 Mehrspender-Verbundtransport-Simulator</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Forschung F20 R01 Geschuetzter Kolonialgruendungs-Simulator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Forschung/Megakolonien_Forschung_F20_R01_Geschuetzter_Kolonialgruendungs-Simulator.webp" alt="Megakolonien Forschung F20 R01 Geschuetzter Kolonialgruendungs-Simulator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Forschung F20 R01 Geschuetzter Kolonialgruendungs-Simulator</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien ErhabeneForm 01 Lamellen-Statthalter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Erhabene_Form/Megakolonien_ErhabeneForm_01_Lamellen-Statthalter.webp" alt="Megakolonien ErhabeneForm 01 Lamellen-Statthalter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien ErhabeneForm 01 Lamellen-Statthalter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien ErhabeneForm 02 Stufenbuckel-Gesandter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Erhabene_Form/Megakolonien_ErhabeneForm_02_Stufenbuckel-Gesandter.webp" alt="Megakolonien ErhabeneForm 02 Stufenbuckel-Gesandter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien ErhabeneForm 02 Stufenbuckel-Gesandter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien ErhabeneForm 03 Blattkeil-Kontaktarchitekt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Erhabene_Form/Megakolonien_ErhabeneForm_03_Blattkeil-Kontaktarchitekt.webp" alt="Megakolonien ErhabeneForm 03 Blattkeil-Kontaktarchitekt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien ErhabeneForm 03 Blattkeil-Kontaktarchitekt</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien ErhabeneForm 04 Rinnenbogen-Sinnestor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Erhabene_Form/Megakolonien_ErhabeneForm_04_Rinnenbogen-Sinnestor.webp" alt="Megakolonien ErhabeneForm 04 Rinnenbogen-Sinnestor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien ErhabeneForm 04 Rinnenbogen-Sinnestor</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien ErhabeneForm 05 Faltenknoten-Gewebehueter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Erhabene_Form/Megakolonien_ErhabeneForm_05_Faltenknoten-Gewebehueter.webp" alt="Megakolonien ErhabeneForm 05 Faltenknoten-Gewebehueter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien ErhabeneForm 05 Faltenknoten-Gewebehueter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien GottgleicheForm 01 Himmelsfalte in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Gottgleiche_Form/Megakolonien_GottgleicheForm_01_Himmelsfalte.webp" alt="Megakolonien GottgleicheForm 01 Himmelsfalte" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien GottgleicheForm 01 Himmelsfalte</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien GottgleicheForm 02 Stummer-Kammerchor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Gottgleiche_Form/Megakolonien_GottgleicheForm_02_Stummer-Kammerchor.webp" alt="Megakolonien GottgleicheForm 02 Stummer-Kammerchor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien GottgleicheForm 02 Stummer-Kammerchor</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien GottgleicheForm 03 Sichel-der-Wahrnehmung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Gottgleiche_Form/Megakolonien_GottgleicheForm_03_Sichel-der-Wahrnehmung.webp" alt="Megakolonien GottgleicheForm 03 Sichel-der-Wahrnehmung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien GottgleicheForm 03 Sichel-der-Wahrnehmung</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien GottgleicheForm 04 Schwebeschritt-Steinsamt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Gottgleiche_Form/Megakolonien_GottgleicheForm_04_Schwebeschritt-Steinsamt.webp" alt="Megakolonien GottgleicheForm 04 Schwebeschritt-Steinsamt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien GottgleicheForm 04 Schwebeschritt-Steinsamt</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien GottgleicheForm 05 Gewebethron in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Gottgleiche_Form/Megakolonien_GottgleicheForm_05_Gewebethron.webp" alt="Megakolonien GottgleicheForm 05 Gewebethron" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien GottgleicheForm 05 Gewebethron</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hochform 01 Keilfalter-Lamellenfassung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hochform/Megakolonien_Hochform_01_Keilfalter-Lamellenfassung.webp" alt="Megakolonien Hochform 01 Keilfalter-Lamellenfassung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hochform 01 Keilfalter-Lamellenfassung</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hochform 02 Stufenbuckel-Kammerstaffel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hochform/Megakolonien_Hochform_02_Stufenbuckel-Kammerstaffel.webp" alt="Megakolonien Hochform 02 Stufenbuckel-Kammerstaffel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hochform 02 Stufenbuckel-Kammerstaffel</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hochform 03 Blattkeil-Kontaktfaecher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hochform/Megakolonien_Hochform_03_Blattkeil-Kontaktfaecher.webp" alt="Megakolonien Hochform 03 Blattkeil-Kontaktfaecher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hochform 03 Blattkeil-Kontaktfaecher</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hochform 04 Rinnenbogen-Sinnessteg in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hochform/Megakolonien_Hochform_04_Rinnenbogen-Sinnessteg.webp" alt="Megakolonien Hochform 04 Rinnenbogen-Sinnessteg" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hochform 04 Rinnenbogen-Sinnessteg</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hochform 05 Faltenknoten-Gewebefassung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hochform/Megakolonien_Hochform_05_Faltenknoten-Gewebefassung.webp" alt="Megakolonien Hochform 05 Faltenknoten-Gewebefassung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hochform 05 Faltenknoten-Gewebefassung</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hoechstform 01 Sechsstern-Orator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hoechstform_Greiforgane/Megakolonien_Hoechstform_01_Sechsstern-Orator.webp" alt="Megakolonien Hoechstform 01 Sechsstern-Orator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hoechstform 01 Sechsstern-Orator</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hoechstform 02 Vierbogen-Analytiker in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hoechstform_Greiforgane/Megakolonien_Hoechstform_02_Vierbogen-Analytiker.webp" alt="Megakolonien Hoechstform 02 Vierbogen-Analytiker" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hoechstform 02 Vierbogen-Analytiker</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hoechstform 03 Doppelquirl-Dirigent in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hoechstform_Greiforgane/Megakolonien_Hoechstform_03_Doppelquirl-Dirigent.webp" alt="Megakolonien Hoechstform 03 Doppelquirl-Dirigent" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hoechstform 03 Doppelquirl-Dirigent</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hoechstform 04 Knotenweber in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hoechstform_Greiforgane/Megakolonien_Hoechstform_04_Knotenweber.webp" alt="Megakolonien Hoechstform 04 Knotenweber" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hoechstform 04 Knotenweber</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hoechstform 05 Achtkranz-Kurator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hoechstform_Greiforgane/Megakolonien_Hoechstform_05_Achtkranz-Kurator.webp" alt="Megakolonien Hoechstform 05 Achtkranz-Kurator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hoechstform 05 Achtkranz-Kurator</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hoechstform 06 Fuenfachsen-Dolmetscher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hoechstform_Greiforgane/Megakolonien_Hoechstform_06_Fuenfachsen-Dolmetscher.webp" alt="Megakolonien Hoechstform 06 Fuenfachsen-Dolmetscher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hoechstform 06 Fuenfachsen-Dolmetscher</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hoechstform 07 Kugelgelenk-Kartograf in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hoechstform_Greiforgane/Megakolonien_Hoechstform_07_Kugelgelenk-Kartograf.webp" alt="Megakolonien Hoechstform 07 Kugelgelenk-Kartograf" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hoechstform 07 Kugelgelenk-Kartograf</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hoechstform 08 Umlenkfuehler-Schlichter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hoechstform_Greiforgane/Megakolonien_Hoechstform_08_Umlenkfuehler-Schlichter.webp" alt="Megakolonien Hoechstform 08 Umlenkfuehler-Schlichter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hoechstform 08 Umlenkfuehler-Schlichter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hoechstform 09 Mosaik-Orakel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hoechstform_Greiforgane/Megakolonien_Hoechstform_09_Mosaik-Orakel.webp" alt="Megakolonien Hoechstform 09 Mosaik-Orakel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hoechstform 09 Mosaik-Orakel</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Hoechstform 10 Gegenpol-Sinnesbogen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Hoechstform_Greiforgane/Megakolonien_Hoechstform_10_Gegenpol-Sinnesbogen.webp" alt="Megakolonien Hoechstform 10 Gegenpol-Sinnesbogen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Hoechstform 10 Gegenpol-Sinnesbogen</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="megakolonien designa1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/megakolonien_designa1.webp" alt="megakolonien designa1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>megakolonien designa1</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="megakolonien designa1(1) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/megakolonien_designa1%281%29.webp" alt="megakolonien designa1(1)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>megakolonien designa1(1)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Gesamt 01 Perlmuttlamellen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Megakolonien_Gesamt_01_Perlmuttlamellen.webp" alt="Megakolonien Gesamt 01 Perlmuttlamellen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Gesamt 01 Perlmuttlamellen</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Gesamt 02 Kupfer-Haftlaeufer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Megakolonien_Gesamt_02_Kupfer-Haftlaeufer.webp" alt="Megakolonien Gesamt 02 Kupfer-Haftlaeufer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Gesamt 02 Kupfer-Haftlaeufer</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Gesamt 03 Violette-Kammerhaut in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Megakolonien_Gesamt_03_Violette-Kammerhaut.webp" alt="Megakolonien Gesamt 03 Violette-Kammerhaut" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Gesamt 03 Violette-Kammerhaut</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Gesamt 04 Feingriff-Gewebegestalter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Megakolonien_Gesamt_04_Feingriff-Gewebegestalter.webp" alt="Megakolonien Gesamt 04 Feingriff-Gewebegestalter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Gesamt 04 Feingriff-Gewebegestalter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Gesamt 05 Kanalrand-Breitform in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Megakolonien_Gesamt_05_Kanalrand-Breitform.webp" alt="Megakolonien Gesamt 05 Kanalrand-Breitform" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Gesamt 05 Kanalrand-Breitform</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Gesamt 06 Signalwechsel-in-der-Kolonie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Megakolonien_Gesamt_06_Signalwechsel-in-der-Kolonie.webp" alt="Megakolonien Gesamt 06 Signalwechsel-in-der-Kolonie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Gesamt 06 Signalwechsel-in-der-Kolonie</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Gesamt 08 Schwarze-Terrassen-Gewebebruecken in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Megakolonien_Gesamt_08_Schwarze-Terrassen-Gewebebruecken.webp" alt="Megakolonien Gesamt 08 Schwarze-Terrassen-Gewebebruecken" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Gesamt 08 Schwarze-Terrassen-Gewebebruecken</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Gesamt 09 Tuerkisadern-Filterkolonie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Megakolonien_Gesamt_09_Tuerkisadern-Filterkolonie.webp" alt="Megakolonien Gesamt 09 Tuerkisadern-Filterkolonie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Gesamt 09 Tuerkisadern-Filterkolonie</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Gesamt 10 Membranhochflaeche-Mehrspender-Mosaik in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Megakolonien_Gesamt_10_Membranhochflaeche-Mehrspender-Mosaik.webp" alt="Megakolonien Gesamt 10 Membranhochflaeche-Mehrspender-Mosaik" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Gesamt 10 Membranhochflaeche-Mehrspender-Mosaik</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien TragtechnikKultur 01 Sechsstern-Signalgewand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Tragtechnik_Kultur/Megakolonien_TragtechnikKultur_01_Sechsstern-Signalgewand.webp" alt="Megakolonien TragtechnikKultur 01 Sechsstern-Signalgewand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien TragtechnikKultur 01 Sechsstern-Signalgewand</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien TragtechnikKultur 02 Vierbogen-Wassertracht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Tragtechnik_Kultur/Megakolonien_TragtechnikKultur_02_Vierbogen-Wassertracht.webp" alt="Megakolonien TragtechnikKultur 02 Vierbogen-Wassertracht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien TragtechnikKultur 02 Vierbogen-Wassertracht</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien TragtechnikKultur 03 Doppelquirl-Pulsleser in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Tragtechnik_Kultur/Megakolonien_TragtechnikKultur_03_Doppelquirl-Pulsleser.webp" alt="Megakolonien TragtechnikKultur 03 Doppelquirl-Pulsleser" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien TragtechnikKultur 03 Doppelquirl-Pulsleser</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien TragtechnikKultur 04 Knotenweber-Nahttracht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Tragtechnik_Kultur/Megakolonien_TragtechnikKultur_04_Knotenweber-Nahttracht.webp" alt="Megakolonien TragtechnikKultur 04 Knotenweber-Nahttracht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien TragtechnikKultur 04 Knotenweber-Nahttracht</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien TragtechnikKultur 05 Achtkranz-Atemmantel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Tragtechnik_Kultur/Megakolonien_TragtechnikKultur_05_Achtkranz-Atemmantel.webp" alt="Megakolonien TragtechnikKultur 05 Achtkranz-Atemmantel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien TragtechnikKultur 05 Achtkranz-Atemmantel</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien TragtechnikKultur 06 Fuenfachsen-Versorgungstracht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Tragtechnik_Kultur/Megakolonien_TragtechnikKultur_06_Fuenfachsen-Versorgungstracht.webp" alt="Megakolonien TragtechnikKultur 06 Fuenfachsen-Versorgungstracht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien TragtechnikKultur 06 Fuenfachsen-Versorgungstracht</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien TragtechnikKultur 07 Kugelgelenk-Verteilertracht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Tragtechnik_Kultur/Megakolonien_TragtechnikKultur_07_Kugelgelenk-Verteilertracht.webp" alt="Megakolonien TragtechnikKultur 07 Kugelgelenk-Verteilertracht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien TragtechnikKultur 07 Kugelgelenk-Verteilertracht</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien TragtechnikKultur 08 Umlenkfuehler-Kulturtransport in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Tragtechnik_Kultur/Megakolonien_TragtechnikKultur_08_Umlenkfuehler-Kulturtransport.webp" alt="Megakolonien TragtechnikKultur 08 Umlenkfuehler-Kulturtransport" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien TragtechnikKultur 08 Umlenkfuehler-Kulturtransport</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien TragtechnikKultur 09 Mosaik-Orakel-Praezisionsmontur in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Tragtechnik_Kultur/Megakolonien_TragtechnikKultur_09_Mosaik-Orakel-Praezisionsmontur.webp" alt="Megakolonien TragtechnikKultur 09 Mosaik-Orakel-Praezisionsmontur" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien TragtechnikKultur 09 Mosaik-Orakel-Praezisionsmontur</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien TragtechnikKultur 10 Gegenpol-Waermegewaender in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Tragtechnik_Kultur/Megakolonien_TragtechnikKultur_10_Gegenpol-Waermegewaender.webp" alt="Megakolonien TragtechnikKultur 10 Gegenpol-Waermegewaender" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien TragtechnikKultur 10 Gegenpol-Waermegewaender</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Urform 01 Keilfalter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Urform/Megakolonien_Urform_01_Keilfalter.webp" alt="Megakolonien Urform 01 Keilfalter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Urform 01 Keilfalter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Urform 02 Stufenbuckel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Urform/Megakolonien_Urform_02_Stufenbuckel.webp" alt="Megakolonien Urform 02 Stufenbuckel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Urform 02 Stufenbuckel</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Urform 03 Blattkeil in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Urform/Megakolonien_Urform_03_Blattkeil.webp" alt="Megakolonien Urform 03 Blattkeil" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Urform 03 Blattkeil</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Urform 04 Rinnenbogen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Urform/Megakolonien_Urform_04_Rinnenbogen.webp" alt="Megakolonien Urform 04 Rinnenbogen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Urform 04 Rinnenbogen</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Urform 05 Faltenknoten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/gesamtdarstellung/Urform/Megakolonien_Urform_05_Faltenknoten.webp" alt="Megakolonien Urform 05 Faltenknoten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Urform 05 Faltenknoten</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Heimatplanet 01 Quarzmeere Staubwand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Heimatplanet/Megakolonien_Heimatplanet_01_Quarzmeere_Staubwand.webp" alt="Megakolonien Heimatplanet 01 Quarzmeere Staubwand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Heimatplanet 01 Quarzmeere Staubwand</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Heimatplanet 02 Schwarze Terrassen Haengequerung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Heimatplanet/Megakolonien_Heimatplanet_02_Schwarze_Terrassen_Haengequerung.webp" alt="Megakolonien Heimatplanet 02 Schwarze Terrassen Haengequerung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Heimatplanet 02 Schwarze Terrassen Haengequerung</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Heimatplanet 03 Perlmuttbecken Thermalschleier in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Heimatplanet/Megakolonien_Heimatplanet_03_Perlmuttbecken_Thermalschleier.webp" alt="Megakolonien Heimatplanet 03 Perlmuttbecken Thermalschleier" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Heimatplanet 03 Perlmuttbecken Thermalschleier</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Heimatplanet 04 Tuerkisadern Lebender Filterquerschnitt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Heimatplanet/Megakolonien_Heimatplanet_04_Tuerkisadern_Lebender_Filterquerschnitt.webp" alt="Megakolonien Heimatplanet 04 Tuerkisadern Lebender Filterquerschnitt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Heimatplanet 04 Tuerkisadern Lebender Filterquerschnitt</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Heimatplanet 05 Kalte Bruchzone Eis Thermalspalt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Heimatplanet/Megakolonien_Heimatplanet_05_Kalte_Bruchzone_Eis_Thermalspalt.webp" alt="Megakolonien Heimatplanet 05 Kalte Bruchzone Eis Thermalspalt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Heimatplanet 05 Kalte Bruchzone Eis Thermalspalt</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Heimatplanet 06 Versteinerte Kolonien Archivbruch in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Heimatplanet/Megakolonien_Heimatplanet_06_Versteinerte_Kolonien_Archivbruch.webp" alt="Megakolonien Heimatplanet 06 Versteinerte Kolonien Archivbruch" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Heimatplanet 06 Versteinerte Kolonien Archivbruch</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Heimatplanet 07 Membranhochebenen Klimakante in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Heimatplanet/Megakolonien_Heimatplanet_07_Membranhochebenen_Klimakante.webp" alt="Megakolonien Heimatplanet 07 Membranhochebenen Klimakante" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Heimatplanet 07 Membranhochebenen Klimakante</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Heimatplanet 08 Kondensationskronen Tropfenfeld in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Heimatplanet/Megakolonien_Heimatplanet_08_Kondensationskronen_Tropfenfeld.webp" alt="Megakolonien Heimatplanet 08 Kondensationskronen Tropfenfeld" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Heimatplanet 08 Kondensationskronen Tropfenfeld</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Heimatplanet 09 Unterirdischer Waermespeicher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Heimatplanet/Megakolonien_Heimatplanet_09_Unterirdischer_Waermespeicher.webp" alt="Megakolonien Heimatplanet 09 Unterirdischer Waermespeicher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Heimatplanet 09 Unterirdischer Waermespeicher</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Heimatplanet 10 Bernsteinmatten Frostwanderer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Heimatplanet/Megakolonien_Heimatplanet_10_Bernsteinmatten_Frostwanderer.webp" alt="Megakolonien Heimatplanet 10 Bernsteinmatten Frostwanderer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Heimatplanet 10 Bernsteinmatten Frostwanderer</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T01 Kolonialgewebe-Funktionsformer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T01_Kolonialgewebe-Funktionsformer.webp" alt="Megakolonien Technologie T01 Kolonialgewebe-Funktionsformer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T01 Kolonialgewebe-Funktionsformer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T02 Mehrspender-Verbundkompatibilitaetspruefer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T02_Mehrspender-Verbundkompatibilitaetspruefer.webp" alt="Megakolonien Technologie T02 Mehrspender-Verbundkompatibilitaetspruefer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T02 Mehrspender-Verbundkompatibilitaetspruefer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T03 Selektiver Kolonialfugen-Former in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T03_Selektiver_Kolonialfugen-Former.webp" alt="Megakolonien Technologie T03 Selektiver Kolonialfugen-Former" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T03 Selektiver Kolonialfugen-Former</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T04 Funktionaler Gewebemosaik-Stabilisator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T04_Funktionaler_Gewebemosaik-Stabilisator.webp" alt="Megakolonien Technologie T04 Funktionaler Gewebemosaik-Stabilisator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T04 Funktionaler Gewebemosaik-Stabilisator</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T05 Spenderunabhaengiger Funktionssubstitutor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T05_Spenderunabhaengiger_Funktionssubstitutor.webp" alt="Megakolonien Technologie T05 Spenderunabhaengiger Funktionssubstitutor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T05 Spenderunabhaengiger Funktionssubstitutor</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T06 Parallelgewebe-Erneuerungsrahmen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T06_Parallelgewebe-Erneuerungsrahmen.webp" alt="Megakolonien Technologie T06 Parallelgewebe-Erneuerungsrahmen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T06 Parallelgewebe-Erneuerungsrahmen</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T07 Mehrfront-Gewebewachstums-Leitrahmen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T07_Mehrfront-Gewebewachstums-Leitrahmen.webp" alt="Megakolonien Technologie T07 Mehrfront-Gewebewachstums-Leitrahmen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T07 Mehrfront-Gewebewachstums-Leitrahmen</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T08 Lebendtragwerk-Wechselgeruest in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T08_Lebendtragwerk-Wechselgeruest.webp" alt="Megakolonien Technologie T08 Lebendtragwerk-Wechselgeruest" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T08 Lebendtragwerk-Wechselgeruest</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T09 Mehrspender-Versorgungsgraph-Kartierer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T09_Mehrspender-Versorgungsgraph-Kartierer.webp" alt="Megakolonien Technologie T09 Mehrspender-Versorgungsgraph-Kartierer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T09 Mehrspender-Versorgungsgraph-Kartierer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T10 Biologisch-mechanischer Entflechtungsknoten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T10_Biologisch-mechanischer_Entflechtungsknoten.webp" alt="Megakolonien Technologie T10 Biologisch-mechanischer Entflechtungsknoten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T10 Biologisch-mechanischer Entflechtungsknoten</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T11 Gewebelinien-Referenzanalysator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T11_Gewebelinien-Referenzanalysator.webp" alt="Megakolonien Technologie T11 Gewebelinien-Referenzanalysator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T11 Gewebelinien-Referenzanalysator</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T12 Funktionsgepruefter Materiallinien-Vermehrer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T12_Funktionsgepruefter_Materiallinien-Vermehrer.webp" alt="Megakolonien Technologie T12 Funktionsgepruefter Materiallinien-Vermehrer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T12 Funktionsgepruefter Materiallinien-Vermehrer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T13 Selektiver Kolonialrueckbildungs-Rahmen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T13_Selektiver_Kolonialrueckbildungs-Rahmen.webp" alt="Megakolonien Technologie T13 Selektiver Kolonialrueckbildungs-Rahmen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T13 Selektiver Kolonialrueckbildungs-Rahmen</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T14 Kolonialsubstrat-Rekultivierungsmodul in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T14_Kolonialsubstrat-Rekultivierungsmodul.webp" alt="Megakolonien Technologie T14 Kolonialsubstrat-Rekultivierungsmodul" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T14 Kolonialsubstrat-Rekultivierungsmodul</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T15 Kolonialer Funktionsbereitschafts-Regler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T15_Kolonialer_Funktionsbereitschafts-Regler.webp" alt="Megakolonien Technologie T15 Kolonialer Funktionsbereitschafts-Regler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T15 Kolonialer Funktionsbereitschafts-Regler</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T16 Kolonialer Funktionspathologie-Analysator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T16_Kolonialer_Funktionspathologie-Analysator.webp" alt="Megakolonien Technologie T16 Kolonialer Funktionspathologie-Analysator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T16 Kolonialer Funktionspathologie-Analysator</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T17 Kolonialer Selektivquarantaene-Knoten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T17_Kolonialer_Selektivquarantaene-Knoten.webp" alt="Megakolonien Technologie T17 Kolonialer Selektivquarantaene-Knoten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T17 Kolonialer Selektivquarantaene-Knoten</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T18 Mehrspender-Resonanzverbund-Stimmstation in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T18_Mehrspender-Resonanzverbund-Stimmstation.webp" alt="Megakolonien Technologie T18 Mehrspender-Resonanzverbund-Stimmstation" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T18 Mehrspender-Resonanzverbund-Stimmstation</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T19 Mobiles Mehrspender-Verbunddepot in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T19_Mobiles_Mehrspender-Verbunddepot.webp" alt="Megakolonien Technologie T19 Mobiles Mehrspender-Verbunddepot" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T19 Mobiles Mehrspender-Verbunddepot</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Megakolonien Technologie T20 Modularer Mehrspender-Kolonialkeimverbund in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Megakolonien/Technologie/Megakolonien_Technologie_T20_Modularer_Mehrspender-Kolonialkeimverbund.webp" alt="Megakolonien Technologie T20 Modularer Mehrspender-Kolonialkeimverbund" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Megakolonien Technologie T20 Modularer Mehrspender-Kolonialkeimverbund</strong><span>Technologie</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
-                    <section class="st-panel st-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="st-h2" id="klang-titel"><span class="st-icon" aria-hidden="true">♪</span>Klangarchiv <small>0 Klänge in 0 Kategorien</small></h2>
-                        <div data-klangarchiv="megakolonien.audio" data-kategorien='[]'></div>
-                    </section>
-                    <section class="st-panel st-block st-medien-bereich" id="bewegtbild"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="st-medien-zwei">
-                            <article class="st-panel media-player-card" data-kind="video" data-key="megakolonien.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="st-panel media-player-card" data-kind="video" data-key="megakolonien.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+
                     <section class="st-panel st-block st-medien-bereich" id="ansicht"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         
@@ -547,10 +105,9 @@
                     <p class="st-kicker">Kapitel</p>
                     <button type="button" class="st-klappen" data-st-klappen aria-pressed="false">Alle aufklappen</button>
                     <a href="#bilder"><span class="st-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="st-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="st-nr">03</span>Video</a>
-                    <a href="#ansicht"><span class="st-nr">04</span>3D und 360°</a>
-                    <a href="#assetverkauf"><span class="st-nr">05</span>Digitale Assets</a>
+                    <a href="#klangarchiv"><span class="st-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="st-nr">03</span>3D und 360°</a>
+                    <a href="#assetverkauf"><span class="st-nr">04</span>Digitale Assets</a>
                 </nav>
             </div>
             <dialog class="st-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

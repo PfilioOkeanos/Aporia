@@ -9,7 +9,9 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../../../inhalte/spezies/_gemeinsam/medien-player.css">
     <link rel="stylesheet" href="../../noetiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 <link rel="stylesheet" href="../../../../_gemeinsam/dossier-aufbau.css">
 </head>
@@ -41,104 +43,50 @@
                 <nav class="noe-panel noe-jumps" data-noe-jumps aria-label="Kapitel dieser Seite">
                     <p class="noe-kicker">Medienbereiche</p>
                     <a href="#bilder"><span class="noe-code">01</span>Bildgalerie</a>
-                    <a href="#bewegtbild"><span class="noe-code">02</span>Animationen und Video</a>
                     <a href="#audio"><span class="noe-code">03</span>Audio</a>
                     <a href="#ansicht"><span class="noe-code">04</span>3D-Modelle und 360°-Ansicht</a>
                     <a href="#assetverkauf"><span class="noe-code">05</span>Digitale Assets</a>
                 </nav>
-                <div class="noe-content">
-                    <section class="noe-panel noe-block noe-gallery" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 id="bilder-titel"><span class="noe-code">01</span>Bildgalerie</h2>
-                        <div class="noe-gallery-grid">
-                            <figure class="noe-gallery-feature">
-                                <button type="button" class="feature-open" aria-label="Motiv im Vollbild öffnen">
-                                    <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Aporia%20Noetiden%20%E2%80%93%20Designserie-2.png" alt="Aporia Noetiden – Designserie" decoding="async">
-                                </button>
-                                <figcaption class="noe-gallery-controls">
-                                    <button class="control" type="button" data-preview="-1" aria-label="Vorheriges Motiv">←</button>
-                                    <output aria-live="polite"></output>
-                                    <button class="control" type="button" data-preview="1" aria-label="Nächstes Motiv">→</button>
-                                </figcaption>
-                            </figure>
-                            <div class="noe-gallery-side">
-                                <div class="noe-thumbnails">
-                                    <button type="button" data-gallery-index="0" aria-label="Aporia Noetiden – Designserie auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Aporia%20Noetiden%20%E2%80%93%20Designserie-2.png" alt="Aporia Noetiden – Designserie" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="21" aria-label="Noetid-Designmatrix · 20 biolumineszente Formen auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Noetid-Designmatrix_%2020%20biolumineszente%20Formen-4.png" alt="Noetid-Designmatrix · 20 biolumineszente Formen" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="8" aria-label="Biolumineszentes Netzwerk aus fünf Kernen auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Netzwerk%20aus%20f%C3%BCnf%20Kernen-10.png" alt="Biolumineszentes Netzwerk aus fünf Kernen" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="2" aria-label="Aporia · Teilweise materialisierter Noetid auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Aporia_%20Teilweise%20materialisierter%20Noetid.png" alt="Aporia · Teilweise materialisierter Noetid" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="6" aria-label="Biolumineszentes Jellyfish-Neuronennetzwerk auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Jellyfish-Neuronennetzwerk.png" alt="Biolumineszentes Jellyfish-Neuronennetzwerk" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="1" aria-label="Aporia · Noetiden im Neon-Grid auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Aporia_%20Noetiden%20im%20Neon-Grid-3.png" alt="Aporia · Noetiden im Neon-Grid" loading="lazy" decoding="async"></button>
-                                </div>
-                                <label>Alle 44 Bilder
-                                    <select data-gallery-select data-start="0">
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Aporia%20Noetiden%20%E2%80%93%20Designserie-2.png">Aporia Noetiden – Designserie</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Aporia_%20Noetiden%20im%20Neon-Grid-3.png">Aporia · Noetiden im Neon-Grid</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Aporia_%20Teilweise%20materialisierter%20Noetid.png">Aporia · Teilweise materialisierter Noetid</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszente%20Zellnetzwerk-Landschaft.png">Biolumineszente Zellnetzwerk-Landschaft</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Dreiecksnetzwerk%20der%20Quantenqualle-5.png">Biolumineszentes Dreiecksnetzwerk der Quantenqualle</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Jelly-Netzwerk%20im%20All-9.png">Biolumineszentes Jelly-Netzwerk im All</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Jellyfish-Neuronennetzwerk.png">Biolumineszentes Jellyfish-Neuronennetzwerk</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Netzwerk%20aus%20fl%C3%BCssigem%20Licht-8.png">Biolumineszentes Netzwerk aus flüssigem Licht</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Netzwerk%20aus%20f%C3%BCnf%20Kernen-10.png">Biolumineszentes Netzwerk aus fünf Kernen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Netzwerk%20aus%20Quallenmembranen-6.png">Biolumineszentes Netzwerk aus Quallenmembranen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Netzwerk%20der%20f%C3%BCnf%20Kerne-11.png">Biolumineszentes Netzwerk der fünf Kerne</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Netzwerk%20der%20Zellteilung-7.png">Biolumineszentes Netzwerk der Zellteilung</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Netzwerk%20fremder%20Energie-5.png">Biolumineszentes Netzwerk fremder Energie</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Neural-Jelly-%C3%96kosystem-7.png">Biolumineszentes Neural-Jelly-Ökosystem</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20neuronales%20Jelly-Netzwerk-6.png">Biolumineszentes neuronales Jelly-Netzwerk</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Noetid%20im%20Zellteilungsstrom-8.png">Biolumineszentes Noetid im Zellteilungsstrom</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Noetid-Netzwerk-4.png">Biolumineszentes Noetid-Netzwerk</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Biolumineszentes%20Synapsenriff%20im%20Tiefenmeer-2.png">Biolumineszentes Synapsenriff im Tiefenmeer</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Leuchtendes%20Netzwerk%20aus%20f%C3%BCnf%20Gelkernen-3.png">Leuchtendes Netzwerk aus fünf Gelkernen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Leuchtendes%20Netzwerk%20aus%20f%C3%BCnf%20Zellkernen-1.png">Leuchtendes Netzwerk aus fünf Zellkernen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Leuchtendes%20Netzwerk%20aus%20Kristallmembranen-1.png">Leuchtendes Netzwerk aus Kristallmembranen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Noetid-Designmatrix_%2020%20biolumineszente%20Formen-4.png">Noetid-Designmatrix · 20 biolumineszente Formen</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_18_28-1.png">Noetiden-Konzeptbild 1</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_18_42-2.png">Noetiden-Konzeptbild 2</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_18_54-3.png">Noetiden-Konzeptbild 3</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_19_07-4.png">Noetiden-Konzeptbild 4</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_19_23-5.png">Noetiden-Konzeptbild 5</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_19_39-6.png">Noetiden-Konzeptbild 6</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_19_56-7.png">Noetiden-Konzeptbild 7</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_20_10-8.png">Noetiden-Konzeptbild 8</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_20_22-9.png">Noetiden-Konzeptbild 9</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_20_34-10.png">Noetiden-Konzeptbild 10</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_22_17-1.png">Noetiden-Konzeptbild 11</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_22_21-2.png">Noetiden-Konzeptbild 12</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_22_24-3.png">Noetiden-Konzeptbild 13</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_22_27-4.png">Noetiden-Konzeptbild 14</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_22_29-5.png">Noetiden-Konzeptbild 15</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_22_32-6.png">Noetiden-Konzeptbild 16</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_22_35-7.png">Noetiden-Konzeptbild 17</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_22_38-8.png">Noetiden-Konzeptbild 18</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_22_40-9.png">Noetiden-Konzeptbild 19</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/ChatGPT-Bild%2018.%20Nov.%202026,%2023_22_43-10.png">Noetiden-Konzeptbild 20</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/Entwicklung/APORIA%20%E2%80%93%20Noetiden_%20Atlas%20der%20Energieformen-1.png">APORIA – Noetiden Atlas der Energieformen-1</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/Entwicklung/APORIA_%20Noetiden-Forschung%20im%20Neonlabor-2.png">APORIA Noetiden-Forschung im Neonlabor-2</option>
-                                    </select>
-                                </label>
-                            </div>
-                        </div>
-                    </section>
+                <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="audio" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#audio">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="noe-content">
+                    
                     <div class="noe-media-grid">
-                        <section class="noe-panel noe-block noe-media-panel" id="bewegtbild" aria-labelledby="bewegtbild-titel">
-                            <h2 id="bewegtbild-titel"><span class="noe-code">02</span>Animationen und Video</h2>
-                        <article class="noe-panel media-player-card" data-kind="video" data-key="noetiden.videos.animationen">
-                            <h3>Animationen</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        <article class="noe-panel media-player-card" data-kind="video" data-key="noetiden.videos.videos">
-                            <h3>Videos</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        </section>
-                        <section class="noe-panel noe-block noe-media-panel" id="audio" aria-labelledby="audio-titel">
-                            <h2 id="audio-titel"><span class="noe-code">03</span>Audio</h2>
-                        <article class="noe-panel media-player-card" data-kind="audio" data-key="noetiden.audio.klaenge">
-                            <h3>Klänge und Atmosphären</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        </section>
+
                         <section class="noe-panel noe-block noe-media-panel" id="ansicht" data-turntable="noetiden.rundum" data-model="noetiden.modell" aria-labelledby="ansicht-titel">
                             <h2 id="ansicht-titel"><span class="noe-code">04</span>3D-Modelle und 360°-Ansicht</h2>
                             <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
@@ -149,15 +97,7 @@
                             <p role="status">In Vorbereitung.</p>
                         </section>
                     </div>
-                    <dialog aria-label="Bild in Großansicht">
-                        <div class="controls">
-                            <button class="control" type="button" data-step="-1" aria-label="Vorheriges Motiv">←</button>
-                            <button class="control" type="button" data-step="1" aria-label="Nächstes Motiv">→</button>
-                        </div>
-                        <form method="dialog"><button class="control">Schließen</button></form>
-                        <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Noetiden/gesamtdarstellung/Aporia%20Noetiden%20%E2%80%93%20Designserie-2.png" alt="Aporia Noetiden – Designserie" decoding="async">
-                        <output aria-live="polite"></output>
-                    </dialog>
+                    
                     <nav class="noe-pager" aria-label="Weitere Hauptreiter">
                         <a href="../../Gameplay/gameplay.html" data-route="spezies-mental-1-gameplay">← <span class="noe-code">HR-06</span> Spielintegration</a>
                         <a href="../../hauptseite/Spezies.html" data-route="spezies-mental-1">Übersicht →</a>

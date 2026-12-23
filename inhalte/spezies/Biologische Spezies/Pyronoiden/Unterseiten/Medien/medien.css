@@ -1,3 +1,15 @@
 /* Pyronoiden – Medien
    Gemeinsames Design: pyronoiden-basis.css, Karussell: _gemeinsam/bilder-karussell.css, Klangarchiv: _gemeinsam/klangarchiv.css, Player: _gemeinsam/medien-player.css */
 .py-medien-modell { max-height: 30rem; border: 1px solid var(--py-linie); border-radius: 12px; }
+
+/* Medienvorlage:anfang · Farben der Pyronoiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #8c2614;
+    --nacht: #21110e;
+    --tisch: #c3b8b0;
+    --tinte: #1f1210;
+    --akzent: #ffb763;
+    --etikett: #f08a35;
+    --zier: var(--py-serif);
+}
+/* Medienvorlage:ende */

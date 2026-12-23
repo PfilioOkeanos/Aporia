@@ -51,3 +51,15 @@
     .noe-gallery-grid, .noe-media-grid { grid-template-columns: minmax(0, 1fr); }
     .noe-thumbnails { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* Medienvorlage:anfang · Farben der Noetiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #553d8f;
+    --nacht: #19142b;
+    --tisch: #e7b77c;
+    --tinte: #1d1409;
+    --akzent: #ffce91;
+    --etikett: #ecad58;
+    --zier: "Segoe UI", system-ui, sans-serif;
+}
+/* Medienvorlage:ende */

@@ -9,10 +9,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../kontinentaliden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="kontinentaliden st-medien" data-page="spezies-gigantic-3-medien" data-section="spezies">
@@ -43,515 +43,45 @@
                 <a href="../Technologien/technologien.html" data-route="spezies-gigantic-3-technologien"><span aria-hidden="true">⚙</span>Technologien</a>
                 <a href="medien.html" data-route="spezies-gigantic-3-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="st-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="klangarchiv" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#klangarchiv">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="st-layout">
                 <div class="st-inhalt">
-                    <nav class="st-panel st-block st-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>119 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>0 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="st-panel st-block st-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="st-h2" id="bilder-titel"><span class="st-icon" aria-hidden="true">▣</span>Bildgalerie <small>119 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Kontinentaliden">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (119)</button><button type="button" data-filter="Gesamtdarstellung" aria-pressed="false">Gesamtdarstellung (49)</button><button type="button" data-filter="Biologie" aria-pressed="false">Biologie (10)</button><button type="button" data-filter="Entwicklungsstadien" aria-pressed="false">Entwicklungsstadien (10)</button><button type="button" data-filter="Forschung" aria-pressed="false">Forschung (20)</button><button type="button" data-filter="Heimatplanet" aria-pressed="false">Heimatplanet (10)</button><button type="button" data-filter="Technologie" aria-pressed="false">Technologie (20)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H01 Sinnesfelder 01 Velkaris Lamellenlauscher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H01_Sinnesfelder/Kontinentaliden_Gesamt_H01_Sinnesfelder_01_Velkaris_Lamellenlauscher.webp" alt="Kontinentaliden Gesamt H01 Sinnesfelder 01 Velkaris Lamellenlauscher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H01 Sinnesfelder 01 Velkaris Lamellenlauscher</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H01 Sinnesfelder 02 Tharoven Klippenfuehler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H01_Sinnesfelder/Kontinentaliden_Gesamt_H01_Sinnesfelder_02_Tharoven_Klippenfuehler.webp" alt="Kontinentaliden Gesamt H01 Sinnesfelder 02 Tharoven Klippenfuehler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H01 Sinnesfelder 02 Tharoven Klippenfuehler</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H01 Sinnesfelder 03 Naevora Deltasegel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H01_Sinnesfelder/Kontinentaliden_Gesamt_H01_Sinnesfelder_03_Naevora_Deltasegel.webp" alt="Kontinentaliden Gesamt H01 Sinnesfelder 03 Naevora Deltasegel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H01 Sinnesfelder 03 Naevora Deltasegel</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H01 Sinnesfelder 04 Korvath Ockerrosette in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H01_Sinnesfelder/Kontinentaliden_Gesamt_H01_Sinnesfelder_04_Korvath_Ockerrosette.webp" alt="Kontinentaliden Gesamt H01 Sinnesfelder 04 Korvath Ockerrosette" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H01 Sinnesfelder 04 Korvath Ockerrosette</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H01 Sinnesfelder 05 Isvaron Daemmerhaube in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H01_Sinnesfelder/Kontinentaliden_Gesamt_H01_Sinnesfelder_05_Isvaron_Daemmerhaube.webp" alt="Kontinentaliden Gesamt H01 Sinnesfelder 05 Isvaron Daemmerhaube" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H01 Sinnesfelder 05 Isvaron Daemmerhaube</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H02 Greiffortsaetze 01 Velkaris Lamellenzange in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H02_Greiffortsaetze/Kontinentaliden_Gesamt_H02_Greiffortsaetze_01_Velkaris_Lamellenzange.webp" alt="Kontinentaliden Gesamt H02 Greiffortsaetze 01 Velkaris Lamellenzange" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H02 Greiffortsaetze 01 Velkaris Lamellenzange</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H02 Greiffortsaetze 02 Tharoven Gratgriff in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H02_Greiffortsaetze/Kontinentaliden_Gesamt_H02_Greiffortsaetze_02_Tharoven_Gratgriff.webp" alt="Kontinentaliden Gesamt H02 Greiffortsaetze 02 Tharoven Gratgriff" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H02 Greiffortsaetze 02 Tharoven Gratgriff</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H02 Greiffortsaetze 03 Naevora Deltafinger in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H02_Greiffortsaetze/Kontinentaliden_Gesamt_H02_Greiffortsaetze_03_Naevora_Deltafinger.webp" alt="Kontinentaliden Gesamt H02 Greiffortsaetze 03 Naevora Deltafinger" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H02 Greiffortsaetze 03 Naevora Deltafinger</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H02 Greiffortsaetze 04 Korvath Speichergreifer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H02_Greiffortsaetze/Kontinentaliden_Gesamt_H02_Greiffortsaetze_04_Korvath_Speichergreifer.webp" alt="Kontinentaliden Gesamt H02 Greiffortsaetze 04 Korvath Speichergreifer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H02 Greiffortsaetze 04 Korvath Speichergreifer</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H02 Greiffortsaetze 05 Isvaron Haubentaster in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H02_Greiffortsaetze/Kontinentaliden_Gesamt_H02_Greiffortsaetze_05_Isvaron_Haubentaster.webp" alt="Kontinentaliden Gesamt H02 Greiffortsaetze 05 Isvaron Haubentaster" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H02 Greiffortsaetze 05 Isvaron Haubentaster</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H03 Interaktionsorgane 01 Velkaris Lamellenweber in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H03_Interaktionsorgane/Kontinentaliden_Gesamt_H03_Interaktionsorgane_01_Velkaris_Lamellenweber.webp" alt="Kontinentaliden Gesamt H03 Interaktionsorgane 01 Velkaris Lamellenweber" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H03 Interaktionsorgane 01 Velkaris Lamellenweber</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H03 Interaktionsorgane 02 Tharoven Berghand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H03_Interaktionsorgane/Kontinentaliden_Gesamt_H03_Interaktionsorgane_02_Tharoven_Berghand.webp" alt="Kontinentaliden Gesamt H03 Interaktionsorgane 02 Tharoven Berghand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H03 Interaktionsorgane 02 Tharoven Berghand</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H03 Interaktionsorgane 03 Naevora Delta Vermittler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H03_Interaktionsorgane/Kontinentaliden_Gesamt_H03_Interaktionsorgane_03_Naevora_Delta_Vermittler.webp" alt="Kontinentaliden Gesamt H03 Interaktionsorgane 03 Naevora Delta Vermittler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H03 Interaktionsorgane 03 Naevora Delta Vermittler</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H03 Interaktionsorgane 04 Korvath Reservoir Pfleger in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H03_Interaktionsorgane/Kontinentaliden_Gesamt_H03_Interaktionsorgane_04_Korvath_Reservoir_Pfleger.webp" alt="Kontinentaliden Gesamt H03 Interaktionsorgane 04 Korvath Reservoir Pfleger" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H03 Interaktionsorgane 04 Korvath Reservoir Pfleger</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H03 Interaktionsorgane 05 Isvaron Haubenbote in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H03_Interaktionsorgane/Kontinentaliden_Gesamt_H03_Interaktionsorgane_05_Isvaron_Haubenbote.webp" alt="Kontinentaliden Gesamt H03 Interaktionsorgane 05 Isvaron Haubenbote" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H03 Interaktionsorgane 05 Isvaron Haubenbote</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 01 Velkaris Flussdirigent in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_01_Velkaris_Flussdirigent.webp" alt="Kontinentaliden Gesamt H04v2 01 Velkaris Flussdirigent" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 01 Velkaris Flussdirigent</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 02 Velkaris Sonnenscheitel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_02_Velkaris_Sonnenscheitel.webp" alt="Kontinentaliden Gesamt H04v2 02 Velkaris Sonnenscheitel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 02 Velkaris Sonnenscheitel</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 03 Velkaris Uferweber in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_03_Velkaris_Uferweber.webp" alt="Kontinentaliden Gesamt H04v2 03 Velkaris Uferweber" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 03 Velkaris Uferweber</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 04 Velkaris Bernsteinsprecher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_04_Velkaris_Bernsteinsprecher.webp" alt="Kontinentaliden Gesamt H04v2 04 Velkaris Bernsteinsprecher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 04 Velkaris Bernsteinsprecher</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 05 Tharoven Gratkanzler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_05_Tharoven_Gratkanzler.webp" alt="Kontinentaliden Gesamt H04v2 05 Tharoven Gratkanzler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 05 Tharoven Gratkanzler</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 06 Tharoven Hangleser in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_06_Tharoven_Hangleser.webp" alt="Kontinentaliden Gesamt H04v2 06 Tharoven Hangleser" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 06 Tharoven Hangleser</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 07 Tharoven Sattelrichter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_07_Tharoven_Sattelrichter.webp" alt="Kontinentaliden Gesamt H04v2 07 Tharoven Sattelrichter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 07 Tharoven Sattelrichter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 08 Tharoven Schieferfalter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_08_Tharoven_Schieferfalter.webp" alt="Kontinentaliden Gesamt H04v2 08 Tharoven Schieferfalter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 08 Tharoven Schieferfalter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 09 Naevora Deltamaeander in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_09_Naevora_Deltamaeander.webp" alt="Kontinentaliden Gesamt H04v2 09 Naevora Deltamaeander" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 09 Naevora Deltamaeander</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 10 Naevora Gezeitenfuehler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_10_Naevora_Gezeitenfuehler.webp" alt="Kontinentaliden Gesamt H04v2 10 Naevora Gezeitenfuehler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 10 Naevora Gezeitenfuehler</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 11 Naevora Pegelrichter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_11_Naevora_Pegelrichter.webp" alt="Kontinentaliden Gesamt H04v2 11 Naevora Pegelrichter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 11 Naevora Pegelrichter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 12 Naevora Auenlotsin in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_12_Naevora_Auenlotsin.webp" alt="Kontinentaliden Gesamt H04v2 12 Naevora Auenlotsin" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 12 Naevora Auenlotsin</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 13 Korvath Sandeid in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_13_Korvath_Sandeid.webp" alt="Kontinentaliden Gesamt H04v2 13 Korvath Sandeid" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 13 Korvath Sandeid</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 14 Korvath Dornloser Tresor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_14_Korvath_Dornloser_Tresor.webp" alt="Kontinentaliden Gesamt H04v2 14 Korvath Dornloser Tresor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 14 Korvath Dornloser Tresor</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 15 Korvath Solehueter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_15_Korvath_Solehueter.webp" alt="Kontinentaliden Gesamt H04v2 15 Korvath Solehueter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 15 Korvath Solehueter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 16 Korvath Speichermund in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_16_Korvath_Speichermund.webp" alt="Kontinentaliden Gesamt H04v2 16 Korvath Speichermund" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 16 Korvath Speichermund</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 17 Isvaron Nachtbegruesser in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_17_Isvaron_Nachtbegruesser.webp" alt="Kontinentaliden Gesamt H04v2 17 Isvaron Nachtbegruesser" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 17 Isvaron Nachtbegruesser</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 18 Isvaron Thermalsaenger in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_18_Isvaron_Thermalsaenger.webp" alt="Kontinentaliden Gesamt H04v2 18 Isvaron Thermalsaenger" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 18 Isvaron Thermalsaenger</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 19 Isvaron Daemmerbotin in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_19_Isvaron_Daemmerbotin.webp" alt="Kontinentaliden Gesamt H04v2 19 Isvaron Daemmerbotin" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 19 Isvaron Daemmerbotin</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04v2 20 Isvaron Frostrand Chronist in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform_V2/Kontinentaliden_Gesamt_H04v2_20_Isvaron_Frostrand_Chronist.webp" alt="Kontinentaliden Gesamt H04v2 20 Isvaron Frostrand Chronist" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04v2 20 Isvaron Frostrand Chronist</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04 Hoechstform 01 Velkaris Lamellenkurator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform/Kontinentaliden_Gesamt_H04_Hoechstform_01_Velkaris_Lamellenkurator.webp" alt="Kontinentaliden Gesamt H04 Hoechstform 01 Velkaris Lamellenkurator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04 Hoechstform 01 Velkaris Lamellenkurator</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04 Hoechstform 02 Tharoven Gratarchivar in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform/Kontinentaliden_Gesamt_H04_Hoechstform_02_Tharoven_Gratarchivar.webp" alt="Kontinentaliden Gesamt H04 Hoechstform 02 Tharoven Gratarchivar" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04 Hoechstform 02 Tharoven Gratarchivar</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04 Hoechstform 03 Naevora Delta Gesandter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform/Kontinentaliden_Gesamt_H04_Hoechstform_03_Naevora_Delta_Gesandter.webp" alt="Kontinentaliden Gesamt H04 Hoechstform 03 Naevora Delta Gesandter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04 Hoechstform 03 Naevora Delta Gesandter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04 Hoechstform 04 Korvath Speicherregent in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform/Kontinentaliden_Gesamt_H04_Hoechstform_04_Korvath_Speicherregent.webp" alt="Kontinentaliden Gesamt H04 Hoechstform 04 Korvath Speicherregent" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04 Hoechstform 04 Korvath Speicherregent</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt H04 Hoechstform 05 Isvaron Nacht Chronist in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/H04_Hoechstform/Kontinentaliden_Gesamt_H04_Hoechstform_05_Isvaron_Nacht_Chronist.webp" alt="Kontinentaliden Gesamt H04 Hoechstform 05 Isvaron Nacht Chronist" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt H04 Hoechstform 05 Isvaron Nacht Chronist</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt Urform 01 Velkaris Flussfaecher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/Urform/Kontinentaliden_Gesamt_Urform_01_Velkaris_Flussfaecher.webp" alt="Kontinentaliden Gesamt Urform 01 Velkaris Flussfaecher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt Urform 01 Velkaris Flussfaecher</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt Urform 02 Tharoven Passstufen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/Urform/Kontinentaliden_Gesamt_Urform_02_Tharoven_Passstufen.webp" alt="Kontinentaliden Gesamt Urform 02 Tharoven Passstufen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt Urform 02 Tharoven Passstufen</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt Urform 03 Naevora Deltaring in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/Urform/Kontinentaliden_Gesamt_Urform_03_Naevora_Deltaring.webp" alt="Kontinentaliden Gesamt Urform 03 Naevora Deltaring" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt Urform 03 Naevora Deltaring</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt Urform 04 Korvath Speicherrad in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/Urform/Kontinentaliden_Gesamt_Urform_04_Korvath_Speicherrad.webp" alt="Kontinentaliden Gesamt Urform 04 Korvath Speicherrad" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt Urform 04 Korvath Speicherrad</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Gesamt Urform 05 Isvaron Nachtstaffel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/Urform/Kontinentaliden_Gesamt_Urform_05_Isvaron_Nachtstaffel.webp" alt="Kontinentaliden Gesamt Urform 05 Isvaron Nachtstaffel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Gesamt Urform 05 Isvaron Nachtstaffel</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Anatomie A01 Sattelrichter Front in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/biologie/Kontinentaliden_Anatomie_A01_Sattelrichter_Front.webp" alt="Kontinentaliden Anatomie A01 Sattelrichter Front" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Anatomie A01 Sattelrichter Front</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Anatomie A02 Sattelrichter Seite in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/biologie/Kontinentaliden_Anatomie_A02_Sattelrichter_Seite.webp" alt="Kontinentaliden Anatomie A02 Sattelrichter Seite" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Anatomie A02 Sattelrichter Seite</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Anatomie A03 Sattelrichter Ruecken in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/biologie/Kontinentaliden_Anatomie_A03_Sattelrichter_Ruecken.webp" alt="Kontinentaliden Anatomie A03 Sattelrichter Ruecken" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Anatomie A03 Sattelrichter Ruecken</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Anatomie A04 Sattelrichter Sinnespartie in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/biologie/Kontinentaliden_Anatomie_A04_Sattelrichter_Sinnespartie.webp" alt="Kontinentaliden Anatomie A04 Sattelrichter Sinnespartie" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Anatomie A04 Sattelrichter Sinnespartie</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Anatomie A05 Versorgungstrakt Querschnitt in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/biologie/Kontinentaliden_Anatomie_A05_Versorgungstrakt_Querschnitt.webp" alt="Kontinentaliden Anatomie A05 Versorgungstrakt Querschnitt" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Anatomie A05 Versorgungstrakt Querschnitt</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Anatomie A06 Organhuegel Austauschfeld in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/biologie/Kontinentaliden_Anatomie_A06_Organhuegel_Austauschfeld.webp" alt="Kontinentaliden Anatomie A06 Organhuegel Austauschfeld" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Anatomie A06 Organhuegel Austauschfeld</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Anatomie A07 Lichtaufnahmemembran Faecher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/biologie/Kontinentaliden_Anatomie_A07_Lichtaufnahmemembran_Faecher.webp" alt="Kontinentaliden Anatomie A07 Lichtaufnahmemembran Faecher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Anatomie A07 Lichtaufnahmemembran Faecher</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Anatomie A08 Fluessigkeitsspeicher Pumpventil in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/biologie/Kontinentaliden_Anatomie_A08_Fluessigkeitsspeicher_Pumpventil.webp" alt="Kontinentaliden Anatomie A08 Fluessigkeitsspeicher Pumpventil" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Anatomie A08 Fluessigkeitsspeicher Pumpventil</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Anatomie A09 Wachstumsrand Regenerationskammer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/biologie/Kontinentaliden_Anatomie_A09_Wachstumsrand_Regenerationskammer.webp" alt="Kontinentaliden Anatomie A09 Wachstumsrand Regenerationskammer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Anatomie A09 Wachstumsrand Regenerationskammer</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Biologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Anatomie A10 Greiffortsatz Fasersegmente in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/biologie/Kontinentaliden_Anatomie_A10_Greiffortsatz_Fasersegmente.webp" alt="Kontinentaliden Anatomie A10 Greiffortsatz Fasersegmente" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Anatomie A10 Greiffortsatz Fasersegmente</strong><span>Biologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Entwicklung E01 Organische Bodenmikroorganismen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/entwicklungsstadien/Kontinentaliden_Entwicklung_E01_Organische_Bodenmikroorganismen.webp" alt="Kontinentaliden Entwicklung E01 Organische Bodenmikroorganismen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Entwicklung E01 Organische Bodenmikroorganismen</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Entwicklung E02 Flaechige Bodenmehrzeller in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/entwicklungsstadien/Kontinentaliden_Entwicklung_E02_Flaechige_Bodenmehrzeller.webp" alt="Kontinentaliden Entwicklung E02 Flaechige Bodenmehrzeller" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Entwicklung E02 Flaechige Bodenmehrzeller</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Entwicklung E03 Verzweigte Versorgungsorganismen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/entwicklungsstadien/Kontinentaliden_Entwicklung_E03_Verzweigte_Versorgungsorganismen.webp" alt="Kontinentaliden Entwicklung E03 Verzweigte Versorgungsorganismen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Entwicklung E03 Verzweigte Versorgungsorganismen</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Entwicklung E04 Speicherfeldorganismen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/entwicklungsstadien/Kontinentaliden_Entwicklung_E04_Speicherfeldorganismen.webp" alt="Kontinentaliden Entwicklung E04 Speicherfeldorganismen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Entwicklung E04 Speicherfeldorganismen</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Entwicklung E05 Differenzierte Organfeldwesen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/entwicklungsstadien/Kontinentaliden_Entwicklung_E05_Differenzierte_Organfeldwesen.webp" alt="Kontinentaliden Entwicklung E05 Differenzierte Organfeldwesen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Entwicklung E05 Differenzierte Organfeldwesen</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Entwicklung E06 Regionale Netzwerkorganismen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/entwicklungsstadien/Kontinentaliden_Entwicklung_E06_Regionale_Netzwerkorganismen.webp" alt="Kontinentaliden Entwicklung E06 Regionale Netzwerkorganismen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Entwicklung E06 Regionale Netzwerkorganismen</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Entwicklung E07 Klimaregionale Grossorganismen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/entwicklungsstadien/Kontinentaliden_Entwicklung_E07_Klimaregionale_Grossorganismen.webp" alt="Kontinentaliden Entwicklung E07 Klimaregionale Grossorganismen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Entwicklung E07 Klimaregionale Grossorganismen</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Entwicklung E08 Protointelligente Landschaftsorganismen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/entwicklungsstadien/Kontinentaliden_Entwicklung_E08_Protointelligente_Landschaftsorganismen.webp" alt="Kontinentaliden Entwicklung E08 Protointelligente Landschaftsorganismen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Entwicklung E08 Protointelligente Landschaftsorganismen</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Entwicklung E09 Fruehe intelligente Kontinentaliden in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/entwicklungsstadien/Kontinentaliden_Entwicklung_E09_Fruehe_intelligente_Kontinentaliden.webp" alt="Kontinentaliden Entwicklung E09 Fruehe intelligente Kontinentaliden" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Entwicklung E09 Fruehe intelligente Kontinentaliden</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Entwicklung E10 Moderne Kontinentaliden in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/entwicklungsstadien/Kontinentaliden_Entwicklung_E10_Moderne_Kontinentaliden.webp" alt="Kontinentaliden Entwicklung E10 Moderne Kontinentaliden" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Entwicklung E10 Moderne Kontinentaliden</strong><span>Entwicklungsstadien</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F01 Klimafunktions Transektenlabor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F01_Klimafunktions_Transektenlabor.webp" alt="Kontinentaliden Forschung F01 Klimafunktions Transektenlabor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F01 Klimafunktions Transektenlabor</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F02 Licht Wasser Differenzialfeld in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F02_Licht_Wasser_Differenzialfeld.webp" alt="Kontinentaliden Forschung F02 Licht Wasser Differenzialfeld" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F02 Licht Wasser Differenzialfeld</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F03 Einzugsgebiets Entnahmeobservatorium in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F03_Einzugsgebiets_Entnahmeobservatorium.webp" alt="Kontinentaliden Forschung F03 Einzugsgebiets Entnahmeobservatorium" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F03 Einzugsgebiets Entnahmeobservatorium</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F04 Reserve Reichweiten Pruefgelaende in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F04_Reserve_Reichweiten_Pruefgelaende.webp" alt="Kontinentaliden Forschung F04 Reserve Reichweiten Pruefgelaende" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F04 Reserve Reichweiten Pruefgelaende</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F05 Stofftransfer Differenzialpruefstrecke in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F05_Stofftransfer_Differenzialpruefstrecke.webp" alt="Kontinentaliden Forschung F05 Stofftransfer Differenzialpruefstrecke" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F05 Stofftransfer Differenzialpruefstrecke</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F06 Doppelorganfeld Uebergangspruefpark in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F06_Doppelorganfeld_Uebergangspruefpark.webp" alt="Kontinentaliden Forschung F06 Doppelorganfeld Uebergangspruefpark" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F06 Doppelorganfeld Uebergangspruefpark</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F07 Rueckbildungs und Bodenfolgen Landschaftslabor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F07_Rueckbildungs_und_Bodenfolgen_Landschaftslabor.webp" alt="Kontinentaliden Forschung F07 Rueckbildungs und Bodenfolgen Landschaftslabor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F07 Rueckbildungs und Bodenfolgen Landschaftslabor</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F08 Mehrkoerper Wasserscheidenobservatorium in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F08_Mehrkoerper_Wasserscheidenobservatorium.webp" alt="Kontinentaliden Forschung F08 Mehrkoerper Wasserscheidenobservatorium" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F08 Mehrkoerper Wasserscheidenobservatorium</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F09 Doppelbelichtungs Oekosystemlabor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F09_Doppelbelichtungs_Oekosystemlabor.webp" alt="Kontinentaliden Forschung F09 Doppelbelichtungs Oekosystemlabor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F09 Doppelbelichtungs Oekosystemlabor</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F10 Biokorridor Querungsprueffeld in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F10_Biokorridor_Querungsprueffeld.webp" alt="Kontinentaliden Forschung F10 Biokorridor Querungsprueffeld" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F10 Biokorridor Querungsprueffeld</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F11 Nachtseiten Funktionsbilanzlabor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F11_Nachtseiten_Funktionsbilanzlabor.webp" alt="Kontinentaliden Forschung F11 Nachtseiten Funktionsbilanzlabor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F11 Nachtseiten Funktionsbilanzlabor</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F12 Organfeld Verbrauchsstaffel Pruefstand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F12_Organfeld_Verbrauchsstaffel_Pruefstand.webp" alt="Kontinentaliden Forschung F12 Organfeld Verbrauchsstaffel Pruefstand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F12 Organfeld Verbrauchsstaffel Pruefstand</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F13 Kontinentales Mehrgefahren Szenariolabor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F13_Kontinentales_Mehrgefahren_Szenariolabor.webp" alt="Kontinentaliden Forschung F13 Kontinentales Mehrgefahren Szenariolabor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F13 Kontinentales Mehrgefahren Szenariolabor</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F14 Organflaechen Generationenpruefpark in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F14_Organflaechen_Generationenpruefpark.webp" alt="Kontinentaliden Forschung F14 Organflaechen Generationenpruefpark" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F14 Organflaechen Generationenpruefpark</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F15 Keimlandschafts Entwicklungsobservatorium in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F15_Keimlandschafts_Entwicklungsobservatorium.webp" alt="Kontinentaliden Forschung F15 Keimlandschafts Entwicklungsobservatorium" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F15 Keimlandschafts Entwicklungsobservatorium</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F16 Lebensgrenzen Vergleichslabor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F16_Lebensgrenzen_Vergleichslabor.webp" alt="Kontinentaliden Forschung F16 Lebensgrenzen Vergleichslabor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F16 Lebensgrenzen Vergleichslabor</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F17 Interaktionsorgan Lastpruefzentrum in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F17_Interaktionsorgan_Lastpruefzentrum.webp" alt="Kontinentaliden Forschung F17 Interaktionsorgan Lastpruefzentrum" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F17 Interaktionsorgan Lastpruefzentrum</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F18 Generationenbilanz Szenariozentrum in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F18_Generationenbilanz_Szenariozentrum.webp" alt="Kontinentaliden Forschung F18 Generationenbilanz Szenariozentrum" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F18 Generationenbilanz Szenariozentrum</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F19 Funktionslandschafts Atelier in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F19_Funktionslandschafts_Atelier.webp" alt="Kontinentaliden Forschung F19 Funktionslandschafts Atelier" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F19 Funktionslandschafts Atelier</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Forschung F20 Kontinentales Funktionsentwicklungszentrum in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Forschung/Kontinentaliden_Forschung_F20_Kontinentales_Funktionsentwicklungszentrum.webp" alt="Kontinentaliden Forschung F20 Kontinentales Funktionsentwicklungszentrum" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Forschung F20 Kontinentales Funktionsentwicklungszentrum</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden designA1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/Kontinentaliden%20_designA1.png" alt="Kontinentaliden designA1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden designA1</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden designA1(1) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/Kontinentaliden%20_designA1%281%29.png" alt="Kontinentaliden designA1(1)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden designA1(1)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden designA1(2) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/Kontinentaliden%20_designA1%282%29.png" alt="Kontinentaliden designA1(2)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden designA1(2)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden designA1(3) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/gesamtdarstellung/Kontinentaliden%20_designA1%283%29.png" alt="Kontinentaliden designA1(3)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden designA1(3)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Heimatplanet H01 Grosse Organebenen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Heimatplanet/Kontinentaliden_Heimatplanet_H01_Grosse_Organebenen.webp" alt="Kontinentaliden Heimatplanet H01 Grosse Organebenen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Heimatplanet H01 Grosse Organebenen</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Heimatplanet H02 Bernsteinadern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Heimatplanet/Kontinentaliden_Heimatplanet_H02_Bernsteinadern.webp" alt="Kontinentaliden Heimatplanet H02 Bernsteinadern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Heimatplanet H02 Bernsteinadern</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Heimatplanet H03 Nervenschluchten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Heimatplanet/Kontinentaliden_Heimatplanet_H03_Nervenschluchten.webp" alt="Kontinentaliden Heimatplanet H03 Nervenschluchten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Heimatplanet H03 Nervenschluchten</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Heimatplanet H04 Lebende Terrassen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Heimatplanet/Kontinentaliden_Heimatplanet_H04_Lebende_Terrassen.webp" alt="Kontinentaliden Heimatplanet H04 Lebende Terrassen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Heimatplanet H04 Lebende Terrassen</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Heimatplanet H05 Tiefenreservoirs in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Heimatplanet/Kontinentaliden_Heimatplanet_H05_Tiefenreservoirs.webp" alt="Kontinentaliden Heimatplanet H05 Tiefenreservoirs" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Heimatplanet H05 Tiefenreservoirs</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Heimatplanet H06 Versteinerte Netzwerke in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Heimatplanet/Kontinentaliden_Heimatplanet_H06_Versteinerte_Netzwerke.webp" alt="Kontinentaliden Heimatplanet H06 Versteinerte Netzwerke" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Heimatplanet H06 Versteinerte Netzwerke</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Heimatplanet H07 Ewige Daemmerungsfelder in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Heimatplanet/Kontinentaliden_Heimatplanet_H07_Ewige_Daemmerungsfelder.webp" alt="Kontinentaliden Heimatplanet H07 Ewige Daemmerungsfelder" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Heimatplanet H07 Ewige Daemmerungsfelder</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Heimatplanet H08 Nachtgaerten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Heimatplanet/Kontinentaliden_Heimatplanet_H08_Nachtgaerten.webp" alt="Kontinentaliden Heimatplanet H08 Nachtgaerten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Heimatplanet H08 Nachtgaerten</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Heimatplanet H09 Kontinentalgrenzen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Heimatplanet/Kontinentaliden_Heimatplanet_H09_Kontinentalgrenzen.webp" alt="Kontinentaliden Heimatplanet H09 Kontinentalgrenzen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Heimatplanet H09 Kontinentalgrenzen</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Heimatplanet H10 Keimebenen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Heimatplanet/Kontinentaliden_Heimatplanet_H10_Keimebenen.webp" alt="Kontinentaliden Heimatplanet H10 Keimebenen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Heimatplanet H10 Keimebenen</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T01 Organflaechen Eignungsprojektor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T01_Organflaechen_Eignungsprojektor.webp" alt="Kontinentaliden Technologie T01 Organflaechen Eignungsprojektor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T01 Organflaechen Eignungsprojektor</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T02 Lichtmembran Flaechenregler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T02_Lichtmembran_Flaechenregler.webp" alt="Kontinentaliden Technologie T02 Lichtmembran Flaechenregler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T02 Lichtmembran Flaechenregler</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T03 Einzugsgebiets Entnahmebegrenzer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T03_Einzugsgebiets_Entnahmebegrenzer.webp" alt="Kontinentaliden Technologie T03 Einzugsgebiets Entnahmebegrenzer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T03 Einzugsgebiets Entnahmebegrenzer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T04 Reserve Erreichbarkeitskartierer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T04_Reserve_Erreichbarkeitskartierer.webp" alt="Kontinentaliden Technologie T04 Reserve Erreichbarkeitskartierer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T04 Reserve Erreichbarkeitskartierer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T05 Regionaltransfer Nutzenkoppler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T05_Regionaltransfer_Nutzenkoppler.webp" alt="Kontinentaliden Technologie T05 Regionaltransfer Nutzenkoppler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T05 Regionaltransfer Nutzenkoppler</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T06 Klimaflaechen Funktionsuebergabeplaner in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T06_Klimaflaechen_Funktionsuebergabeplaner.webp" alt="Kontinentaliden Technologie T06 Klimaflaechen Funktionsuebergabeplaner" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T06 Klimaflaechen Funktionsuebergabeplaner</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T07 Oekologische Flaechenfreigabe Matrix in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T07_Oekologische_Flaechenfreigabe_Matrix.webp" alt="Kontinentaliden Technologie T07 Oekologische Flaechenfreigabe Matrix" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T07 Oekologische Flaechenfreigabe Matrix</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T08 Mehrkoerper Einzugsgebietskoordinator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T08_Mehrkoerper_Einzugsgebietskoordinator.webp" alt="Kontinentaliden Technologie T08 Mehrkoerper Einzugsgebietskoordinator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T08 Mehrkoerper Einzugsgebietskoordinator</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T09 Doppellichtflaechen Oeffnungsformer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T09_Doppellichtflaechen_Oeffnungsformer.webp" alt="Kontinentaliden Technologie T09 Doppellichtflaechen Oeffnungsformer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T09 Doppellichtflaechen Oeffnungsformer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T10 Biokorridor Durchlassrahmen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T10_Biokorridor_Durchlassrahmen.webp" alt="Kontinentaliden Technologie T10 Biokorridor Durchlassrahmen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T10 Biokorridor Durchlassrahmen</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T11 Nachtseiten Organfeld Versorgungsmodul in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T11_Nachtseiten_Organfeld_Versorgungsmodul.webp" alt="Kontinentaliden Technologie T11 Nachtseiten Organfeld Versorgungsmodul" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T11 Nachtseiten Organfeld Versorgungsmodul</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T12 Regionaler Funktionsbedarf Staffelregler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T12_Regionaler_Funktionsbedarf_Staffelregler.webp" alt="Kontinentaliden Technologie T12 Regionaler Funktionsbedarf Staffelregler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T12 Regionaler Funktionsbedarf Staffelregler</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T13 Klimarisiko Funktionsdiversifizierer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T13_Klimarisiko_Funktionsdiversifizierer.webp" alt="Kontinentaliden Technologie T13 Klimarisiko Funktionsdiversifizierer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T13 Klimarisiko Funktionsdiversifizierer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T14 Organflaechen Leistungsdiagnostiker in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T14_Organflaechen_Leistungsdiagnostiker.webp" alt="Kontinentaliden Technologie T14 Organflaechen Leistungsdiagnostiker" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T14 Organflaechen Leistungsdiagnostiker</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T15 Keimraum Tragfaehigkeitsdock in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T15_Keimraum_Tragfaehigkeitsdock.webp" alt="Kontinentaliden Technologie T15 Keimraum Tragfaehigkeitsdock" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T15 Keimraum Tragfaehigkeitsdock</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T16 Koerperflaechen Grenzschichtpruefer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T16_Koerperflaechen_Grenzschichtpruefer.webp" alt="Kontinentaliden Technologie T16 Koerperflaechen Grenzschichtpruefer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T16 Koerperflaechen Grenzschichtpruefer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T17 Interaktionsorgan Lastvertraeglichkeitsdock in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T17_Interaktionsorgan_Lastvertraeglichkeitsdock.webp" alt="Kontinentaliden Technologie T17 Interaktionsorgan Lastvertraeglichkeitsdock" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T17 Interaktionsorgan Lastvertraeglichkeitsdock</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T18 Langzeitversorgungs Vereinbarungspruefer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T18_Langzeitversorgungs_Vereinbarungspruefer.webp" alt="Kontinentaliden Technologie T18 Langzeitversorgungs Vereinbarungspruefer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T18 Langzeitversorgungs Vereinbarungspruefer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T19 Funktionslandschafts Kompositor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T19_Funktionslandschafts_Kompositor.webp" alt="Kontinentaliden Technologie T19 Funktionslandschafts Kompositor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T19 Funktionslandschafts Kompositor</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kontinentaliden Technologie T20 Klimazonen Organfeld Entwicklungsverbund in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Gigantische%20Lebensformen/Kontinentaliden/Technologie/Kontinentaliden_Technologie_T20_Klimazonen_Organfeld_Entwicklungsverbund.webp" alt="Kontinentaliden Technologie T20 Klimazonen Organfeld Entwicklungsverbund" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kontinentaliden Technologie T20 Klimazonen Organfeld Entwicklungsverbund</strong><span>Technologie</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
-                    <section class="st-panel st-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="st-h2" id="klang-titel"><span class="st-icon" aria-hidden="true">♪</span>Klangarchiv <small>0 Klänge in 0 Kategorien</small></h2>
-                        <div data-klangarchiv="kontinentaliden.audio" data-kategorien='[]'></div>
-                    </section>
-                    <section class="st-panel st-block st-medien-bereich" id="bewegtbild"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="st-medien-zwei">
-                            <article class="st-panel media-player-card" data-kind="video" data-key="kontinentaliden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="st-panel media-player-card" data-kind="video" data-key="kontinentaliden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+
                     <section class="st-panel st-block st-medien-bereich" id="ansicht"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         
@@ -574,10 +104,9 @@
                     <p class="st-kicker">Kapitel</p>
                     <button type="button" class="st-klappen" data-st-klappen aria-pressed="false">Alle aufklappen</button>
                     <a href="#bilder"><span class="st-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="st-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="st-nr">03</span>Video</a>
-                    <a href="#ansicht"><span class="st-nr">04</span>3D und 360°</a>
-                    <a href="#assetverkauf"><span class="st-nr">05</span>Digitale Assets</a>
+                    <a href="#klangarchiv"><span class="st-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="st-nr">03</span>3D und 360°</a>
+                    <a href="#assetverkauf"><span class="st-nr">04</span>Digitale Assets</a>
                 </nav>
             </div>
             <dialog class="st-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

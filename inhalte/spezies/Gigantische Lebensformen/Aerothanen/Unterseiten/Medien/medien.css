@@ -82,3 +82,15 @@
     .ae-holo { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) { .ae-welle i, .ae-holo-kugel { animation: none; } }
+
+/* Medienvorlage:anfang · Farben der Aerothanen für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #593c8d;
+    --nacht: #1b132a;
+    --tisch: #dfb899;
+    --tinte: #1e130a;
+    --akzent: #ffcca4;
+    --etikett: #e2af85;
+    --zier: var(--ae-serif);
+}
+/* Medienvorlage:ende */

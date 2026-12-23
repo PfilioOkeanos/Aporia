@@ -22,3 +22,18 @@
 .bm-medien-zoom-knoepfe { display: flex; justify-content: center; gap: .6rem; margin-top: .5rem; }
 .bm-medien-zoom-knoepfe button { font: inherit; min-width: 2.6rem; padding: .35rem .7rem; border-radius: 8px; border: 1px solid var(--bm-line-hi); background: transparent; color: var(--bm-text); cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .bm-medien-kachel { transition: none; } }
+
+/* Medienvorlage:anfang · Farben der Biomechnoiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #89292e;
+    --nacht: #2a0f0f;
+    --tisch: #d1bcaf;
+    --tinte: #1f130b;
+    --akzent: #e5d4c9;
+    --etikett: #c8b7ac;
+    --zier: var(--bm-serif);
+}
+/* Medienvorlage:ende */
+
+/* Seitenmenü bleibt beim Scrollen stehen wie auf den anderen Seiten */
+@media (min-width: 861px) { #aporia-sidebar-host { align-self: stretch; } }

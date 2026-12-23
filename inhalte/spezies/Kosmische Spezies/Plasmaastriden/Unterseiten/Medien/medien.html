@@ -9,10 +9,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../plasmaastriden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="plasmaastriden st-medien" data-page="spezies-cosmic-4-medien" data-section="spezies">
@@ -43,207 +43,45 @@
                 <a href="../Technologien/technologien.html" data-route="spezies-cosmic-4-technologien"><span aria-hidden="true">⚙</span>Technologien</a>
                 <a href="medien.html" data-route="spezies-cosmic-4-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="st-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="klangarchiv" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#klangarchiv">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="st-layout">
                 <div class="st-inhalt">
-                    <nav class="st-panel st-block st-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>42 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>0 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="st-panel st-block st-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="st-h2" id="bilder-titel"><span class="st-icon" aria-hidden="true">▣</span>Bildgalerie <small>42 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Plasmaastriden">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (42)</button><button type="button" data-filter="Gesamtdarstellung" aria-pressed="false">Gesamtdarstellung (10)</button><button type="button" data-filter="Forschung" aria-pressed="false">Forschung (10)</button><button type="button" data-filter="Heimatplanet" aria-pressed="false">Heimatplanet (7)</button><button type="button" data-filter="Technologie" aria-pressed="false">Technologie (15)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-G01 Plasmaastriden Urwirbel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/gesamtdarstellung/PS-G01_Plasmaastriden_Urwirbel.webp" alt="PS-G01 Plasmaastriden Urwirbel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-G01 Plasmaastriden Urwirbel</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-G02 Plasmaastriden Phasenkeim in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/gesamtdarstellung/PS-G02_Plasmaastriden_Phasenkeim.webp" alt="PS-G02 Plasmaastriden Phasenkeim" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-G02 Plasmaastriden Phasenkeim</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-G03 Plasmaastriden Jungwirbel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/gesamtdarstellung/PS-G03_Plasmaastriden_Jungwirbel.webp" alt="PS-G03 Plasmaastriden Jungwirbel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-G03 Plasmaastriden Jungwirbel</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-G04 Plasmaastriden Verzweigungsform in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/gesamtdarstellung/PS-G04_Plasmaastriden_Verzweigungsform.webp" alt="PS-G04 Plasmaastriden Verzweigungsform" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-G04 Plasmaastriden Verzweigungsform</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-G05 Plasmaastriden Vollentwickelter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/gesamtdarstellung/PS-G05_Plasmaastriden_Vollentwickelter.webp" alt="PS-G05 Plasmaastriden Vollentwickelter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-G05 Plasmaastriden Vollentwickelter</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-G06 Plasmaastriden Hochform Phasenchoreograf in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/gesamtdarstellung/PS-G06_Plasmaastriden_Hochform_Phasenchoreograf.webp" alt="PS-G06 Plasmaastriden Hochform Phasenchoreograf" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-G06 Plasmaastriden Hochform Phasenchoreograf</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-F01 Plasmaastriden Phasenanalyse Labor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Forschung/PS-F01_Plasmaastriden_Phasenanalyse_Labor.webp" alt="PS-F01 Plasmaastriden Phasenanalyse Labor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-F01 Plasmaastriden Phasenanalyse Labor</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-F02 Plasmaastriden Strombahn Diagnosekammer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Forschung/PS-F02_Plasmaastriden_Strombahn_Diagnosekammer.webp" alt="PS-F02 Plasmaastriden Strombahn Diagnosekammer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-F02 Plasmaastriden Strombahn Diagnosekammer</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-F03 Plasmaastriden Rekonnexionssimulator in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Forschung/PS-F03_Plasmaastriden_Rekonnexionssimulator.webp" alt="PS-F03 Plasmaastriden Rekonnexionssimulator" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-F03 Plasmaastriden Rekonnexionssimulator</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-F04 Plasmaastriden Grenzschicht Pruefstand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Forschung/PS-F04_Plasmaastriden_Grenzschicht_Pruefstand.webp" alt="PS-F04 Plasmaastriden Grenzschicht Pruefstand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-F04 Plasmaastriden Grenzschicht Pruefstand</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-F05 Plasmaastriden Plasmamedizinische Stabilisierungsanlage in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Forschung/PS-F05_Plasmaastriden_Plasmamedizinische_Stabilisierungsanlage.webp" alt="PS-F05 Plasmaastriden Plasmamedizinische Stabilisierungsanlage" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-F05 Plasmaastriden Plasmamedizinische Stabilisierungsanlage</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-F06 Plasmaastriden Teilchenstrom Experimentalkanal in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Forschung/PS-F06_Plasmaastriden_Teilchenstrom_Experimentalkanal.webp" alt="PS-F06 Plasmaastriden Teilchenstrom Experimentalkanal" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-F06 Plasmaastriden Teilchenstrom Experimentalkanal</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-F07 Plasmaastriden Plasmafertigungszentrum in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Forschung/PS-F07_Plasmaastriden_Plasmafertigungszentrum.webp" alt="PS-F07 Plasmaastriden Plasmafertigungszentrum" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-F07 Plasmaastriden Plasmafertigungszentrum</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-F08 Plasmaastriden Kosmische Stroemungswarte in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Forschung/PS-F08_Plasmaastriden_Kosmische_Stroemungswarte.webp" alt="PS-F08 Plasmaastriden Kosmische Stroemungswarte" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-F08 Plasmaastriden Kosmische Stroemungswarte</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-F09 Plasmaastriden Entwicklungsbeobachtungsstation in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Forschung/PS-F09_Plasmaastriden_Entwicklungsbeobachtungsstation.webp" alt="PS-F09 Plasmaastriden Entwicklungsbeobachtungsstation" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-F09 Plasmaastriden Entwicklungsbeobachtungsstation</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Forschung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-F10 Plasmaastriden Interspezifisches Signaluebersetzungslabor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Forschung/PS-F10_Plasmaastriden_Interspezifisches_Signaluebersetzungslabor.webp" alt="PS-F10 Plasmaastriden Interspezifisches Signaluebersetzungslabor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-F10 Plasmaastriden Interspezifisches Signaluebersetzungslabor</strong><span>Forschung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="plasmaastriden designA1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/gesamtdarstellung/plasmaastriden_designA1.png" alt="plasmaastriden designA1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>plasmaastriden designA1</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="plasmaastriden designA1(1) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/gesamtdarstellung/plasmaastriden_designA1%281%29.png" alt="plasmaastriden designA1(1)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>plasmaastriden designA1(1)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="plasmaastriden designA1(2) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/gesamtdarstellung/plasmaastriden_designA1%282%29.png" alt="plasmaastriden designA1(2)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>plasmaastriden designA1(2)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="plasmaastriden designA1(3) in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/gesamtdarstellung/plasmaastriden_designA1%283%29.png" alt="plasmaastriden designA1(3)" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>plasmaastriden designA1(3)</strong><span>Gesamtdarstellung</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-H01 Plasmaastriden Schergrenze der Sternwinde in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Heimatplanet/PS-H01_Plasmaastriden_Schergrenze_der_Sternwinde.webp" alt="PS-H01 Plasmaastriden Schergrenze der Sternwinde" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-H01 Plasmaastriden Schergrenze der Sternwinde</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-H02 Plasmaastriden Ruhesaum in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Heimatplanet/PS-H02_Plasmaastriden_Ruhesaum.webp" alt="PS-H02 Plasmaastriden Ruhesaum" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-H02 Plasmaastriden Ruhesaum</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-H03 Plasmaastriden Stossfront Rand in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Heimatplanet/PS-H03_Plasmaastriden_Stossfront_Rand.webp" alt="PS-H03 Plasmaastriden Stossfront Rand" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-H03 Plasmaastriden Stossfront Rand</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-H04 Plasmaastriden Ruhegeruest und Keimkammern in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Heimatplanet/PS-H04_Plasmaastriden_Ruhegeruest_und_Keimkammern.webp" alt="PS-H04 Plasmaastriden Ruhegeruest und Keimkammern" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-H04 Plasmaastriden Ruhegeruest und Keimkammern</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-H05 Plasmaastriden Stromschicht einer Magnetosphaere in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Heimatplanet/PS-H05_Plasmaastriden_Stromschicht_einer_Magnetosphaere.webp" alt="PS-H05 Plasmaastriden Stromschicht einer Magnetosphaere" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-H05 Plasmaastriden Stromschicht einer Magnetosphaere</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-H06 Plasmaastriden Energieuebergabe Korridor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Heimatplanet/PS-H06_Plasmaastriden_Energieuebergabe_Korridor.webp" alt="PS-H06 Plasmaastriden Energieuebergabe Korridor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-H06 Plasmaastriden Energieuebergabe Korridor</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Heimatplanet" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-H07 Plasmaastriden Wanderfenster in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Heimatplanet/PS-H07_Plasmaastriden_Wanderfenster.webp" alt="PS-H07 Plasmaastriden Wanderfenster" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-H07 Plasmaastriden Wanderfenster</strong><span>Heimatplanet</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T01 Plasmaastriden Phasenanker in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T01_Plasmaastriden_Phasenanker.webp" alt="PS-T01 Plasmaastriden Phasenanker" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T01 Plasmaastriden Phasenanker</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T02 Plasmaastriden Stromnaht Scanner in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T02_Plasmaastriden_Stromnaht_Scanner.webp" alt="PS-T02 Plasmaastriden Stromnaht Scanner" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T02 Plasmaastriden Stromnaht Scanner</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T03 Plasmaastriden Rekonnexionsdaempfer in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T03_Plasmaastriden_Rekonnexionsdaempfer.webp" alt="PS-T03 Plasmaastriden Rekonnexionsdaempfer" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T03 Plasmaastriden Rekonnexionsdaempfer</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T04 Plasmaastriden Ionenstromsammler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T04_Plasmaastriden_Ionenstromsammler.webp" alt="PS-T04 Plasmaastriden Ionenstromsammler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T04 Plasmaastriden Ionenstromsammler</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T05 Plasmaastriden Pulsnaht Schneider in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T05_Plasmaastriden_Pulsnaht_Schneider.webp" alt="PS-T05 Plasmaastriden Pulsnaht Schneider" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T05 Plasmaastriden Pulsnaht Schneider</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T06 Plasmaastriden Teilchenfilter Kaskade in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T06_Plasmaastriden_Teilchenfilter_Kaskade.webp" alt="PS-T06 Plasmaastriden Teilchenfilter Kaskade" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T06 Plasmaastriden Teilchenfilter Kaskade</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T07 Plasmaastriden Plasmasturmweiche in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T07_Plasmaastriden_Plasmasturmweiche.webp" alt="PS-T07 Plasmaastriden Plasmasturmweiche" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T07 Plasmaastriden Plasmasturmweiche</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T08 Plasmaastriden Synchrontor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T08_Plasmaastriden_Synchrontor.webp" alt="PS-T08 Plasmaastriden Synchrontor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T08 Plasmaastriden Synchrontor</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T09 Plasmaastriden Phasendolmetscher in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T09_Plasmaastriden_Phasendolmetscher.webp" alt="PS-T09 Plasmaastriden Phasendolmetscher" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T09 Plasmaastriden Phasendolmetscher</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T10 Plasmaastriden Plasma Abscheideschmiede in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T10_Plasmaastriden_Plasma_Abscheideschmiede.webp" alt="PS-T10 Plasmaastriden Plasma Abscheideschmiede" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T10 Plasmaastriden Plasma Abscheideschmiede</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T11 Plasmaastriden Entladungsableiter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T11_Plasmaastriden_Entladungsableiter.webp" alt="PS-T11 Plasmaastriden Entladungsableiter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T11 Plasmaastriden Entladungsableiter</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T12 Plasmaastriden Ionenpfad Leitboje in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T12_Plasmaastriden_Ionenpfad_Leitboje.webp" alt="PS-T12 Plasmaastriden Ionenpfad Leitboje" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T12 Plasmaastriden Ionenpfad Leitboje</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T13 Plasmaastriden Strombahn Rekonstruktor in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T13_Plasmaastriden_Strombahn_Rekonstruktor.webp" alt="PS-T13 Plasmaastriden Strombahn Rekonstruktor" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T13 Plasmaastriden Strombahn Rekonstruktor</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T14 Plasmaastriden Stroemungsimpuls Regler in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T14_Plasmaastriden_Stroemungsimpuls_Regler.webp" alt="PS-T14 Plasmaastriden Stroemungsimpuls Regler" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T14 Plasmaastriden Stroemungsimpuls Regler</strong><span>Technologie</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Technologie" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="PS-T15 Plasmaastriden Pulsarchiv in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Kosmische%20Spezies/Plasmaastriden/Technologie/PS-T15_Plasmaastriden_Pulsarchiv.webp" alt="PS-T15 Plasmaastriden Pulsarchiv" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>PS-T15 Plasmaastriden Pulsarchiv</strong><span>Technologie</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
-                    <section class="st-panel st-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="st-h2" id="klang-titel"><span class="st-icon" aria-hidden="true">♪</span>Klangarchiv <small>0 Klänge in 0 Kategorien</small></h2>
-                        <div data-klangarchiv="plasmaastriden.audio" data-kategorien='[]'></div>
-                    </section>
-                    <section class="st-panel st-block st-medien-bereich" id="bewegtbild"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="st-medien-zwei">
-                            <article class="st-panel media-player-card" data-kind="video" data-key="plasmaastriden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="st-panel media-player-card" data-kind="video" data-key="plasmaastriden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+
                     <section class="st-panel st-block st-medien-bereich" id="ansicht"><h2 class="st-h2"><span class="st-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         
@@ -266,10 +104,9 @@
                     <p class="st-kicker">Kapitel</p>
                     <button type="button" class="st-klappen" data-st-klappen aria-pressed="false">Alle aufklappen</button>
                     <a href="#bilder"><span class="st-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="st-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="st-nr">03</span>Video</a>
-                    <a href="#ansicht"><span class="st-nr">04</span>3D und 360°</a>
-                    <a href="#assetverkauf"><span class="st-nr">05</span>Digitale Assets</a>
+                    <a href="#klangarchiv"><span class="st-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="st-nr">03</span>3D und 360°</a>
+                    <a href="#assetverkauf"><span class="st-nr">04</span>Digitale Assets</a>
                 </nav>
             </div>
             <dialog class="st-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

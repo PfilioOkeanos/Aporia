@@ -9,10 +9,10 @@
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/TopBar/Top_bar.css">
     <link rel="stylesheet" href="../../../../../../Men%C3%BCs/Side_bar/Side_bar.css">
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/klangarchiv.css">
-    <link rel="stylesheet" href="../../../../_gemeinsam/bilder-karussell.css">
     <link rel="stylesheet" href="../../oneiroiden-basis.css">
+    <link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
     <link rel="stylesheet" href="medien.css">
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
 </head>
 <body class="oneiroiden on-medien" data-page="spezies-mental-6-medien" data-section="spezies">
@@ -43,199 +43,45 @@
                 <a href="../Technologien/technologien.html" data-route="spezies-mental-6-technologien"><span aria-hidden="true">⚙</span>Technologien</a>
                 <a href="medien.html" data-route="spezies-mental-6-medien" aria-current="page"><span aria-hidden="true">▣</span>Medien</a>
             </nav>
-            <div class="on-layout">
+            <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="klangarchiv" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#klangarchiv">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+<div class="on-layout">
                 <div class="on-inhalt">
-                    <nav class="on-panel on-block on-medien-nav" aria-label="Medienbereiche">
-                        <a href="#bilder"><span aria-hidden="true">▣</span>Bildgalerie <b>40 Bilder</b></a>
-                        <a href="#klangarchiv"><span aria-hidden="true">♪</span>Klangarchiv <b>0 Klänge</b></a>
-                        <a href="#bewegtbild"><span aria-hidden="true">▶</span>Video</a>
-                        <a href="#ansicht"><span aria-hidden="true">◎</span>3D und 360°</a>
-                        <a href="#assetverkauf"><span aria-hidden="true">◇</span>Digitale Assets</a>
-                    </nav>
-                    <section class="on-panel on-block on-karussell-block" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 class="on-h2" id="bilder-titel"><span class="on-icon" aria-hidden="true">▣</span>Bildgalerie <small>40 Bilder</small></h2>
-                        <div class="bilder-karussell bilder-karussell--buehne" data-karussell aria-roledescription="Karussell" aria-label="Bildgalerie der Oneiroiden">
-                    <div class="karussell-filter" role="group" aria-label="Bilder filtern"><button type="button" data-filter="" aria-pressed="true">Alle (40)</button><button type="button" data-filter="Gesamtdarstellung" aria-pressed="false">Gesamtdarstellung (10)</button><button type="button" data-filter="Iravelle" aria-pressed="false">Iravelle (10)</button><button type="button" data-filter="Entwicklungsstadien" aria-pressed="false">Entwicklungsstadien (10)</button><button type="button" data-filter="Vollentwickelt" aria-pressed="false">Vollentwickelt (10)</button></div>
-                    <div class="karussell-spur" tabindex="0" aria-label="Bilder – mit Pfeiltasten blättern">
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Grundgestalt mit Schlafkrone in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/OneiroidenA1.png" alt="Grundgestalt mit Schlafkrone" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Grundgestalt mit Schlafkrone</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dossiertafel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/OneiroidenA2.png" alt="Dossiertafel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dossiertafel</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Wanderer im Nebel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/OneiroidenA3.png" alt="Wanderer im Nebel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Wanderer im Nebel</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Anatomietafel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/OneiroidenA4.png" alt="Anatomietafel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Anatomietafel</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Leuchtende Schlafkrone in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/OneiroidenA5.png" alt="Leuchtende Schlafkrone" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Leuchtende Schlafkrone</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dossiertafel der Varianten in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/OneiroidenA6.png" alt="Dossiertafel der Varianten" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dossiertafel der Varianten</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Heller Oneiroid in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/OneiroidenA7.png" alt="Heller Oneiroid" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Heller Oneiroid</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Farbvarianten-Tafel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/OneiroidenA8.png" alt="Farbvarianten-Tafel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Farbvarianten-Tafel</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Dämmerung in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/OneiroidenA9.png" alt="Dämmerung" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Dämmerung</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Gesamtdarstellung" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Panzerungstafel in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/OneiroidenA10.png" alt="Panzerungstafel" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Panzerungstafel</strong><span>Natürlicher Bauplan</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Iravelle" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszente Stadt der Oneiroiden in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/heimatwelt/Biolumineszente%20Stadt%20der%20Oneiroiden-9.png" alt="Biolumineszente Stadt der Oneiroiden" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszente Stadt der Oneiroiden</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Iravelle" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Biolumineszente Stadt unter fremden Monden in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/heimatwelt/Biolumineszente%20Stadt%20unter%20fremden%20Monden-7.png" alt="Biolumineszente Stadt unter fremden Monden" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Biolumineszente Stadt unter fremden Monden</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Iravelle" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Oneiroiden-Traumheiligtum unter fremden Sternen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/heimatwelt/Oneiroiden-Traumheiligtum%20unter%20fremden%20Sternen-8.png" alt="Oneiroiden-Traumheiligtum unter fremden Sternen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Oneiroiden-Traumheiligtum unter fremden Sternen</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Iravelle" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Traumwelt der leuchtenden Oneiroiden in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/heimatwelt/Traumwelt%20der%20leuchtenden%20Oneiroiden-1.png" alt="Traumwelt der leuchtenden Oneiroiden" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Traumwelt der leuchtenden Oneiroiden</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Iravelle" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Traumwelt der leuchtenden Ringe in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/heimatwelt/Traumwelt%20der%20leuchtenden%20Ringe-4.png" alt="Traumwelt der leuchtenden Ringe" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Traumwelt der leuchtenden Ringe</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Iravelle" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Traumwelt der Oneiroiden mit Traumturm in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/heimatwelt/Traumwelt%20der%20Oneiroiden%20mit%20Dreamspire-6.png" alt="Traumwelt der Oneiroiden mit Traumturm" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Traumwelt der Oneiroiden mit Traumturm</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Iravelle" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Traumwelt der Oneiroiden in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/heimatwelt/Traumwelt%20der%20Oneiroiden-3.png" alt="Traumwelt der Oneiroiden" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Traumwelt der Oneiroiden</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Iravelle" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Traumwelt der Oneiroiden in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/heimatwelt/Traumwelt%20der%20Oneiroiden-5.png" alt="Traumwelt der Oneiroiden" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Traumwelt der Oneiroiden</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Iravelle" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Traumwelt der Oneiroiden im Neonlicht in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/heimatwelt/Traumwelt%20der%20Oneiroids%20im%20Neonlicht-10.png" alt="Traumwelt der Oneiroiden im Neonlicht" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Traumwelt der Oneiroiden im Neonlicht</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Iravelle" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Traumwelt mit leuchtendem Lebensbaum in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/heimatwelt/Traumwelt%20mit%20leuchtendem%20Lebensbaum-2.png" alt="Traumwelt mit leuchtendem Lebensbaum" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Traumwelt mit leuchtendem Lebensbaum</strong><span>Heimatwelt</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Ei in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/entwicklungsstadien/oneiroid-ent.a2.png" alt="Ei" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Ei</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Schlüpfling in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/entwicklungsstadien/oneiroid-ent.a3.png" alt="Schlüpfling" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Schlüpfling</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Frühe Kindheit in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/entwicklungsstadien/oneiroid-ent.a4.png" alt="Frühe Kindheit" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Frühe Kindheit</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Kindheit in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/entwicklungsstadien/oneiroid-ent.a5.png" alt="Kindheit" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Kindheit</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Späte Kindheit in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/entwicklungsstadien/oneiroid-ent.a6.png" alt="Späte Kindheit" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Späte Kindheit</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Jugend in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/entwicklungsstadien/oneiroid-ent.a7.png" alt="Jugend" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Jugend</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Späte Jugend in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/entwicklungsstadien/oneiroid-ent.a8.png" alt="Späte Jugend" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Späte Jugend</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Junges Erwachsenenalter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/entwicklungsstadien/oneiroid-ent.a9.png" alt="Junges Erwachsenenalter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Junges Erwachsenenalter</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Erwachsenenalter in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/entwicklungsstadien/oneiroid-ent.a10.png" alt="Erwachsenenalter" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Erwachsenenalter</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Entwicklungsstadien" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Voll ausgewachsen in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/entwicklungsstadien/oneiroid-ent.a11.png" alt="Voll ausgewachsen" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Voll ausgewachsen</strong><span>Entwicklungsstadium</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Vollentwickelt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Vollentwickelt · Tafel 1 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/Oneiroiden_VollentwickeltA1.png" alt="Vollentwickelt · Tafel 1" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Vollentwickelt · Tafel 1</strong><span>Designtafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Vollentwickelt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Vollentwickelt · Tafel 2 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/Oneiroiden_VollentwickeltA2.png" alt="Vollentwickelt · Tafel 2" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Vollentwickelt · Tafel 2</strong><span>Designtafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Vollentwickelt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Vollentwickelt · Tafel 3 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/Oneiroiden_VollentwickeltA3.png" alt="Vollentwickelt · Tafel 3" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Vollentwickelt · Tafel 3</strong><span>Designtafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Vollentwickelt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Vollentwickelt · Tafel 4 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/Oneiroiden_VollentwickeltA4.png" alt="Vollentwickelt · Tafel 4" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Vollentwickelt · Tafel 4</strong><span>Designtafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Vollentwickelt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Vollentwickelt · Tafel 5 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/Oneiroiden_VollentwickeltA5.png" alt="Vollentwickelt · Tafel 5" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Vollentwickelt · Tafel 5</strong><span>Designtafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Vollentwickelt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Vollentwickelt · Tafel 6 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/Oneiroiden_VollentwickeltA6.png" alt="Vollentwickelt · Tafel 6" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Vollentwickelt · Tafel 6</strong><span>Designtafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Vollentwickelt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Vollentwickelt · Tafel 7 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/Oneiroiden_VollentwickeltA7.png" alt="Vollentwickelt · Tafel 7" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Vollentwickelt · Tafel 7</strong><span>Designtafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Vollentwickelt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Vollentwickelt · Tafel 8 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/Oneiroiden_VollentwickeltA8.png" alt="Vollentwickelt · Tafel 8" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Vollentwickelt · Tafel 8</strong><span>Designtafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Vollentwickelt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Vollentwickelt · Tafel 9 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/Oneiroiden_VollentwickeltA9.png" alt="Vollentwickelt · Tafel 9" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Vollentwickelt · Tafel 9</strong><span>Designtafel</span></figcaption>
-                        </figure>
-                        <figure class="karussell-folie" data-kategorie="Vollentwickelt" aria-roledescription="Folie">
-                            <button type="button" class="karussell-bild" aria-label="Vollentwickelt · Tafel 10 in Großansicht öffnen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Mentale%20Spezies/Oneiroiden/gesamtdarstellung/Oneiroiden_VollentwickeltA10.png" alt="Vollentwickelt · Tafel 10" loading="lazy" decoding="async"></button>
-                            <figcaption><strong>Vollentwickelt · Tafel 10</strong><span>Designtafel</span></figcaption>
-                        </figure>
-                    </div>
-                    <div class="karussell-steuerung">
-                        <button type="button" data-karussell-schritt="-1" aria-label="Vorheriges Bild">‹</button>
-                        <div class="karussell-punkte" role="group" aria-label="Bild wählen"></div>
-                        <output class="karussell-zaehler" aria-live="polite"></output>
-                        <button type="button" data-karussell-schritt="1" aria-label="Nächstes Bild">›</button>
-                    </div>
-                </div>
-                    </section>
-                    <section class="on-panel on-block" id="klangarchiv" aria-labelledby="klang-titel">
-                        <h2 class="on-h2" id="klang-titel"><span class="on-icon" aria-hidden="true">♪</span>Klangarchiv <small>0 Klänge in 0 Kategorien</small></h2>
-                        <div data-klangarchiv="oneiroiden.audio" data-kategorien='[]'></div>
-                    </section>
-                    <section class="on-panel on-block on-medien-bereich" id="bewegtbild"><h2 class="on-h2"><span class="on-icon" aria-hidden="true">▶</span>Animationen und Video</h2>
-                        <div class="on-medien-zwei">
-                            <article class="on-panel media-player-card" data-kind="video" data-key="oneiroiden.videos.animationen"><h3>Animationen</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                            <article class="on-panel media-player-card" data-kind="video" data-key="oneiroiden.videos.videos"><h3>Videos</h3><p class="media-status" role="status">Medien werden geladen …</p></article>
-                        </div>
-                    </section>
+
                     <section class="on-panel on-block on-medien-bereich" id="ansicht"><h2 class="on-h2"><span class="on-icon" aria-hidden="true">◎</span>3D-Modelle und 360°-Ansicht</h2>
                         <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
                         
@@ -260,10 +106,9 @@
                     <p class="on-kicker">Kapitel</p>
                     <button type="button" class="on-klappen" data-on-klappen aria-pressed="false">Alle aufklappen</button>
                     <a href="#bilder"><span class="on-nr">01</span>Bildgalerie</a>
-                    <a href="#klangarchiv"><span class="on-nr">02</span>Klangarchiv</a>
-                    <a href="#bewegtbild"><span class="on-nr">03</span>Video</a>
-                    <a href="#ansicht"><span class="on-nr">04</span>3D und 360°</a>
-                    <a href="#assetverkauf"><span class="on-nr">05</span>Digitale Assets</a>
+                    <a href="#klangarchiv"><span class="on-nr">02</span>Musik</a>
+                    <a href="#ansicht"><span class="on-nr">03</span>3D und 360°</a>
+                    <a href="#assetverkauf"><span class="on-nr">04</span>Digitale Assets</a>
                 </nav>
             </div>
             <dialog class="on-zoom" aria-label="Bild in Großansicht"><div class="controls"><button class="control" type="button" data-step="-1" aria-label="Vorheriges Bild">←</button><output aria-live="polite"></output><button class="control" type="button" data-step="1" aria-label="Nächstes Bild">→</button></div><form method="dialog"><button class="control">Schließen</button></form><img alt=""></dialog>

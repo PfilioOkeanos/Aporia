@@ -10,9 +10,12 @@
     <link rel="stylesheet" href="../../../../_gemeinsam/medien-player.css">
     <link rel="stylesheet" href="../Unterseiten.css">
     <script type="module" src="../../hauptseite/Spezies.js"></script>
+    <script defer src="../../../../_gemeinsam/vendor/gsap-3.15.1.min.js"></script>
     <script type="module" src="medien.js"></script>
     <link rel="stylesheet" href="../../../../_gemeinsam/info-ergaenzung.css">
 <link rel="stylesheet" href="../../../../_gemeinsam/dossier-aufbau.css">
+<link rel="stylesheet" href="../../../../_gemeinsam/medienseite.css">
+<link rel="stylesheet" href="medien.css">
 </head>
 <body class="architektoiden arch-subpage species-archive" data-page="spezies-technological-7-medien" data-section="spezies">
     <div data-aporia-topbar></div>
@@ -45,71 +48,50 @@
                     <nav class="arch-panel arch-jumps" aria-label="Kapitel dieser Seite">
                         <a href="#ueberblick">Überblick</a>
                         <a href="#bilder">Bilder</a>
-                        <a href="#bewegtbild">Animationen und Video</a>
                         <a href="#audio">Audio</a>
                         <a href="#ansicht">360°-Ansicht</a>
                         <a href="#assetverkauf">Digitale Assets</a>
                         <a href="#medienstatus">Medienstatus</a>
                     </nav>
-                    <section class="arch-panel arch-gallery" id="bilder" aria-labelledby="bilder-titel">
-                        <h2 id="bilder-titel">Bildgalerie</h2>
-                        <div class="arch-gallery-grid">
-                            <figure class="arch-gallery-feature">
-                                <button type="button" class="feature-open" aria-label="Motiv im Vollbild öffnen">
-                                    <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/APORIA%20%E2%80%93%20Architektoiden-Konzeptdossier-2.png" alt="APORIA – Architektoiden-Konzeptdossier" loading="lazy" decoding="async">
-                                </button>
-                                <figcaption class="arch-gallery-controls">
-                                    <button class="control" type="button" data-preview="-1" aria-label="Vorheriges Motiv">←</button>
-                                    <output aria-live="polite"></output>
-                                    <button class="control" type="button" data-preview="1" aria-label="Nächstes Motiv">→</button>
-                                </figcaption>
-                            </figure>
-                            <div>
-                                <div class="arch-thumbnails">
-                                    <button type="button" data-gallery-index="0" aria-label="APORIA – Architektoiden-Konzeptdossier auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/APORIA%20%E2%80%93%20Architektoiden-Konzeptdossier-2.png" alt="APORIA – Architektoiden-Konzeptdossier" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="1" aria-label="APORIA ·  Architektoide auf Asteroidenglied auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/APORIA_%20Architektoide%20auf%20Asteroidenglied-8.png" alt="APORIA ·  Architektoide auf Asteroidenglied" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="2" aria-label="APORIA ·  Lebende Architektur im Weltraum auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/APORIA_%20Lebende%20Architektur%20im%20Weltraum-6.png" alt="APORIA ·  Lebende Architektur im Weltraum" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="3" aria-label="APORIA ·  Lebender Architektoid im All auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/APORIA_%20Lebender%20Architektoid%20im%20All-4.png" alt="APORIA ·  Lebender Architektoid im All" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="4" aria-label="Architektoid auf dem Asteroiden auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/Architektoid%20auf%20dem%20Asteroiden-10.png" alt="Architektoid auf dem Asteroiden" loading="lazy" decoding="async"></button>
-                                    <button type="button" data-gallery-index="5" aria-label="Architektoid auf dem Asteroiden auswählen"><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/Architektoid%20auf%20dem%20Asteroiden-3.png" alt="Architektoid auf dem Asteroiden" loading="lazy" decoding="async"></button>
-                                </div>
-                                <label>Alle 11 Konzeptbilder
-                                    <select data-gallery-select>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/APORIA%20%E2%80%93%20Architektoiden-Konzeptdossier-2.png">APORIA – Architektoiden-Konzeptdossier</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/APORIA_%20Architektoide%20auf%20Asteroidenglied-8.png">APORIA ·  Architektoide auf Asteroidenglied</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/APORIA_%20Lebende%20Architektur%20im%20Weltraum-6.png">APORIA ·  Lebende Architektur im Weltraum</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/APORIA_%20Lebender%20Architektoid%20im%20All-4.png">APORIA ·  Lebender Architektoid im All</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/Architektoid%20auf%20dem%20Asteroiden-10.png">Architektoid auf dem Asteroiden</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/Architektoid%20auf%20dem%20Asteroiden-3.png">Architektoid auf dem Asteroiden</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/Architektoide%20Lebenswelt%20im%20All-7.png">Architektoide Lebenswelt im All</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/Architektoide_%20Wachstum%20auf%20dem%20Asteroiden-1.png">Architektoide ·  Wachstum auf dem Asteroiden</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/Biolumineszente%20Alien-Architektur%20im%20All-5.png">Biolumineszente Alien-Architektur im All</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/Biomorphe%20Kolonie%20auf%20dem%20Asteroiden-11.png">Biomorphe Kolonie auf dem Asteroiden</option>
-                                        <option value="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/Organische%20Weltraumkolonie%20im%20Entwicklungsdiagramm-9.png">Organische Weltraumkolonie im Entwicklungsdiagramm</option>
-                                    </select>
-                                </label>
-                            </div>
-                        </div>
-                    </section>
+                    <!-- medienvorlage:anfang · erzeugt von scripts/spezies/medienseite-einbauen.mjs, Inhalte in medien-daten.js -->
+<div class="ms ms-seite ohne-videos">
+<section class="musik" data-ms="musik" id="audio" aria-labelledby="ms-musik-titel">
+<header class="kopf"><h2 id="ms-musik-titel">Musik</h2><nav aria-label="Medien auf dieser Seite"><a href="#audio">Musik</a><a href="#bilder">Bilder</a><a href="#ansicht">3D und 360°</a><a href="#assetverkauf">Digitale Assets</a></nav></header>
+<div class="buehne" data-ms="buehne">
+<div class="papier" data-ms="papier" aria-hidden="true"><svg width="0" height="0"><filter id="ms-altpapier" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="7" result="rauschen"/><feDisplacementMap in="SourceGraphic" in2="rauschen" scale="13" xChannelSelector="R" yChannelSelector="G" result="blatt"/>
+<feTurbulence type="fractalNoise" baseFrequency=".0035 .005" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .29  0 0 0 0 .1  1.7 0 0 0 -.78" result="flecken"/>
+<feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .08  0 .6 0 0 -.22" result="fasern"/>
+<feGaussianBlur in="blatt" stdDeviation="20"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .23  0 0 0 0 .07  0 0 0 -1.25 1.2" result="rand"/>
+<feMerge result="alter"><feMergeNode in="flecken"/><feMergeNode in="fasern"/><feMergeNode in="rand"/></feMerge><feComposite in="alter" in2="blatt" operator="atop"/>
+</filter></svg><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="linien"></div></div>
+<div class="platte" data-ms="platte"></div>
+<div class="liedkopf"><h2 data-ms="liedtitel"></h2><p data-ms="liedstil"></p></div>
+<div class="text" data-ms="text" tabindex="0" role="region" aria-label="Liedtext"></div>
+</div>
+<div class="pult" data-ms="pult"></div>
+<audio data-ms="audio" preload="none"></audio>
+<div class="auswahl">
+<div class="filter"><div class="genres" data-ms="genres" role="group" aria-label="Genre wählen"></div><label class="suche">Suchen <input type="search" data-ms="suche" autocomplete="off"></label></div>
+<div class="lieder"><h3>Lieder</h3><div class="kiste" data-ms="kiste"></div><p class="kistentext" data-ms="kistentext"></p></div>
+<div class="texte"><h3>Nur Liedtext</h3><div class="notizliste"><div class="papier" aria-hidden="true"><div class="blatt unten"></div><div class="blatt"></div><div class="linien" data-ms="listenlinien"></div></div>
+<div class="tabelle" data-ms="tabelle"><div class="gleiter" data-ms="gleiter"></div><table><thead><tr><th><button type="button" data-nach="titel">Titel</button></th><th><button type="button" data-nach="genre">Genre</button></th><th><button type="button" data-nach="zeilen">Zeilen</button></th></tr></thead><tbody data-ms="zeilen"></tbody></table></div></div></div>
+</div>
+</section>
+<section class="bilder" data-ms="bilder" id="bilder" aria-labelledby="ms-bilder-titel">
+<header><h2 id="ms-bilder-titel">Bilder</h2><div class="gruppen" data-ms="gruppen"></div></header>
+<div class="tisch" data-ms="tisch" tabindex="0" role="group" aria-label="Bilderstapel. Mit den Pfeiltasten blätterst du, am Ende kommt der nächste Stapel. Enter öffnet ein Bild."></div>
+<p class="unterschrift" data-ms="unterschrift" aria-live="polite"></p>
+</section>
+</div>
+<div class="ms ms-ebene">
+<div class="kino" data-ms="kino" role="dialog" aria-modal="true" aria-label="Video im Vollbild" tabindex="-1" hidden></div>
+<dialog data-ms="gross" aria-label="Bild in Großansicht"><img alt=""><div class="grossfuss"><button type="button" data-schritt="-1">Zurück</button><p></p><button type="button" data-schritt="1">Weiter</button><button type="button" data-zu>Schließen</button></div></dialog>
+</div>
+<!-- medienvorlage:ende -->
+
                     <div class="arch-media-grid">
-                        <section class="arch-panel arch-media-panel" id="bewegtbild">
-                            <h2>Animationen und Video</h2>
-                            <article class="arch-panel media-player-card" data-kind="video" data-key="architektoiden.videos.animationen">
-                            <h3>Animationen</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        <article class="arch-panel media-player-card" data-kind="video" data-key="architektoiden.videos.videos">
-                            <h3>Videos</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        </section>
-                        <section class="arch-panel arch-media-panel" id="audio">
-                            <h2>Audio</h2>
-                            <article class="arch-panel media-player-card" data-kind="audio" data-key="architektoiden.audio.strukturen">
-                            <h3>Strukturklänge und Atmosphären</h3>
-                            <p class="media-status" role="status">Medien werden geladen …</p>
-                        </article>
-                        </section>
+
                         <section class="arch-panel arch-media-panel" id="ansicht" data-turntable="architektoiden.rundum" data-model="architektoiden.modell">
                             <h2>3D-Modelle und 360°-Ansicht</h2>
                             <p class="media-status" role="status">Modellansicht in Vorbereitung.</p>
@@ -128,15 +110,7 @@
                             <article class="arch-panel arch-dossier-card"><h3>Medienverwaltung</h3><img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/Medien/dossier-4.jpg" alt="" loading="lazy" decoding="async"><p>Vorgesehen sind Titel, Kategorie, Version und Status für die Pflege des Archivs.</p></article>
                         </div>
                     </section>
-                    <dialog aria-label="Bild in Großansicht">
-                        <div class="controls">
-                            <button class="control" type="button" data-step="-1" aria-label="Vorheriges Motiv">←</button>
-                            <button class="control" type="button" data-step="1" aria-label="Nächstes Motiv">→</button>
-                        </div>
-                        <form method="dialog"><button class="control">Schließen</button></form>
-                        <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/gesamtdarstellung/APORIA%20%E2%80%93%20Architektoiden-Konzeptdossier-2.png" alt="APORIA – Architektoiden-Konzeptdossier" loading="lazy" decoding="async">
-                        <output aria-live="polite"></output>
-                    </dialog>
+                    
                     <section class="arch-panel arch-conclusion" id="fazit" aria-labelledby="fazit-titel">
                         <img src="../../../../../../assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Technologische%20Lebensformen/Architektoiden/hauptseite/konzept.jpg" alt="" loading="lazy" decoding="async">
                         <div><h2 id="fazit-titel">Medienübersicht</h2><p>Die Galerie bündelt vorhandene Konzeptbilder. Weitere Medien erhalten ihre Plätze im zentralen APORIA-Medienarchiv.</p></div>

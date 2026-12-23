@@ -51,3 +51,15 @@
     .ste-gallery-grid, .ste-media-grid { grid-template-columns: minmax(0, 1fr); }
     .ste-thumbnails { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* Medienvorlage:anfang · Farben der Stellaroiden für _gemeinsam/medienseite.css (scripts/spezies/medienseite-einbauen.mjs) */
+.ms {
+    --feld: #075f41;
+    --nacht: #001e12;
+    --tisch: #dfba84;
+    --tinte: #1c1509;
+    --akzent: #fdcf8b;
+    --etikett: #e2b165;
+    --zier: "Segoe UI", system-ui, sans-serif;
+}
+/* Medienvorlage:ende */
