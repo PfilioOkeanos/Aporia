@@ -7,10 +7,13 @@
 //          damit Katalog (katalog.js) und Planeten-Widget (planet-leben.js) die Arten ohne neue Vorlagen zeigen.
 // Jede Steckbriefzeile des Dossiers („Größe und Nische“, „Körperbau …“, „… ökologische Rolle und Grenze“ …) wird
 // wörtlich in „dossier“ übernommen – Karte und Detailansicht zeigen genau die Beschreibung aus dem Dossier.
+// Filterkategorien (Lebensraum, Gruppe, Gefährdung) entstehen in kategorien.mjs aus den Dossierzeilen; ohne Zeile „Lebensraum“
+// wird er aus der Nische gelesen („lebensraumAbgeleitet“), Gruppe und Gefährdung bleiben dann leer.
 // --lebenslug: trägt "lebenSlug" in scripts/planeten/daten/[monde/]<slug>.inhalt.json ein (Widget im Dossier).
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { lebensraeume, gruppen, gefaehrdung } from "./kategorien.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const INFO = "Info_material/Flora & Fauna/Planeten";
@@ -82,7 +85,13 @@ for (const slug of fs.readdirSync(ab(INFO), { withFileTypes: true }).filter((e) 
             if (slug === "erde" && (erdNamen.has(name.toLowerCase()) || (wiss && erdNamen.has(wiss.toLowerCase())))) continue;
 
             const nische = dossier.find(([k]) => /^Größe und Nische/.test(k))?.[1] ?? "";
-            const [groesse, lebensraum] = nische.includes("|") ? nische.split("|").map((s) => s.trim().replace(/\.$/, "")) : [nische, ""];
+            // „35–70 cm | Rand …“ oder „9–17 cm; nur …“
+            const [groesse, lebensraum] = (nische.match(nische.includes("|") ? /^([^|]*)\|(.*)$/ : /^([^;]*);(.*)$/)?.slice(1) ?? [nische, ""]).map((s) => s.trim().replace(/\.$/, ""));
+            const zeile = (re) => dossier.find(([k]) => re.test(k))?.[1];
+            const raum = lebensraeume({ id, lebensraum: zeile(/^Lebensraum/), nische: lebensraum || groesse, rolle: zeile(/ökologische Rolle/i), welt });
+            const stufe = zeile(/^Gefährdungsstufe/);
+            if (slug !== "erde" && !raum.raeume.length) warnungen.push(`${id} ${name}: kein Lebensraum erkannt`);
+            if (stufe && !gefaehrdung(stufe)) warnungen.push(`${id} ${name}: unbekannte Gefährdungsstufe „${stufe}“`);
             const koerper = dossier.find(([k]) => /^Körperbau/.test(k))?.[1] ?? dossier.find(([k]) => k === "Beschreibung")?.[1] ?? "";
             const datei2 = bildFuer(id);
             const hinweis = datei2 && (hinweise.get(datei2) ?? hinweise.get(datei2.replace(/\.webp$/i, ".png")));
@@ -93,9 +102,10 @@ for (const slug of fs.readdirSync(ab(INFO), { withFileTypes: true }).filter((e) 
                 name,
                 ...(wiss ? { wissenschaftlich: wiss } : {}),
                 kategorie,
-                gruppe: slug === "erde" ? "Erdreferenz" : `${kategorie === "Pflanzen" ? "Flora" : "Fauna"} · Artvorschlag`,
-                // Lebensraum-Filter des Katalogs bleibt übersichtlich: die freie Nische steht in „nische“ und im Dossier
-                lebensraum: [],
+                gruppe: slug === "erde" ? ["Erdreferenz"] : gruppen(zeile(/^Gruppe/), kategorie),
+                lebensraum: raum.raeume,
+                ...(raum.abgeleitet && raum.raeume.length ? { lebensraumAbgeleitet: true } : {}),
+                ...(gefaehrdung(stufe) ? { gefaehrdung: gefaehrdung(stufe) } : {}),
                 nische: lebensraum ? lebensraum[0].toUpperCase() + lebensraum.slice(1) : null,
                 planeten: [katalogSlug],
                 ...(ort !== "planeten" ? { dossierArt: ort } : {}),

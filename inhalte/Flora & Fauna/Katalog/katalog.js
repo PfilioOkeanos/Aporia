@@ -1,5 +1,5 @@
 // Flora & Fauna – Artenkatalog
-// Filter über die Adresse: ?planet=erde-im-sternenmeer&kategorie=Pflanzen&art=pflanze-001
+// Filter über die Adresse: ?planet=erde-im-sternenmeer&kategorie=Pflanzen&gruppe=…&lebensraum=Wald&gefaehrdung=Gefährdet&art=pflanze-001
 import "../../../Men%C3%BCs/TopBar/Top_bar.js";
 import "../../../Men%C3%BCs/Side_bar/side_bar.js";
 import { applyAporiaRoutes } from "../../../Men%C3%BCs/adapter/aporia-routes.js";
@@ -22,6 +22,8 @@ function el(tag, text, klasse) {
     if (klasse) knoten.className = klasse;
     return knoten;
 }
+const OHNE = "ohne-angabe";   // Filterwert für Arten, deren Dossier dazu noch nichts sagt
+const werteVon = (art, feld) => { const w = [].concat(art[feld] ?? []).filter(Boolean); return w.length ? w : [OHNE]; };
 function optionen(select, werte) {
     for (const [wert, text] of werte) select.add(new Option(text, wert));
 }
@@ -33,12 +35,28 @@ try {
     let kategorie = KATEGORIEN.some(([k]) => k === parameter.get("kategorie")) ? parameter.get("kategorie") : "";
 
     optionen(felder.planet, [...planeten.values()].sort((a, b) => sortierer.compare(a.name, b.name)).map((p) => [p.slug, p.name]));
-    const einzeln = (feld) => [...new Set(arten.flatMap((a) => [].concat(a[feld] ?? [])))].filter(Boolean).sort(sortierer.compare);
-    optionen(felder.gruppe, einzeln("gruppe").map((g) => [g, g]));
-    optionen(felder.lebensraum, einzeln("lebensraum").map((l) => [l, l]));
-    optionen(felder.gefaehrdung, einzeln("gefaehrdung").map((g) => [g, g]));
+    const STUFEN = ["Nicht gefährdet", "Potenziell gefährdet", "Gefährdet", "Stark gefährdet", "Vom Aussterben bedroht", "Unzureichende Datenlage"];
+    const MERKMALE = ["gruppe", "lebensraum", "gefaehrdung"];
+    for (const feld of MERKMALE) {
+        const werte = [...new Set(arten.flatMap((a) => werteVon(a, feld)))].filter((w) => w !== OHNE).sort(sortierer.compare);
+        if (feld === "gefaehrdung") werte.sort((a, b) => STUFEN.indexOf(a) - STUFEN.indexOf(b));
+        optionen(felder[feld], [...werte.map((w) => [w, w]), [OHNE, "Noch keine Angabe"]]);
+    }
+    // Anzahl hinter jeder Auswahl; was mit den übrigen Filtern keine Art mehr trifft, ist ausgegraut
+    function anzahlen() {
+        for (const feld of MERKMALE) {
+            const zahl = new Map();
+            for (const a of arten) if (passt(a, false, feld)) for (const w of werteVon(a, feld)) zahl.set(w, (zahl.get(w) ?? 0) + 1);
+            for (const o of felder[feld].options) {
+                if (!o.value) continue;
+                const n = zahl.get(o.value) ?? 0;
+                o.textContent = `${o.value === OHNE ? "Noch keine Angabe" : o.value} (${n})`;
+                o.disabled = !n && !o.selected;
+            }
+        }
+    }
     if (planeten.has(parameter.get("planet"))) felder.planet.value = parameter.get("planet");
-    for (const f of ["gruppe", "lebensraum"]) if (parameter.get(f)) felder[f].value = parameter.get(f);
+    for (const f of MERKMALE) if ([...felder[f].options].some((o) => o.value === parameter.get(f))) felder[f].value = parameter.get(f);
 
     // Kategorien mit Anzahl (abhängig vom Planetenfilter)
     const kategorieLinks = new Map();
@@ -65,7 +83,7 @@ try {
         } else knopf.append(el("span", KATEGORIEN.find(([k]) => k === art.kategorie)?.[1] ?? "✦", "arten-ohne-bild"));
         const text = el("span", "", "arten-karte-text");
         // APORIA-Arten: Größe und Nische aus dem Dossier statt wissenschaftlichem Namen
-        if (art.aporia) text.append(el("strong", art.name), el("em", [art.groesse, art.nische].filter(Boolean).join(" · ")), el("small", `${art.id} · ${planeten.get(art.planeten?.[0])?.name ?? ""}`));
+        if (art.aporia) text.append(el("strong", art.name), el("em", [art.groesse, art.nische].filter(Boolean).join(" · ")), el("small", [art.id, planeten.get(art.planeten?.[0])?.name, ...(art.lebensraum ?? [])].filter(Boolean).join(" · ")));
         else text.append(el("strong", art.name), el("em", art.wissenschaftlich ?? ""), el("small", [art.gruppe, ...(art.lebensraum ?? [])].join(" · ")));
         knopf.append(text);
         if (art.gefaehrdung && !/^Nicht gefährdet/.test(art.gefaehrdung)) knopf.append(el("span", art.gefaehrdung, "arten-iucn"));
@@ -73,23 +91,38 @@ try {
         return knopf;
     }
 
-    function passt(art, ohneKategorie = false) {
+    function passt(art, ohneKategorie = false, ohneFeld = "") {
         const q = normal(suche.value.trim());
         return (!felder.planet.value || art.planeten?.includes(felder.planet.value)) &&
             (ohneKategorie || !kategorie || art.kategorie === kategorie) &&
-            (!felder.gruppe.value || art.gruppe === felder.gruppe.value) &&
-            (!felder.lebensraum.value || art.lebensraum?.includes(felder.lebensraum.value)) &&
-            (!felder.gefaehrdung.value || art.gefaehrdung === felder.gefaehrdung.value) &&
-            (!q || normal([art.name, art.wissenschaftlich, art.id, art.nische].filter(Boolean).join(" ")).includes(q));
+            MERKMALE.every((f) => f === ohneFeld || !felder[f].value || werteVon(art, f).includes(felder[f].value)) &&
+            (!q || normal([art.name, art.wissenschaftlich, art.id, art.nische, ...werteVon(art, "gruppe"), ...werteVon(art, "lebensraum")].filter(Boolean).join(" ")).includes(q));
     }
 
     function adresse() {
         const url = new URL(location.href);
-        for (const [k, v] of [["planet", felder.planet.value], ["kategorie", kategorie], ["gruppe", felder.gruppe.value], ["lebensraum", felder.lebensraum.value]]) {
+        for (const [k, v] of [["planet", felder.planet.value], ["kategorie", kategorie], ...MERKMALE.map((f) => [f, felder[f].value])]) {
             if (v) url.searchParams.set(k, v); else url.searchParams.delete(k);
         }
         history.replaceState(null, "", url);
     }
+
+    // Karten kommen in Portionen nach, sobald das Ende der Liste in Sicht kommt – über 5.000 auf einmal bremsen Handys aus
+    let offen = [];
+    const ende = el("div", "", "arten-ende");
+    raster.after(ende);
+    function nachlegen() {
+        raster.append(...offen.slice(0, 120).map(karte));
+        offen = offen.slice(120);
+        ende.hidden = !offen.length;
+    }
+    const naehe = new IntersectionObserver(([e]) => {
+        if (!e.isIntersecting || !offen.length) return;
+        nachlegen();
+        naehe.unobserve(ende);   // neu beobachten, falls das Ende immer noch in Sicht ist
+        naehe.observe(ende);
+    }, { rootMargin: "1200px" });
+    naehe.observe(ende);
 
     function zeigen() {
         const planet = planeten.get(felder.planet.value);
@@ -99,7 +132,10 @@ try {
             knopf.setAttribute("aria-pressed", String(schluessel === kategorie));
         }
         const treffer = basis.filter((a) => passt(a)).sort((a, b) => sortierer.compare(a.name, b.name));
-        raster.replaceChildren(...treffer.map(karte));
+        anzahlen();
+        offen = treffer;
+        raster.replaceChildren();
+        nachlegen();
         if (!treffer.length) raster.append(el("p", "Keine Arten für diese Auswahl.", "arten-leer"));
         const art = kategorie || "Arten";
         $("#arten-titel").textContent = planet ? `${art} · ${planet.name}` : kategorie || "Artenkatalog";
@@ -144,6 +180,7 @@ try {
             fakten.append(reihe);
         };
         for (const [bezeichnung, text] of art.dossier ?? []) zeile(bezeichnung, text);
+        if (art.lebensraumAbgeleitet) zeile("Lebensraum", `${art.lebensraum.join(", ")} (nach der Nische eingeordnet)`);
         if (art.welt) zeile(`Umwelt auf ${planet?.name ?? "der Welt"}`, art.welt);
         const vorkommen = document.createDocumentFragment();
         (art.planeten ?? []).forEach((slug, i) => {
