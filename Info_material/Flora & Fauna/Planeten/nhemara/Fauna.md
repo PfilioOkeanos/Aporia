@@ -256,3 +256,339 @@ Archiv etwa 18 °C, 1,6 bar, N₂ und viel CO₂; mineralisch dominierte Biosph�
 - **Körperbau und Fortbewegung:** Ein faserig verdichteter, breiter, gezackter Flachleib trägt zwei breite auf dem Boden umsetzende Greifachsen und vorne ein deutlich getrenntes dreilappiges Kopfstück. An zwei seitlichen Stirnlappen sitzen rote Porenfelder; der Mittellappen ist ein schmaler glatter Tastkeil.
 - **Nahrung, ökologische Rolle und Grenze:** Wildform. Richtet den Vorderkörper anhand von Kondensat aus, sammelt essbare Mineralbesiedlung von losen Splittern und lässt gleichartige kahle Stücke zurück. In Erschütterungen bleibt es unter lagestabilen Rippen.
 - [Einzelbild: Hochland-Splitterstreicher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA32_hochland_splitterstreicher.webp)
+
+
+## NHE-FA33 · Plattenflossler der Salzsenke
+
+- **Gruppe:** fischähnlicher Mineralflosser
+- **Lebensraum:** Meer, Salzsenken; tiefe, freie Wasserschicht eines salzigen Binnenmeers
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig im freien Wasser; flache Ufer meidet er
+- **Größe und Nische:** 48–71 cm
+- **Körperbau und Fortbewegung:** Ein seitlich hoher, mehrteiliger Leib ist wie ein schräges Parallelogramm gebaut. Eine steile Rückenflosse und seitliche Steuerhäute halten die Lage; zwei Rezeptorfenster sitzen über einer kurzen Sieböffnung im Stirnschlitz.
+- **Nahrung, ökologische Rolle und Grenze:** Siebt Futterpartikel aus der Strömung. Bei wechselnder Dichte dreht er die geneigte Körperfläche statt aus dem Becken zu wandern.
+- [Einzelbild: Plattenflossler der Salzsenke](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA33_plattenflossler_der_salzsenke.webp)
+
+## NHE-FA34 · Hochland-Sprossenkriecher
+
+- **Gruppe:** gliederfüßerähnlicher Hartschaler
+- **Lebensraum:** Gebirge; befestigte Schräge im Kristallhochland, nahe Kondensatrinnen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt auf festen Flanken nach Tauphasen
+- **Größe und Nische:** 26–41 cm
+- **Körperbau und Fortbewegung:** Ein länglicher gepanzerter Rumpf ruht auf paarig angesetzten dunklen Gelenkläufen. Die hinteren Läufe drücken quer gegen den Stein. Vorn sitzt eine flache Doppelschabplatte über seitlichen Tastgruben.
+- **Nahrung, ökologische Rolle und Grenze:** Liest mikroskopische Mineralbesiedlung von freiliegenden Flanken. Breiter loser Kies lässt keine belastbaren Auflagepunkte zu.
+- [Einzelbild: Hochland-Sprossenkriecher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA34_hochland_sprossenkriecher.webp)
+
+## NHE-FA35 · Quellschlitz-Samtbohrer
+
+- **Gruppe:** weichschaliger Fußschieber
+- **Lebensraum:** Quellterrassen, Boden; mineralisierte weiche Schluffschollen unter Quellwasser
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten; findet sich noch an stabilen flachen Quellausläufen
+- **Größe und Nische:** 19–35 cm
+- **Körperbau und Fortbewegung:** Vorn schiebt ein abgeflachtes, seitlich geteiltes Maul glatte Schluffschichten auseinander. Der weiche rundliche Rücken bleibt teilweise von einer einzigen rauen Schalenkappe bedeckt; zwei breite, langsame Drucksohlen bleiben sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst dünne aktive Beläge unter oberflächlichem Schluff. Verdichtete Kalkkrusten kann das weiche Maul nicht öffnen.
+- [Einzelbild: Quellschlitz-Samtbohrer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA35_quellschlitz_samtbohrer.webp)
+
+## NHE-FA36 · Kammerstreben-Filterstern
+
+- **Gruppe:** sessiler Mineralfänger (Hafttiere)
+- **Lebensraum:** Höhle; wasserführender Deckenüberhang der Tiefenkammern
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; nur in zwei erfassten Überhängen nachgewiesen
+- **Größe und Nische:** 25–44 cm
+- **Körperbau und Fortbewegung:** Ein einziger kurzer Fuß haftet oben am nassen Fels. Drei starre Arme bilden einen offenen dreipoligen Körper; dazwischen hängen fleischige Fangflächen frei, ohne den Stein zu berühren.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt treibende Reste im Wasserfilm. Die bislang beobachteten Nischen erlauben keine Aussage zur Gesamtverbreitung.
+- [Einzelbild: Kammerstreben-Filterstern](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA36_kammerstreben_filterstern.webp)
+
+## NHE-FA37 · Silikat-Federwender
+
+- **Gruppe:** druckfedernder Mineralgelenker
+- **Lebensraum:** Boden, Silikatwüste; poröse Steinmulden an letzten taugespeisten Rückzugsorten
+- **Gefährdungsstufe:** vom Aussterben bedroht
+- **Häufigkeit im Spiel:** Sehr selten; nach Tau nur an erhaltenen Mulden auffindbar
+- **Größe und Nische:** 61–83 cm
+- **Körperbau und Fortbewegung:** Auf einer langen, fest greifenden Kralle kann sich der Leib beim Aufrichten drehen. Eine kurze vordere Gabel stützt den wuchtigen schrägen Rumpf auf zwei getrennten Ballen ab; über der geraden Hornlippe sitzt eine einzelne geschützte Sensorgrube.
+- **Nahrung, ökologische Rolle und Grenze:** Grast kurze Beläge in feuchten Steinmulden ab. Verkittete Poren und fehlender Tau begrenzen die letzten geeigneten Futterstellen.
+- [Einzelbild: Silikat-Federwender](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA37_silikat_federwender.webp)
+
+
+## NHE-FA38 · Terrassen-Schollenheber
+
+- **Gruppe:** großer mineralischer Substratweider
+- **Lebensraum:** Quellterrassen, Boden; flache tragfähige Uferstufen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig auf breiten stabilen Stufen
+- **Größe und Nische:** 3,2–4,8 m Körperlänge, 1,4–1,8 m Höhe
+- **Körperbau und Fortbewegung:** Vier breit abgestützte Keramikglieder tragen einen niedrigen überhängenden Schieferleib. Vorn hebt ein heller seitlich gelagerter Schaufelmund dünne Felskrusten an; zwei kleine dunkle Sichtmulden sitzen darüber.
+- **Nahrung, ökologische Rolle und Grenze:** Schabt reaktionsaktive Beläge von tragfähigen Quellplatten und meidet tiefen Schluff.
+- [Einzelbild: Terrassen-Schollenheber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA38_terrassen_schollenheber.webp)
+
+## NHE-FA39 · Hochland-Kielgleiter
+
+- **Gruppe:** kieselgewebiger Kurzstreckengleiter
+- **Lebensraum:** Gebirge, Luft; kurze Abstände zwischen windoffenen Hochlandrippen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich bei gleichmäßigem Hangwind
+- **Größe und Nische:** 0,85–1,25 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei je längsgefaltete mineralisch durchwirkte Segel tragen einen kleinen ziegelfarbenen Kielrumpf. Vorn sitzen ein kurzer Spaltschaber und zwei Sichtpunkte, darunter zwei kleine Greifhaken.
+- **Nahrung, ökologische Rolle und Grenze:** Gleitet zwischen nahen Rippen zu feuchten Belägen. Muss für Start und Landung festen Fels greifen.
+- [Einzelbild: Hochland-Kielgleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA39_hochland_kielgleiter.webp)
+
+## NHE-FA40 · Tiefenfalz-Plattenräuber
+
+- **Gruppe:** mineralischer Ritzenlauerjäger
+- **Lebensraum:** Höhle, Boden; nährstoffführende enge Kammerrinnen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten dort, wo Beute wiederholt durch enge Rinnen zieht
+- **Größe und Nische:** 0,95–1,4 m Körperlänge
+- **Körperbau und Fortbewegung:** Ein kantig abgeflachter Körper aus dunkelgrünen Segmenten ruht auf sechs kurzen geknickten Stützgliedern. Zwei kurze Seitenplatten klappen vor einer fein gerippten Unterlippe zusammen. Zwei Sichtlinsen bleiben getrennt.
+- **Nahrung, ökologische Rolle und Grenze:** Hält kleine Mineralgelenker mit den Platten kurz fest. Im offenen Gelände fehlt ihm eine zuverlässige Deckung.
+- [Einzelbild: Tiefenfalz-Plattenräuber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA40_tiefenfalz_plattenraeuber.webp)
+
+## NHE-FA41 · Taugraben-Filzlot
+
+- **Gruppe:** isolierter silikatischer Kleinweider
+- **Lebensraum:** Silikatwüste, Boden; windgeschützte Feuchtränder hinter Geröll
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig kurz nach Tau
+- **Größe und Nische:** 14–22 cm Körperlänge
+- **Körperbau und Fortbewegung:** Ein kurzer quaderförmiger Rumpf trägt matte dunkle Mineralfasern nur auf den Flanken. Vier voneinander abgesetzte kleine Steinfüße halten ihn niedrig, vorn liegen zwei schmale schwarze Sichtschlitze und eine breite gewellte Raspelkante.
+- **Nahrung, ökologische Rolle und Grenze:** Die Fasern halten kurz Feuchte in ruhiger Luft. Das Tier raspelt verwertbare Krusten ab; auf offenem Sand fehlen Halt und Tau.
+- [Einzelbild: Taugraben-Filzlot](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA41_taugraben_filzlot.webp)
+
+## NHE-FA42 · Quellbecken-Blendenfilter
+
+- **Gruppe:** festsitzender ringförmiger Elektrolytfiltrierer
+- **Lebensraum:** Quellterrassen; langsam umströmte Beckenränder
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; nur in einzelnen stabilen Randbecken beobachtet
+- **Größe und Nische:** 20–34 cm Körperbreite
+- **Körperbau und Fortbewegung:** Ein einzelner dunkler Steinsockel trägt einen aufrecht stehenden breiten Ring. In der Mitte liegen vier kurze senfgelbe Blendenplatten mit gemeinsamen Rändern und kleinen verbliebenen Spalten.
+- **Nahrung, ökologische Rolle und Grenze:** Schließt die Platten bei starken Partikelschüben. Der Filtrierer braucht gleichmäßigen Zustrom und wird unter Schluff inaktiv.
+- [Einzelbild: Quellbecken-Blendenfilter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA42_quellbecken_blendenfilter.webp)
+
+
+## NHE-FA43 · Salzkehle-Bremsbeißer
+
+- **Gruppe:** mineralischer Hinterhaltjäger
+- **Lebensraum:** Salzsenken; Zuflüsse an tiefen Terrassenabrissen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzeln an ertragreichen Zuflüssen
+- **Größe und Nische:** 3,2–4,5 m lang; schwimmt knapp über dem Grund
+- **Körperbau und Fortbewegung:** Ein weicher graubrauner Trägerkörper sitzt zwischen zwei breiten angesetzten seitlichen Bremsrippen. Vorn klappt eine niedrige dunkelrote, zweischneidige Greifleiste aus; hinten schiebt eine sich seitlich biegende dicke Muskelrinne.
+- **Nahrung, ökologische Rolle und Grenze:** Bremsrippen halten den Körper an der Terrassenkante, damit die seitliche Greifleiste kleine mineralische Schwimmer greifen kann. Kratzer auf beiden Seiten des Engpasses verraten ein genutztes Revier.
+- [Einzelbild: Salzkehle-Bremsbeißer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA43_salzkehle_bremsbeisser.webp)
+
+## NHE-FA44 · Kieselwangen-Haftnager
+
+- **Gruppe:** mineralischer Kleinschaber
+- **Lebensraum:** Kristallhochland; steingeschützte Tauadern
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig im Inneren geschützter Mulden
+- **Größe und Nische:** 19–27 cm Rumpflänge
+- **Körperbau und Fortbewegung:** Ein gedrungener blauvioletter Körper trägt aufgesetzte blasse mineralische Wangenpolster und zwei tiefe glänzende Sensorgruben. Vier kleine breite Sohlen gleichen Unebenheiten aus; eine schmale seitliche Reibleiste greift unter Krusten.
+- **Nahrung, ökologische Rolle und Grenze:** Erntet oberflächliche Mineralschichten und zieht sich in trockenen Phasen in Bodennischen zurück. Das kuschelige Aussehen kommt von kurzen weichen Mineralborsten, nicht von organischem Fell.
+- [Einzelbild: Kieselwangen-Haftnager](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA44_kieselwangen_haftnager.webp)
+
+## NHE-FA45 · Kammrand-Kupferwender
+
+- **Gruppe:** mineralischer aktiver Flieger
+- **Lebensraum:** Kristallhochland; feuchte windarme Einschnitte mit verstreuten Abgängen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Nur an einzelnen stabilen Kammscharten
+- **Größe und Nische:** 1,0–1,4 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei kurze kräftige Flügel bilden je eine Fläche aus vielen leichten mineralischen Streifen, die auf einer flexiblen Tragleiste sitzen. Der rumpfnahe Querbügel schlägt beide Flügel; ein nach unten sichtbares Augenpaar führt Abstiege.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt lose Keimkörper auf besonnten Kanten; aktive kurze Flugschläge verbinden benachbarte geeignete Nischen, Fernflug über Trockenfelder ist nicht belegt.
+- [Einzelbild: Kammrand-Kupferwender](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA45_kammrand_kupferwender.webp)
+
+## NHE-FA46 · Sintergraben-Wandkufe
+
+- **Gruppe:** mineralischer Fugenweider
+- **Lebensraum:** Quellterrassen; schwach überströmte senkrechte Innenwände
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Gruppenweise häufig unter geeigneten Überläufen
+- **Größe und Nische:** 34–48 cm lang
+- **Körperbau und Fortbewegung:** Der helle flache Rumpf ruht auf zwei langen, versetzt greifenden schwarzen Laufleisten, die wie kräftige Gelenkglieder aus dem Rumpf treten. Die vordere Unterseite trägt eine matte Algenhaut-fressende Schleifplatte.
+- **Nahrung, ökologische Rolle und Grenze:** Beweidet frische mineralische Schichten und hält kleine Wandrinnen offen. Auf trockenen Wänden reichen die Kufen nicht für dauerhaften Halt.
+- [Einzelbild: Sintergraben-Wandkufe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA46_sintergraben_wandkufe.webp)
+
+## NHE-FA47 · Tiefenfenster-Klappschote
+
+- **Gruppe:** mineralischer Koloniefiltrierer
+- **Lebensraum:** Tiefenkammern; ruhigere mineralische Nebenbecken
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Lokal an wenigen untersuchten Sockeln; Verbreitung offen
+- **Größe und Nische:** 14–20 cm hoch; einzeln in lockeren Beständen
+- **Körperbau und Fortbewegung:** Zwei gestaffelte halbtransparente cremegelbe Platten rollen sich gemeinsam über einer flachen keramisch wirkenden Basis nach oben ein. Sie lassen ein seitlich schiefes Fenster mit sichtbar drei grauen Sammelflächen offen.
+- **Nahrung, ökologische Rolle und Grenze:** Filtert zwischen Strömungsschüben; die Platten ziehen sich bei Anstieg kurz enger zusammen. Über lange Trockenzeiten ist nichts bekannt.
+- [Einzelbild: Tiefenfenster-Klappschote](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA47_tiefenfenster_klappschote.webp)
+
+
+## NHE-FA48 · Binnenmeer-Backenbrecher
+
+- **Gruppe:** großer mineralischer Grundraubgleiter
+- **Lebensraum:** Meer; tiefere Kanten der salzreichen Binnenmeere
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an größeren Unterwasserkanten.
+- **Größe und Nische:** 2,1–3,4 m lang; nur in breiten dauerhaft gefüllten Becken.
+- **Körperbau und Fortbewegung:** Drei hintereinandergelagerte dunkle rhombische Schalenkörper mit breiter stumpfer Front. Kräftige gegenläufige kupferne Backenkeile treten seitlich vor; kleine helle Sehflächen sitzen auf schmalen Dorsalkanten. Seitliche Lamellen treiben den Gleiter an.
+- **Nahrung, ökologische Rolle und Grenze:** Keilt lebende Schalenweider zwischen seinen Backen vom Grund. Bleibt zwischen seltenen Jagden in mineralstabilen Bodennischen.
+- [Einzelbild: Binnenmeer-Backenbrecher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA48_binnenmeer_backenbrecher.webp)
+
+## NHE-FA49 · Hochland-Taupelznäsler
+
+- **Gruppe:** kleiner mineralischer Kapillarweider
+- **Lebensraum:** Gebirge; taureiche Lee-Klüfte im Kristallhochland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig im Morgentau, tagsüber kaum sichtbar.
+- **Größe und Nische:** 13–21 cm lang, weniger als 10 cm Körperhöhe.
+- **Körperbau und Fortbewegung:** Flacher keramischer Laufkörper mit vier mineralischen Doppelfüßen und zwei irisierenden Fensteraugen. Über dem Kopf liegt ein Kragen aus dichtem weißgrauem Mineralfaserfilz, mit breitem grünem Tauheber darunter.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt Tau im Mineralfaserkleid und schiebt ihn mit dem Tauheber über kurze Fressrillen. Kein organisches Fell; trockene Stunden in Klüften.
+- [Einzelbild: Hochland-Taupelznäsler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA49_hochland_taupelznaesler.webp)
+
+## NHE-FA50 · Terrassen-Querplattenwerfer
+
+- **Gruppe:** mineralischer Kurzsprunggleiter
+- **Lebensraum:** Küste, Luft; nur kurze Sprünge über warme Rinnen der Quellterrassen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich an gegenüberliegenden Sinterkanten.
+- **Größe und Nische:** 28–44 cm lang, Gleitplatten über 55–72 cm breit.
+- **Körperbau und Fortbewegung:** Ein kurzer violetter Schichtkörper trägt zwei durchscheinende biegsame seitlich gespannte Kieselplatten und zwei kräftige Abdruckfüße. Vorne sitzt eine blasse Sensorleiste.
+- **Nahrung, ökologische Rolle und Grenze:** Überquert Rinnen in kurzen horizontalen Sprüngen und landet auf Sinterhäuten, die er abweidet. Fliegt nicht aktiv und überwindet keine breiten Becken.
+- [Einzelbild: Terrassen-Querplattenwerfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA50_terrassen_querplattenwerfer.webp)
+
+## NHE-FA51 · Schuttfugen-Kantenzirkel
+
+- **Gruppe:** mineralischer Fugenläufer
+- **Lebensraum:** Boden, Gebirge; mineralische Schuttfelder mit regelmäßigen Rinnsalen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig unter lockeren Platten entlang von Randrinnen.
+- **Größe und Nische:** 33–50 cm lang; läuft auf schmalen Gesteinskanten.
+- **Körperbau und Fortbewegung:** Ein helles dreieckiges Porzellangehäuse trägt drei gegliederte Beinpaare. Jedes Bein endet mit einem länglichen roten Gabelschuh; das bodennahe, breite Mundsieb hängt zwischen zwei violetten Fühlerleisten.
+- **Nahrung, ökologische Rolle und Grenze:** Hakt die Gabelschuhe seitlich um Plattenkanten und sammelt an den Unterseiten verwertbares Sediment. Ohne passenden Schutt geringere Beweglichkeit.
+- [Einzelbild: Schuttfugen-Kantenzirkel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA51_schuttfugen_kantenzirkel.webp)
+
+## NHE-FA52 · Quellmulden-Umklappnupf
+
+- **Gruppe:** mineralischer Lauerweider
+- **Lebensraum:** Boden; mineralbenetzte Mulden der Großen Quellterrassen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal vereinzelt, am aktivsten bei gleichmäßigem Quelllauf.
+- **Größe und Nische:** 18–29 cm breit; ausgeklappt bis 45 cm.
+- **Körperbau und Fortbewegung:** Eine runde matte roséfarbene Schale mit zwei gegeneinander versetzten Punkten als Sehfenster. Seitlich weichen zwei weiße Klappen auseinander, darunter stehen dunkelgrüne kantige Haken auf einer flachen Kriechsohle.
+- **Nahrung, ökologische Rolle und Grenze:** Lauert auf sehr kleine Quellgleiter. Vor dem Ausklappen wird ein gelber Mineralstreifen zwischen den Klappen sichtbar. Kein großtierlicher Jäger.
+- [Einzelbild: Quellmulden-Umklappnupf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA52_quellmulden_umklappnupf.webp)
+
+
+## NHE-FA53 · Terrassen-Gegendruckschreiter
+
+- **Gruppe:** mineralischer Landräuber
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an stabilen Abstufungen hinter warmen Quellterrassen
+- **Größe und Nische:** Er stellt sich quer gegen kleine bewegliche Beutetiere auf schmalen Absätzen und schließt die beiden unteren Greifplatten nur aus stabiler Standposition.
+- **Körperbau und Fortbewegung:** 3,2–4,7 m lang. Vier schwarze, gegensinnig angewinkelte Beine greifen mit gerundeten, breiten Sohlen. Der helle überhängende Rücken rahmt eine tiefere, ziegelrote Unterseite. Zwei kantige Sehfenster sitzen über einem geteilten keilförmigen Maul.
+- **Nahrung, ökologische Rolle und Grenze:** Tiefe paarige Schleifabdrücke zeigen die Stellen, an denen er sich quer abstützt.
+- [Einzelbild: Terrassen-Gegendruckschreiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA53_terrassen_gegendruckschreiter.webp)
+
+## NHE-FA54 · Salzmulden-Weichquaster
+
+- **Gruppe:** mineralischer Bodensammler
+- **Lebensraum:** Boden, Salzsenken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an vor Wind geschützten Salzkrustennähten
+- **Größe und Nische:** Die Quasten streifen kristallinen Staub ab, bevor er in die offenen Fugen gelangt. Auf staubfreiem Boden liegen sie dicht am Rumpf.
+- **Körperbau und Fortbewegung:** 13–21 cm lang. Ein ovaler roségrauer Rumpf trägt zwei weiche ivoryfarbene seitliche Faserquasten und vier kurz gegliederte Füße. Zwei kleine dunkle Sehfenster flankieren eine flache Kauplatte.
+- **Nahrung, ökologische Rolle und Grenze:** Wirkt weich und neugierig, besitzt jedoch kein echtes Fell und keine erdtypische Säugetieranatomie.
+- [Einzelbild: Salzmulden-Weichquaster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA54_salzmulden_weichquaster.webp)
+
+## NHE-FA55 · Binnenbecken-Doppelblattflosser
+
+- **Gruppe:** schwimmender Mineralorganismus
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in mäßig strömenden Uferzonen salzreicher Binnenmeere
+- **Größe und Nische:** Er schiebt sich mit gegensinnigem Hub der Platten voran und nimmt weiche Ausfällungen an Uferstufen auf. Die Platten sind flexibel und keine starren Kristallflügel.
+- **Körperbau und Fortbewegung:** 37–58 cm lang. Die dunkle flache Mittelkante ist mit zwei großen, übereinanderliegenden blassblauen Flossenplatten gelenkig verbunden. Zwei seitliche Sinneslinsen liegen an einer abgestumpften Vorderkante.
+- **Nahrung, ökologische Rolle und Grenze:** Eine kurze senkrechte Pendelspur im trüben Wasser verrät die Fortbewegung.
+- [Einzelbild: Binnenbecken-Doppelblattflosser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA55_binnenbecken_doppelblattflosser.webp)
+
+## NHE-FA56 · Quellstufen-Querbürster
+
+- **Gruppe:** gliedriger mineralischer Filtrierer
+- **Lebensraum:** Quellterrassen, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** auf wenige mäßig warme, saubere Ausläufe beschränkt
+- **Größe und Nische:** Die Füße halten den Körper an rolligen Quellkieseln fest; die Bürste sammelt feine Flocken, solange die Rinne nicht verschlammt.
+- **Körperbau und Fortbewegung:** 18–29 cm lang. Eine kubisch gerundete Kupferplatte liegt über fünf Paar kurzen grauen Füßen. Die nach vorne zeigende breite blaue Bürste wird links und rechts von je einem schwarzen Sehfenster eingefasst.
+- **Nahrung, ökologische Rolle und Grenze:** Fehlende Quellbürster an ursprünglich besetzten Stufen wären ein Anlass, den Trübungseintrag zu prüfen.
+- [Einzelbild: Quellstufen-Querbürster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA56_quellstufen_querbuerster.webp)
+
+## NHE-FA57 · Tiefenporen-Graufaltenheber
+
+- **Gruppe:** weichtierähnlicher Mineralorganismus
+- **Lebensraum:** Höhle
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nur in zwei stillen mineralischen Kammerbecken beschrieben
+- **Größe und Nische:** Bei langsamem Gleiten über freiliegende Poren nehmen die Leisten losen Mineralgrund auf. Das Tier hebt einzelne Falten an, um Sediment seitlich abzusetzen.
+- **Körperbau und Fortbewegung:** 31–46 cm breit. Eine graue breite Gleitfläche trägt drei flexible violette Sattelfalten. Das niedrige Vorderende hat zwei korallenfarbene Tastkappen und darunter feine Einströmleisten.
+- **Nahrung, ökologische Rolle und Grenze:** Der flache Umriss und kurze, offene Sedimentspuren unterscheiden es von unbelebten Ablagerungen.
+- [Einzelbild: Tiefenporen-Graufaltenheber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA57_tiefenporen_graufaltenheber.webp)
+
+
+## NHE-FA58 · Terrassenbruch-Scherenwächter
+
+- **Gruppe:** Mineralischer Lauerjäger
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Selten an hohen Stufen; erkennbare Scheuerspuren an den unteren Kanten.
+- **Größe und Nische:** 2,0–2,8 m Rumpf; 1,2–1,6 m hoch auf den vorderen Stützen.
+- **Körperbau und Fortbewegung:** Drei Paare sichtbar eckiger Glieder: zwei vorn tragen eine asymmetrische Sichel, vier mittig und hinten stützen den Körper. Drei matte Facettenaugen sitzen über einer kurzen horizontalen Spreizlippe; Rücken hell marmoriert.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt kleinere Mineralweider einzeln an Stufenübergängen. Bewegliche Frontglieder greifen in lockerem Schutt schlecht.
+- [Einzelbild: Terrassenbruch-Scherenwächter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA58_terrassenbruch_scherenwaechter.webp)
+
+## NHE-FA59 · Quelltau-Perlenwanst
+
+- **Gruppe:** Mineralischer Haftweider
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Kleine Gruppen im feuchten Geröll unter Quellstufen.
+- **Größe und Nische:** 19–29 cm einschließlich kurzer segmentierter Hinterstütze.
+- **Körperbau und Fortbewegung:** Eine gerundete weiche Kalzitperlhaut wölbt sich über vier kleinen schwarzen Gummifüßen. Zwei matte Augen stehen seitlich an kurzer blassrosa Keramikstirn. Ein flacher Saugsaum endet breit und glatt.
+- **Nahrung, ökologische Rolle und Grenze:** Raspelt frisch ausgefällte Krusten und hinterlässt blanke Ringe. Ist auf grobporiges Gestein mit Filmwasser beschränkt.
+- [Einzelbild: Quelltau-Perlenwanst](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA59_quelltau_perlenwanst.webp)
+
+## NHE-FA60 · Kristallhang-Wendeschirm
+
+- **Gruppe:** Mineralischer Kurzstreckengleiter
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Seltene einzelne Gleitbewegungen am Rand dichter, feuchter Kristallhänge.
+- **Größe und Nische:** 0,9–1,3 m Spannweite, 35–55 cm Rumpflänge.
+- **Körperbau und Fortbewegung:** Zwei matte dünne Silikatschalen klappen seitlich aus einem blaugrünen Brustblock und bilden einen leicht sichelförmigen Gleitmantel. Vier kurze Kontaktfinger hängen frei; zwei seitliche Sehfelder liegen unter schrägen weißen Brauen.
+- **Nahrung, ökologische Rolle und Grenze:** Wechselt abwärts von feuchter Felsplatte zu feuchter Felsplatte. Gegenwind und trockene Zwischenflächen verhindern Aufstieg oder längere Flüge.
+- [Einzelbild: Kristallhang-Wendeschirm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA60_kristallhang_wendeschirm.webp)
+
+## NHE-FA61 · Beckenrand-Kobaltnapf
+
+- **Gruppe:** Mineralischer Beckenfilter
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig auf geneigten, dauerhaft nassen Beckenwänden.
+- **Größe und Nische:** 28–49 cm breit; vollständig im Beckenwasser oder Randfilm.
+- **Körperbau und Fortbewegung:** Kobaltblaue dickwandige Schale mit flachem vertikalem Schlitz. Zwei helle seitliche Sensorperlen an kurzen Knicken; aus dem Schlitz ragen mehrere fein segmentierte Filtersiebe. Der weiche Fuß sitzt am Fels und bewegt sich stückweise.
+- **Nahrung, ökologische Rolle und Grenze:** Bindet Schwebstoffe an den Siebrändern. Ohne gerichtete Strömung faltet er das Sieb ein und wartet.
+- [Einzelbild: Beckenrand-Kobaltnapf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA61_beckenrand_kobaltnapf.webp)
+
+## NHE-FA62 · Tiefenfalz-Quarzkeil
+
+- **Gruppe:** Gliederloser mineralischer Klufträumer
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Spuren häufiger als Sichtungen in schmalen feuchten Gängen.
+- **Größe und Nische:** 0,42–0,75 m vom keilförmigen Vorderende bis zur kurzen Druckplatte hinten.
+- **Körperbau und Fortbewegung:** Ein Körper aus versetzten flachen Glimmerblöcken kriecht auf einem geschlossenen, dunkelgrünen Schubsaum. Zwei milchige Tastfelder bleiben im Vorderkeil bündig; hinten endet er in drei cremefarbenen Drucktaschen.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt Schlamm aus begehbaren Spalten und streift darin ausgefälltes Material ab. Grober Schutt unterbricht die Haftung des Schubsaums.
+- [Einzelbild: Tiefenfalz-Quarzkeil](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Fauna/NHE-FA62_tiefenfalz_quarzkeil.webp)

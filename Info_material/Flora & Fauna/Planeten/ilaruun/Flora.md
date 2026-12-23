@@ -203,3 +203,339 @@ Modellwert ca. 15 °C, 1,18 bar N₂/O₂, 58 % Wasser, lebhafte Tektonik. Entw�
 - **Körperbau und Wuchs:** Zwei dicke, dunkelgrüne U-förmige Blattbügel wachsen versetzt aus flachen rötlichen Seitenwurzeln. In den offenen Bügeln sitzen kurze korkige Fruchtkeile; auf den Innenseiten halten raue Haare feinen Küstengrus zurück.
 - **Ökologische Rolle und Grenze:** Der zurückgehaltene Grus beschwert junge Triebe. Bei grobem Geröll werden die Blattbügel zerdrückt.
 - [Einzelbild: Gischt-Kieselhälter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL26_gischt_kieselhaelter.webp)
+
+
+## ILA-FL27 · Theryss-Segelfeuer
+
+- **Gruppe:** blütenähnlicher Uferwuchs
+- **Lebensraum:** Küste; befestigte oberste Ränder der Theryss-Becken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig auf offenen oberen Gezeitenstufen
+- **Größe und Nische:** 33–79 cm
+- **Körperbau und Wuchs:** Aus einem silbrigen Spross entspringen drei asymmetrische orange-violette Blütensegel. Die Segel sitzen mit dicken Adern an einer gemeinsamen goldfarbenen Pollenleiste; zwei eigenständige grüne Grundblätter bleiben dicht am Fels.
+- **Ökologische Rolle und Grenze:** Die Segel legen sich beim Windstoß gegeneinander. Nach jeder Flut öffnen die über Wasser liegenden Blüten ihre feinen Pollenrinnen.
+- [Einzelbild: Theryss-Segelfeuer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL27_theryss_segelfeuer.webp)
+
+## ILA-FL28 · Kareth-Winkelkirsche
+
+- **Gruppe:** fruchttragender Trockenwuchs
+- **Lebensraum:** Gebirge; windgeschützte Hochlandmulden in Kareth
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Punktuell in tiefen feuchteren Felstaschen
+- **Größe und Nische:** 0,7–1,3 m
+- **Körperbau und Wuchs:** Ein kantig verzweigter heller Holzkörper trägt hängende blaugrüne Blätter und einzelne pinkviolette kantige Früchte an starken hellen Stielen. Eine reife Frucht öffnet sich seitlich und zeigt orange Samen in einem weißen Steg.
+- **Ökologische Rolle und Grenze:** Verlängerte Trockenphasen unterbrechen die Fruchtreife. Legt neue Knospen nur in tieferen windgeschützten Taschen an.
+- [Einzelbild: Kareth-Winkelkirsche](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL28_kareth_winkelkirsche.webp)
+
+## ILA-FL29 · Nethal-Spiegelzange
+
+- **Gruppe:** fleischfressender Felswuchs
+- **Lebensraum:** Gebirge; belichtete, durchfeuchtete Spaltenmündungen an den Glasadern
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an Stellen mit regelmäßigem Sickerwasser
+- **Größe und Nische:** 18–38 cm
+- **Körperbau und Wuchs:** Zwei basaltrote Fangblätter tragen spiegelnde silberblaue Flecken und zwei nach innen gekrümmte Bürsten. Beide sind über getrennte Stiele mit einer flachen Wurzelplatte am Fels verbunden.
+- **Ökologische Rolle und Grenze:** Die Bürsten stemmen abgeglittene Kleinsttiere in eine Sammelmulde. Vollständig schattige Klüfte bieten nicht genug Licht.
+- [Einzelbild: Nethal-Spiegelzange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL29_nethal_spiegelzange.webp)
+
+## ILA-FL30 · Vekhar-Kammerbast
+
+- **Gruppe:** pilzähnlicher Zersetzer
+- **Lebensraum:** Höhle; feuchte Lavaröhren mit angeschwemmten abgestorbenen Fasern
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; Fruchtwuchs nach Wasseranstieg am besten sichtbar
+- **Größe und Nische:** 8–22 cm
+- **Körperbau und Wuchs:** Gleichmäßig dünne violettgraue Schleifenlappen rollen sich über gelbbraunem Fasergeflecht zurück. An den ausgerollten Rändern setzen deutlich begrenzte weiße Porenstreifen an.
+- **Ökologische Rolle und Grenze:** Verwertet Lebloses aus eingeschwemmter Vegetation. Ohne Materialzufuhr bilden sich keine sichtbaren Fruchtkanten.
+- [Einzelbild: Vekhar-Kammerbast](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL30_vekhar_kammerbast.webp)
+
+## ILA-FL31 · Selvar-Gelbrand
+
+- **Gruppe:** mariner Algen-Analog
+- **Lebensraum:** Meer; lichtreiche Gezeitenrinne an den äußeren Selvar-Riffen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Fleckig, regelmäßig an exponierten Rinnensteinen
+- **Größe und Nische:** 22–64 cm
+- **Körperbau und Wuchs:** Ein tiefroter Haftfuß hält zwei gegenüberliegende Blattfächer aus grünblauem Gelgewebe. Rippen und mattgelbe Keimzellen sitzen direkt in den gezahnten, durchlichteten Rändern.
+- **Ökologische Rolle und Grenze:** Die flexible Basis gibt der Brandung nach. In trübem Wasser entstehen seltener neue Keimfelder.
+- [Einzelbild: Selvar-Gelbrand](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL31_selvar_gelbrand.webp)
+
+
+## ILA-FL32 · Theryss-Korallenlaterne
+
+- **Gruppe:** blütenähnlicher Gezeitenwuchs
+- **Lebensraum:** Küste; oberer Rand belichteter Gezeitenkanäle von Theryss, bei Niedrigwasser freiliegend
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an salzigen Spritzwasserkanten
+- **Größe und Nische:** 45–65 cm Wuchshöhe; Blüten bleiben bei den meisten Tidezyklen oberhalb des Wassers
+- **Körperbau und Wuchs:** Zwei geflochtene rote Stängel tragen eine einzelne, seitlich aufgehängte Blüte. Vier tiefblaue, fleischige Blütenwände umschließen eine gut sichtbare korallrosa Pollenkuppel. Tief eingeschnittene gelbgrüne Blätter fangen Gischt ab; das verzweigte Wurzelgeflecht sitzt am Felsspalt.
+- **Ökologische Rolle und Grenze:** Insektenähnliche Bestäuber landen auf der Kuppel; Spritzwasser läuft zwischen den Blütenwänden ab.
+- [Einzelbild: Theryss-Korallenlaterne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL32_theryss_korallenlaterne.webp)
+
+## ILA-FL33 · Kareth-Wabenschote
+
+- **Gruppe:** fruchttragender Strauch; potenzielle Nutzpflanze
+- **Lebensraum:** Gebirge, Boden; trockene Lehmufer in den Flusstälern des Kareth-Hochlands
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** gruppenweise an gut entwässerten, wenig erodierten Lehmstufen
+- **Größe und Nische:** 0,8–1,3 m Wuchshöhe; einzelne reife Schote 12–18 cm breit
+- **Körperbau und Wuchs:** Ein niedriger hellroter Stamm verzweigt sich in schräg aufragende Stiele mit schmalen graugrünen Blättern. Flache gelbe Schoten sitzen auf sichtbaren kurzen Fruchtstielen. Geöffnete Schoten zeigen markante hexagonale, violett umrandete Waben mit hellen Samenkörnern.
+- **Ökologische Rolle und Grenze:** Poröse leere Schalen könnten als leichte Füll- oder Dämmstoffe dienen. Eine bestehende Nutzung oder Kultivierung ist nicht belegt.
+- [Einzelbild: Kareth-Wabenschote](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL33_kareth_wabenschote.webp)
+
+## ILA-FL34 · Selvar-Riffqueller
+
+- **Gruppe:** mariner wurzelnder Blütenanalog
+- **Lebensraum:** Meer; belichtete Lagunensande zwischen Riffblöcken der Selvar-Inselbögen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** stellenweise dicht in ruhigem Lagunenwasser
+- **Größe und Nische:** 24–40 cm Wuchshöhe über dem Sand; ausschließlich unter Wasser
+- **Körperbau und Wuchs:** Ein purpurnes Rhizom verankert einen einzelnen hohen, mehrfach gerippten Stängel. Zwei außen matte, innen silberne Blattflächen wölben sich beinahe horizontal; weit darüber hängen fünf tropfenartige grüne Brutkörper an sichtbaren fadenartigen Zweigstielen.
+- **Ökologische Rolle und Grenze:** Strömung löst reife Brutkörper aus der oberen Krone. Die weiten Blätter bremsen Strömung und halten Sand rund um die Basis.
+- [Einzelbild: Selvar-Riffqueller](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL34_selvar_riffqueller.webp)
+
+## ILA-FL35 · Nethal-Sturzglanz
+
+- **Gruppe:** farnähnlicher Sporenwuchs
+- **Lebensraum:** Gebirge, Wald; belichtete obere Felsklüfte von Nethal mit Sickerwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** wiederholt in ungestörten feuchten Säumen, fehlt in dunklen Felsspalten
+- **Größe und Nische:** 32–50 cm Wuchslänge ab dem Wurzelansatz; hängender Wuchs
+- **Körperbau und Wuchs:** Ein breiter, flach haftender Wurzelknoten sitzt über der Felskante. Drei tiefrote Blattbahnen hängen senkrecht herab, jede aus ziegelartig überlappenden Blattelementen. An den leicht aufgewölbten Unterkanten liegen schmale türkise Sporenstreifen.
+- **Ökologische Rolle und Grenze:** Regentropfen verteilen reife Sporen auf feuchten Fels. Nicht mit einem Neurofloren-Ausläufer verbunden.
+- [Einzelbild: Nethal-Sturzglanz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL35_nethal_sturzglanz.webp)
+
+## ILA-FL36 · Vekhar-Flockengitter
+
+- **Gruppe:** pilzähnlicher Holz- und Faserzersetzer
+- **Lebensraum:** Höhle; luftige feuchte Eingänge alter Lavaröhren von Vekhar auf eingeschwemmtem Pflanzenholz
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** ungleich verteilt; nur von einigen Eingängen bekannt
+- **Größe und Nische:** 8–16 cm Breite je zusammenhängender Fruchtkörper
+- **Körperbau und Wuchs:** Feine ockerfarbene Fasern haften an altem Holz und tragen auf kurzen dunklen Stiften ein unregelmäßiges offenes Gitter aus weißen körnigen Knoten. Die Außenseiten sind trocken-pudrig, die dünnen tragenden Stege elastisch.
+- **Ökologische Rolle und Grenze:** Setzt bei trockeneren Luftzügen Sporen frei, zersetzt zuvor eingetragenes Pflanzenmaterial. Keine natürliche Eigenleuchtaktivität.
+- [Einzelbild: Vekhar-Flockengitter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL36_vekhar_flockengitter.webp)
+
+
+## ILA-FL37 · Theryss-Farbstufenblüte
+
+- **Gruppe:** Blütenpflanze
+- **Lebensraum:** Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig oberhalb der wassergefüllten Becken
+- **Größe und Nische:** 38–58 cm hoch; bewurzelt in zeitweise trockenen Uferspalten.
+- **Körperbau und Wuchs:** Ein geknickter Stängel hält drei getrennte, aufeinanderfolgende Blütenetagen aus karminroten Querschalen mit kurzen gelben Staubfäden; längsgeaderte blaue Grundblätter und steife Wurzeln bleiben sichtbar.
+- **Ökologische Rolle und Grenze:** Die gestaffelten Blüten öffnen bei unterschiedlichen Wasserständen und werden von Uferfliegern besucht.
+- [Einzelbild: Theryss-Farbstufenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL37_theryss_farbstufenbluete.webp)
+
+## ILA-FL38 · Kareth-Lackpflaume
+
+- **Gruppe:** Fruchttragendes Gehölz
+- **Lebensraum:** Gebirge, Kulturland
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt in Hochlandmulden; Anbau nur als Vorschlag
+- **Größe und Nische:** 0,85–1,35 m hoch; wächst an tiefgründigen trockenen Terrassen.
+- **Körperbau und Wuchs:** Ein niederer grauer Stamm teilt sich bodennah in lange beinahe waagerechte Äste mit matte wachsig violetten Zwillingsblättern. Blaue abgeflachte Früchte sitzen oben auf verzweigten roten Fruchtstielen, eine offen mit fest sitzenden goldenen Samen.
+- **Ökologische Rolle und Grenze:** Die dicken Fruchtschalen halten Wasser zurück; eine mögliche Anbaupflanze für Farbstoff aus der Schale, keine belegte Kultur.
+- [Einzelbild: Kareth-Lackpflaume](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL38_kareth_lackpflaume.webp)
+
+## ILA-FL39 · Nethal-Glasrippenfarn
+
+- **Gruppe:** Farnähnliche Sporenpflanze
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig an beschatteten Spaltenmündungen
+- **Größe und Nische:** 30–48 cm hoch; wächst im feinen Substrat der Glasadern.
+- **Körperbau und Wuchs:** Auf getrennten gewellten kupfernen Stielen stehen längliche Rippengerüste, von denen lockere paarige grüne Einzelblättchen nach außen abgehen. An den Unterseiten sitzen helle Sporentaschen.
+- **Ökologische Rolle und Grenze:** Der durchlässige Wedel hält weniger Spritzwasser fest als derbe Uferblätter.
+- [Einzelbild: Nethal-Glasrippenfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL39_nethal_glasrippenfarn.webp)
+
+## ILA-FL40 · Selvar-Glockenwurzel
+
+- **Gruppe:** Wasserpflanze
+- **Lebensraum:** Küste, Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in seichten, geschützten Inselbuchten
+- **Größe und Nische:** 45–75 cm hoch; bleibt bei Flut und Ebbe in der flachen Wasserschicht.
+- **Körperbau und Wuchs:** Auf einem verankerten dicken Rhizom stehen getrennte stahlblaue Blattstiele mit breiten fächerförmigen Blättern. Drei grüne glockenförmige Auftriebskammern hängen sichtbar an eigenen Stielchen unter den Flächen.
+- **Ökologische Rolle und Grenze:** Die Kammern halten die Blattflächen über dem schlammigen Grund; junge Schwimmtiere finden dazwischen Deckung.
+- [Einzelbild: Selvar-Glockenwurzel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL40_selvar_glockenwurzel.webp)
+
+## ILA-FL41 · Vekhar-Orangensplint
+
+- **Gruppe:** Porlingähnliches Pilzgewächs
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** punktuell an sichtbar morschem Holz im Kammerbereich
+- **Größe und Nische:** 20–36 cm hoch; sitzt auf abgelagerten Holzstücken am Kammermund.
+- **Körperbau und Wuchs:** Drei stumpfe orange Keile mit faserigem Stiel gehen einzeln aus einer flachen schwarzen Myzelbahn hervor. Ihre Oberseite ist hart gefasert, die Unterkante endet in cremefarbenen kurzen Porenröhren.
+- **Ökologische Rolle und Grenze:** Hilft beim Abbau von Treibholz; Ausdehnung und Bestand tiefer in den Kammern sind unbekannt.
+- [Einzelbild: Vekhar-Orangensplint](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL41_vekhar_orangensplint.webp)
+
+
+## ILA-FL42 · Kareth-Zinnoberklappfrucht
+
+- **Gruppe:** blütenpflanzenähnliche Faserfrucht; mögliche Nutzpflanze
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an hellen Hängen; im Tal häufiger
+- **Größe und Nische:** 55–90 cm, trockenes Hochland mit jahreszeitlicher Feuchte
+- **Körperbau und Wuchs:** Ein mehrfach gegabelter Strauch mit steifen dunklen Stützblättern. Rotorange Fruchtklappen öffnen nach außen und lassen einzelne cremefarbene Samen an dünnen Tragstielen frei.
+- **Ökologische Rolle und Grenze:** Außen liegende Samen bleiben bis zum Trocknen am Tragstiel befestigt und fallen erst einzeln heraus. Fasern der abgetrennten Schalen wären nutzbar; kein etablierter Anbau.
+- [Einzelbild: Kareth-Zinnoberklappfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL42_kareth_zinnoberklappfrucht.webp)
+
+## ILA-FL43 · Theryss-Aquamarin-Spangenblüte
+
+- **Gruppe:** blütenpflanzenähnliche Uferstaude
+- **Lebensraum:** Küste, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** punktuell an ruhigen, von Flut erreichten Beckenkanten
+- **Größe und Nische:** 28–52 cm, feuchte mineralreiche Gezeitenkante
+- **Körperbau und Wuchs:** Eine dicke halb offene aquamarinfarbene Blüte sitzt auf einem gegabelten Stiel. Korallenrosa Staubfäden folgen einer gefalteten Innenkante; runde raue Blätter liegen bodennah.
+- **Ökologische Rolle und Grenze:** Stiele geben bei kurzen Überflutungen nach; die Staubkante wird einwärts geklappt, bevor Wasser hindurchspült. Dauernd offene Brandung begrenzt den Wuchs.
+- [Einzelbild: Theryss-Aquamarin-Spangenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL43_theryss_aquamarin_spangenbluete.webp)
+
+## ILA-FL44 · Nethal-Randlotgeweih
+
+- **Gruppe:** nacktsamähnliches Schluchtgehölz
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** lokal vereinzelt über klaren Spaltbächen
+- **Größe und Nische:** 1,5–2,4 m, heller windgeschützter Spaltenrand
+- **Körperbau und Wuchs:** Zwei dunkle, leicht gebogene aufrechte Holzstreben tragen an getrennten Endgabeln kleine jadefarbene Nadelpolster; weiße exponierte Samen sitzen in seitlichen orangefarbenen Tragritzen.
+- **Ökologische Rolle und Grenze:** Die Stammgabel leitet Sickerwasser zum gemeinsamen Wurzelstock. Windstille im Schluchtinneren verhindert Weitertransport der trockenen Samen.
+- [Einzelbild: Nethal-Randlotgeweih](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL44_nethal_randlotgeweih.webp)
+
+## ILA-FL45 · Selvar-Rosakielschlaufen
+
+- **Gruppe:** untergetauchter Wasserpflanzen-Analog
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** lokal häufig in lichtdurchfluteten Riffen außerhalb direkt heißer Quellen
+- **Größe und Nische:** 65–145 cm unter Wasser
+- **Körperbau und Wuchs:** Aus einem hellgrünen, am Grund verankerten Haftstock wachsen durchscheinende grüne Blattriemen. Einige beschreiben offene Schlaufen, andere laufen spitz aus. In jedem Blatt zeichnet sich eine terrakottarosa Mittelrippe ab.
+- **Ökologische Rolle und Grenze:** Die Schleifen können in wechselnder Strömung nachgeben. Die Art braucht Licht bis auf den Boden und verträgt kein heißes Quellwasser.
+- [Einzelbild: Selvar-Rosakielschlaufen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL45_selvar_rosakielschlaufen.webp)
+
+## ILA-FL46 · Vekhar-Aschebandpolster
+
+- **Gruppe:** totholzverwertender Höhlenpilz
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** vereinzelt an feuchten luftigen Zugängen zu Basaltkammern
+- **Größe und Nische:** 13–30 cm längs über angeschwemmtem Totholz
+- **Körperbau und Wuchs:** Ein faserheller, trocken matter Fruchtkörper wächst als zusammenhängender dicker Riemen in Wellen über Totholz. Kleine rote Porenfelder sitzen auf getrennten trockenen Rippenkanten.
+- **Ökologische Rolle und Grenze:** Verwertet Holzfasern an geschützten Kammereingängen. Bei längerem Überstauen werden feine Poren durch Sediment verschlossen.
+- [Einzelbild: Vekhar-Aschebandpolster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL46_vekhar_aschebandpolster.webp)
+
+
+## ILA-FL47 · Theryss-Lackfächerblüte
+
+- **Gruppe:** Blütenpflanzenartige
+- **Lebensraum:** Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig oberhalb der Flutlinie
+- **Größe und Nische:** 30–48 cm hoch an sonnigen Süßwasseraustritten oberhalb der Gezeitenbecken.
+- **Körperbau und Wuchs:** Bodennaher purpurner Blattschopf, aus dem ein heller Stiel und ein einseitiger, fast flacher orangefarbener Blütenfächer wachsen. Die Ränder tragen dunkle, bewegliche Staubbeutel.
+- **Ökologische Rolle und Grenze:** Richtet den Fächer nach trockenem Wetter auf; Tage in Salzwasser verträgt sie nicht.
+- [Einzelbild: Theryss-Lackfächerblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL47_lackfaecherbluete.webp)
+
+## ILA-FL48 · Kareth-Zungenmusfrucht
+
+- **Gruppe:** Blütenpflanzenartige (Nutzpflanzenkandidat)
+- **Lebensraum:** Grasland, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** zerstreut im Schutz alter Flussrinnen
+- **Größe und Nische:** 48–85 cm hoch auf trockenen Sedimentstufen mit zeitweise feuchten Wurzeln.
+- **Körperbau und Wuchs:** Niederliegende Holzäste mit blaugrauen Blättern. Dicke rote, zungenförmige Früchte hängen gut sichtbar einzeln an gebogenen gelben Stielen; reife Früchte spalten nur an der Spitze.
+- **Ökologische Rolle und Grenze:** Samen werden in nahe Mulden verschleppt. Das Mark könnte als Bindemittel dienen; kein Anbau belegt.
+- [Einzelbild: Kareth-Zungenmusfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL48_zungenmusfrucht.webp)
+
+## ILA-FL49 · Nethal-Schattenbockfarn
+
+- **Gruppe:** Farnartige
+- **Lebensraum:** Gebirge, Höhle
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** lokal am Eingang weniger heller Felsspalten
+- **Größe und Nische:** 22–45 cm hoch an der feuchten Lichtkante der Nethal-Spalten.
+- **Körperbau und Wuchs:** Drei stämmige, an der Basis violette Rippen gabeln sich in tief eingeschnittene blassgrüne Wedel; die kleineren Unterseiten tragen braune Sporensäume.
+- **Ökologische Rolle und Grenze:** Besiedelt dünnen Lehm über durchscheinendem Gestein. Hinter dauerhafter Dunkelheit endet die Verbreitung.
+- [Einzelbild: Nethal-Schattenbockfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL49_schattenbockfarn.webp)
+
+## ILA-FL50 · Selvar-Gezeitenkork
+
+- **Gruppe:** Wasserpflanzenartige
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** gruppenweise in flachen Lagunen
+- **Größe und Nische:** 30–45 cm breit und 6–10 cm hoch auf ruhigen Lagunensohlen zwischen Riff und Ufer.
+- **Körperbau und Wuchs:** Ein rotbraunes, zickzackförmiges Rhizom verankert kurze Stiele mit muschelartig gefalteten Blättern. Ihre korkigen, blassgelben Ränder halten die Blattflächen über dem Sand.
+- **Ökologische Rolle und Grenze:** Bremst aufgewirbelten Sand; die dünnen Blätter reißen in offener Brandung.
+- [Einzelbild: Selvar-Gezeitenkork](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL50_gezeitenkork.webp)
+
+## ILA-FL51 · Vekhar-Weissnahtporling
+
+- **Gruppe:** Ständerpilzartige
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** vereinzelt auf altem Treibholz am Kammerrand
+- **Größe und Nische:** 10–24 cm breit auf altem Treibholz an kühlen Ufern der Basaltkammern.
+- **Körperbau und Wuchs:** Drei unregelmäßige schalenartige, dunkle Kappen sitzen senkrecht nebeneinander am Holz, jede mit einer weiß geäderten Längsnaht und einer mattbraunen Porenfläche.
+- **Ökologische Rolle und Grenze:** Zersetzt holzige Reste im kühlen Bereich; unter Wasser fruchtet er nicht.
+- [Einzelbild: Vekhar-Weissnahtporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL51_weissnahtporling.webp)
+
+
+## ILA-FL52 · Theryss-Schlicklaterne
+
+- **Gruppe:** Blütenpflanzen-Analoga
+- **Lebensraum:** Küste, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt am Rand heller Gezeitenbecken
+- **Größe und Nische:** 0,45–0,75 m; trockenfallende Kiesrücken oberhalb der gewöhnlichen Niedrigwasserlinie
+- **Körperbau und Wuchs:** Eine niedrige asymmetrische Goldblüte steht auf einem violetten Spross. Der breite vordere Schlitz gibt einen kobaltblauen Röhrenboden und sehr kurze rote Pollenlamellen frei.
+- **Ökologische Rolle und Grenze:** Die Blüte bleibt bei normaler Flut über Wasser; Starkfluten knicken Einzelstiele, ohne den Wurzelstock immer zu zerstören.
+- [Einzelbild: Theryss-Schlicklaterne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL52_schlicklaterne.webp)
+
+## ILA-FL53 · Kareth-Stachelmarkbirne
+
+- **Gruppe:** Blütenpflanzen-Analoga; potenzielle Nutzpflanze
+- **Lebensraum:** Gebirge, Grasland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig auf trockenen Terrassenrändern
+- **Größe und Nische:** 0,6–1,15 m; sonnige Leeflächen mit dünnem Lehm
+- **Körperbau und Wuchs:** Drei rote glatte Früchte mit naturfarbenen weichen Stachelkränzen sitzen an einzelnen außen sichtbaren grünen Stielen. Schmale limettengrüne Blätter liegen unter den Fruchtansätzen.
+- **Ökologische Rolle und Grenze:** Ein dichter Markkern speichert Wasser; Verarbeitung wäre ein Nutzungsentwurf. Hochwasser und dauerhafte Feuchte verträgt der Wurzelstock nicht.
+- [Einzelbild: Kareth-Stachelmarkbirne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL53_stachelmarkbirne.webp)
+
+## ILA-FL54 · Nethal-Schattenlöffel
+
+- **Gruppe:** Farn-Analoga
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** In wenigen kühlen Feuchtfugen verbreitet
+- **Größe und Nische:** 30–62 cm; kühle Felsnische im seitlich einfallenden Licht
+- **Körperbau und Wuchs:** Kurzes dunkelrotes Rhizom mit breiten gebogenen grünen Wedeln; jeder Wedel trägt kleine löffelartige Endlappen am unverzweigten Mittelstiel.
+- **Ökologische Rolle und Grenze:** Lässt Regen über die Löffelenden in die gemeinsame Fuge laufen. Starkregen kann den dünnen Boden ausräumen.
+- [Einzelbild: Nethal-Schattenlöffel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL54_schattenloeffel.webp)
+
+## ILA-FL55 · Selvar-Riffwabenband
+
+- **Gruppe:** Marine Algen-Analoga
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an umspülten ruhigen Inselriffen
+- **Größe und Nische:** 28–60 cm; warmes, flaches Meerwasser auf festen Steinen
+- **Körperbau und Wuchs:** Eine stumpfgrüne Algenleiste liegt eng am Stein. Daraus ragen drei breite, körnige violette Bandblätter mit dicken Nerven und länglichen Öffnungen zwischen den Nerven.
+- **Ökologische Rolle und Grenze:** Verzögert die Bewegung feiner Flocken zwischen den Blättern. Bei grobem Schutt reißen die freiliegenden Nerven.
+- [Einzelbild: Selvar-Riffwabenband](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL55_riffwabenband.webp)
+
+## ILA-FL56 · Vekhar-Faltenkappenporling
+
+- **Gruppe:** Ständerpilz-Analoga
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Einzelne Gruppen an Holzresten in belüfteten Basaltkammern
+- **Größe und Nische:** 14–32 cm Ausdehnung; feuchte organische Ablagerungen am Kammerzugang
+- **Körperbau und Wuchs:** Ein ockerfarbener Fruchtkörper wächst aus einer dunklen sattelartigen Ansatzfläche. Drei kurze gestauchte Falten liegen übereinander; sie tragen silbergraue Porensäume.
+- **Ökologische Rolle und Grenze:** Nutzt eingetragenes Totholz; reiner Basalt ist nur der Untergrund für die Ablagerungen.
+- [Einzelbild: Vekhar-Faltenkappenporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ilaruun/Flora/ILA-FL56_faltenkappenporling.webp)

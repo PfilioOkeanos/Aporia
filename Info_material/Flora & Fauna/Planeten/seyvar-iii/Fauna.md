@@ -264,3 +264,339 @@ Tundraversenker
 - **Körperbau und Fortbewegung:** Am kurzen breit gerundeten Rumpf stehen hinten lange schmale, spitz zulaufende Steuerblätter ab. Zwei feste Greiffüße halten sich oben am Stein; unter einem dunklen Augenpaar liegt eine kleine steife Sacklippe.
 - **Nahrung, ökologische Rolle und Grenze:** Wildform. Setzt die Blätter beim kurzen kontrollierten Abstieg von Felskanten zur Drehung ein. Windarme Abende eignen sich für den Fang kleiner Flieger; aus dem Tal kann die Art nicht hochstarten.
 - [Einzelbild: Theravon-Gratkieler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA31_theravon_gratkieler.webp)
+
+
+## SYV-FA32 · Vaelora-Auenbreitweider
+
+- **Gruppe:** großer amphibischer Niederungsweider
+- **Lebensraum:** Süßwasser, Grasland; tragfähige naturnahe Ufer der Vaelora-Auen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an flachen Überschwemmungsbänken
+- **Größe und Nische:** Körperlänge 5,2–7,1 m, Schulterhöhe 1,9–2,45 m
+- **Körperbau und Fortbewegung:** Ein massiger tonnenförmiger Leib trägt vier muskulöse lasttragende Beine mit gespreizten Sohlen. Vorn hängt ein niedriger querovaler Kopf mit knochenheller Doppelkaulippe und seitlich versetzten Augen; eine grobe Rückenfalte bleibt stumpf.
+- **Nahrung, ökologische Rolle und Grenze:** Schneidet zähe Ufertriebe mit der Doppellippe und quert flaches Wasser. Tiefschlamm und starke Strömung meiden die Tiere.
+- [Einzelbild: Vaelora-Auenbreitweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA32_vaelora_auenbreitweider.webp)
+
+## SYV-FA33 · Theravon-Netzfederschläger
+
+- **Gruppe:** vogelartiger, aktiv fliegender Taljäger
+- **Lebensraum:** Luft, Gebirge; offene Theravon-Flusstäler unterhalb von Gratkanten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an breiten Talabsätzen
+- **Größe und Nische:** Spannweite 2,1–2,8 m, Körperlänge 0,85–1,15 m
+- **Körperbau und Fortbewegung:** Zwei breite grauviolette Faserfederflügel schlagen kräftig aus einer kompakten Brust. Den Flügelrand bilden verschachtelte helle Federbüschel. Der breite dunkle Kopf trägt einen kurzen dreiteiligen Fangapparat, hinten folgt ein niedriger Steuerfächer.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt Flieger entlang der feuchten Talwände. Die dichte Luft trägt die breiten Schwingen; enge steinige Gänge meidet das Tier.
+- [Einzelbild: Theravon-Netzfederschläger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA33_theravon_netzfederschlaeger.webp)
+
+## SYV-FA34 · Orelvara-Stufenfalzräuber
+
+- **Gruppe:** großer aquatischer Ansitzjäger
+- **Lebensraum:** Meer; Felsstufen vor natürlichen Schelfkanten Orelvaras
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an dauerhaft beutereichen Schelfstufen
+- **Größe und Nische:** Körperlänge 4,6–6,5 m
+- **Körperbau und Fortbewegung:** Ein hochkant gedrückter Rumpf hat hinten eine quer eingekerbte Flossenkante. Zwei getrennte Paarflossen mit unterschiedlichen Formen setzen stufenweise am Rumpf an. Zwei kleine dunkle Augen flankieren einen tiefen, schrägen Fangschlitz.
+- **Nahrung, ökologische Rolle und Grenze:** Wartet hinter Felsstufen und dreht seitlich hinter Beute her. Nutzt keine Biophäriden-Filter als Fangorgan.
+- [Einzelbild: Orelvara-Stufenfalzräuber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA34_orelvara_stufenfalzraeuber.webp)
+
+## SYV-FA35 · Kharavel-Graufilzläufer
+
+- **Gruppe:** felltragender, säugetierartiger Hochlandsammler
+- **Lebensraum:** Gebirge, Polargebiet; steinige Kharavel-Schneeränder mit Deckung
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in flachen windgeschützten Nischen
+- **Größe und Nische:** Körperlänge 32–48 cm, Standhöhe 18–27 cm
+- **Körperbau und Fortbewegung:** Vier kurze Gelenkbeine enden in nackten gespreizten Zehen. Dunkelgraues dichtes Fell deckt Rumpf und Nacken. Das Gesicht ist stumpf dreieckig; zwei dunkle Augen sitzen weit außen neben einer senkrechten, ledernen Schällippe.
+- **Nahrung, ökologische Rolle und Grenze:** Wühlt kleine Speicherorgane aus flachen Schmelzrinnen aus und öffnet sie mit der Schällippe; ohne Deckung frieren die Zehen schnell aus.
+- [Einzelbild: Kharavel-Graufilzläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA35_kharavel_graufilzlaeufer.webp)
+
+## SYV-FA36 · Narbenrain-Faserkauer
+
+- **Gruppe:** gewebeabbauender, gliederfüßerartiger Aasverwerter
+- **Lebensraum:** Boden; abgestorbene, trockene Schutzreste alter Organlandschaften
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** stellenweise in Kleingruppen an losen Resten
+- **Größe und Nische:** Körperlänge 25–42 cm
+- **Körperbau und Fortbewegung:** Sechs kurze seitlich nachgreifende Beine und zwei vorn tiefer stehende Augen. Ein blass ockerfarbener Rumpf mit flachen querliegenden Schuppen endet vorne in einem breiten rauen Schabkeil, nicht in Mandibeln.
+- **Nahrung, ökologische Rolle und Grenze:** Verwertet trockene abgesprengte Gewebefasern. Kann keine intakte Schutzmembran öffnen oder sich in lebende Organe eingraben.
+- [Einzelbild: Narbenrain-Faserkauer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA36_narbenrain_faserkauer.webp)
+
+
+## SYV-FA37 · Vaelora-Rinnenwürger
+
+- **Gruppe:** große terrestrische Räuber
+- **Lebensraum:** Wald, Süßwasser, Flussrinnen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten; einzelne Reviere an bewachsenen Engstellen
+- **Größe und Nische:** 5,2–7,0 m Körperlänge; 1,3–1,7 m Schulterhöhe; feste Sandbänke
+- **Körperbau und Fortbewegung:** Ein sehr langer schokoladenbrauner Leib dreht sich auf vier breiten niedrigen Laufschaufeln. Zwei dunkle getrennte Stirnwülste mit tiefliegenden Linsen liegen über einem nach unten geneigten flachen Kehlmaul. Die Vorderläufe tragen kräftige raue Bremssohlen.
+- **Nahrung, ökologische Rolle und Grenze:** Wartet an Wasserrinnen und zieht größere Ufertiere mit einem kurzen seitlichen Rumpfschwenk von der flachen Bank. Die kritischen Stellen sind natürliche Engstellen, keine Organe. Ein eigenständiges, kleines neutrales Messstück kommt an beforschten Exemplaren vor.
+- [Einzelbild: Vaelora-Rinnenwürger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA37_vaelora_rinnenwuerger.webp)
+
+## SYV-FA38 · Kharavel-Rostmantel-Muldennager
+
+- **Gruppe:** nagetierähnliche Hochlandfauna
+- **Lebensraum:** Gebirge, Grasland, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in trockenen Windschatten über feuchten Moränen
+- **Größe und Nische:** 23–34 cm Körperlänge; bewegt sich zwischen Steinen und nackter Tundra
+- **Körperbau und Fortbewegung:** Vorn niedrig und hinten hoch gerundet, mit rostigem dichtem Flaum nur im hinteren Mantel und kurzen deutlich festen nackten Füßen. Die breite helle Stirn hat rechts und links eine kleine schwarze Linse. Zwei matte quer liegende Hornkämme sitzen dicht oben und unten im Mundsaum.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt Samen zwischen beiden Hornkämmen und streift die Schale ab. Die niedrigen Vorderfüße greifen in Geröllrillen; der höhere Mantel isoliert bei zugigem Wetter.
+- [Einzelbild: Kharavel-Rostmantel-Muldennager](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA38_kharavel_rostmantel_muldennager.webp)
+
+## SYV-FA39 · Orelvara-Gischtwickelvogel
+
+- **Gruppe:** vogelähnliche Flugtiere
+- **Lebensraum:** Luft, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig entlang wellengeschützter Inselgänge
+- **Größe und Nische:** 2,3–3,1 m Spannweite, 70–95 cm Körperlänge
+- **Körperbau und Fortbewegung:** Ein stromlinienförmiger dunkelgrüner Rumpf hat je eine große Schlagfläche aus aufgerollt wirkenden kupfernen Innenfedern und glatten langen cremefarbenen Endfedern. Unter einem kleinen runden Kopf sitzt ein stumpfer rauer kelchförmiger Schnabel; hinten bleiben zwei ungewöhnlich lange geteilte Füße sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Paddelt nur beim Landen kurz über die Oberfläche und schlägt sonst aktiv. Die weiche Innenfederzone hält beim Anflug auf feuchte Ufer weniger Spritzwasser fest als der feste Flügelrand.
+- [Einzelbild: Orelvara-Gischtwickelvogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA39_orelvara_gischtwickelvogel.webp)
+
+## SYV-FA40 · Theravon-Schuppenschmeichler
+
+- **Gruppe:** kletternde Kleinräuber
+- **Lebensraum:** Wald, Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** lokal häufig an Felsfüßen, in Bewegung seltener zu sehen
+- **Größe und Nische:** 34–50 cm lang; an älteren, natürlich bewurzelten Höhlenrändern
+- **Körperbau und Fortbewegung:** Ein runder seidengrauer Flaumkörper mit zwei sehr großen dunkelvioletten Augen. Vier kleine breite nackte Haftfüße fassen in Gestein. Zwischen den Vorderfüßen und dem breiten geschlossenen Gesicht liegen kurze Bauchschuppen; im Fangmodus spreizen sie sich nach unten zu einem flachen orangefarbenen Schabkorb.
+- **Nahrung, ökologische Rolle und Grenze:** In Ruhe wirkt es harmlos und lässt kleine Felsbewohner näherkommen. Die Schuppen spreizen sich in Sekundenbruchteilen, ohne dass zusätzliche Glieder erscheinen. Kein Fangorgan am Rücken oder Kopf.
+- [Einzelbild: Theravon-Schuppenschmeichler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA40_theravon_schuppenschmeichler.webp)
+
+## SYV-FA41 · Orelvara-Schlauchwimperer
+
+- **Gruppe:** ringelwurmartige Sedimentfauna
+- **Lebensraum:** Meer, Küste, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten in ruhigen Schelfmulden ohne starken Sedimenteintrag
+- **Größe und Nische:** 0,74–1,1 m Körperlänge; feine Sedimentkanten in Flachmeeren
+- **Körperbau und Fortbewegung:** Ein mattrotes mehrfach gegliedertes Tier hat drei längs laufende cremeweiße Wimpernbänder an der flachen Unterseite. Die kompakte breite Vorderplatte enthält eine kleine schwarze Seitenlinse und zwei flache Greiflippen; ein kurzer dunkler hautiger Hinterkiel hält den Leib tief am Boden.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt durch Wimpernbewegung und entnimmt kleine organische Teilchen direkt aus dem Sediment. Durch dauerndes Aufwirbeln verlieren Tiere ihre gleichmäßige Auflage und weichen aus.
+- [Einzelbild: Orelvara-Schlauchwimperer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA41_orelvara_schlauchwimperer.webp)
+
+
+## SYV-FA42 · Theravon-Klammbrust-Schreitjäger
+
+- **Gruppe:** großer Hochlandräuber
+- **Lebensraum:** Gebirge; lockere Randstufen am Theravon-Tiefenbecken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten; gebündelte Zehenabdrücke vor Warten
+- **Größe und Nische:** Körperlänge 4,0–5,4 m, Standhöhe 1,8–2,4 m.
+- **Körperbau und Fortbewegung:** Ein kurzer ockerfarbener Brustkeil trägt vier lange tiefblaue Gelenkbeine. Unter einer einzelnen breiten Stirnlinse klappt eine gespaltene blassrosa Greiflippe von unten nach vorn. Ein kurzer breiter Hinterkiel hält den Rumpf im Gefälle.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt mittelgroße Weider über kurze Gefällestrecken; auf nassem Fels kann er nicht abrupt wenden.
+- [Einzelbild: Theravon-Klammbrust-Schreitjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA42_theravon_klammbrust_schreitjaeger.webp)
+
+## SYV-FA43 · Kharavel-Eissteg-Scheitelkauer
+
+- **Gruppe:** felltragender Kurzbein-Weider
+- **Lebensraum:** Polargebiet, Grasland; trockene Stufen über Kharavel-Tauwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an sonnigen Kanten nahe Deckung
+- **Größe und Nische:** Körperlänge 37–53 cm, Standhöhe 16–22 cm.
+- **Körperbau und Fortbewegung:** Ein länglicher mattschwarzer Körper trägt eine flache rostfarbene Rückenpartie. Der weiße Stirnschopf besteht aus kurzen einzelnen Haaren. Vier seitlich gestellte helle Sohlen stützen den Körper. Eng stehende helle Linsen liegen über breiten seitlichen Kauleisten.
+- **Nahrung, ökologische Rolle und Grenze:** Kaut zähe Polstertriebe und findet Deckung unter überhängenden Steinplatten.
+- [Einzelbild: Kharavel-Eissteg-Scheitelkauer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA43_kharavel_eissteg_scheitelkauer.webp)
+
+## SYV-FA44 · Vaelora-Längsflügel-Saumsegler
+
+- **Gruppe:** vogelähnlicher Ufer-Schlagflieger
+- **Lebensraum:** Küste, Luft; niedrig über Vaeloras Binnenmeer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt beim aktiven Flug entlang der Uferkante
+- **Größe und Nische:** Körperlänge 47–71 cm; Spannweite 1,25–1,65 m.
+- **Körperbau und Fortbewegung:** Zwei lange helle Federflügel sind außen stufig nach hinten abgesetzt. Hals und Rumpf bilden eine kurze dunkelgrüne Spindel. Ein dunkler kurzer Fangsporn liegt unter zwei hochliegenden Augen; die Füße werden beim Flug gefaltet.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt Insekten über den windstilleren Rückseiten von Uferrippen.
+- [Einzelbild: Vaelora-Längsflügel-Saumsegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA44_vaelora_laengsfluegel_saumsegler.webp)
+
+## SYV-FA45 · Orelvara-Querzahn-Schieber
+
+- **Gruppe:** krebstierähnlicher Schelfgrund-Bewohner
+- **Lebensraum:** Meer; feine Sedimentfelder am Orelvara-Schelf
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in seichten Furchen
+- **Größe und Nische:** Körperlänge 38–64 cm.
+- **Körperbau und Fortbewegung:** Ein niedriger flach geschliffener dunkelrosa Panzer trägt vorn eine quer angesetzte, schmale helle Schiebeleiste. Vier Paare getrennter dunkler Stelzenfüße; zwei blaue Augenknöpfe sitzen seitlich.
+- **Nahrung, ökologische Rolle und Grenze:** Siebt kleine Pflanzenteile aus lockerem Sediment und legt schmale Furchen frei.
+- [Einzelbild: Orelvara-Querzahn-Schieber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA45_orelvara_querzahn_schieber.webp)
+
+## SYV-FA46 · Vaelora-Schwimmkork-Ohrenruder
+
+- **Gruppe:** weichkörperiger Unterwasser-Detritusleser
+- **Lebensraum:** Süßwasser; Nebengewässer des Vaelora-Binnenlands
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** stellenweise beobachtet, Häufigkeit im übrigen Gebiet unklar
+- **Größe und Nische:** Körperlänge 26–38 cm.
+- **Körperbau und Fortbewegung:** Ein kleiner weinroter aufrechter S-förmiger Weichkörper trägt zwei dicke kupfergelbe seitliche Ruderplatten. Unten endet der Körper in einem flachen Haftschuh; vorne besitzt er helle Tastpunkte und eine feine Bürstenlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt abgesunkenes Material. Bei stärkerem Strom haftet der Sohlenfuß am Kies.
+- [Einzelbild: Vaelora-Schwimmkork-Ohrenruder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA46_vaelora_schwimmkork_ohrenruder.webp)
+
+
+## SYV-FA47 · Theravon-Schubschulter-Gabelmaul
+
+- **Gruppe:** vierbeiniges terrestrisches Raubtier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten in felsigen Zuflüssen zu mineralreichen Tälern
+- **Größe und Nische:** Theravon, steinige Hangrinnen außerhalb heißer Quellgebiete
+- **Körperbau und Fortbewegung:** 4,4–5,8 m Rumpflänge. Vier tief abgewinkelte tragende Beine, dunkler samtiger Bauch, graue in zwei Längsreihen gestaffelte Schulterplatten. Zwei seitliche Augen über der kurzen stumpfen Spaltlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Passt sich niedrigen Spalten an und wartet an Wildwechseln. Die schweren Schulterplatten schützen beim Drängen durch Geröll; im tiefen Wasser ist das Tier unbeholfen.
+- [Einzelbild: Theravon-Schubschulter-Gabelmaul](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA47_schubschulter_gabelmaul.webp)
+
+## SYV-FA48 · Kharavel-Silberhandschuh
+
+- **Gruppe:** säugetierähnlicher Kleinsäuger
+- **Lebensraum:** Gebirge, Polargebiet
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an geschützten frostigen Feuchtwiesenrändern
+- **Größe und Nische:** Kharavel, Kanten von Gletscherbächen
+- **Körperbau und Fortbewegung:** 25–34 cm Rumpflänge. Grauweißes kurzes Fell, abgesetzte orange breite Nasenplatte, ein Paar Augen unter einer gerundeten Stirn, vier kräftige Hände mit silbernen Borsten an den Gelenken.
+- **Nahrung, ökologische Rolle und Grenze:** Wendet kleinere Steine, um im Schmelzsaum Larven zu finden; breite Finger halten auf rauem nassen Untergrund.
+- [Einzelbild: Kharavel-Silberhandschuh](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA48_silberhandschuh.webp)
+
+## SYV-FA49 · Orelvara-Stoßfächer
+
+- **Gruppe:** vogelähnliches Flügeltier
+- **Lebensraum:** Luft, Küste
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an strömungsreichen Inselpässen
+- **Größe und Nische:** Orelvara, offene Inselküsten und Buchten
+- **Körperbau und Fortbewegung:** 1,8–2,2 m Spannweite. Zwei breite, deutlich gegliederte lilarote Flächen pro Flügel, weißer kurzer Fächerschwanz, keiliger dunkler Kopf und kontrastierende gelbe Schwimmzehen.
+- **Nahrung, ökologische Rolle und Grenze:** Bremst über Wasser mit abgespreizten Flügelflächen, setzt kurz auf, liest Kleintiere vom Wasser ab und steigt wieder auf.
+- [Einzelbild: Orelvara-Stoßfächer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA49_stossfaecher.webp)
+
+## SYV-FA50 · Vaelora-Fensterkamm-Schwimmer
+
+- **Gruppe:** fischähnlicher Pflanzenfresser
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** lokal häufig über Wurzelbänken des Binnenmeers
+- **Größe und Nische:** Vaeloranisches Binnenmeer, flacher nährstoffreicher Uferrand
+- **Körperbau und Fortbewegung:** 46–68 cm lang. Seitlich flacher blaugrüner Rumpf, hoher gestufter gelblicher Kamm mit durchscheinenden Fenstern und kurze keilförmige Schwanzflosse. Kleine seitengestellte Augen, breite raspelnde Unterlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet Aufwuchs von untergetauchten Wurzeln, der hohe Kamm stabilisiert langsames Drehen in Pflanzenzwischenräumen.
+- [Einzelbild: Vaelora-Fensterkamm-Schwimmer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA50_fensterkamm_schwimmer.webp)
+
+## SYV-FA51 · Orelvara-Doppelfuß-Bürstler
+
+- **Gruppe:** krebstierähnlicher Detritusfresser
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig in geschützten Tümpeln hinter Flachriffen
+- **Größe und Nische:** Orelvara-Schelfmeer, Sediment auf geschützten Inselplatten
+- **Körperbau und Fortbewegung:** 14–22 cm lang. Schmaler rechteckiger segmentierter ockerfarbener Rückenpanzer, vier beige und orange borstentragende Beinpaare. Vorderbeine enden in flachen kleinen Pinseln statt Scheren.
+- **Nahrung, ökologische Rolle und Grenze:** Bürstet feines organisches Material von Steinen und schiebt es zur Kopfunterseite; ist kein Jäger und kann nicht kräftig zupacken.
+- [Einzelbild: Orelvara-Doppelfuß-Bürstler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA51_doppelfuss_buerstler.webp)
+
+
+## SYV-FA52 · Theravon-Schieferbiss-Talstapfer
+
+- **Gruppe:** Bodengebundene Großräuber
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten entlang felsiger, unverbauter Flusstäler.
+- **Größe und Nische:** 3,1–4,0 m Gesamtlänge | breite Theravon-Geröllterrassen.
+- **Körperbau und Fortbewegung:** Niedriger langer Kopf mit einem Paar dunkler Augen pro Seite: Das kleinere vordere Auge sitzt dicht über den gestaffelten Kieferplatten. Hinter den kräftigen Vorderbeinen liegt ein deutlich erhöhter, rostfarben beborsteter Beckenbogen.
+- **Nahrung, ökologische Rolle und Grenze:** Lauert zwischen überbreiten Geröllblöcken auf wandernde Pflanzenfresser. Nutzt keine aktiven Biophäriden-Organe.
+- [Einzelbild: Theravon-Schieferbiss-Talstapfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA52_theravon_schieferbiss_talstapfer.webp)
+
+## SYV-FA53 · Kharavel-Rostkragen-Filzfuss
+
+- **Gruppe:** Felltragende Kleintiere · Nageranalog
+- **Lebensraum:** Grasland, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig auf geschützten Flecken am Rand der Tundra.
+- **Größe und Nische:** 28–40 cm Körperlänge | eisfreie Geröllfluren Kharavels.
+- **Körperbau und Fortbewegung:** Gerundeter graubrauner Fellkörper mit rostorangem Brustkragen, kurzer stumpfer Zupfschnauze und zwei schwarzen Augen. Vier flache Filzpfoten mit hellen Grabschaufeln.
+- **Nahrung, ökologische Rolle und Grenze:** Hebelt lockeres Felsgeröll an und lagert Samen und trockene Blattteile ein. Verbringt Schneestürme in gepolsterten Spalten.
+- [Einzelbild: Kharavel-Rostkragen-Filzfuss](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA53_kharavel_rostkragen_filzfuss.webp)
+
+## SYV-FA54 · Orelvara-Breitkiel-Sturmsegel
+
+- **Gruppe:** Vogelartige Küstentiere
+- **Lebensraum:** Luft, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an gegliederten Küsten, vor starken Böen in Buchten.
+- **Größe und Nische:** 1,9–2,6 m Spannweite | steile Schelfmeer-Küsten.
+- **Körperbau und Fortbewegung:** Breite kurze Flügel, deren lange, stumpf abschließende Endfedern wie eine einzige breite Steuerfläche wirken. Kalkheller Kiel an der Brust, rostbrauner Rücken und zwei halbmondförmige Steuerfedern.
+- **Nahrung, ökologische Rolle und Grenze:** Trägt bei dichtem Luftstrom über der Brandung ohne dauernden Flügelschlag. Hält bei Sturm nur in windgeschützten Buchten Stand.
+- [Einzelbild: Orelvara-Breitkiel-Sturmsegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA54_orelvara_breitkiel_sturmsegel.webp)
+
+## SYV-FA55 · Vaelora-Saftgraben-Querkiemer
+
+- **Gruppe:** Fischähnliche Süßwasserfauna
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Oft in kühlen, durchströmten Buchten des Binnenmeers.
+- **Größe und Nische:** 1,1–1,6 m Körperlänge | Pflanzenränder des vaeloranischen Binnenmeers.
+- **Körperbau und Fortbewegung:** Flacher violetter Leib mit querstehenden cremefarbenen Kiemenklappen hinter dem Kopf und tief ausgeschnittener gelber Schwanzflosse. Kleine nach oben gerichtete Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Schabt Aufwuchs von abgebrochenen Zweigen. Bei Sauerstoffmangel zieht der Fisch in kühlere Zuflüsse.
+- [Einzelbild: Vaelora-Saftgraben-Querkiemer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA55_vaelora_saftgraben_querkiemer.webp)
+
+## SYV-FA56 · Orelvara-Scherbenrand-Klappfüßer
+
+- **Gruppe:** Schalentierähnliche Schelffauna
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur an einzelnen untersuchten Schelfplatten gefunden.
+- **Größe und Nische:** 9–14 cm Körperlänge | Unterseiten ruhiger Schelfrand-Geröllplatten.
+- **Körperbau und Fortbewegung:** Winkliger kalkgelber, wie eine zusammengelegte Scherbe aussehender Doppelschild. Vier nach innen klappende dunkelgrüne Haftfüße; Kopf mit Tastfäden an einer Stirnkante.
+- **Nahrung, ökologische Rolle und Grenze:** Kratzt organische Filme aus Fugen. Kann lose Sedimente nicht sicher begehen.
+- [Einzelbild: Orelvara-Scherbenrand-Klappfüßer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA56_orelvara_scherbenrand_klappfuesser.webp)
+
+
+## SYV-FA57 · Orelvara-Trommelschlund-Räuber
+
+- **Gruppe:** Eigenständiger fischähnlicher Vielruder-Großräuber
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Selten entlang strömungsreicher Schelfabfälle; gefährliche Begegnung bei Jagd.
+- **Größe und Nische:** 4,2–5,8 m Körperlänge einschließlich beweglicher Fangarme; offenes Wasser an Schelfkanten.
+- **Körperbau und Fortbewegung:** Ein kräftiger, länglicher, nach hinten sich verjüngender dunkelvioletter Körper mit sechs breiten, in drei Paaren angeordneten muskulösen Schwimmlappen und zwei kurzen, breiten Greifarmen mit kräftiger hornartiger Spitze am Vorderkopf. Der breite stumpfe Kopf besitzt zwei seitliche goldfarbene Augen und ein annähernd rundes, von gegliederten Hornlippen eingefasstes Fangmaul. Die Haut zeigt matte, rötliche Längsschuppenfelder und einen kräftigen seitlichen Kiel.
+- **Nahrung, ökologische Rolle und Grenze:** Patrouilliert an Schelfabfällen und ergreift größere frei schwimmende Beute; benötigt viel Nahrung, kein Dauerangriff an Ufern. Keine Verbindung zu Biophäriden.
+- [Einzelbild: Orelvara-Trommelschlund-Räuber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA57_orelvara-trommelschlund-raeuber.webp)
+
+## SYV-FA58 · Vaelora-Pfirsichwoll-Laubnascher
+
+- **Gruppe:** Säugetierähnlicher kleiner Pflanzenfresser
+- **Lebensraum:** Wald, Regenwald
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in niedrigem Unterholz sonniger Waldlichtungen.
+- **Größe und Nische:** 24–37 cm Körperlänge; feuchtwarmer Vaelora-Waldboden und niedrige Zweige.
+- **Körperbau und Fortbewegung:** Ein kleines, liegend gedrungenes Tier mit dichtem weich schimmerndem pfirsichfarbenem Rückenhaar und dunkleren cremefarbenen Seitenstreifen, vier kurzen, breit gespreizten Greiffüßen und kurzem flachem Schwanzstummel. Der breite flache Kopf besitzt zwei seitliche, geschwungene schmale Augen, eine zweilappig nach unten herabhängende cremebraune Nase und eine kleine deutlich geteilte rosa Knabberlippe. Zwei kurze ovale, an den Kopf gelegte Ohren stehen oberhalb der Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst weiche Blattansätze, Blütenreste und reife Samen; Fell schützt vor kühlen, feuchten Waldnächten. Keine Raubtiertarnung, reagiert auf Störung mit Rückzug.
+- [Einzelbild: Vaelora-Pfirsichwoll-Laubnascher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA58_vaelora-pfirsichwoll-laubnascher.webp)
+
+## SYV-FA59 · Vaelora-Bernsteinkragen-Hochflugvogel
+
+- **Gruppe:** Vogelähnlicher aktiver Waldrandflieger
+- **Lebensraum:** Luft, Wald
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt über Lichtungen und Flusstälern; nistet an stabilen Waldrändern.
+- **Größe und Nische:** 0,7–1,0 m Körperlänge, 1,6–2,1 m Spannweite; dichte Luft über feuchten Wäldern.
+- **Körperbau und Fortbewegung:** Ein kräftiger kompakter avianer Körper mit zwei breit gerundeten, tief eingeschnittenen Federflügeln, langen gegliederten dunklen Deckfedern und leuchtend bernsteinfarbenen Federkanten. Der Kopf hat einen stumpfen, dreieckigen weißen Schnabel, helle seitliche Augen und einen engen rotbraunen Federkragen. Hinter dem Kopf ist ein deutlich strahlenförmiger kurzer Kamm; zwei schlanke Beine und breite kurze Schwanzfedern sind klar ausgebildet.
+- **Nahrung, ökologische Rolle und Grenze:** Nutzt dichte Luft und Aufwinde; aktiver Schlagflug und kurze Segelphasen über Flusslichtungen. Frisst kleine Tiere und Früchte, benötigt sichere Nistplätze.
+- [Einzelbild: Vaelora-Bernsteinkragen-Hochflugvogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA59_vaelora-bernsteinkragen-hochflugvogel.webp)
+
+## SYV-FA60 · Theravon-Sattelnacken-Hochweider
+
+- **Gruppe:** Reptilienähnlicher großer Pflanzenfresser
+- **Lebensraum:** Grasland, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Verstreut auf stabilen, nahrungsreichen Hochlandterrassen.
+- **Größe und Nische:** 4,8–6,5 m Körperlänge, 2,0–2,7 m Schulterhöhe; feste Terrassen und Talhänge.
+- **Körperbau und Fortbewegung:** Ein massiger bodenbewohnender Weider mit sechs tragfähigen, in drei Paaren angeordneten muskulösen Säulenläufen, breiten gespreizten Zehen und einem sehr kurzen kräftigen Schwanz. Zwei flache seitliche Schulterplatten umgeben einen kurzen schräg nach vorn ragenden Nacken; der breite flache Kopf trägt eine nach unten gerichtete dreiteilige rechenartige Pflanzensammellippe, schmale seitliche Augen und eine stumpfe perlmuttweiße Stirnplatte. Dunkelgraubraune elastische Haut mit unregelmäßigen ockerfarbenen Querfalten.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet niedriges zähes Ufer- und Hochlandgewächs, verteilt sein Gewicht auf sechs Füße. 0,8g erlaubt große Körper, aber instabile Organ- oder Schlammflächen werden gemieden.
+- [Einzelbild: Theravon-Sattelnacken-Hochweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA60_theravon-sattelnacken-hochweider.webp)
+
+## SYV-FA61 · Narbenrain-Goldfalz-Borstenscharrer
+
+- **Gruppe:** Krebstierähnlicher landlebender Detritusfresser
+- **Lebensraum:** Boden, Wald
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; einzelne Funde an feuchtem, abgestorbenem organischem Material.
+- **Größe und Nische:** 14–23 cm Körperlänge; organisch reicher feuchter Boden am Rand alter abgestorbener Organlandschaft.
+- **Körperbau und Fortbewegung:** Ein breiter, flach gedrückter dunkelblauer Körper mit acht hellen, gegliederten Laufbeinen und zwei kurzen separaten, sichelförmigen Sammelarmen. Der Rücken trägt drei längs versetzte, matte goldockerfarbene Panzerkeile. Ein deutlich abgetrennter roter, spatelförmiger Kopf trägt kleine seitliche Komplexaugen und flache Borstenwerkzeuge an der Mundkante sowie zwei kurze Taster.
+- **Nahrung, ökologische Rolle und Grenze:** Zerkleinert abgefallenes und abgestorbenes organisches Bodenmaterial; benötigt feuchtes Substrat. Keine Parasitierung lebender Biophäriden. Genaue Verbreitung ungeklärt.
+- [Einzelbild: Narbenrain-Goldfalz-Borstenscharrer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/seyvar-iii/Fauna/SYV-FA61_narbenrain-goldfalz-borstenscharrer.webp)

@@ -265,3 +265,339 @@ Puderritzler
 - **Körperbau und Fortbewegung:** Ein schmaler poröser kantiger Körper steht geneigt, von einem breiten rückwärtigen Muskelstrang und zwei kurzen vorderen Haftpolstern abgestützt. Auf nur einer Flanke liegt eine längliche, offen aufklaffende Brutrinne mit wenigen hellen Kapseln; das Mundpolster bleibt am tieferen Vorderende.
 - **Nahrung, ökologische Rolle und Grenze:** Muskeln der Brutrinne verschieben die Kapseln langsam entlang der Flanke, während der Leib unter der Felskante Halt behält. Bei heißer Luft ohne Kantenabdeckung gibt das Tier den Standort auf.
 - [Einzelbild: Kesselsaum-Brutlatte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA32_kesselsaum_brutlatte.webp)
+
+
+## THY-FA33 · Kharavel-Keramschulter
+
+- **Gruppe:** Große gepanzerte Hochlandweider
+- **Lebensraum:** Gebirge und Boden, feste geothermische Hochlandränder Kharavels
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelte kleine Gruppen auf verbundenen, produktiven Plateauabschnitten.
+- **Größe und Nische:** Ein 3,5–5 m langer Weidegänger bewegt sich zwischen kühleren Korridoren und warmen Faserbänken.
+- **Körperbau und Fortbewegung:** Drei Paare kräftiger Gliedmaßen enden in runden zweigeteilten Drucksohlen. Die vorderen Beine tragen einen besonders hohen trapezförmigen Brustkorb mit zwei matten, grau-weißen Schulterplatten. Ein einzelnes tief herabziehbares Kupferschild unter dem Kopf schabt Gewebe ab; darüber sitzen seitliche dunkle Sinneslinsen.
+- **Nahrung, ökologische Rolle und Grenze:** Streift nur oberen Aufwuchs ab und bricht spröde Schuttkrusten mit den Sohlen auf. Offene heiße Ebenen quert er nicht dauerhaft.
+- [Einzelbild: Kharavel-Keramschulter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA33_kharavel_keramschulter.webp)
+
+## THY-FA34 · Theravan-Lamellenruderer
+
+- **Gruppe:** Vogelartige thermische Aktivflieger
+- **Lebensraum:** Luft und Gebirge, Thermik am Rand kühler Theravan-Höhen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig bei klarem Aufwind; zieht sich bei Aschestürmen zurück.
+- **Größe und Nische:** Ein kompakter Flieger mit 1,4–2,1 m Spannweite nutzt dichten lokalen Aufwind und arbeitet kurze Strecken mit aktivem Flügelschlag.
+- **Körperbau und Fortbewegung:** Der kurze rußblaue Brustleib trägt zwei breite elastische Fächerflügel mit deutlich gegliederten kastanienfarbenen Traglamellen. Unmittelbar am Kopf liegen zwei milchiggraue Augenabdeckungen und eine diagonal schließende, stumpfe Gabelzange. Zwei kurze Klammerfüße greifen beim Landen am Fels; ein breiter quer gestellter Hecksaum bremst.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt kleine Spaltenbewohner am Rand von Wärmefahnen; die Lamellen können im Flug zum Schutz vor Staub anliegen.
+- [Einzelbild: Theravan-Lamellenruderer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA34_theravan_lamellenruderer.webp)
+
+## THY-FA35 · Orthek-Schlitzhebel
+
+- **Gruppe:** Mineralgepanzerte Spaltenräuber
+- **Lebensraum:** Gebirge und Höhle, tiefe Orthek-Randklüfte mit kühlen Fluchtgängen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten im Schutt unter durchgehenden Spalten; tritt nur kurz aus Deckung.
+- **Größe und Nische:** Ein 1,4–2,2 m langer Lauerjäger fängt kleine Krustentiere und jüngere Risschreiter an wärmeren Seitengängen.
+- **Körperbau und Fortbewegung:** Ein gedrungener dunkelvioletter Leib besitzt zwei lange seitlich spreizbare Vorderbeine und zwei kompaktere Hinterbeine, jeweils mit breiten Trittkeilen. Die grobkörnige, bernsteinfarbene Stirn geht in einen senkrecht gespaltenen, stumpfen Mund mit breiten gegeneinander arbeitenden Kanten über. Zwei kleine dunkle Augen erscheinen hinter der Stirnplatte.
+- **Nahrung, ökologische Rolle und Grenze:** Verspannt sich vor dem Zugriff quer zwischen Felsrippen. Kleine Beute hält er mit den Kanten des Schlitzmauls fest.
+- [Einzelbild: Orthek-Schlitzhebel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA35_orthek_schlitzhebel.webp)
+
+## THY-FA36 · Sulvar-Augenfilzer
+
+- **Gruppe:** Thermophile Filzpanzer-Kleintiere
+- **Lebensraum:** Boden, gelbe lockere Mineraldecken an den kühleren Rändern der Sulvarischen Tiefebenen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** An stabilen gasberuhigten Mineraldecken regelmäßig, am heißen Kesselgrund fehlend.
+- **Größe und Nische:** Ein 25–45 cm langes Bodenlebewesen sucht grobes organisches Material unter windgeformten Sulfatdecken.
+- **Körperbau und Fortbewegung:** Vier kurze gebogene Kniefüße mit dunklen rauen Sohlen tragen einen kleinen rubinbraunen Zylinderleib. Ein matter aschgrauer Mineralfilz liegt nur quer über der hinteren Rückenpartie. Auf der glatten stumpfen Vorderfläche sitzen drei kleine augenartige Filterlinsen quer über einem runden Einstülpmaul.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt lockeren Staub bei der Nahrungssuche zur Seite und verlagert mineralischen Abrieb. Der Rückenfilz besteht aus mineralgebundenen Fasern, nicht aus Erdfell.
+- [Einzelbild: Sulvar-Augenfilzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA36_sulvar_augenfilzer.webp)
+
+## THY-FA37 · Varketh-Kammerklopfer
+
+- **Gruppe:** Geothermale Hohlraumbewohner
+- **Lebensraum:** Höhle und Boden, gebrochene Lavafelder an kühlen Varketh-Calderarändern
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur in wenigen stabilen Bruchkammern festgestellt; Häufigkeit darüber hinaus offen.
+- **Größe und Nische:** Kleiner Hohlraumbewohner, der über abgekühlte Lavaschollen wandert und an organischen Ablagerungen frisst.
+- **Körperbau und Fortbewegung:** Ein flacher sandfarbener Panzer liegt quer auf zwei kurzen Vorderstützen und einem langen bogenförmigen Hinterfuß mit zwei getrennten Sohlenballen. Unter dem Vorderpanzer öffnen zwei stumpfe blaue Fresszungen nacheinander. Eine schräge rote Druckplatte an der linken Wange dient als Tastorgan.
+- **Nahrung, ökologische Rolle und Grenze:** Hält mit den Vorderstützen Kontakt, während der Hinterbogen die Scholle abklopft; löst dabei lose Reste für kleinere Zersetzer.
+- [Einzelbild: Varketh-Kammerklopfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA37_varketh_kammerklopfer.webp)
+
+
+## THY-FA38 · Orthek-Riegelbrecher
+
+- **Gruppe:** Große thermophile Klufträuber
+- **Lebensraum:** Gebirge, breite geröllgefüllte Querklüfte im Orthek-Bruchland
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an Wanderkorridoren mit hohem Beuteaufkommen.
+- **Größe und Nische:** Körperlänge 4,8–6,3 m, Schulterhöhe 1,4–1,8 m; braucht breite Kluftböden mit Wohnräumen für größere Weider.
+- **Körperbau und Fortbewegung:** Ein flacher langer Körper mit schuppenfreien, tief gefurchten Flanken ruht auf vier kräftigen Läufen. Das breite Quermaul besitzt einen gezahnten Unterrechen; ein einzelnes verschiebbares Stirnschild deckt die Drucksensoren ab.
+- **Nahrung, ökologische Rolle und Grenze:** Sperrt geröllreiche Durchlässe ab und jagt Weider aus der Deckung. Eine flache, neutrale Keramikmarke am Schulterrand ist eine optionale Forschungsvariante, keine natürliche Waffe oder allgemeines Speziesmerkmal.
+- [Einzelbild: Orthek-Riegelbrecher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA38_orthek_riegelbrecher.webp)
+
+## THY-FA39 · Theravan-Pudertrug
+
+- **Gruppe:** Thermophile Lauerjäger mit Tastflor
+- **Lebensraum:** Gebirge, trockene windstille Brutnischen im Theravan-Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig nahe Brutnischen kleiner Kerbentiere, nicht in offenen Heißgaszonen.
+- **Größe und Nische:** Körperlänge 36–52 cm; geschützt in den kühleren Hochlagen.
+- **Körperbau und Fortbewegung:** Rundlicher Körper mit kreideweißem biegsamem Tastflor, zwei schwarzen Knopfaugen und kurzen orangefarbenen Haftfüßen. Der scheinbar weiche Kinnkragen trägt zwei seitlich ausklappbare Fanglappen. Ihre weinrote gerippte Innenfläche ist bei geschlossenem Kragen verdeckt.
+- **Nahrung, ökologische Rolle und Grenze:** Wartet reglos am Eingang dicht besetzter Schlupfnischen und greift mit einem kurzen Satz an. Der vor dem Sprung an einer Seite klaffende Kragen verrät ihn.
+- [Einzelbild: Theravan-Pudertrug](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA39_theravan_pudertrug.webp)
+
+## THY-FA40 · Sulvar-Schlackenpendel
+
+- **Gruppe:** Thermophile wärmeortende Hetzräuber
+- **Lebensraum:** Boden, gestufte Gasränder der Sulvarischen Tiefebenen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an stabilen Temperaturgrenzen mit Deckung und Beute.
+- **Größe und Nische:** Körperlänge 1,5–2,1 m; nutzt offene Stufen, keine aktiven Magmabetten.
+- **Körperbau und Fortbewegung:** Ein hoch aufragender keilförmiger Leib trägt zwei lange Vorderläufe und zwei niedrigere Hinterläufe mit Spreizsohlen. Unter dem langgezogenen kopflosen Vorderrand pendeln zwei kurze Tastbänder. Das eigentliche Zupfmaul liegt dahinter flach an der Brust.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt kleinere Bodentiere über versetzte Stufen. Die vorausschnellenden Tastbänder unterscheiden warme Beute von warmen Steinen.
+- [Einzelbild: Sulvar-Schlackenpendel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA40_sulvar_schlackenpendel.webp)
+
+## THY-FA41 · Varketh-Kielrufer
+
+- **Gruppe:** Thermische Aktivflieger
+- **Lebensraum:** Luft, Gebirge, Aufwinde über erkalteten Flanken der Varketh-Calderen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig bei mäßigen Aufwinden, nach Aschefronten nicht sichtbar.
+- **Größe und Nische:** Spannweite 1,3–1,9 m; nutzt kräftige Aufwinde und aktive Flügelschläge.
+- **Körperbau und Fortbewegung:** Zwei sehr lange schmale Tragflügel mit glatten dunklen Vorderkanten und sichtbaren fein gestaffelten Tragfingern sitzen an einem knappen grauen Rumpf. Unter der hellen Stirn schließt ein kurzer, seitlich arbeitender Scherenmund.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt frei getragene Kleintiere in ruhigen Strömungskanten. Ein länglicher gegabelter Heckkiel korrigiert Richtungswechsel.
+- [Einzelbild: Varketh-Kielrufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA41_varketh_kielrufer.webp)
+
+## THY-FA42 · Theravan-Plattenrutscher
+
+- **Gruppe:** Panzerhäutige Mineralweider
+- **Lebensraum:** Gebirge, felsige Kondensatstreifen des Theravan-Gebirges
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** An frischem Aufwuchs lokal häufig.
+- **Größe und Nische:** Körperlänge 52–73 cm; kleine, feuchte Sickerfugen in kühleren Höhen.
+- **Körperbau und Fortbewegung:** Ein kompaktes hellgraues Tier zieht sich mit zwei grob gerieften Bauchbändern über den Stein. Zwei seitliche hochklappende Keramikplatten bleiben über dem dunklen weichen Körper getrennt und dienen der Wärmeabgabe. Eine geneigte Stirnraspel trägt Beläge ab.
+- **Nahrung, ökologische Rolle und Grenze:** Öffnet die Wärmeplatten nur im kühlen Zug. Geschützte Sickerfugen bieten Nahrung und Rückzug bei Asche.
+- [Einzelbild: Theravan-Plattenrutscher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA42_theravan_plattenrutscher.webp)
+
+
+## THY-FA43 · Uferkessel-Kammstampfer
+
+- **Gruppe:** Großer mineralgepanzerter Bodenräuber
+- **Lebensraum:** Boden · Tragfähige alte Lavakorridore am Varketh-Kesselrand
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt, konzentriert an Kesselrändern mit stabilen Routen für Beute.
+- **Größe und Nische:** 5,0–7,0 m Gesamtlänge; jagt mittelgroße schalenbewehrte Weider auf tragfähigem Basalt.
+- **Körperbau und Fortbewegung:** Langer schwarzer mineralverstärkter Rumpf mit sechs deutlich abgesetzten, hellen Gelenkbeinen in drei Paaren und schmalem, langem Schwanz. Unter dem flachen Dreieckkopf mit drei türkisfarbenen Seitenlinsen hängen zwei dunkle Grifflappen. Der kobaltblaue Kehlkamm steht beim Zugriff seitlich ab.
+- **Nahrung, ökologische Rolle und Grenze:** Der blaue seitliche Kehlkamm klappt als sichtbares Warnsignal kurz vor dem Zugriff auf. Die sechs Beine verteilen Auflage und Bremslast auf tragfähigem Basalt; kein Aufenthalt auf flüssiger Lava.
+- [Einzelbild: Uferkessel-Kammstampfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA43_uferkessel_kammstampfer_sechsbein.webp)
+
+## THY-FA44 · Theravan-Kragenflusen
+
+- **Gruppe:** Kleinfauna · Faserfilz tragender Spaltenweider
+- **Lebensraum:** Gebirge · Kühle geschützte Theravan-Höhen und Kondensatfugen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig in feuchten, tief abgeschatteten Rinnen.
+- **Größe und Nische:** 28–40 cm Körperlänge; weidet Faserflora und poröse Beläge ab.
+- **Körperbau und Fortbewegung:** Niedriger abgerundeter cremevioletter Körper, ein dichter blassrosa Mineralfaserkragen nur an Brust und Wange. Mattblauer vorn stumpfer Kopf mit zwei orangefarbenen Sehgruben und einer seitlich auslenkbaren flachen Pickzunge. Vier kurze gebogene Gelenkfüße liegen sichtbar am Boden.
+- **Nahrung, ökologische Rolle und Grenze:** Der seitliche Kragen schützt in den kühleren Rinnen vor Scheuern. Er ist kein thermisch belastbarer Vollpelz.
+- [Einzelbild: Theravan-Kragenflusen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA44_theravan_kragenflusen.webp)
+
+## THY-FA45 · Orthek-Fadenwimpelsegler
+
+- **Gruppe:** Thermischer Aufwindgleiter
+- **Lebensraum:** Luft, Gebirge · Ruhige Thermik oberhalb der Orthek-Brüche
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig nur bei gut ausgebildetem Aufwind; fern dichter Gasfronten.
+- **Größe und Nische:** 1,1–1,6 m Spannweite; verarbeitet luftgetragene Nahrungsflocken und kleine Schweber.
+- **Körperbau und Fortbewegung:** Kurzer kreideweißer Rumpf mit zwei deutlich hintereinander sitzenden, lang gezogenen, schwarz-roten Membranflächen. Hinter dem Kopf liegen seitlich dunkelviolette Sinnesfelder. Das Heck trägt einen langen mehrfach gegliederten Steuerfaden; unten an der Brust sitzt eine grüne Kammfalte.
+- **Nahrung, ökologische Rolle und Grenze:** Die Art gleitet mit kleinen Steuerbewegungen in der dünnen Luft, kein dauerhaft aktiver Vogelschlag ohne thermischen Aufwind.
+- [Einzelbild: Orthek-Fadenwimpelsegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA45_orthek_fadenwimpelsegler.webp)
+
+## THY-FA46 · Sulvar-Laufwaage
+
+- **Gruppe:** Thermophile mineralbiologische Bodenfauna
+- **Lebensraum:** Boden · Sulvarische Sinterinseln in einiger Entfernung von aktiven Gasschloten
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten auf zusammenhängenden stabilen Inseln mit ausreichend Belägen.
+- **Größe und Nische:** 92–130 cm Gesamtlänge; schabt bevorzugt an lang abgekühlten Steinen.
+- **Körperbau und Fortbewegung:** Zwei schräge kreideweiße Brustplatten schließen einen weichen orangefarbenen Rumpf ein. Sechs voneinander getrennte, angewinkelte, paarige Standbeine mit je einer dunklen gerippten Haftsohle. Zwei grünliche Augenschlitze liegen an einer kahlen Stirn über einem breiten rauen Schaufelmaul.
+- **Nahrung, ökologische Rolle und Grenze:** Schreitet im Wechsel der diagonal stehenden Beine, kann nicht über tiefen lockeren Schlackenschutt laufen.
+- [Einzelbild: Sulvar-Laufwaage](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA46_sulvar_laufwaage.webp)
+
+## THY-FA47 · Kharavel-Rostspindelhefter
+
+- **Gruppe:** Krebstierähnliche Spaltenfauna
+- **Lebensraum:** Gebirge, Höhle · Hohlräume unter überhängenden Kharavel-Sinterplatten
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Vorkommen unklar; eher zwischen alten aufgeschichteten, kühlen Platten.
+- **Größe und Nische:** 16–29 cm Körperlänge; filtert lose Partikel aus dünnen Kondensatspuren.
+- **Körperbau und Fortbewegung:** Flacher rauer graubrauner Spindelrumpf mit zwei Reihen sehr kurzer Haftpads oben an der dem Fels zugewandten Seite. Das vordere Ende trägt eine kupferfarbene Lippengabel über einem hellen runden Porenbereich; die Gegenseite endet in einer kurzen flachen Steuerfalte.
+- **Nahrung, ökologische Rolle und Grenze:** Die Pads greifen abwechselnd von unten an der Sinterplatte. Eine schwache abwärts gerichtete Lippe hält einzelne Körner fest.
+- [Einzelbild: Kharavel-Rostspindelhefter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA47_kharavel_rostspindelhefter.webp)
+
+
+## THY-FA48 · Orthek-Säulenkiefer
+
+- **Gruppe:** Räuberischer Kluftläufer
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Seltene Einzeltiere an breiten Bruchkanten.
+- **Größe und Nische:** 3,4–4,4 m Rumpflänge | stabile, abgeschattete Absätze am Orthek-Rand.
+- **Körperbau und Fortbewegung:** Sehr hoher vorderer Rumpf; zwei vorne fensterartige kupferfarbene Sinnesfelder. Zwei schlanke, lange Vorderbeine testen Steine; vier tiefer stehende Beine stützen auf abschüssigem Boden. Ein senkrechter paariger Kiefer liegt geschützt unter dem Vorderpanzer.
+- **Nahrung, ökologische Rolle und Grenze:** Packt kleinere Weidetiere an Bruchkanten. Die langen Vorderbeine tragen beim Klettern mehr Last als beim Laufen; weicht instabilem Geröll und aktiven Austritten aus.
+- [Einzelbild: Orthek-Säulenkiefer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA48_orthek_saeulenkiefer.webp)
+
+## THY-FA49 · Theravan-Kragenpinsel
+
+- **Gruppe:** Thermoflorweider mit mineralischen Faserborsten
+- **Lebensraum:** Gebirge, Höhle
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In kühleren Höhen örtlich häufig, meist in kleinen Gruppen.
+- **Größe und Nische:** 28–40 cm Körperlänge | abgeschattete Felsspalten der Theravan-Höhen.
+- **Körperbau und Fortbewegung:** Flacher stumpfovaler Körper auf vier kissenartigen Füßen, mit dichtem sandfarbenem Borstenkragen ausschließlich hinter dem Kopf. Kleine blaue, gelappte Seitenaugen liegen oberhalb einer zungenartigen Schabkante.
+- **Nahrung, ökologische Rolle und Grenze:** Streift beim Vorbeischieben feine Sinterfilze ab und trägt Kleinstpartikel im Kragen in Nachbarspalten. Borsten dichten ab, sind kein flauschiges Säugetierfell; meidet heiße offene Ebenen.
+- [Einzelbild: Theravan-Kragenpinsel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA49_theravan_kragenpinsel.webp)
+
+## THY-FA50 · Varketh-Segelkante
+
+- **Gruppe:** Vogelähnlicher Thermikgleiter
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Tritt regelmäßig über stabilen Thermikquellen auf.
+- **Größe und Nische:** 1,9–2,6 m Spannweite | kühle Luft über mäßig warmen Aufwinden.
+- **Körperbau und Fortbewegung:** Zwei absurd breite, tiefe goldgraue Trapezflügel mit schwarzen gekämmten Hinterkanten, kurzer roter Körper und ein kompakter lilafarbener Gabelschnabel. Die Schwanzfläche ist klein und breit statt gegabelt.
+- **Nahrung, ökologische Rolle und Grenze:** Nutzt Auftrieb zum Gleitflug und sammelt Flugkleintiere am Rand der Thermik. Nicht aktiv in hoch konzentrierten Schwefelfahnen.
+- [Einzelbild: Varketh-Segelkante](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA50_varketh_segelkante.webp)
+
+## THY-FA51 · Sulvar-Knickschieber
+
+- **Gruppe:** Gliederfüßerähnlicher Sedimentwender
+- **Lebensraum:** Boden, kühle Schlackensenken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig im windgeschützten Kies.
+- **Größe und Nische:** 14–21 cm Länge | kühle trockene Schlackensenken mit dünnen Kondensfilmen.
+- **Körperbau und Fortbewegung:** Kantige, terrakottafarbene Segmentplatten über drei Paaren kräftiger gegliederter Beine. Das Stirnschild bildet einen vorgezogenen hellen Keil; darunter liegen kurze, gezackte Tastkämme.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt lose Partikel auseinander, um die darunter geschützte Nahrungsauflage zu erreichen. Vermeidet offenes sehr heißes Gestein.
+- [Einzelbild: Sulvar-Knickschieber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA51_sulvar_knickschieber.webp)
+
+## THY-FA52 · Quellsaum-Randpinsel
+
+- **Gruppe:** Weichtierartiger Filmbewohner
+- **Lebensraum:** Boden, höhlennahe Sickerfilme
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Seltene Kleinbestände an langjährig stabilen Kammern.
+- **Größe und Nische:** 9–16 cm Breite | dünne temperierte Flüssigkeitsfilme unter überhängendem Fels.
+- **Körperbau und Fortbewegung:** Ein flacher blassgrüner Mantel zieht sich wie ein schräges Dach über einen weichen grauen Gleitfuß. Nur der seitliche linke Mantelrand trägt einen breiten kupferfarbenen Bürstenlappen.
+- **Nahrung, ökologische Rolle und Grenze:** Bewegt sich entlang von Flüssigkeitsfilmen und sammelt Reste mit dem seitlichen Lappen ein. Kein Schwimmer, benötigt beständigen Kontakt mit dem Untergrund.
+- [Einzelbild: Quellsaum-Randpinsel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA52_quellsaum_randpinsel.webp)
+
+
+## THY-FA53 · Orthek-Breitsteg-Beißer
+
+- **Gruppe:** Mineralbiologischer Großräuber
+- **Lebensraum:** Boden, Gebirge; stabile Bruchstufen in Orthek
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger an schmalen Übergängen
+- **Größe und Nische:** 2,9–4,0 m ohne kurzen Schwanz; 1,4–1,8 m Schulterhöhe
+- **Körperbau und Fortbewegung:** Vier stämmige Beine tragen einen tief hängenden Brustkorb. Der horizontale Stirnsteg aus zwei verbundenen Platten setzt weit über den kleinen Seitenaugen an. Darunter öffnet sich ein rundes, von Polstern eingefasstes Beißmaul.
+- **Nahrung, ökologische Rolle und Grenze:** Hält kurze Engstellen zwischen Felsschollen. Lockere Asche ohne Tritte und starke Heißgasströme bremsen seine Verfolgung.
+- [Einzelbild: Orthek-Breitsteg-Beißer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA53_orthek_breitsteg_beisser.webp)
+
+## THY-FA54 · Theravan-Staubpelz-Tupfer
+
+- **Gruppe:** Fasertragender Hochlandweider
+- **Lebensraum:** Gebirge; kühle windabgewandte Theravan-Simse
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Kleine Gruppen in günstigen Schattentaschen
+- **Größe und Nische:** 0,20–0,29 m Rumpflänge
+- **Körperbau und Fortbewegung:** Dicht stehende helle puderrosafarbene Schutzfasern bedecken den Rücken. Ein breites anthrazitfarbenes Gesicht mit zwei voneinander getrennten runden Augen und kurzer Schablippe sitzt tief über vier hellblauen Balkenfüßen.
+- **Nahrung, ökologische Rolle und Grenze:** Schabt Staubbeläge von schattigen Felssimsen; die mineralischen Fasern halten scharfkantige Partikel von weicher Haut fern. Keine herkömmliche Säugerbehaarung.
+- [Einzelbild: Theravan-Staubpelz-Tupfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA54_theravan_staubpelz_tupfer.webp)
+
+## THY-FA55 · Varketh-Bügelsegler
+
+- **Gruppe:** Hautsegler; vogelähnliche Silhouette
+- **Lebensraum:** Luft, Gebirge; Calderagrate abseits heißer Gassäulen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig als einzelner Gleiter bei günstiger Strömung
+- **Größe und Nische:** 1,5–2,1 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei schräg stehende, mit sichtbaren Knorpelbügeln unterspannte Hautflügel und eine einzelne breite, rotbraune Heckfahne. Der schmale Kopf hat zwei nach vorn blickende Augen und seitlich schabende Doppellippen.
+- **Nahrung, ökologische Rolle und Grenze:** Nutzt Hangaufwind, die geringe Schwerkraft und große Flächen. Harte Richtungswechsel in dünner, unruhiger Luft sind seine Grenze.
+- [Einzelbild: Varketh-Bügelsegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA55_varketh_buegelsegler.webp)
+
+## THY-FA56 · Sulvar-Sinterbürstenrad
+
+- **Gruppe:** Vielborsterähnlicher Randbewohner
+- **Lebensraum:** Boden; sulfatreiche, kühle Sulvar-Sinterfelder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig unter lockeren Randplatten
+- **Größe und Nische:** 0,12–0,20 m Länge
+- **Körperbau und Fortbewegung:** Ein kurzer abgeflachter blauvioletter Gliederkörper hat zwei große goldene Querbürsten, die auf seitlichen Stielen sitzen. Der Kopf schließt mit einer schmalen weißen Reibeleiste und zwei matten Tastwarzen ab.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt lockeres Material zur Fraßkante und lässt größere Körner liegen. Reine Feinasche verklebt die Borsten.
+- [Einzelbild: Sulvar-Sinterbürstenrad](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA56_sulvar_sinterbuerstenrad.webp)
+
+## THY-FA57 · Kharavel-Knicksohler
+
+- **Gruppe:** Weichtierähnlicher Kriechweider
+- **Lebensraum:** Gebirge, Boden; kühle windgeschützte Hochlandkanten
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten und auf schattige Wechselstufen beschränkt
+- **Größe und Nische:** 0,17–0,32 m Länge
+- **Körperbau und Fortbewegung:** Der breite rötliche Fuß ist mittig quer gefaltet. Darüber sitzt ein asymmetrischer kantiger cremefarbener Mantel mit violetter Seitenrinne; drei weiche flache Stirntaster leiten um den Felsknick.
+- **Nahrung, ökologische Rolle und Grenze:** Kriecht mit abwechselnden Haftwellen um kleine Vorsprünge und erntet Staubbeläge. Loses Geröll nimmt der Sohle Halt.
+- [Einzelbild: Kharavel-Knicksohler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA57_kharavel_knicksohler.webp)
+
+
+## THY-FA58 · Orthek-Aschenkeiljäger
+
+- **Gruppe:** Thermobiologischer Großräuber
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an stabilen Tuffschwellen
+- **Größe und Nische:** Jagt an harten, kühlen Übergängen zwischen Aschedecken und Tuffrippen.
+- **Körperbau und Fortbewegung:** 3,4–4,5 m; gedrungener stark nach vorn geneigter Rumpf; vier breite Laufbeine, ein seitlich abgeknickter kragenloser schwarzer Keilkopf und zwei gelbliche Greifkanten hinter der Unterlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Sucht Beute unter abgekühlten Platten, drückt die lockeren Schichten schräg weg. Helle aufgefächerte Schotterspuren verraten die Jagdzone.
+- [Einzelbild: Orthek-Aschenkeiljäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA58_aschenkeiljaeger.webp)
+
+## THY-FA59 · Theravan-Helmkehrer
+
+- **Gruppe:** Thermobiologischer Kleinstweider
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an kühleren Leeseiten der Hochflächen
+- **Größe und Nische:** Sammelt trockene mineralische Partikel im Windschutz von Hochlandsteinen.
+- **Körperbau und Fortbewegung:** 17–24 cm; kantiger stumpfer rostroter Helm, dessen unterem Rand eine Reihe feiner goldener Tastborsten entspringt. Keine sichtbaren Augen. Ein kurzer lilafarbener rollbarer Unterkiefer sitzt vorn an der Unterseite; drei breite graue Haftfüße.
+- **Nahrung, ökologische Rolle und Grenze:** Tastet mit den Borsten nach lockerem Material und streift es mit dem ausrollbaren Unterkiefer ein. Die Borsten sind nicht als isolierendes Fell ausgeprägt.
+- [Einzelbild: Theravan-Helmkehrer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA59_helmkehrer.webp)
+
+## THY-FA60 · Varketh-Schrägradgleiter
+
+- **Gruppe:** Thermobiologischer Hanggleiter
+- **Lebensraum:** Gebirge, Luft
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten in ruhigen lokalen Warmluftkanälen der Hochländer
+- **Größe und Nische:** Segelt in kurzen Aufwindfenstern über kühleren Mineralrippen.
+- **Körperbau und Fortbewegung:** 1,0–1,35 m Spannweite; flacher graublauer Leib mit vier ungleich geneigten bernsteinfarbenen schmalen Flügelstrahlen, flankiert von spröde wirkender durchscheinender Haut.
+- **Nahrung, ökologische Rolle und Grenze:** Faltet die diagonal stehenden Flügel beim Landen längs an den Rücken. Nutzt Aufwind statt langen Kraftflug in der dünnen Luft.
+- [Einzelbild: Varketh-Schrägradgleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA60_schraegradgleiter.webp)
+
+## THY-FA61 · Sulvar-Sohlentrommel
+
+- **Gruppe:** Thermobiologischer Krustenweider
+- **Lebensraum:** Boden, Höhle
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** örtlich häufig in trockenen Gasschattentaschen
+- **Größe und Nische:** Kriecht an kühleren Wänden in trockenen Gasschatten.
+- **Körperbau und Fortbewegung:** 25–39 cm; mattschwarze stumpfe Walzenform mit hohen hellrosa Querlamellen, zwei ausstülpbaren ockerfarbenen Bauchpolstern und seitlicher schmaler Raspelkante.
+- **Nahrung, ökologische Rolle und Grenze:** Setzt abwechselnd die Bauchpolster ab und schleift lockere Krusten vom Gestein. Bleibt in der kühleren Randzone.
+- [Einzelbild: Sulvar-Sohlentrommel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA61_sohlentrommel.webp)
+
+## THY-FA62 · Kharavel-Falzringler
+
+- **Gruppe:** Thermobiologischer Spaltenkriecher
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** erst wenige Nachweise in kühleren Krustenrissen
+- **Größe und Nische:** Hält sich in langen Tuffspalten geschützt vor Strahlung auf.
+- **Körperbau und Fortbewegung:** 13–21 cm; abgeflachter blauvioletter Bogen mit welligen elfenbeinfarbenen segmentierten Haftleisten und stumpfem fächerförmigem Heck.
+- **Nahrung, ökologische Rolle und Grenze:** Faltet die Haftleisten quer zum Körper; vermeidet frei bestrahlte Flächen im Hochland.
+- [Einzelbild: Kharavel-Falzringler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/thyrrae-i/Fauna/THY-FA62_falzringler.webp)

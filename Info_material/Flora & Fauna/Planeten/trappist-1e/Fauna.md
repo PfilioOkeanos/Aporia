@@ -264,3 +264,339 @@ Lehmsternnadelwächter
 - **Körperbau und Fortbewegung:** Ein schmaler Körper mit hochgezogener Stirn steht auf kurzen geknickten Beinen. Über dem Mund liegt ein einzelnes sichtbares Sehorgan; aus der Unterlippe kippt eine lange blaue Zunge nach vorn.
 - **Nahrung, ökologische Rolle und Grenze:** Nimmt mit der umgebogenen Zungenspitze wassertragende Filme auf. Bei trockenem Wind bleibt es tief in geschützten Nischen.
 - [Einzelbild: Felsleck-Kurbelkiefer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA31_felsleck_kurbelkiefer.webp)
+
+
+## T1E-FA32 · Schiefermantel-Wurzelweider
+
+- **Gruppe:** großer vierbeiniger Waldweider
+- **Lebensraum:** Wald, Gebirge; tiefe windgeschützte Talsohlen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig auf breiten Waldwegen; selten außerhalb der Täler
+- **Größe und Nische:** 4,7–6,0 m Körperlänge, 1,7–2,4 m Schulterhöhe; feste Talsohlen
+- **Körperbau und Fortbewegung:** Vier weit gesetzte kräftige Beine mit doppelten Hornsohlen tragen einen langen Rumpf. Unter der gesenkten graublauen Stirn liegen zwei Augen und ein bewegliches, senkrecht gespaltenes stumpfes Wurzelmaul. Schräg abfallende natürliche Schuppen decken nur die Schultern.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst freiliegende weiche Wurzeln und hebt Moderholz an. Starke Splitterstürme meidet die Art im tiefen Tal; Rutschungen können Wanderpfade schließen.
+- [Einzelbild: Schiefermantel-Wurzelweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA32_schiefermantel_wurzelweider.webp)
+
+## T1E-FA33 · Scherkragen-Klippenvogel
+
+- **Gruppe:** vogelartiger aktiver Schluchtenflieger
+- **Lebensraum:** Luft, Gebirge, Wald; windgeschützte tiefe Schluchten
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an intakten Nistnischen über den Talwäldern
+- **Größe und Nische:** 2,3–3,1 m Spannweite, 0,85–1,10 m Körperlänge; stabile Aufwinde bei ruhigem Wetter
+- **Körperbau und Fortbewegung:** Zwei breite Flügel mit Reihen kobaltblauer und schwarzer Federlamellen sorgen für Auftrieb. Ein roter Schuppenkragen umschließt den runden Kopf mit zwei violetten Augen und kurzem flachen Scherschnabel. Der Schwanz besteht aus zwei kurzen Steuerschaufeln.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt hochfliegende Kleinfauna ohne Fangstangen; brütet nur unter tiefen Felsdächern, die trockene Kammern halten. Schutt nach Stürmen verschüttet einzelne Kammern.
+- [Einzelbild: Scherkragen-Klippenvogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA33_scherkragen_klippenvogel.webp)
+
+## T1E-FA34 · Binnenmesser-Staujäger
+
+- **Gruppe:** fischähnlicher großer Süßwasser-Lauerjäger
+- **Lebensraum:** Süßwasser; tiefe Zuflusskolke in großen ruhigen Binnengewässern
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Lokal selten unter überhängenden Uferbänken
+- **Größe und Nische:** 3,7–5,1 m Körperlänge; sauerstoffhaltige Strömungsränder
+- **Körperbau und Fortbewegung:** Ein tiefer tropfenförmiger Leib mit vier kurzen bauchseitigen Wendeflossen und einem breiten hochkanten Treibschwanz trägt eine fast senkrechte Vorderseite. Zwei oben liegende Sehfelder ragen über eine quer auseinander gleitende Fanglippe. Schuppen nur am Rücken.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt mittelgroße Schwimmer bei Strömungswechseln aus dem Kolk heraus. Dauerhaft getrübte und verschlammte Zuflüsse schließen Jagdplätze.
+- [Einzelbild: Binnenmesser-Staujäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA34_binnenmesser_staujaeger.webp)
+
+## T1E-FA35 · Talrinden-Pelzwühler
+
+- **Gruppe:** nagerähnlicher kleiner Waldweider
+- **Lebensraum:** Wald, Boden; trockene Wurzelhöhlen in kühlen gemäßigten Tälern
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Verbreitet in trockenen Wurzelräumen, außerhalb selten sichtbar
+- **Größe und Nische:** 0,22–0,35 m Körperlänge; trockenes Holz zwischen feuchten Böden
+- **Körperbau und Fortbewegung:** Ein gerundet walzenförmiger Körper trägt dichtes rotgraues Rückenfell und eine dunkle kurze Flankendecke. Vorn liegen zwei seitliche schwarze Augen und zwei helle zueinander geneigte Nageplatten. Vier kleine nackte Füße mit stumpfen Grabklauen sitzen deutlich unter dem Rumpf.
+- **Nahrung, ökologische Rolle und Grenze:** Öffnet weiche Fruchtwände und verschleppt einzelne Samen. In nassen Gängen klebt Fell zusammen; das Tier wechselt dann in höher gelegene Wurzelräume.
+- [Einzelbild: Talrinden-Pelzwühler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA35_talrinden_pelzwuehler.webp)
+
+## T1E-FA36 · Bastpanzer-Schichtgreifer
+
+- **Gruppe:** gliederfüßerähnlicher Boden-Detritusfresser
+- **Lebensraum:** Boden, Gebirge; Geröllunterseiten mit montanem Laubeintrag
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; nur unter gut aufliegenden Steinplatten nachgewiesen
+- **Größe und Nische:** 0,28–0,51 m Körperlänge; flache frische Streutaschen
+- **Körperbau und Fortbewegung:** Sechs kurze Haltestränge mit abgesetzten Spaltfußpaaren sitzen unter einem flachen keilförmigen Körper. Vorn liegen ein helles schmales Sehfeld und darunter zwei gegeneinander reibende Faserplatten. Die Rückenpanzerung ist stumpf oliv und quer gerunzelt, nicht metallisch.
+- **Nahrung, ökologische Rolle und Grenze:** Zerreibt Rindenreste in feuchtem Geröll. Fehlt auf häufig bewegten Steinen; von wenigen Funden lässt sich kein Bestand ableiten.
+- [Einzelbild: Bastpanzer-Schichtgreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA36_bastpanzer_schichtgreifer.webp)
+
+
+## T1E-FA37 · Schuttkehlen-Speerläufer
+
+- **Gruppe:** Gliederfüßerähnlicher Großräuber
+- **Lebensraum:** Gebirge, Boden, Wald; geschützte Ausläufe von Kristallsturm-Rinnen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger; nach Stürmen besonders an mäßig bewachsenen Engstellen.
+- **Größe und Nische:** 4,4–6,2 m Körperlänge; stabile Seitenrinnen im gemäßigten Gürtel.
+- **Körperbau und Fortbewegung:** Der tierische Körper ist tief zwischen drei Beinpaaren aufgehängt. Die breiten Vorderfüße halten auf Schutt, hinten stützen kleinere Spaltfüße. Unter zwei gegeneinander versetzten Sehschlitzen sitzen seitliche kurze sichelartige Fangschienen. Matte schwarze Abriebplatten liegen nur auf der windzugewandten Rückenhälfte. Externe Testvariante: neutrale cremefarbene Funkmarke am hinteren Rückenrand.
+- **Nahrung, ökologische Rolle und Grenze:** Wartet hinter Felsvorsprüngen auf Tiere, die nach einem Sturm durch windruhige Engstellen ausweichen. Rinnen mit frischen tiefen Spaltspuren lassen sich im Spiel umgehen; offenes Gelände meidet er.
+- [Einzelbild: Schuttkehlen-Speerläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA37_schuttkehlen_speerlaeufer.webp)
+
+## T1E-FA38 · Talquell-Wattekragen
+
+- **Gruppe:** Amphibienähnlicher Kleinräuber mit isolierenden Hautfasern
+- **Lebensraum:** Süßwasser, Wald; kühle windgeschützte Waldbäche
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an kühlen Ufersteinen; außerhalb der Quellwälder kaum sichtbar.
+- **Größe und Nische:** 0,22–0,34 m Kopf-Rumpf-Länge, etwa 0,48 m einschließlich Schwanz; feste Ufersteine.
+- **Körperbau und Fortbewegung:** Vier blanke weiche Hebefüße, runder kurzer sandfarbener Kopf mit großen schwarzen Augen und weißem Halsflaum; der hinten dunkle flache Schwanz trägt einen roten ausklappbaren Fächer. Weder der Rumpf noch die Füße sind vollständig behaart.
+- **Nahrung, ökologische Rolle und Grenze:** Streckt bei der Jagd den roten Schwanzfächer ins Wasser und jagt kleine Schwimmer aus der Uferkante. Wechselt blitzartig aus der sitzenden Ruhehaltung in einen tiefen Sprung, ohne dass Kopf oder Maul die Form wechseln.
+- [Einzelbild: Talquell-Wattekragen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA38_talquell_wattekragen.webp)
+
+## T1E-FA39 · Gischtleiter-Spindelvogel
+
+- **Gruppe:** Vogelartiger aktiver Flussuferflieger
+- **Lebensraum:** Luft, Süßwasser; ruhige felsige Abflussrinnen im Wald
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** An seichten Uferbuchten mit freien Bahnen, nicht in Kristallsturmgebieten.
+- **Größe und Nische:** 1,05–1,65 m Spannweite; flach über Binnenzuflüssen.
+- **Körperbau und Fortbewegung:** Ein nadelschlanker ockerfarbener Körper hat zwei lange ellipsenförmige Flügel mit getrennten hellen Federn nur an den Enden. Sein kleiner Kopf trägt eine schwarze, senkrecht geführte Fressrinne mit getrennt beweglichen Lippen. Zwei lange Füße mit dunklen Haftpolstern und ein langes dünnes Steuerband bleiben sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Fliegt mit kräftigen Flügelschlägen knapp über der Wasserlinie und pickt treibende Kleinfauna mit der senkrechten Rinne. Benötigt ruhige Abschnitte mit freiem Anflug.
+- [Einzelbild: Gischtleiter-Spindelvogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA39_gischtleiter_spindelvogel.webp)
+
+## T1E-FA40 · Binnensaum-Dachweider
+
+- **Gruppe:** Krebstierähnlicher größerer Pflanzenweider
+- **Lebensraum:** Süßwasser, Boden; beleuchtete Binnenbuchten mit Kiesgrund
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an ruhigen Flachwasserrändern, nicht im tieferen Freiwasser.
+- **Größe und Nische:** 1,3–2,1 m Körperlänge; feste flache Kiesterrassen im Binnensee.
+- **Körperbau und Fortbewegung:** Der kommaförmige, kupferbraune Leib schiebt sich auf acht seitlichen Laufbeinen voran. Zwei tiefblaue Sensorknöpfe liegen vor dem seitlich abstehenden, nach vorne gerollten oberen Kopfschild. Eine blasse breite Kratzlade sitzt darunter im Wasser.
+- **Nahrung, ökologische Rolle und Grenze:** Erntet Algenaufwuchs vom Kies und wendet größere Steine mit dem Kopfschild. Auf weichem Schlamm versinken die Beine.
+- [Einzelbild: Binnensaum-Dachweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA40_binnensaum_dachweider.webp)
+
+## T1E-FA41 · Windbruch-Trommelfell
+
+- **Gruppe:** Felltragender Wald-Bodenläufer
+- **Lebensraum:** Wald, Boden; kühle Lichtungen hinter windgeschützten Felsnasen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In kleinen Trupps an frischen Holzbrüchen und Faserbeeten.
+- **Größe und Nische:** 1,15–1,75 m Körperlänge; offene Korridore im Schutzwald.
+- **Körperbau und Fortbewegung:** Zwei hohe Vorderbeine und zwei flacher gefaltete Hinterbeine halten den dunkelbraunen Rumpf schräg aufrecht. Ein dichter silberner Fellkamm reicht von der Stirn bis auf die Schulter. Vor den zwei seitlichen Augen steht eine geteilte aufrechte Knautschlippe. Zwei blanke Hautflächen unter der Brust liegen beim Anheben der Vorderfüße frei.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt lose Faserhäute unter gestürztem Holz. Kurzes Trommeln mit einem Vorderfuß signalisiert Gefahr; die Brustflächen bleiben dann frei und werden nicht als Leucht- oder Waffenorgane eingesetzt.
+- [Einzelbild: Windbruch-Trommelfell](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA41_windbruch_trommelfell.webp)
+
+
+## T1E-FA42 · Sturmbruch-Spreizzahn
+
+- **Gruppe:** Reptilienähnlicher Großräuber
+- **Lebensraum:** Gebirge, Boden · gedeckte Schuttrinnen nach Kristallstürmen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten; deutlich gehäufte Fährten am Ausgang geschützter Rinnen
+- **Größe und Nische:** 3,6–4,8 m Körperlänge; vier kurze aber tragfähige Beine mit breiten Greifballen.
+- **Körperbau und Fortbewegung:** Flacher pechblauer Keilkörper mit offener, matter Schuppenhaut; zwei seitliche feste Kieferleisten spreizen sich nach außen, während die mittlere Schnauze tief bleibt.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt kräftige Schuttweider beim Wechsel aus der Deckung; tiefe dreizackige Fußabdrücke und Schabkerben am Fels warnen früh.
+- [Einzelbild: Sturmbruch-Spreizzahn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA42_sturmbruch_spreizzahn.webp)
+
+## T1E-FA43 · Leewald-Samtbrillen-Knabberer
+
+- **Gruppe:** Nagerähnlicher Baumbewohner
+- **Lebensraum:** Wald · windgeschützte Kronen tiefer Täler
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an fruchttragenden Kronen
+- **Größe und Nische:** 38–54 cm Kopf-Rumpf-Länge, etwa ebenso langer Greifschwanz.
+- **Körperbau und Fortbewegung:** Weicher graublauer Rückenflor, ein heller Maskenrand um zwei große bernsteinfarbene Augen, schmaler Kaukeil; vier rückwärts greifende Pfoten und geringelter Greifschwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Entnimmt Samenschuppen aus Schluchten-Reißnahtfrüchten und verliert reife Samen in anderen Kronen; die Schwanzspitze sichert den Griff beim Fressen.
+- [Einzelbild: Leewald-Samtbrillen-Knabberer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA43_leewald_samtbrillen_knabberer.webp)
+
+## T1E-FA44 · Klippenmulden-Dreikielrufer
+
+- **Gruppe:** Vogelähnlicher Höhenflieger
+- **Lebensraum:** Luft, Gebirge · ruhigere Leewände hoch über geschützten Tälern
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten während kurzer windstiller Abschnitte
+- **Größe und Nische:** 2,6–3,3 m Spannweite, 1,1–1,5 m Körperlänge; aktiver Start und steile Landung.
+- **Körperbau und Fortbewegung:** Zwei fischschwanzartig gegabelte, dunkelgrüne Federflügel, ein schmaler gelber Kehlsporn und drei parallele helle Schwanzfedern mit deutlichen Zwischenräumen.
+- **Nahrung, ökologische Rolle und Grenze:** Verfolgt Insekten über Fels in windstillen Fenstern; Fenster mit starkem Splitterflug unterbrechen Nahrungssuche und Jungenversorgung.
+- [Einzelbild: Klippenmulden-Dreikielrufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA44_klippenmulden_dreikielrufer.webp)
+
+## T1E-FA45 · Binnenkies-Halbmondtaucher
+
+- **Gruppe:** Fischähnlicher Bodenfresser
+- **Lebensraum:** Süßwasser · strömungsarme Kiesbetten der Binnengewässer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig in ruhigeren Kiesbetten
+- **Größe und Nische:** 58–85 cm Körperlänge; arbeitet knapp über dem kiesigen Grund.
+- **Körperbau und Fortbewegung:** Eine hohe, sichelförmig nach vorn gebogene Rückenflosse und ein kleines abwärts gerichtetes Maul prägen die Silhouette; glatte bernsteinfarbene Seiten, zwei violette Seitenschaufeln und kurzer dunkler Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Fächert feinen Schlamm aus dem Kies und schluckt freigelegte Larven; umliegende Kiesnischen gewinnen die Durchströmung zurück.
+- [Einzelbild: Binnenkies-Halbmondtaucher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA45_binnenkies_halbmondtaucher.webp)
+
+## T1E-FA46 · Felsspalt-Milchmantel
+
+- **Gruppe:** Weichtierähnlicher Spaltgänger
+- **Lebensraum:** Höhle, Boden · feuchte Spalten unter Waldböden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nur einzelne Nachweise an dauerhaft feuchten Standorten
+- **Größe und Nische:** 18–27 cm Länge; bewegt sich abwechselnd auf zwei Haftsohlen fort.
+- **Körperbau und Fortbewegung:** Elfenbeinfarbener zweilappiger Mantel mit feinen porösen Linien, vorne vier kurze schwarze Tastfinger; zwei getrennte ovale Sohlen sitzen unter dem Bauch.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet Pilzfilz ab. Die Sohlen überbrücken kleinste Spalten, sie taugen nicht für trockene Bruchkanten.
+- [Einzelbild: Felsspalt-Milchmantel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA46_felsspalt_milchmantel.webp)
+
+
+## T1E-FA47 · Schuttmulden-Backenbrecher
+
+- **Gruppe:** vierbeiniges terrestrisches Raubtier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an trockenen Ausgängen von Schutzrinnen
+- **Größe und Nische:** Unter geschützten Felsrücken, nach Abklingen starker Kristallstürme aktiv
+- **Körperbau und Fortbewegung:** 3,6–4,7 m Rumpflänge. Vier breite tragende Gliedmaßen mit kurzen stumpfen Zehen, hoher kurzer Nacken mit gelblich hellen Borsten und zwei gefaltete seitliche Backenwangen. Augen liegen unter massiven seitlichen Augenbrauen.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt in windgeschützten Abflussmulden. Staub kann sich in der Nackenfalte sammeln; frisch aufgewirbelte Splitter meidet das Tier.
+- [Einzelbild: Schuttmulden-Backenbrecher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA47_backenbrecher.webp)
+
+## T1E-FA48 · Leewald-Tropfenschopf
+
+- **Gruppe:** säugetierähnlicher Kleinkletterer
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig im Schutz alter Wurzelmulden
+- **Größe und Nische:** Feuchte leeseitige Waldinseln nach Niederschlägen
+- **Körperbau und Fortbewegung:** 19–27 cm Rumpflänge. Hell rostfarbene wasserabweisende Fellhaube, schmale schwarze Gesichtsmaske, stumpfe weit auseinanderstehende Nasenpartien und vier Füße mit dunklen Halteballen.
+- **Nahrung, ökologische Rolle und Grenze:** Schüttelt Tropfen über den Fellhaubensaum ab und liest Samen aus Wurzelfugen; flieht bei Splitterflug unter Wurzeln.
+- [Einzelbild: Leewald-Tropfenschopf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA48_tropfenschopf.webp)
+
+## T1E-FA49 · Schattenrinnen-Breitstoßvogel
+
+- **Gruppe:** vogelähnliches Flügeltier
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt beim Auffliegen in windarmen Rinnen
+- **Größe und Nische:** Gebirgsmulden, kurz nach ruhigen Wetterphasen
+- **Körperbau und Fortbewegung:** 1,45–1,95 m Spannweite. Vorderer Flügelrand dick befiedert, äußere Schwungflächen hell schwefelgelb. Zwei blaue ledrige Stirnwülste und eine kurze Schaufel am Schnabel, kräftige Zehen und breiter dunkler Doppelstoß.
+- **Nahrung, ökologische Rolle und Grenze:** Startet aus Felsnischen und liest sichtbare Beute von ruhigen Hängen. Kristallstürmen weicht er am Boden aus.
+- [Einzelbild: Schattenrinnen-Breitstoßvogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA49_breitstossvogel.webp)
+
+## T1E-FA50 · Binnenfels-Heftschnecke
+
+- **Gruppe:** weichtierähnlicher Bachweidegänger
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** lokal häufig an Felsen in klaren Rückläufen
+- **Größe und Nische:** Geschützte Binnenbäche, tiefere Kolke mit stetigem Wasserfluss
+- **Körperbau und Fortbewegung:** 28–41 cm lang. Violette weiche Kriechsohle, zwei getrennte kantige hellgrüne Schutzschilde und zwei gelbliche Tastlappen seitlich am niedrigen Kopf.
+- **Nahrung, ökologische Rolle und Grenze:** Grast Dünnbeläge von Kieseln ab. Die breite Sohle haftet bei wechselnder Strömung; bei Trübung ruht das Tier unter Felskanten.
+- [Einzelbild: Binnenfels-Heftschnecke](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA50_heftschnecke.webp)
+
+## T1E-FA51 · Splittergrund-Boxborster
+
+- **Gruppe:** krebstierähnlicher Detritusfresser
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig unter runden Steinen in strömungsarmen Kolken
+- **Größe und Nische:** Geschützte Binnengewässer im Lee, nach sedimentreichen Abflüssen
+- **Körperbau und Fortbewegung:** 11–18 cm Rumpflänge. Hoher schmaler kobaltblauer Rücken mit kurzen Querfurchen; sechs Kniebeine und ein davon getrennter vorderer Borstenapparat. Ein seitliches Augenpaar sitzt nahe am Kopf.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich mit den Kniebeinen zwischen Steinen und schiebt organische Partikel mit dem Borstenapparat zur Mundöffnung. Starke Trübung überdauert er eingegraben.
+- [Einzelbild: Splittergrund-Boxborster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA51_boxborster.webp)
+
+
+## T1E-FA52 · Schuttbogen-Hakenschatten
+
+- **Gruppe:** Bodengebundene Großräuber
+- **Lebensraum:** Gebirge, Wald
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten in ruhigen, geröllreichen Korridoren.
+- **Größe und Nische:** 2,9–3,7 m Gesamtlänge | abgeschirmte Rinnen am Waldrand.
+- **Körperbau und Fortbewegung:** Schwarzer kantiger Rahmen aus Schulterwülsten um einen niedrig getragenen Kopf. Zwei vorn sitzende violettgraue Augen, vier anatomisch getrennte Beine und gekrümmte stumpfe Hornfinger an den Vorderfüßen.
+- **Nahrung, ökologische Rolle und Grenze:** Greift in den Schatten kleiner Felsvorsprünge; jagt nur in sturmfreien Rinnen und nutzt keine umgebauten Körperteile.
+- [Einzelbild: Schuttbogen-Hakenschatten](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA52_schuttbogen_hakenschatten.webp)
+
+## T1E-FA53 · Leetal-Pfirsichschopf-Kieselgreifer
+
+- **Gruppe:** Felltragende Kleintiere · Nageranalog
+- **Lebensraum:** Wald, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In Familiengruppen an Felsfüßen mit reichlich Samenstreu.
+- **Größe und Nische:** 22–30 cm Körperlänge | niedrige Felsbänke im Windschatten.
+- **Körperbau und Fortbewegung:** Dichtes tintenblaues Fell mit einem pfirsichfarbenen Wangenkranz um zwei türkisgraue Augen und eine stumpfe dunkle Schabnase. Die Vorderpfoten haben drei breite Griffballen.
+- **Nahrung, ökologische Rolle und Grenze:** Schabt Kerne aus trockenen Fruchthüllen, zieht sie unter Felsplatten. Verlässt den Windschutz beim ersten kräftigen Splitterflug.
+- [Einzelbild: Leetal-Pfirsichschopf-Kieselgreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA53_leetal_pfirsichschopf_kieselgreifer.webp)
+
+## T1E-FA54 · Schluchtfirst-Kurbelwimpel
+
+- **Gruppe:** Vogelartige Schluchtfauna
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal entlang windgeschützter Taleinschnitte.
+- **Größe und Nische:** 1,1–1,5 m Spannweite | Unterkanten breiter Felsterrassen.
+- **Körperbau und Fortbewegung:** Zwei dunkelgrüne Flügel mit je einem weit ausgezogenen weißen Sporn aus drei gebündelten Federn am äußeren Knick; klarer Stirnspitz, glatter ockerbrauner Rumpf und zweigeteilter kurzer Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Lenkt mit unterschiedlicher Anstellung beider langen Flügelsporne durch enge Böen. Bleibt bei Kristallsturm in überdeckten Felsspalten.
+- [Einzelbild: Schluchtfirst-Kurbelwimpel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA54_schluchtfirst_kurbelwimpel.webp)
+
+## T1E-FA55 · Binnenfels-Wasserwaagen-Stoßer
+
+- **Gruppe:** Fischähnliche Süßwasserfauna
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig unter überhängenden Uferblöcken.
+- **Größe und Nische:** 65–105 cm Körperlänge | klare felsige Binnengewässer.
+- **Körperbau und Fortbewegung:** Querflacher hellgrauer Rumpf mit zwei tiefroten Seitenflossen, die wie kleine Leitbleche nach unten stehen. Dunkle Stirnbraue über zwei nach vorn gerichteten Augen, kurzer stumpfer Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Stößt beim Fressen seitlich gegen lockere Rindenstücke und greift freigelegte Kleintiere. Dichte Schlammtrübung nimmt ihm die Orientierung.
+- [Einzelbild: Binnenfels-Wasserwaagen-Stoßer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA55_binnenfels_wasserwaagen_stosser.webp)
+
+## T1E-FA56 · Scherbensaum-Lamellenhefter
+
+- **Gruppe:** Krebstierähnliche Bachfauna
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** An einzelnen geschützten Bächen beobachtet.
+- **Größe und Nische:** 8–14 cm Gesamtlänge | ruhige Winkel in Binnenbächen.
+- **Körperbau und Fortbewegung:** Schmaler dunkeloliver Leib zwischen zwei weißen seitlichen Lamellen; vorne drei kurze Tastfäden und unten sechs kleine Haftfüße. Der hintere Rand ist stumpf gerundet.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet im Schutz strömungsarmer Steinwinkel organische Filme ab. Scharfe lose Kristalle sind kein dauerhafter Untergrund.
+- [Einzelbild: Scherbensaum-Lamellenhefter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA56_scherbensaum_lamellenhefter.webp)
+
+
+## T1E-FA57 · Schluchtgrat-Kammerpanzer-Räuber
+
+- **Gruppe:** Reptilienähnliche terrestrische Raubtiere
+- **Lebensraum:** Gebirge, Wald, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten, territorial in geschützten Schluchtabschnitten
+- **Größe und Nische:** 3,9–5,0 m Gesamtlänge, 1,8–2,2 m Schulterhöhe; gemäßigte Schluchtwälder
+- **Körperbau und Fortbewegung:** Vier kräftige, breite Lastbeine mit je drei sichtbaren Zehen; zwei kleine, nach vorne klappbare tastende Vorderbrustglieder ohne Tragfunktion. Hohe gewölbte dunkle rostrote Rückenpanzersegmente über einem gedrungenen, sehnigen Rumpf; im Kopf eine breite, nach unten gewinkelte Schnauzenplatte und zwei schmale seitliche Mundspalten, vorne zwei bernsteinfarbene Augen. Kurzer muskulöser stumpfer Schwanz; ein ausgewähltes Forschungsexemplar trägt seitlich einen kleinen neutralen externen Messsensor mit unauffälligem Band.
+- **Nahrung, ökologische Rolle und Grenze:** Großer Lauerjäger an geschützten Waldpfaden und felsigen Engstellen; drückt sich bei Partikelsturm in Felsschutz. Deutliche Klopflaute und Panzerkratzer warnen Spieler. Sensor optionales Beobachtungsgerät einzelner Tiere, kein Speziesmerkmal oder Bewaffnung.
+- [Einzelbild: Schluchtgrat-Kammerpanzer-Räuber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA57_schluchtgrat-kammerpanzer-raeuber.webp)
+
+## T1E-FA58 · Leewald-Wangenflaum-Kurzrüschler
+
+- **Gruppe:** Säugetierähnliche Kleintiere
+- **Lebensraum:** Wald, Boden, Höhle
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** lokal häufig in windgeschützten Waldnischen
+- **Größe und Nische:** 24–35 cm Rumpflänge; feucht-kühle geschützte Waldmulden
+- **Körperbau und Fortbewegung:** Vier kleine kräftige kurzbeinige Pfoten mit getrennten runden Zehen, abfallender Rücken und breit ovaler Körper. Dichtes weißgraues lockiges Fell mit dunklen kastanienfarbenen geschwungenen Streifen am Rücken. Markante weiche dreifach gelappte kurze Tastnase, mondförmig gewölbte pfirsichfarbene Wangen, zwei kleine schräg liegende dunkelbraune mandelförmige Augen, kurze abgerundete Ohren in der Halsfalte; kleiner breiter Schwanz ohne buschiges Ende.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt abgefallene Samen und Wurzelfasern, gräbt nur im lockeren Waldboden; verkriecht sich vor Kristallstürmen. Nicht aggressiv, hält sich bei Gefahr regungslos.
+- [Einzelbild: Leewald-Wangenflaum-Kurzrüschler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA58_leewald-wangenflaum-kurzrueschler.webp)
+
+## T1E-FA59 · Talbucht-Trittfeder-Wassergrazer
+
+- **Gruppe:** Vogelähnliche Tiere
+- **Lebensraum:** Süßwasser, Boden, Küste
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** gelegentlich an geschützten Uferbuchten
+- **Größe und Nische:** 1,1–1,45 m Körperhöhe; flache Ufergewässer und ruhige Talböschungen
+- **Körperbau und Fortbewegung:** Aufrechter kompakter länglicher Körper mit dichtem dunkelblauem wasserabweisendem Federkleid und senkrechten rostorangefarbenen Brustfedern. Zwei kurze breite tief am Rumpf anliegende Flügel mit cremefarbenen steifen Federreihen. Zwei kräftige lange federfreie Beine mit breit aufgefächerten drei Schwimmzehen und grobkörnigen Schuppen; kleiner keiliger dunkler Kopf, breiter seitlich gefurchter röhrenähnlicher Fressschnabel.
+- **Nahrung, ökologische Rolle und Grenze:** Grast flache Gewässer und Uferpflanzen ab, bewegt sich gehend oder schwimmend; nur kurze Flatterhüpfer, keine Langstreckenflüge. Weicht Partikelsturm durch Aufenthalt unter Uferüberhängen aus.
+- [Einzelbild: Talbucht-Trittfeder-Wassergrazer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA59_talbucht-trittfeder-wassergrazer.webp)
+
+## T1E-FA60 · Binnenkessel-Fächerarm-Schlüpfer
+
+- **Gruppe:** Weichtiere (kopffüßerähnlich)
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** selten in tiefen ruhigen Binnenbecken
+- **Größe und Nische:** 45–75 cm Gesamtlänge; klarer sauerstoffhaltiger Binnenwassergrund
+- **Körperbau und Fortbewegung:** Kompakter schwarzvioletter, längs ovale weiche Rückenmantel und sechs klar getrennte biegsame breite Arme, die an einer seitlich verbreiterten Fußbasis sitzen. Drei Armpaare mit unterschiedlich breiter, helltürkisfarbener Randmembran; zwei ovale seitliche helle Augen, kurzes unten versenktes Fressorgan, keine harte Schale und kein langer Kopfstiel.
+- **Nahrung, ökologische Rolle und Grenze:** Kriecht langsam über Steine und sammelt kleines Bodenleben mit den Randmembranen; kann kurz ins Wasser abstoßen. Keine nachgewiesene Landatmung oder intelligente Technik.
+- [Einzelbild: Binnenkessel-Fächerarm-Schlüpfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA60_binnenkessel-faecherarm-schlupfer.webp)
+
+## T1E-FA61 · Schuttlee-Reifglas-Pollenkämmer
+
+- **Gruppe:** Insektenähnliche Flugtiere
+- **Lebensraum:** Luft, Wald, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** gelegentlich nur während ruhiger Wetterfenster
+- **Größe und Nische:** 9–15 cm Rumpflänge; blütenreiche windgeschützte Tallagen
+- **Körperbau und Fortbewegung:** Gedrungener rostgelber Segmentkörper mit tiefvioletter matte Bauchrippen und sechs klar gelenkigen Beinen; zwei breite oval geformte transparente Flügel mit rötlichem Adernetz und abgerundeten Kanten. Mundwerkzeuge enden in einer kurzen breiten Bürste, nicht in einem spitzen Stechrüssel; zwei kleine facettierte längliche Augen und dichte silbrige Sammelhaare am Hinterbein.
+- **Nahrung, ökologische Rolle und Grenze:** Bestäubt mehrere Kelchblütenanalogien und trägt Pollenfasern; bleibt bei Kristallsturm unter geschützten Blättern oder in Felsspalten. Nicht aggressiv.
+- [Einzelbild: Schuttlee-Reifglas-Pollenkämmer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Fauna/T1E-FA61_schuttlee-reifglas-pollenkaemmer.webp)

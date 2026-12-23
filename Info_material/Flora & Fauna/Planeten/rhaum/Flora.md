@@ -214,3 +214,339 @@ Atmosphärischer Gesteinsmond der Velorithen; im Dossier rund 4,2 bar N₂-domin
 - **Körperbau und Wuchs:** Ein dunkelroter verzweigter Stängel wächst aus einer seitlich flach anliegenden Haftwurzel. Nahe den Stammknoten verzweigen sich einzeln gestielte, orangegrün gezeichnete Blütensporne ungleich nach links und rechts.
 - **Ökologische Rolle und Grenze:** Flache Verzweigung hält die Belastung durch kurze Böen klein. Ohne Feuchtigkeit im Spalt trocknet das Haftgewebe aus.
 - [Einzelbild: Abgrund-Knotenblume](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL27_abgrund_knotenblume.webp)
+
+
+## RHA-FL28 · Wolkenbecken-Bernsteinschalenblüte
+
+- **Gruppe:** blütenpflanzenähnliche Feuchtstaude
+- **Lebensraum:** Moor, Boden; feuchte feste Stufen am lichten Rand des Großen Wolkenbeckens
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten auf dauerhaft belüfteten, nicht überfluteten Stufen
+- **Größe und Nische:** 0,84–1,35 m Wuchshöhe; feuchter mineralischer Boden mit Streulicht
+- **Körperbau und Wuchs:** Aus sichtbaren drei bogenförmigen Wurzelsträngen wächst ein blaugrüner Spross mit einem Paar langer violettgrüner gefalteter Blätter. Ein einzelner dickwandiger bernsteinfarbener Kelch trägt innen getrennte Fächer mit lachsroten Staubflächen. Er öffnet schräg nach unten.
+- **Ökologische Rolle und Grenze:** Die schwere Öffnung entlässt Kondenswasser, während Fächer den Pollen trocken halten. Wenn Stufen dauerhaft unter Wasser geraten, sterben die alten Pflanzen ab.
+- [Einzelbild: Wolkenbecken-Bernsteinschalenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL28_wolkenbecken_bernsteinschalenbluete.webp)
+
+## RHA-FL29 · Windkronen-Wachstellerfrucht
+
+- **Gruppe:** fruchttragende windfeste Staude
+- **Lebensraum:** Gebirge; windberuhigte Felsfenster der Windkronen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig an stabilen Felskanten, in offenen Böen fehlend
+- **Größe und Nische:** 0,53–0,94 m Wuchshöhe; flachgründige feuchte Leefugen
+- **Körperbau und Wuchs:** Ein schräger dunkler Stamm mit silbergrauen Haftwurzeln trägt außen zwei lange Tragarme. Unter jedem hängt an einem einzelnen sichtbaren Stiel eine bläulichgrüne dicke Scheibenfrucht mit magentafarbenem Wachssaum. Bei Reife legt die Spalte gepunktete feste Samenkissen frei.
+- **Ökologische Rolle und Grenze:** Die flache Frucht hängt kantenseitig im Wind, öffnet aber nur in Windpausen. Verlust geschützter Felsfenster begrenzt die Ausbreitung.
+- [Einzelbild: Windkronen-Wachstellerfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL29_windkronen_wachstellerfrucht.webp)
+
+## RHA-FL30 · Hochland-Umkehrbast
+
+- **Gruppe:** farnähnlicher Hochland-Sporenträger
+- **Lebensraum:** Gebirge, Boden; kühle, trockene Leesenken der Stillen Hochländer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an trockenen Felskanten mit zeitweiligem Reif
+- **Größe und Nische:** 0,27–0,51 m Wuchshöhe; feines trockenes Substrat am Stein
+- **Körperbau und Wuchs:** Jeder kurze Wurzeltrieb trägt ein flaches blaugraues Bandblatt mit deutlich einwärts gerolltem Ende. Auf der Unterseite der eingerollten Spitzen liegen ockerfarbene punktförmige Sporenbetten; zwischen mehreren Wurzeltrieben bleibt Boden frei.
+- **Ökologische Rolle und Grenze:** Der geschützte Rand hält kurzen Frost aus und streut Sporen bei trockeneren, ruhigeren Phasen. Braucht Lichtperioden für den Aufbau neuen Gewebes.
+- [Einzelbild: Hochland-Umkehrbast](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL30_hochland_umkehrbast.webp)
+
+## RHA-FL31 · Abgrund-Sickerbänder
+
+- **Gruppe:** felsgebundener pflanzenähnlicher Mattenbildner
+- **Lebensraum:** Gebirge, Boden; dauerhaft benetzte Seitenrisse der Langen Abgründe außerhalb starker Fallwinde
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; Nachweise nur an erreichbaren Felsfenstern
+- **Größe und Nische:** 0,47–0,93 m Mattenlänge; kaltes Sickerwasser bei diffusem Licht
+- **Körperbau und Wuchs:** Ein weinroter dünner Haftfilz füllt mehrere benachbarte Spalten. Dunkelgrüne bandförmige Blätter ziehen dicht am Fels schräg nach unten; nur die jüngsten hellen Enden hängen frei. Kleine weiße faserige Fortpflanzungssäume sitzen an der unteren Kante.
+- **Ökologische Rolle und Grenze:** Bremst dünne Rinnsale und sammelt Feinmaterial. Bei Abriss des inzwischen trockenen Haftfilms zieht sich die Matte auf einen feuchten Rest zurück.
+- [Einzelbild: Abgrund-Sickerbänder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL31_abgrund_sickerbaender.webp)
+
+## RHA-FL32 · Nebelkammer-Kulturspange
+
+- **Gruppe:** speichernde Nutzpflanze, Kulturvorschlag
+- **Lebensraum:** Kulturland; windgeschützte Feuchtbeete der Velorithen mit hellem Nebellicht
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Im geschützten Versuchsanbau denkbar, Wildvorkommen unbekannt
+- **Größe und Nische:** 0,75–1,38 m Wuchshöhe; feuchter lockerer Beethumus
+- **Körperbau und Wuchs:** Ein gewundener roter Hauptspross wölbt sich über einen einzigen hellen Wurzelstock. Darüber stehen dicke blaugrüne Fächerblätter. Zwei gelbviolett gebänderte längliche Speicherkapseln hängen außen getrennt an deutlich erkennbaren kurzen Stielen; eine reife Kapsel zeigt innen zusammenhängende helle Samenleisten.
+- **Ökologische Rolle und Grenze:** Als feuchte Speicherpflanze auf geschützten Beeten denkbar. Die Kapseln sind kompakt, keine neue nachgewiesene Velorithen-Sorte und keine Nutzungsgarantie.
+- [Einzelbild: Nebelkammer-Kulturspange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL32_nebelkammer_kulturspange.webp)
+
+
+## RHA-FL33 · Wolkenbecken-Bandkragenblüte
+
+- **Gruppe:** Blütenpflanzenähnliche Nebelstaude
+- **Lebensraum:** Moor, Boden; helle Randterrassen des Großen Wolkenbeckens
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an festen feuchten Trittinseln oberhalb von Dauerstau.
+- **Größe und Nische:** 0,65–1,15 m Höhe; windgeschützte Feuchtterrassen.
+- **Körperbau und Wuchs:** Ein gedrehter türkisgrüner Stamm trägt eine nach oben offene, einseitig auskragende violette Blüte mit drei frei hängenden korallenroten Bändern. Pollen sitzt als gelbe Pinsellinie am inneren Gegenrand. Große bodennahe Blattlappen und deutlich sichtbare schräge Haltewurzeln sichern den Wuchs.
+- **Ökologische Rolle und Grenze:** Langbiegsame Bänder führen Nieselwasser vom Pollen weg. In dichtem Dauerschatten reifen keine Blüten.
+- [Einzelbild: Wolkenbecken-Bandkragenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL33_wolkenbecken_bandkragenbluete.webp)
+
+## RHA-FL34 · Windkronen-Klettglasfrucht
+
+- **Gruppe:** Samenstaude; mögliche Nutzpflanze
+- **Lebensraum:** Gebirge, Boden; windgeschützte Innenfenster der Windkronen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Zerstreut an geschützten Absätzen, fehlt an offenen Gratkanten.
+- **Größe und Nische:** 0,42–0,82 m Höhe; helle, feuchte Felsfenster.
+- **Körperbau und Wuchs:** Aus einer dunkelbraunen Wurzelplatte steigt ein kurzer graugrüner Faserstamm mit einem fruchttragenden roten Seitenbügel. Drei abgeplattete fast transparente bernsteinfarbene Kapseln sind einzeln über kurze Scharniere am Bügel befestigt. An der aufklaffenden Kapsel sitzen dunkle Samen fest an zwei bogenförmigen Rippen.
+- **Ökologische Rolle und Grenze:** Der zähe Fruchtbelag kann Samen im kurzen Windstillstand an Tiere heften. Das Kapselgewebe wäre für lösbare Wickel denkbar; kein Anbau und keine Nutzung belegt.
+- [Einzelbild: Windkronen-Klettglasfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL34_windkronen_klettglasfrucht.webp)
+
+## RHA-FL35 · Nebelmeer-Wolkenpergament
+
+- **Gruppe:** Mattenbildender farnähnlicher Lichtsammler
+- **Lebensraum:** Gebirge, Boden; helle windgeschützte Felsaugen oberhalb der Nebelmeere
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an leicht vorstehenden Felsrippen über der Wolkengrenze.
+- **Größe und Nische:** 0,50–1,05 m seitliche Ausladung; poröser nasser Fels.
+- **Körperbau und Wuchs:** Ein einzelner matter blassbrauner Haftstrang verbindet drei beinahe weiße, quer ausrollende Streifenblätter. Die ovalen Pfefferkorn-Sporen sitzen abwechselnd auf ihrer gezähnten dunklen Ader, nicht am freien Außenrand.
+- **Ökologische Rolle und Grenze:** Die dünnen Lagen fangen diffuses Licht und lassen Böen zwischen den Blättern durch. In tiefem Dauernebel ohne Licht wächst die Matte kaum.
+- [Einzelbild: Nebelmeer-Wolkenpergament](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL35_nebelmeer_wolkenpergament.webp)
+
+## RHA-FL36 · Abgrund-Spritzseide
+
+- **Gruppe:** Wasserpflanzenähnlicher Haftwurzler
+- **Lebensraum:** Süßwasser, Gebirge; lichtreiche flache Felsbecken an Seitenzuflüssen der Langen Abgründe
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig in ruhigen flachen Randtaschen, nicht im direkten Sturzbach.
+- **Größe und Nische:** 0,30–0,58 m Höhe; flacher fester Kies unter kühlem Wasser.
+- **Körperbau und Wuchs:** Vier seitlich geknickte rotbraune Blattstiele sitzen auf einer gemeinsamen runden Wurzelplatte. Auf jedem Stiel wächst ein graublaues dreieckiges Blatt mit seidenartig ausgezogenen hellen Faserspitzen; am Stiel bleibt ein freier grüner Basalkragen.
+- **Ökologische Rolle und Grenze:** Die Faserspitzen halten kleine lebende Aufwuchsflächen, ohne eine dichte Bodendecke zu bilden. Schlamm verstopft die feinen Fortsätze.
+- [Einzelbild: Abgrund-Spritzseide](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL36_abgrund_spritzseide.webp)
+
+## RHA-FL37 · Hochland-Blauascheporling
+
+- **Gruppe:** Ständerpilzähnlicher Faserzersetzer
+- **Lebensraum:** Gebirge, Boden; trockene Faserstreu mit episodischem Tau in den Stillen Hochländern
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an alten Faserresten in Leetaschen.
+- **Größe und Nische:** 0,16–0,31 m Höhe; geschützt hinter dunklen flachen Kiesstufen.
+- **Körperbau und Wuchs:** Ein kurzer rostfarbener Fruchtstiel erhebt sich aus grauweißem Filz zwischen abgestorbenen Fasern. Auf halber Höhe stehen zwei nicht miteinander verbundene dunkelblaue Sättel mit heller poriger Unterseite quer zum Stiel; beide sind fest mit ihm verbunden.
+- **Ökologische Rolle und Grenze:** Zerlegt alte feuchte Faserdecken nach Tauphasen. Keine sichtbaren Fruchtkörper auf blankem kaltem Stein ohne organische Streu.
+- [Einzelbild: Hochland-Blauascheporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL37_hochland_blauascheporling.webp)
+
+
+## RHA-FL38 · Wolkenbecken-Zinnoberdoppelgrat
+
+- **Gruppe:** Blütenstaude
+- **Lebensraum:** Moor, Boden · feste feuchte Randterrassen des Großen Wolkenbeckens
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** lokal regelmäßig; nicht in dauernassem Tiefschlamm
+- **Größe und Nische:** 0,7–1,15 m Wuchshöhe; tiefer Halt auf Trittinseln.
+- **Körperbau und Wuchs:** Zwei verschieden hohe dreieckige Zinnoberlappen schützen die Reihe cremeweißer Pollenschäfte auf einer waagerechten Blütenleiste. Vier runde blaugrüne Blätter fassen den kurzen, grauen Stiel am Ansatz ein.
+- **Ökologische Rolle und Grenze:** Die zwei steilen Lappen lenken Böen von den empfindlichen Pollenschäften ab. Auf dauerhaft überfluteten Standorten fault der Wurzelstock.
+- [Einzelbild: Wolkenbecken-Zinnoberdoppelgrat](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL38_wolkenbecken_zinnoberdoppelgrat.webp)
+
+## RHA-FL39 · Windkronen-Frostkern-Zwiesel
+
+- **Gruppe:** Fruchttragendes Laubgehölz
+- **Lebensraum:** Gebirge, Boden · windgeschützte, luftfeuchte Felstaschen der Windkronen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an festen Leestufen mit Tauwasser
+- **Größe und Nische:** 1,0–1,8 m Wuchshöhe; bogenförmiger Haftstamm fest im Fels.
+- **Körperbau und Wuchs:** Ein gedrungener brauner Zwiesel trägt vier violette schmale Flachblätter und zwei dicht am Stamm sitzende hellgrüne kantige Brustfrüchte. Eine offene Frucht zeigt befestigte bernsteinfarbene Kernschuppen.
+- **Ökologische Rolle und Grenze:** Schweres Fruchtmark bleibt in Böen am Stamm. Aus den trockenen Fasern ließe sich eine weiche Polsterfüllung erproben; keine bestätigte Nutzung.
+- [Einzelbild: Windkronen-Frostkern-Zwiesel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL39_windkronen_frostkern_zwiesel.webp)
+
+## RHA-FL40 · Nebelmeer-Kantenleiterfarn
+
+- **Gruppe:** Farnähnliche Felsspaltenpflanze
+- **Lebensraum:** Gebirge · lichte Felsaugen knapp über den Schwebenden Nebelmeeren
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an dauerhaft hellen Felsspalten; tiefer Nebel ohne Bestand
+- **Größe und Nische:** 0,55–0,9 m seitliche Ausladung.
+- **Körperbau und Wuchs:** Drei waagerechte gestielte dunkelgrüne Wedel verzweigen sich in steile, gegenläufige purpurne Gabeln. Gelbliche Sporenfelder sitzen in kleinen geschützten Fächern unter den Gabelknoten.
+- **Ökologische Rolle und Grenze:** Luft strömt durch die offenen Gabeln. Ohne Licht oberhalb der Nebelgrenze entwickeln sich keine reifen Sporen.
+- [Einzelbild: Nebelmeer-Kantenleiterfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL40_nebelmeer_kantenleiterfarn.webp)
+
+## RHA-FL41 · Abgrund-Querstein-Kelchgras
+
+- **Gruppe:** Wasserpflanzenähnlicher Röhrenwurzler
+- **Lebensraum:** Süßwasser, Gebirge · lichte, ruhige Kiesfächer an Seitenzuflüssen der Langen Abgründe
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig in geschützten Seitentaschen; nicht im Sturzbach
+- **Größe und Nische:** 32–63 cm Wuchshöhe unter Wasser; dicker bodennaher kriechender Stamm.
+- **Körperbau und Wuchs:** Fünf kurze cremefarbene Stehhalme bilden gemeinsam eine Reihe, jeder mit einem breiten türkisfarbenen Kelchblatt, das an einem sichtbaren grünen Hals sitzt.
+- **Ökologische Rolle und Grenze:** Kelchblätter streifen feinste Schwebstoffe ab, die der Abfluss auswirbelt; die Pflanze ernährt sich weiterhin über Licht und gelöste Nährstoffe.
+- [Einzelbild: Abgrund-Querstein-Kelchgras](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL41_abgrund_querstein_kelchgras.webp)
+
+## RHA-FL42 · Stillehöhen-Zweilinienporling
+
+- **Gruppe:** Ständerpilzähnlicher Faserzersetzer
+- **Lebensraum:** Gebirge, Boden · abgestorbene Faserdecken in den Stillen Hochländern
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nur an feuchter Streu nach Tau dokumentiert
+- **Größe und Nische:** 18–35 cm Breite; ein Haftfilz durchsetzt tote Fasern, nicht blanken Fels.
+- **Körperbau und Wuchs:** Zwei nebeneinanderliegende elfenbeinfarbene Kämme biegen sich wie parallele Wellbleche; ihre rauen Außenseiten sind grauviolett, die hellen freien Innenflächen porig.
+- **Ökologische Rolle und Grenze:** Zerlegt nach Tau tote Fasern, verkrustet im trockenen Wind. Die Doppelreihe wächst aus einem einzigen Pilzfilz.
+- [Einzelbild: Stillehöhen-Zweilinienporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL42_stillehoehen_zweilinienporling.webp)
+
+
+## RHA-FL43 · Leefugen-Kupfersaitenblüte
+
+- **Gruppe:** Blütenpflanze
+- **Lebensraum:** Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt in windabgewandten Fugen der Windkronen
+- **Größe und Nische:** Der niedrige Wuchs schützt die Blüte dort, wo die dichte Luft selbst bei mäßigen Böen viel Druck auf Pflanzen ausübt.
+- **Körperbau und Wuchs:** 0,7–1,1 m Wuchsbreite. Ein fast waagerechter Holzzweig trägt flache jadefarbene Blätter und einen offenen Blütenkamm. Kupferfarbene Staubfäden stehen zwischen den lilagoldenen Blütenrändern.
+- **Ökologische Rolle und Grenze:** Blühende Bestände machen geschützte Felsspalten am Rand der Aufwindzonen sichtbar.
+- [Einzelbild: Leefugen-Kupfersaitenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL43_leefugen_kupfersaitenbluete.webp)
+
+## RHA-FL44 · Beckenrand-Federklammerfrucht
+
+- **Gruppe:** fruchttragende Blütenpflanze
+- **Lebensraum:** Boden, Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** stellenweise häufig an erhöhten Schlickrändern im Großen Wolkenbecken
+- **Größe und Nische:** Ein breiter Wurzelteller hält im weichen Boden. Reife Kapseln lassen Samenplättchen bei ruhiger Luft fallen; diese treiben kurz auf dem Wasser.
+- **Körperbau und Wuchs:** 0,6–0,9 m hoch. Ein rosa zugfester Gewächsstiel trägt gezähnte dunkelolive Blattbügel. Drei außen gestielte, sattgrüne asymmetrische Früchte tragen offene perlmuttrosa Kapselbacken mit fest sitzenden braunen Samenplättchen.
+- **Ökologische Rolle und Grenze:** Die dünnen Tragschichten der reifen Kapsel sind als Bastwerkstoff denkbar. Ein Anbau ist nicht belegt.
+- [Einzelbild: Beckenrand-Federklammerfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL44_beckenrand_federklammerfrucht.webp)
+
+## RHA-FL45 · Abgrund-Sohlenspiegel
+
+- **Gruppe:** flechtenähnliche Felshaftflora
+- **Lebensraum:** Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig unter kühlen Felsüberhängen der Langen Abgründe
+- **Größe und Nische:** Die flechtenähnlichen Lappen sehen von unten wie eine Blüte aus, bilden aber weder Blüten noch Früchte. In ihren Falten hält sich der Kondenswasserfilm.
+- **Körperbau und Wuchs:** 12–24 cm Durchmesser. Eine dunkle, gummiartige Haftscheibe liegt flach an der Felsunterseite. Von ihr gehen mehrere breite, tiefrote Lappen mit eingerollten, hellporigen Rändern ab.
+- **Ökologische Rolle und Grenze:** Der Belag markiert kühle, vor direkter Gischt geschützte Überhänge.
+- [Einzelbild: Abgrund-Sohlenspiegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL45_abgrund_sohlenspiegel.webp)
+
+## RHA-FL46 · Quellarm-Elfenbeinsichel
+
+- **Gruppe:** wasserpflanzenähnliche Bodenrosette
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** punktuell an kühlen Quellarmen in windgeschützten Tälern
+- **Größe und Nische:** Die gewölbten Blätter lenken Sand über den niedrigen Wuchskern hinweg. Der Bestand braucht ganzjährig klares, langsam fließendes Wasser.
+- **Körperbau und Wuchs:** 34–55 cm Rosettenbreite. Zahllose feine goldene Wurzeln klemmen zwischen Kieseln. Fünf dicke elfenbeinfarbene Sichelblätter liegen versetzt um eine dunkle graugrüne Knospe und tragen eine dünne grünliche Mittelader.
+- **Ökologische Rolle und Grenze:** Nach Regen können Trübungen die Bestände verdecken; ständige Verschlammung verdrängt sie.
+- [Einzelbild: Quellarm-Elfenbeinsichel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL46_quellarm_elfenbeinsichel.webp)
+
+## RHA-FL47 · Stillehöhen-Lackgitter
+
+- **Gruppe:** pilzähnlicher Holzzersetzer
+- **Lebensraum:** Boden, Grasland
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** bislang an wenigen feuchten Totholzstücken der Stillen Hochländer nachgewiesen
+- **Größe und Nische:** Eine lackartige Oberfläche hält kurze Frostphasen aus. Die gestaffelten Kanten bleiben beim Bodennebel frei genug für die Sporenabgabe.
+- **Körperbau und Wuchs:** 13–21 cm breit. Drei flache kastanienrote Gitterplatten wachsen mit einem gemeinsamen Rücken an einer alten Wurzel. Die dunklen, regelmäßigen Poren öffnen sich nur an den freien Plattenkanten.
+- **Ökologische Rolle und Grenze:** Auffällig auf bereits abgestorbenem Holz. Lebende Wurzeln sind bisher nicht als Wirt nachgewiesen.
+- [Einzelbild: Stillehöhen-Lackgitter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL47_stillehoehen_lackgitter.webp)
+
+
+## RHA-FL48 · Wolkenbecken-Pflaumenklapp-Laterne
+
+- **Gruppe:** Blütenpflanzen
+- **Lebensraum:** Wald, Moor
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an hellen Rändern des Schirmwalds.
+- **Größe und Nische:** 0,9–1,3 m hoch | erhabene feuchte Beckenböden.
+- **Körperbau und Wuchs:** Breite dunkelgrüne Bodenschale mit kräftigem dunklem Stängel. Drei längliche cremefarbene Blattkappen umgeben purpurne seitlich gerichtete Blütenlippen.
+- **Ökologische Rolle und Grenze:** Bei Sturmböen drücken sich die flexiblen Kappen auf die empfindlichen Blüten. Wirksame Bestäubung findet nur in ruhigeren Luftphasen statt.
+- [Einzelbild: Wolkenbecken-Pflaumenklapp-Laterne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL48_wolkenbecken_pflaumenklapp_laterne.webp)
+
+## RHA-FL49 · Windkronen-Bernsteinzaum-Kapselharfe
+
+- **Gruppe:** Blütenpflanzen · potenzielle Nutzpflanzen
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Zerstreut an geschützten Bruchterrassen, nicht auf freien Graten.
+- **Größe und Nische:** 65–105 cm hoch | feuchte Leefugen der Windkronen.
+- **Körperbau und Wuchs:** Zwei violettgraue elastische Bogenstängel tragen je drei bernsteinfarbene längliche Kapseln an kurzen sichtbaren Fruchtstielen. Jede zeigt eine blaue glatte Längsnaht.
+- **Ökologische Rolle und Grenze:** Einige Kapseln bleiben über die lange Dunkelphase am Stängel und geben Samen erst bei erneuter Wärme frei. Potenzielle Nutzpflanze, etablierter Anbau nicht belegt.
+- [Einzelbild: Windkronen-Bernsteinzaum-Kapselharfe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL49_windkronen_bernsteinzaum_kapselharfe.webp)
+
+## RHA-FL50 · Binnenmeer-Silberfalz-Paddelrasen
+
+- **Gruppe:** Wasserpflanzenähnliche Makroflora
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In ruhigen klaren Binnenbuchten größere Bestände.
+- **Größe und Nische:** 35–60 cm breit | besonnte Süßwasser-Flachufer.
+- **Körperbau und Wuchs:** Schwarzgrüner, am Boden laufender Spross mit vier bis sieben flach gefalteten, silberblau und dunkelviolett gestreiften Blattpaddeln. Kurze Seitenwurzeln halten ihn im Schlamm.
+- **Ökologische Rolle und Grenze:** Gibt bei Wellen über seine Falten nach, bleibt aber bodennah. In trübem Tiefwasser reichen Licht und Wärme nicht für den Austrieb.
+- [Einzelbild: Binnenmeer-Silberfalz-Paddelrasen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL50_binnenmeer_silberfalz_paddelrasen.webp)
+
+## RHA-FL51 · Stillhochland-Ockerfalten-Fasermatte
+
+- **Gruppe:** Moosähnliche Pflanzen
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal dichte niedrige Matten auf regengeschützten Plateaus.
+- **Größe und Nische:** 20–45 cm Koloniedurchmesser | geschützte kühle Plateauflächen.
+- **Körperbau und Wuchs:** Kurze aufrechte filzige Ockerfalten stehen mehrreihig auf einem violettbraunen Flechtgrund. Schmale dunkle Trennspalten führen Wasser an die Wurzelseite.
+- **Ökologische Rolle und Grenze:** Bleibt bei längerem Dunkel trocken und wächst nach Tau wieder. Auf offenem windpoliertem Schotter fehlt der Halt.
+- [Einzelbild: Stillhochland-Ockerfalten-Fasermatte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL51_stillhochland_ockerfalten_fasermatte.webp)
+
+## RHA-FL52 · Abgrund-Rotporen-Kerbschwamm
+
+- **Gruppe:** Pilzähnliche Zersetzer
+- **Lebensraum:** Wald, Gebirge
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Vereinzelt an alten verankerten Wurzelstöcken beobachtet.
+- **Größe und Nische:** 18–32 cm breit | leeseitige Wurzelreste nahe den Langen Abgründen.
+- **Körperbau und Wuchs:** Drei stumpfe elfenbeinfarbene Lappen bilden eine unterbrochene Rosette um einen schwarzen Haftpunkt. Kleine karminrote Poren stehen nur entlang der eingeschnittenen Lappenränder.
+- **Ökologische Rolle und Grenze:** Zersetzt abgestorbene Wurzelfasern. Bricht bei zu langer Trockenheit ab, statt die frei liegende Wand weiter zu besiedeln.
+- [Einzelbild: Abgrund-Rotporen-Kerbschwamm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL52_abgrund_rotporen_kerbschwamm.webp)
+
+
+## RHA-FL53 · Wolkenbecken-Türkisfaden-Spiralkrone
+
+- **Gruppe:** Blütenpflanzenähnliche Fremdflora
+- **Lebensraum:** Moor, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** regional selten
+- **Größe und Nische:** 0,7–1,15 m Wuchshöhe; feuchte geschützte Senken im Großen Wolkenbecken
+- **Körperbau und Wuchs:** Zwei robuste spiralförmige hochwachsende rote Stiele mit spiralförmig versetzten türkisblauen fleischigen Einzelblüten; goldgelbe schlanke Nektarfäden führen in jede Blütenkammer, breite fleischige bodennahe dunkelgrüne Blattpolster.
+- **Ökologische Rolle und Grenze:** Kondenswasser sammelt sich in Basalblättern. Lockt kleine Bestäuber; nur geschützt vor heftigen Fallwinden. Geeignete windgeschützte Feuchtsenken sind begrenzt.
+- [Einzelbild: Wolkenbecken-Türkisfaden-Spiralkrone](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL53_wolkenbecken-tuerkisfaden-spiralkrone.webp)
+
+## RHA-FL54 · Windkronen-Saphirmark-Balkenfrucht
+
+- **Gruppe:** Fruchttragende Blütenpflanzenähnliche Fremdflora
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regional häufig
+- **Größe und Nische:** 2,0–3,5 m hoch; geschützte Leeseite der Windkronen; versuchsweise Anbauflächen möglich
+- **Körperbau und Wuchs:** Stamm aus breiter geflochtener elastischer Faserrinde, zwei lange fast waagerechte dicke Seitenäste; an deren Unterseite einzelne kurze kräftige Fruchtstiele mit fünfeckigen blauen Fruchtkörpern und hellgelbem reifem Innenmark; oben schmale violette winddurchlässige Blattfransen.
+- **Ökologische Rolle und Grenze:** Nährstoffspeicher für lange Dunkelphasen, Fruchtfresser verteilen Samen. Mögliche Kultivierung durch Velorithen für brachliegende geschützte Versorgungsbereiche, nicht als etabliert behauptet.
+- [Einzelbild: Windkronen-Saphirmark-Balkenfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL54_windkronen-saphirmark-balkenfrucht.webp)
+
+## RHA-FL55 · Stillhochland-Silberfeder-Nachtkegel
+
+- **Gruppe:** Nacktsamerähnliche Fremdflora
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten
+- **Größe und Nische:** 1,4–2,1 m hoch; geschützte Plateauflächen, frostige lange Nachtphase
+- **Körperbau und Wuchs:** Drei senkrechte verwachsene dunkelblaue holzige Säulen aus Wurzelstock; an deren Längsseiten federartig angeordnete kurze wachsige silberne Nadelplatten, kleine orangefarbene längliche Samenstifte in flachen geschlossenen Hüllen an den Seitentrieben.
+- **Ökologische Rolle und Grenze:** Speichert Reserven in unterirdischer Knolle für Dunkelphase. Verliert freiliegende Triebe bei starken Stürmen.
+- [Einzelbild: Stillhochland-Silberfeder-Nachtkegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL55_stillhochland-silberfeder-nachtkegel.webp)
+
+## RHA-FL56 · Binnenmeer-Karminwabe-Kelchseegras
+
+- **Gruppe:** Wasserpflanzenähnliche Fremdflora
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regional häufig
+- **Größe und Nische:** 35–60 cm hoch in windgeschützten Uferbereichen tiefer Süßwasserseen, vollständig untergetaucht
+- **Körperbau und Wuchs:** Auf einem durchgehenden grünen Rhizom wachsen mehrere kurze burgunderrote verzweigte fächerartige Blattbüschel mit lockerer, ungleichmäßig gelochter Wandung und cremefarbenem innerem Rippengitter; Blattöffnungen nach oben und seitlich.
+- **Ökologische Rolle und Grenze:** Bremst Sedimente; bietet Schutz für Kleintiere; sauerstoffhaltige Flachwasserbereiche notwendig.
+- [Einzelbild: Binnenmeer-Karminwabe-Kelchseegras](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL56_binnenmeer-karminwabe-kelchseegras.webp)
+
+## RHA-FL57 · Abgrund-Mondleder-Faltzapfen
+
+- **Gruppe:** Schlauchpilzähnlicher Pilz
+- **Lebensraum:** Höhle, Gebirge
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** unbekannt; nur in geschützten feuchten Felsnischen
+- **Größe und Nische:** 12–30 cm Durchmesser; feuchtgeschützte rückseitige Felsnischen und verholztes abgestorbenes Pflanzengewebe
+- **Körperbau und Wuchs:** Flacher dunkelvioletter filziger Myzelteppich über toter Faserrinde, unregelmäßig aufrechte schlanke perlmuttblaue lederige Faltzapfen mit seitlich versetzten seidig-grauen Sporenrinnen, kein Hut-Stiel-Bau.
+- **Ökologische Rolle und Grenze:** Zersetzt abgestorbene pflanzliche Fasern und verteilt Sporen bei abnehmender Feuchte; essbare Nutzung nicht belegt.
+- [Einzelbild: Abgrund-Mondleder-Faltzapfen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/rhaum/Flora/RHA-FL57_abgrund-mondleder-faltzapfen.webp)

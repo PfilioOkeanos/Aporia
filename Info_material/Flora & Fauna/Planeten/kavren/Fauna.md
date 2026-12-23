@@ -245,3 +245,339 @@ Etwa −65 °C global; 1,25 bar N₂/O₂, 0,6 % CO₂ im Archiv. Natürliche Bi
 - **Körperbau und Fortbewegung:** Ein steifer flacher, bernsteinbrauner Rumpf ruht auf zwei hohen seitlichen Röhrenbeinen. Das Vorderende bildet eine schräg gestellte breite Rückenmaske mit zwei kleinen schwarzen Augen unter stumpfen seitlichen Vorsprüngen.
 - **Nahrung, ökologische Rolle und Grenze:** Zupft feuchte Nährreste aus Poren und schwingt mit flachen Sohlen über kurze Felsrinnen. Bei trockenem Staub verkleben die Sohlen.
 - [Einzelbild: Namar-Kornstiefler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA31_namar_kornstiefler.webp)
+
+
+## KAV-FA32 · Kelvras-Wärmeschulter
+
+- **Gruppe:** großes thermales Weidetier
+- **Lebensraum:** Gebirge; ausgedehnte Kelvras-Warmtalbänder mit Quellbewuchs
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an langen zusammenhängenden Warmtalbändern
+- **Größe und Nische:** 3,2–4,6 m lang
+- **Körperbau und Fortbewegung:** Ein massiv abfallender Schulterbuckel sitzt auf vier kurzen, kräftig gegliederten Beinen. Ein mattblaues Maulschild läuft in zwei waagerechte Rupfkanten aus; dichter, gerippter Beigenackenfilz lässt die Beine frei.
+- **Nahrung, ökologische Rolle und Grenze:** Rupft Quellrandmatten und wechselt zwischen nahegelegenen Warmstellen. Offene Eisfelder durchquert es nicht.
+- [Einzelbild: Kelvras-Wärmeschulter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA32_kelvras_waermeschulter.webp)
+
+## KAV-FA33 · Rhekal-Dampfzehrer
+
+- **Gruppe:** vogelartiger Warmtalflieger
+- **Lebensraum:** Luft; niedrige freie Flugbahnen über Rhekal-Quellrinnen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig bei trockenem Wetter über offenen Quellläufen
+- **Größe und Nische:** 1,4–2,1 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei kurze, konvexe Flügel schlagen über einem kompakten Körper; jede Spitze endet in drei dunkelvioletten getrennten Faserplatten. Vorn sitzt unter zwei runden Augen eine flache Spaltzunge; hinten zwei breite Bremslappen.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt aufsteigende Uferkleintiere und landet bei kaltem Sturm in Felsnischen. Die Wärmequelle ist Teil des Lebensraums, kein Antrieb.
+- [Einzelbild: Rhekal-Dampfzehrer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA33_rhekal_dampfzehrer.webp)
+
+## KAV-FA34 · Orelth-Spaltenklemmer
+
+- **Gruppe:** monsterartiger Höhlenräuber
+- **Lebensraum:** Höhle; niedrige warme Spalten über unterirdischen Wasseradern
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an warmen Engstellen mit feuchtem Grund
+- **Größe und Nische:** 1,8–2,7 m lang
+- **Körperbau und Fortbewegung:** Zwei breite hintere Druckfüße stützen einen länglichen Rücken, während zwei vordere Fangglieder eine Gabel aus Knochenplatten bilden. Über dem stumpfen Saugmaul liegen kleine zurückgesetzte Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Hält kleinere Höhlenbewohner zwischen seinen Fanggliedern fest. Widerlager und warmes Sickerwasser begrenzen nutzbare Beuteplätze.
+- [Einzelbild: Orelth-Spaltenklemmer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA34_orelth_spaltenklemmer.webp)
+
+## KAV-FA35 · Serrix-Muldenplüsch
+
+- **Gruppe:** kleiner pelztragender Geröllbewohner
+- **Lebensraum:** Boden; trockene Schottertaschen am geschützten Serrix-Talrand
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in trockenen, windstillen Schottertaschen
+- **Größe und Nische:** 23–36 cm
+- **Körperbau und Fortbewegung:** Ein kastanienfarbener Rückenflaum endet an vier schmalen, eindrückbaren Füßen. Die nach vorne gewandten Augen stehen über einer einzelnen breiten Nageschiene; die Wangen bleiben glatt.
+- **Nahrung, ökologische Rolle und Grenze:** Lebt von trockenen Kapselresten und zieht sich in Steinlücken zurück. Der Pelz hält am trockenen Talrand mehr Wärme als im nassen Quellbett.
+- [Einzelbild: Serrix-Muldenplüsch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA35_serrix_muldenpluesch.webp)
+
+## KAV-FA36 · Namar-Pulsflosse
+
+- **Gruppe:** lichtsendender aquatischer Kleinfiltrierer
+- **Lebensraum:** Höhle; ruhige flüssige Namar-Tiefenbecken
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; kommt beim Nachweis kurzer Lichtpulse in Frage
+- **Größe und Nische:** 26–52 cm
+- **Körperbau und Fortbewegung:** Ein klar begrenzter ovaler Körper trägt zwei kleine seitliche Schwimmhäute. In einer Reihe kurzer Furchen am Hinterende liegen kupferblaue Lichtzellen; ein dunkler Fühlspalt bleibt vom vorderen Filtersaum abgesetzt.
+- **Nahrung, ökologische Rolle und Grenze:** Teilchen werden über einen rhythmischen Flossenschlag zum Filter geleitet. Die Lichtimpulse stammen aus Körpergewebe und tragen nicht zur Fortbewegung bei.
+- [Einzelbild: Namar-Pulsflosse](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA36_namar_pulsflosse.webp)
+
+
+## KAV-FA37 · Kelvras-Kammbrustjäger
+
+- **Gruppe:** großer felltragender Landräuber
+- **Lebensraum:** Gebirge; schneefreie Talstufen im geothermischen Kelvras-Quellbruch
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten in den größten zusammenhängenden Warmtälchen
+- **Größe und Nische:** 2,1–3,1 m lang; 0,85–1,15 m Schulterhöhe
+- **Körperbau und Fortbewegung:** Sechs gelenkige Beine sitzen paarweise versetzt unter dem stämmigen, niedrigen Rumpf; der Vorderfuß hat breite Spreizzehen. Über der Brust sitzt ein niedriger, geschichteter purpurner Rückenpanzer; unter der Brust hängt ein grober dunkler Fellkamm. Zwei dunkle Augen sehen über zwei waagerechten bissfesten Hornlippen nach vorne.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt mittelgroße Quellrandtiere und junge Weider; bewegt sich zwischen Warmstufen, aber nicht über dauerhaft eisige Hochflächen.
+- [Einzelbild: Kelvras-Kammbrustjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA37_kelvras_kammbrustjaeger.webp)
+
+## KAV-FA38 · Serrix-Seitenfilznager
+
+- **Gruppe:** nagerähnlicher Samenfresser
+- **Lebensraum:** Gebirge; geothermisch schneefreie Mulden im kühlen Serrix-Hochland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** An geschützten Steinrändern nach dem Samenfall verbreitet
+- **Größe und Nische:** 22–34 cm Körperlänge ohne Schwanz
+- **Körperbau und Fortbewegung:** Der abgeflachte Leib trägt zwei breite, helle Fellbahnen entlang der Flanken und eine rostrote nackte Rückenplatte. Vier kurze nackte Füße greifen einzeln zwischen Kieseln. Über einem paarigen dunklen Hornnagerand liegen zwei große, weit getrennte graue Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Lagert Samen in trockenen Steinspalten und verteilt Reste entlang geothermischer Wärmeadern.
+- [Einzelbild: Serrix-Seitenfilznager](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA38_serrix_seitenfilznager.webp)
+
+## KAV-FA39 · Rhekal-Rotkieltränker
+
+- **Gruppe:** vogelartiger Warmtal-Nektarfresser
+- **Lebensraum:** Luft; über belichteten, offenen Quellhängen oberhalb des Rhekal-Tiefenbogens
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt um Quellblüten bei ruhigem Wetter
+- **Größe und Nische:** 0,85–1,25 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei aktiv schlagende schmale Flügel tragen nadelförmige Federanaloga in Blau und Schwarz. Ein roter Kiel reicht nach hinten in einen einzelnen langen Schwanzstab. Ein röhrenförmiger biegsamer Rüssel liegt vor zwei tief sitzenden goldenen Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Besucht offene Blüten in kurzen Flügen nahe dem warmen Hang. Unterirdische Kammern und frostige offene Ebenen bleiben für ihn unbewohnbar.
+- [Einzelbild: Rhekal-Rotkieltränker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA39_rhekal_rotkieltraenker.webp)
+
+## KAV-FA40 · Orelth-Schleifkammräuber
+
+- **Gruppe:** fischähnlicher Dunkelwasser-Räuber
+- **Lebensraum:** Höhle; tiefere unterirdische Warmwasseradern des Orelth-Beckens
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unklar; nur gelegentlich am Rand tiefer Zuflüsse anzutreffen
+- **Größe und Nische:** 1,35–2,1 m Körperlänge
+- **Körperbau und Fortbewegung:** Ein tiefer grauweißer Rumpf verjüngt sich zu einem langen flachen Schwanzband. Vier blaugraue Vorderflossen stützen das Manövrieren. Vor zwei tief liegenden pigmentarmen Augen klappt ein doppelter brauner Hornkamm nach unten.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt langsame Höhlenschwimmer über Druckreize und bleibt auf verbundenes Warmwasser angewiesen. Die Art nutzt kein Sonnenlicht.
+- [Einzelbild: Orelth-Schleifkammräuber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA40_orelth_schleifkammraeuber.webp)
+
+## KAV-FA41 · Namar-Sinterkranzläufer
+
+- **Gruppe:** gliederfüßerähnlicher Quellrand-Zersetzer
+- **Lebensraum:** Süßwasser; nasser mineralischer Quellsaum an den Namar-Terrassen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal häufig um Sinterränder mit organischen Resten
+- **Größe und Nische:** 10–17 cm Körperlänge
+- **Körperbau und Fortbewegung:** Ein flaches rostviolettes Tier trägt zwei breite gerundete Panzerbögen quer über dem Rücken. Acht klar abgeknickte Kontaktbeine stützen die Unterseite. Zwei rote Punktaugen stehen seitlich über einem in den Boden schräg gerichteten Bürstenmaul.
+- **Nahrung, ökologische Rolle und Grenze:** Löst organische Beläge und abgestorbene Fasern aus feuchten Sinterkrusten; trockene Stufen meidet es.
+- [Einzelbild: Namar-Sinterkranzläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA41_namar_sinterkranzlaeufer.webp)
+
+
+## KAV-FA42 · Kelvras-Basalt-Krallenstapfer
+
+- **Gruppe:** großer amphibischer Quellbruchräuber
+- **Lebensraum:** Gebirge; zeitweise umspülte Quellschwellen im Kelvras-Quellbruch
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzeln an breiten warmen Stufen und zwischen Quellbecken
+- **Größe und Nische:** 3,2–4,2 m lang; beschränkt auf produktive Wärmeinseln
+- **Körperbau und Fortbewegung:** Hoher Brustkorb mit grauer rissiger Haut und deutlich vier gegliederten breiten Laufbeinen. Die vorderen Sohlen zeigen zwei stumpfe Hornklauen. Über einem dunklen Maul mit kurzer seitlich gelagerter Greifplatte sehen zwei hellsandfarbene Augen. Ein kurzer vertikaler Schwanzkiel hilft im Becken.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich vor Engstellen der Quellbecken auf; auf der offenen Eisfläche fehlen Energie und Futter für dauerhafte Reviere.
+- [Einzelbild: Kelvras-Basalt-Krallenstapfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA42_kelvras_basalt_krallenstapfer.webp)
+
+## KAV-FA43 · Serrix-Schneepolster-Rundling
+
+- **Gruppe:** felltragender Felsspalten-Samenfresser
+- **Lebensraum:** Gebirge; geschützte windarme warme Felsspalten im Serrix-Hochland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig unter warmen Überhängen; fehlt im offenen Hochland
+- **Größe und Nische:** 22–34 cm lang
+- **Körperbau und Fortbewegung:** Kurzer glasig blaugrauer Kopf mit kupferroten Augen, kleinem dreiteiligen Kaupolster und nur einer weichen Stirnfalte. Dichtes cremeweißes, flockiges Fell liegt rund um Rücken und Flanken. Vier nackte kleine Füße greifen Fels; der Schwanz bleibt verborgen unter dem Fellsaum.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst kleine Sporenkörper und energiereiche Samen in warmen Nischen; meidet austrocknende Frostwinde.
+- [Einzelbild: Serrix-Schneepolster-Rundling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA43_serrix_schneepolster_rundling.webp)
+
+## KAV-FA44 · Rhekal-Schmalbogenfalter
+
+- **Gruppe:** höhlenlebender gleitender Arthropoden-Analog
+- **Lebensraum:** Höhle; höhere feuchtwarme Kammern im Rhekal-Tiefenbogen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich an trockenen Felsvorsprüngen über feuchtem Grund
+- **Größe und Nische:** 41–64 cm Spannweite; kurze Gleitstrecken zwischen Absätzen
+- **Körperbau und Fortbewegung:** Vier längliche dicht bernsteinfarbene, gewebte Gleitflächen gehen in zwei unabhängigen Paaren von einem dunklen Segmentschaft ab. Der kleine Kopf hat zwei helle seitliche Augen und kurze quer arbeitende Mundpolster. Sechs geknickte Füße greifen Fels beim Landen.
+- **Nahrung, ökologische Rolle und Grenze:** Von erhöhten Absätzen erreichbare Nahrungsflächen. In Zugluft legt das Tier seine Flügel flach zusammen.
+- [Einzelbild: Rhekal-Schmalbogenfalter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA44_rhekal_schmalbogenfalter.webp)
+
+## KAV-FA45 · Orelth-Faltbrust-Brutträger
+
+- **Gruppe:** subglazialer fischähnlicher Brutträger
+- **Lebensraum:** Süßwasser; geschützte untereisliche Gewässeradern im Orelth-Becken
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unregelmäßig in stillen Nebenkammern, Sichtungen nur bei Klareis
+- **Größe und Nische:** 68–105 cm Körperlänge
+- **Körperbau und Fortbewegung:** Ein tiefblauer gedrungener Rumpf hat kupfergelbe bewegliche Bauchfalten, in die ein einzelnes ovales Gelege eingebettet ist. Zwei schmale linke und rechte Schwanzfähnchen samt kleinen Brustflossen treiben den Körper. Kleine schwarze Augen liegen unter einer stumpfen Stirn, darüber keine Leuchtzellen.
+- **Nahrung, ökologische Rolle und Grenze:** Hält Gelege in strömungsarmen Seitenkammern und wechselt erst nach dem Schlüpfen in schnelle Rinnen.
+- [Einzelbild: Orelth-Faltbrust-Brutträger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA45_orelth_faltbrust_bruttraeger.webp)
+
+## KAV-FA46 · Namar-Schuttsohlen-Schrubber
+
+- **Gruppe:** bodennaher mineralischer Weichkörper-Analog
+- **Lebensraum:** Boden; feuchte frostgeschützte Steinsäume abseits des aktiven Abbaus an den Namar-Basaltterrassen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** An bemoosten Quellbrocken häufig, im trockenen Schutt fehlend
+- **Größe und Nische:** 16–25 cm lang
+- **Körperbau und Fortbewegung:** Der schwarzviolette Rücken steigt wie ein einzelner diagonaler Grat über einem breiten weichen smaragdgrünen Kriechfuß. Zwei einzelne cremefarbene Stirnfühler weisen nach unten; darunter sitzt eine orange, gefaltete Raspellippe. Keine Panzerbögen oder Beine.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet dünne Organismenschichten ab, ohne tiefe Krusten zu zerbrechen. Bei Abkühlung bleibt er in wasserführenden Fugen.
+- [Einzelbild: Namar-Schuttsohlen-Schrubber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA46_namar_schuttsohlen_schrubber.webp)
+
+
+## KAV-FA47 · Kelvras-Schieferbackenstelzer
+
+- **Gruppe:** räuberisches amphibienähnliches Quellufertier
+- **Lebensraum:** Gebirge, Süßwasser, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an tieferen warmen Quellrinnen mit Beutefischen
+- **Größe und Nische:** 2,1–2,8 m Rumpf; 1,4–1,8 m stehend über Substrat
+- **Körperbau und Fortbewegung:** Vier lange, abgewinkelte Stützbeine heben den schmalen Körper vom Wasser ab. Ein flacher Kopf hängt an einem beweglichen Hals; paarige, weichere Backenlappen öffnen das Maul quer zur Strömung.
+- **Nahrung, ökologische Rolle und Grenze:** Stelzt bei niedriger Strömung über flache Becken und greift vorbeischwimmende Tiere mit einem seitlichen Ruck. Feuchte Haut macht die Art außerhalb der heißen Quelltäler frostempfindlich.
+- [Einzelbild: Kelvras-Schieferbackenstelzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA47_kelvras_schieferbackenstelzer.webp)
+
+## KAV-FA48 · Serrix-Reifkneter
+
+- **Gruppe:** kleiner felltragender Knollenfresser; Nageranalog
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig an geschützten Kälteinseln nahe warmer Spalten
+- **Größe und Nische:** 18–26 cm Körperlänge, kurzer gefiederter Tastschweif
+- **Körperbau und Fortbewegung:** Zwei kräftige vordere Schaufelfüße und zwei schmalere Kletterfüße, weißer Deckflor und eine dunkelviolette Schnauzenmaske. Die beiden vorderen Schneidleisten sind flach und seitlich versetzt.
+- **Nahrung, ökologische Rolle und Grenze:** Gräbt kleine Überwinterungsknollen aus, trägt sie in eine warme Spalte und verliert unterwegs Teile davon. Die Finger bleiben fast kahl, um vereiste Fugen zu ertasten.
+- [Einzelbild: Serrix-Reifkneter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA48_serrix_reifkneter.webp)
+
+## KAV-FA49 · Namar-Rostkielkletterer
+
+- **Gruppe:** vogelähnlicher Felskletterer mit kurzem Flug
+- **Lebensraum:** Luft, Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an windgeschützten warmen Basaltbändern, kaum außerhalb
+- **Größe und Nische:** 38–52 cm Rumpf; 65–100 cm Spannweite an geschützten Basaltflanken
+- **Körperbau und Fortbewegung:** Gedrungener blaugrauer Körper, helle Maske und kurze Flügel mit rostrotem Vorderkiel. Zwei kräftige Hakenfüße und steife helle Schwanzfedern stützen ihn am Fels; der breite Schnabel endet in zwei kurzen Meißelkanten.
+- **Nahrung, ökologische Rolle und Grenze:** Klettert an warmen Basaltbändern und löst Kleintiere aus Fugen. Kurze Flüge verbinden die Bänder; bei sehr starkem Wind bleibt das Tier am Fels.
+- [Einzelbild: Namar-Rostkielkletterer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA49_namar_rostkielkletterer.webp)
+
+## KAV-FA50 · Orelth-Kieselbrillenwender
+
+- **Gruppe:** fischähnlicher Flachwasser-Weidegänger
+- **Lebensraum:** Süßwasser, Höhle
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in Kiesbänken mit schwacher Strömung
+- **Größe und Nische:** 45–70 cm Gesamtlänge, gut durchlüftete kalte Rinne
+- **Körperbau und Fortbewegung:** Zwei flache, deutlich getrennte Stützflossen sitzen weit vorne. Eine versetzte senkrechte Schwanzfläche treibt den Körper an; paarige runde, matte Kissen rahmen die Augen und schützen sie zwischen Steinen.
+- **Nahrung, ökologische Rolle und Grenze:** Drückt sich seitlich gegen einen Stein und streift mit der unteren breiten Mundlippe Aufwuchs ab. Empfindlich gegen dauerhaft sauerstoffarmes stehendes Wasser.
+- [Einzelbild: Orelth-Kieselbrillenwender](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA50_orelth_kieselbrillenwender.webp)
+
+## KAV-FA51 · Rhekal-Tauklappenbrüter
+
+- **Gruppe:** höhlenlebendes gegliedertes Krebstieranalog
+- **Lebensraum:** Höhle, Süßwasser
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** nur in einzelnen feuchten Seitengängen mit ruhigem Grundwasser
+- **Größe und Nische:** 42–58 cm breit, Felswände an der Kante eines unterirdischen Fließgewässers
+- **Körperbau und Fortbewegung:** Acht schlanke, an den Seiten aufwärts knickende Hakenbeine heben einen blassen segmentierten Körper an. Zwei einander zugewandte scharlachrote Bauchklappen schützen eine dunkle Brutrinne; drei dunkle Sinnesfelder liegen vorne.
+- **Nahrung, ökologische Rolle und Grenze:** Trägt die Brut bei schwankendem Pegel in einen belüfteten Spalt. Nach Schlupf sammeln die Jungtiere feinen Aufwuchs am geschützten Wasserrand.
+- [Einzelbild: Rhekal-Tauklappenbrüter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA51_rhekal_tauklappenbrueter.webp)
+
+
+## KAV-FA52 · Kelvras-Sattelschlund
+
+- **Gruppe:** Amphibienähnliche Großjäger
+- **Lebensraum:** Gebirge, Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an großen warmen Quellstaffeln
+- **Größe und Nische:** 4,7–6,2 m Körperlänge, Quellbecken mit breiten mineralischen Uferbänken
+- **Körperbau und Fortbewegung:** Breites tonfarbenes Tier mit vier kurzen, kräftigen Stützbeinen und breiten violettgrauen Pads. Sattelförmiger tiefer blassblauer Kopf mit vier kleinen Augen auf zwei getrennten Seitenhöckern. Halbkreisförmige untere Fangkante und seitlich gestreckter, außen breit endender Ruderschwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Wilder Quellräuber, der an zusammenhängende warme Wasserkorridore gebunden bleibt. Frieren die Übergänge zu, zieht er sich an die stärksten Quellaustritte zurück.
+- [Einzelbild: Kelvras-Sattelschlund](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA52_sattelschlund.webp)
+
+## KAV-FA53 · Serrix-Bastkapuzen-Weider
+
+- **Gruppe:** Säugetierähnliche Felsweider
+- **Lebensraum:** Gebirge, Polargebiet
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an warmen geschützten Halden
+- **Größe und Nische:** 24–43 cm, windgeschützte Rinnen mit Flechtenbelag
+- **Körperbau und Fortbewegung:** Quer gefaltetes zimtbraunes Wollkleid; eine kurzhaarige indigoblaue Gesichtsplatte mit gelben Seitenaugen bleibt sichtbar. Vier getrennte hellgraue Ballenfüße und eine schmale seitliche Doppellippe statt Schnauze. Die Statur ist länglich und niedrig, nicht kugelig.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet schichtweise Flechtenbewuchs ab. Seine Wärmezonen bilden Inseln; bei harten Kälteeinbrüchen quert er keine offenen Hänge.
+- [Einzelbild: Serrix-Bastkapuzen-Weider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA53_bastkapuzen_weider.webp)
+
+## KAV-FA54 · Namar-Schulterwimpel
+
+- **Gruppe:** Vogelähnliche Klippenflieger
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt zwischen benachbarten warmen Hangnischen
+- **Größe und Nische:** 1,5–1,95 m Flügelspannweite, Basaltkanten mit örtlichem Aufwind
+- **Körperbau und Fortbewegung:** Kompakter dunkler Oberkörper, je ein langer breiter grauer Flügel mit zinnoberroter Schulterfahne und violetten Endfedern. Unter einem kleinen Keilkopf mit zwei weiß umrandeten Augen sitzt ein kurzer senkrechter Pickkamm. Zwei dunkle ausgestreckte Füße und kurzer zweigabeliger Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Pflückt kleine Flieger über warmem Gestein. In kalter Luft bleibt er nur kurz; die erreichbaren Nischen bestimmen seine Verbreitung.
+- [Einzelbild: Namar-Schulterwimpel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA54_schulterwimpel.webp)
+
+## KAV-FA55 · Orelth-Milchglaszungenlot
+
+- **Gruppe:** Fischähnliche Höhlenwasserweider
+- **Lebensraum:** Süßwasser, Höhle
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** lokal regelmäßig in klaren geothermisch beeinflussten Gewässern
+- **Größe und Nische:** 47–83 cm, temperierte unterirdische Becken
+- **Körperbau und Fortbewegung:** Ovaler dunkelvioletter Rumpf; vor dem Kopf ragt eine flache, milchweiße quer gerillte Weideplatte hervor. Zwei graublaue Augen oberhalb der Platte und ein Schirm aus langen durchsichtigen Flossenstrahlen rings um den hinteren Rumpf.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt weichen Aufwuchs an Felsflanken, kann aber auch im Freiwasser stehen. Seine schmalen Flossenstrahlen werden bei rascher Strömung eingeklappt.
+- [Einzelbild: Orelth-Milchglaszungenlot](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA55_milchglaszungenlot.webp)
+
+## KAV-FA56 · Rhekal-Fugengarn-Schieber
+
+- **Gruppe:** Krebstierähnliche Höhlenbewohner
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** kleinräumige Sichtungen auf feuchtem Travertin
+- **Größe und Nische:** 10–18 cm, dauerhaft feuchte Platten ohne schnellen Überlauf
+- **Körperbau und Fortbewegung:** Schiefergrauer flacher Körper mit drei getrennten orangefarbenen Rückenbändern und sechs kurzen knickbaren Beinen. Zwei Fühlerfäden ragen seitlich vor zwei dunkle kleine Augen. Die flache zweigeteilte Mundmulde bleibt vom Untergrund leicht abgehoben.
+- **Nahrung, ökologische Rolle und Grenze:** Siebt abgestorbene Fasern zwischen feuchten Steinkanten. Steigt bei Überlauf aus der Rinne in trockene Seitennischen.
+- [Einzelbild: Rhekal-Fugengarn-Schieber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA56_fugengarn_schieber.webp)
+
+
+## KAV-FA57 · Kelvras-Spaltkeilräuber
+
+- **Gruppe:** Reptilien-Analoga; Raubtier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger in zusammenhängenden warmen Schluchten
+- **Größe und Nische:** 2,9–3,6 m; tragfähige Felssimse an warmen Quellbrüchen
+- **Körperbau und Fortbewegung:** Vier schwere kurze Beine mit rostfarbenen Sohlen tragen einen breiten rauchgrauen Rumpf mit kräftigen Querfalten. Ein kurz angesetzter Kopf fällt nach vorn zum dunklen Schlitzmaul ab; der Schwanz bleibt breit und stumpf.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt kleinere Simsbewohner auf warmem Fels, wechselt aber nur kurz über kalte Zwischenräume.
+- [Einzelbild: Kelvras-Spaltkeilräuber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA57_spaltkeilraeuber.webp)
+
+## KAV-FA58 · Serrix-Russohr
+
+- **Gruppe:** Säugetier-Analoga; Kleintier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in warmen Gesteinsrinnen, nicht auf offenem Eis
+- **Größe und Nische:** 16–24 cm; Kanten geothermisch gewärmter Felstaschen
+- **Körperbau und Fortbewegung:** Dichtes rotbraunes Unterfell, dunkle löffelförmige Ohren und zwei helle Schnurrbänder über der kleinen runden Nase. Vorder- und Hinterfüße sind gleich breit und haben flache Sohlen.
+- **Nahrung, ökologische Rolle und Grenze:** Verzehrt Samen im warmen Schutt und sucht bei Wind schnell Fugen auf. Die langen Ohren bleiben beim Ducken dicht am Kopf.
+- [Einzelbild: Serrix-Russohr](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA58_russohr.webp)
+
+## KAV-FA59 · Namar-Rostgratsegler
+
+- **Gruppe:** Vogel-Analoga
+- **Lebensraum:** Gebirge, Luft
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich über geothermischen Tälern in ruhiger Luft
+- **Größe und Nische:** 1,5–1,9 m Spannweite; kurze Gleitbahnen in warmen Aufwinden
+- **Körperbau und Fortbewegung:** Zwei breite kohlegraue Flügel tragen einen rostgelben gerundeten Außenbogen. Der helle Kopf sitzt vor einem dunklen, abgeflachten Schnabel; der Schwanz bleibt breit und niedrig.
+- **Nahrung, ökologische Rolle und Grenze:** Wechselt zwischen geschützten Felssimsen im Gleitflug. Längere Flüge in kalter Höhenluft meidet er.
+- [Einzelbild: Namar-Rostgratsegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA59_rostgratsegler.webp)
+
+## KAV-FA60 · Orelth-Stirnfenster
+
+- **Gruppe:** Fisch-Analoga
+- **Lebensraum:** Süßwasser, Höhle
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** In wenigen dauerhaft offenen Becken regelmäßig
+- **Größe und Nische:** 35–53 cm; flüssiges Quellwasser im geschützten Orelth-Becken
+- **Körperbau und Fortbewegung:** Ein niedriger hellvioletter Fisch mit deutlich erhöhtem grünlich transparentem Stirnpolster vor zwei kleinen seitlichen Augen. Die paarigen Flossen stehen tief; der Schwanz endet in einer ovalen Flosse.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet ruhigen mineralischen Aufwuchs ab. Es wandert nicht durch gefrorene oder nur zeitweise offene Verbindungsrinnen.
+- [Einzelbild: Orelth-Stirnfenster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA60_stirnfenster.webp)
+
+## KAV-FA61 · Rhekal-Sohlenzange
+
+- **Gruppe:** Krebstier-Analoga
+- **Lebensraum:** Höhle, Süßwasser
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Selten einzeln an warmen Tropfkanten des Tiefenbogens
+- **Größe und Nische:** 19–28 cm; niedrig überströmte Felskanten am warmen Tiefenwasser
+- **Körperbau und Fortbewegung:** Ein flacher maulbeerfarbener Rumpf mit breitem, stumpfem V am Vorderrand; sechs kurze Beine und zwei große gegensätzlich geneigte, flache Greifer. Augen sitzen getrennt am V.
+- **Nahrung, ökologische Rolle und Grenze:** Siebt beim Weiterklettern feine Pflanzenreste aus den Kluftkanten. Unter stehendem Wasser fällt der Nachschub aus.
+- [Einzelbild: Rhekal-Sohlenzange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Fauna/KAV-FA61_sohlenzange.webp)

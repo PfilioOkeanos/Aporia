@@ -205,3 +205,339 @@ Arbeitsmodell: etwa −75 °C, 0,12 bar, CO₂-reiche Hülle. Flüssige tiefe Sa
 - **Körperbau und Wuchs:** Eine dicke zweilappige hellbraune Polsterbasis liegt quer über der Rippe. Hangabwärts öffnet sich eine einzige kurze, offene gelbliche Ablasslippe mit dünner feucht glänzender Innenrinne.
 - **Ökologische Rolle und Grenze:** Die Rinne lenkt Mischwasser an einer dünnen Symbiontenschicht vorbei. Einseitig trockene Krustenrippen tragen keine neue Kolonie.
 - [Einzelbild: Mineralkehle-Ablasssaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL27_mineralkehle_ablasssaum.webp)
+
+
+## TAL-FL28 · Zinnkeim-Spreizlade
+
+- **Gruppe:** Kristallbildende Brutkolonien
+- **Lebensraum:** Höhle, seitlich sickernde Erzfugen im alten Tiefengestein
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Stellenweise dicht an langlebigen Sickerfugen; kaum an neu entstandenen Rissen.
+- **Größe und Nische:** Wächst entlang benetzter Metalladern ohne Sonnenlicht.
+- **Körperbau und Wuchs:** Rostrotes organisches Haftband mit drei geteilten graugrünen Brutzungen, die nach vorn aufklappen. In jeder sitzt ein mattgelbes Keimstück auf einem kurzen weichen Gewebestiel. Nur außen krusten kleine stumpfe Mineralkörner an.
+- **Ökologische Rolle und Grenze:** Gibt bei stärkerer Solezufuhr sichtbare Keimstücke ab; Licht spielt bei ihrem Wachstum keine Rolle.
+- [Einzelbild: Zinnkeim-Spreizlade](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL28_zinnkeim_spreizlade.webp)
+
+## TAL-FL29 · Sohlflut-Samtleiter
+
+- **Gruppe:** Chemosymbiotische Filamentgeflechte
+- **Lebensraum:** Höhle, flache Ränder unterirdischer Salzbecken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an überströmten flachen Kanten, fehlt am trockenen Ufer.
+- **Größe und Nische:** Nutzt kurze Überläufe dünner Sole über eine feste Steinschwelle.
+- **Körperbau und Wuchs:** Ein flach festgewachsenes petrolblaues Faserband steigt in drei schiefen Bögen über den Boden. Durch die offenen Bögen strömt Wasser; an jedem Oberrand steht ein kurzer gelber Samtpelz, der sich bei Nässe anlegt.
+- **Ökologische Rolle und Grenze:** Verlangsamt den flachen Solefilm und hält lose mikrobielle Fracht an den Samträndern fest.
+- [Einzelbild: Sohlflut-Samtleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL29_sohlflut_samtleiter.webp)
+
+## TAL-FL30 · Kupferriss-Kapselknopf
+
+- **Gruppe:** Sporenbildende Mineralzersetzer
+- **Lebensraum:** Höhle, feuchte Sackkammern an erschöpften Erzadern
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur an wenigen vergleichbaren Rissen beprobt; Häufigkeit darüber hinaus offen.
+- **Größe und Nische:** Wächst auf altem organischem Film in benetzten Erzklüften.
+- **Körperbau und Wuchs:** Eine dünne purpurne Gewebeplatte haftet bündig an einem zerfurchten Stein. Aus der Mitte steht ein einziger, unregelmäßig achteckiger kupferfarbener Fruchtkörper auf einem kurzen breiten Fuß. Unter drei flachen Randschlitzen sitzen rosafarbene Sporenpolster.
+- **Ökologische Rolle und Grenze:** Schließt die Sporenschlitze bei abruptem Strom und öffnet sie bei stetiger Benetzung.
+- [Einzelbild: Kupferriss-Kapselknopf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL30_kupferriss_kapselknopf.webp)
+
+## TAL-FL31 · Tiefennischen-Bürstenlot
+
+- **Gruppe:** Festwachsende chemosynthetische Kolonien
+- **Lebensraum:** Höhle, untergetauchte Nischen warmer Bruchzonen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an kühlen Seitenwänden aktiver Mischzonen, nicht am heißen Austritt.
+- **Größe und Nische:** Besetzt schmale Spalten, in die frische Sole von unten nachdrückt.
+- **Körperbau und Wuchs:** Ein kräftiger weißer Haftsaum zieht sich senkrecht an der Wand entlang. Zwei biegsame, tiefblaue Ranken treten getrennt aus dem Saum aus und tragen an ihren freien Enden waagerechte Bürsten aus je mehreren dicken orangefarbenen Lamellen.
+- **Ökologische Rolle und Grenze:** Hält Biofilm aus dem Rückstrom zurück. Die Lamellen legen sich um, wenn der Salzstrom umschlägt.
+- [Einzelbild: Tiefennischen-Bürstenlot](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL31_tiefennischen_buerstenlot.webp)
+
+## TAL-FL32 · Kalkflöz-Doppelrohr
+
+- **Gruppe:** Porenbildende Soleaufwüchse
+- **Lebensraum:** Höhle, unterirdische Salzreservoire mit mineralischem Mischwasser
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Stellenweise dicht in intakten Becken; fehlt nach langanhaltender Trübung.
+- **Größe und Nische:** Wächst in flacher Sole über tiefem, chemisch aktivem Kalkgestein.
+- **Körperbau und Wuchs:** Eine dunkelbraune seitlich aufliegende Gewebesohle trägt zwei deutlich getrennte, ungleich lange steife Röhren. Die größere ist weiß mit violetten ausgefransten Rändern und zur Seite geneigt. Die kleinere bleibt niedrig und hat innen grüne, quer gestaffelte Durchflusslamellen.
+- **Ökologische Rolle und Grenze:** Bietet Mikroben geschützte Reaktionsflächen. Die längere Röhre führt Sole ab, nachdem sie über die niedrigen Lamellen eingeströmt ist.
+- [Einzelbild: Kalkflöz-Doppelrohr](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL32_kalkfloez_doppelrohr.webp)
+
+
+## TAL-FL33 · Sinterkelch mit Seitenfächer
+
+- **Gruppe:** Chemosynthetische Brutkolonien
+- **Lebensraum:** Höhle, seitlich sickernde Eisenklüfte
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig an mäßig warmen Sickerkanten.
+- **Größe und Nische:** Wuchshöhe 17–24 cm; lichtlose Kluft mit dauerhaftem Mineralfilm.
+- **Körperbau und Wuchs:** Ein gekrümmter roter Haftstiel trägt einen seitlich offenen violetten Brutkelch. Ein einzelner breiter, gelber Rippenfächer schützt die körnige Keimfläche vor dem direkten Solestrom.
+- **Ökologische Rolle und Grenze:** Blütenähnliches Brutorgan, keine echte Blüte und keine Photosynthese.
+- [Einzelbild: Sinterkelch mit Seitenfächer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL33_sinterkelch_mit_seitenfaecher.webp)
+
+## TAL-FL34 · Trennmark-Wulstband
+
+- **Gruppe:** Chemosymbiotische Soleaufwüchse
+- **Lebensraum:** Höhle, Übergang zweier langsam durchsickerter Mineralschichten
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** In geeigneten Übergängen vereinzelt; trockenfallende Kontaktzonen bleiben leer.
+- **Größe und Nische:** Wuchsbreite 24–42 cm; wächst nur entlang benetzter Schichtgrenzen.
+- **Körperbau und Wuchs:** Ein dicker cremefarbener Gürtel umwächst eine freie Felsstufe, mit einer einzigen diagonal geöffneten Naht voller weichem hellblauem Mark und kleinen schwarzen Einlassporen.
+- **Ökologische Rolle und Grenze:** Das poröse Mark wäre als austauschbare Filterauflage denkbar; Nutzung nicht belegt.
+- [Einzelbild: Trennmark-Wulstband](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL34_trennmark_wulstband.webp)
+
+## TAL-FL35 · Solefächer mit Hängekeimen
+
+- **Gruppe:** Kristallbildende Brutkolonien
+- **Lebensraum:** Höhle, ruhige Randkammern von Salzreservoiren
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig unter flach überströmten Kanten.
+- **Größe und Nische:** Wuchsbreite 25–38 cm; Sole füllt die Kammer vollständig.
+- **Körperbau und Wuchs:** Zwei dunkelrote Knorpelbögen tragen einen durchgehenden blauschwarzen flachen Fächer. Vier bernsteinfarbene Brutkörper hängen an je einem kurzen sichtbaren Gewebefaden unter dem Außenrand.
+- **Ökologische Rolle und Grenze:** Die Keime lösen sich erst im reifen Zustand und sinken in benachbarte Randkammern.
+- [Einzelbild: Solefächer mit Hängekeimen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL35_solefaecher_mit_haengekeimen.webp)
+
+## TAL-FL36 · Faltkohle-Risskragen
+
+- **Gruppe:** Mineralverarbeitende Krustenorganismen
+- **Lebensraum:** Höhle, Boden, mineralreiche Sedimentschichten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an schwach sickernden Sedimentrissen.
+- **Größe und Nische:** Wuchsbreite 9–16 cm; im flachen Flüssigkeitsfilm, nicht auf offenem Eis.
+- **Körperbau und Wuchs:** Fächerartig versetzte, breite olivgraue Faltplatten ragen nur auf einer Seite aus einer matten schwarzen Bodennaht. Die Unterseite ist cremefarben und porig.
+- **Ökologische Rolle und Grenze:** Bindet feinsten mineralischen Abrieb und bildet feste Trittflächen für Kleinstfauna.
+- [Einzelbild: Faltkohle-Risskragen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL36_faltkohle_risskragen.webp)
+
+## TAL-FL37 · Doppellappen-Sporenwaage
+
+- **Gruppe:** Sporenbildende Mineralzersetzer
+- **Lebensraum:** Höhle, feuchte Krustenreste hinter hydrothermalen Bruchzonen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** An geeigneten alten Krusten prüfbar; Verbreitung unklar.
+- **Größe und Nische:** Wuchshöhe 8–13 cm; an nassen, schwach durchströmten Wandvorsprüngen.
+- **Körperbau und Wuchs:** Ein fest verwachsener weißer Sockel trägt eine tiefrote Querspange mit zwei ungleichen weichen Tragflächen. Ein violetter Sporenstaubsaum sitzt nur an der Unterseite der größeren Fläche.
+- **Ökologische Rolle und Grenze:** Besiedelt abgestorbene Aufwüchse und gibt gebundene Stoffe an den Flüssigkeitsfilm zurück.
+- [Einzelbild: Doppellappen-Sporenwaage](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL37_doppellappen_sporenwaage.webp)
+
+
+## TAL-FL38 · Sickerfirst-Karmesinfalter
+
+- **Gruppe:** Blütenähnliche chemosynthetische Flora
+- **Lebensraum:** Höhle · Stabile feuchte Eisenflöze
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an Sickerfirsten mit kontinuierlicher Mineralzufuhr.
+- **Größe und Nische:** 35–52 cm maximale Ausladung; der Verbund wächst aus dunkler Felsdecke in den feuchten Höhlenraum.
+- **Körperbau und Wuchs:** Ein kräftiger weißer Haftsteg trägt zwei lange violette Stängel, an deren Enden zwei seitwärts offene karminrote Kronen sitzen. Über den freien Enden liegen goldgelbe Körnerleisten als Ausbreitungsorgane. Zwei getrennte dunkelblaue Schutzblätter stützen die Basis.
+- **Ökologische Rolle und Grenze:** Die Kronen sind keine Photosyntheseorgane und sitzen nur dort, wo mineralführende Feuchtigkeit anhaltend austritt.
+- [Einzelbild: Sickerfirst-Karmesinfalter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL38_sickerfirst_karmesinfalter.webp)
+
+## TAL-FL39 · Aderwacht-Korkknöpfe
+
+- **Gruppe:** Speicherflora · möglicher Nutzorganismus für Trennlagen
+- **Lebensraum:** Höhle, Boden · Trocknere Solekammerbänke knapp oberhalb der Wasserlinie
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig als kleine Gruppen an seitlich sickernden Kontaktflächen.
+- **Größe und Nische:** 42–68 cm Hochwuchs; zieht verdünnte Minerallösung aus der Felskante.
+- **Körperbau und Wuchs:** Ein aufrechter dreikantiger rauer türkisgrauer Trieb trägt flach geschwungene kleine violette Sammelblätter. Runde aprikosenfarbene Speicherkörper sitzen außen über sichtbare kurze Stiele auf mehreren Höhen. An einem offenen Speicher ist das schwarze gerippte Innenmark sichtbar.
+- **Ökologische Rolle und Grenze:** Die trockene, federnde Hülle könnte als biologisches Trennmaterial geprüft werden. Keine bestehende Kultivierung festgelegt.
+- [Einzelbild: Aderwacht-Korkknöpfe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL39_aderwacht_korkknoepfe.webp)
+
+## TAL-FL40 · Rostflöz-Kreidezungen
+
+- **Gruppe:** Flechtenähnlicher Kontaktschichtbewuchs
+- **Lebensraum:** Höhle · Grenzfläche zwischen alter Eisenader und feuchtem Salzstein
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an langfristig stabilen Grenzflächen.
+- **Größe und Nische:** 18–29 cm Breite; die feuchten Unterseiten halten einen dünnen Mineralfilm zurück.
+- **Körperbau und Wuchs:** Ein flacher mineralroter Haftfuß trägt drei breite zu unterschiedlichen Seiten wachsende weiße Blätter, die außen sehr fein gerieft sind. An jeder Blattspitze sitzt eine intensiv grüne punktierte Kuppe, die bewusst vom Gestein abgesetzt bleibt.
+- **Ökologische Rolle und Grenze:** Die Art löst sich bei starken Pegelwechseln; nur an schmalen Saumflächen tragfähig.
+- [Einzelbild: Rostflöz-Kreidezungen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL40_rostfloez_kreidezungen.webp)
+
+## TAL-FL41 · Solefuge-Spindelreigen
+
+- **Gruppe:** Untergetauchte chemotrophe Filamentflora
+- **Lebensraum:** Höhle · Strömungsrand eines unterirdischen Salzreservoirs
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal an ruhig überströmten schrägen Salzterrassen.
+- **Größe und Nische:** 31–47 cm maximale Höhe; nutzt Stoffgefälle knapp oberhalb des Solebodens.
+- **Körperbau und Wuchs:** Ein dunkler sternförmig verzweigter Bodenanker trägt mehrere senkrechte, einzeln gestielte rote Faserspindeln. Die leichten Spindeln biegen sich alle in dieselbe Richtung, ihre grauen Endfäden bleiben frei voneinander.
+- **Ökologische Rolle und Grenze:** Verschiedene Porenschichten halten nach Druckwechseln kurzzeitig Flüssigkeit; keine schwimmenden Zellkugeln.
+- [Einzelbild: Solefuge-Spindelreigen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL41_solefuge_spindelreigen.webp)
+
+## TAL-FL42 · Sintergrat-Gelbporenpilz
+
+- **Gruppe:** Pilzähnlicher Zersetzer mineralischer Biofilme
+- **Lebensraum:** Höhle · Poröse Sinterstufen am Rand einer Bruchzone
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; am selben Ort nur bei gleichmäßiger Nässe wiederzufinden.
+- **Größe und Nische:** 16–25 cm breite gezackte Fruchtfläche; verwertet abgestorbene Biofilme im feuchten Salzsinter.
+- **Körperbau und Wuchs:** Ein flacher, verwachsener bleigrauer Verband ragt als niedrige geriffelte Platte seitlich aus einer dunklen Sinterwand. Der freie Rand ist in ungleiche Lappen gegliedert, an deren Unterseiten die tiefen gelben Poren sichtbar sind. Eine dunkle faserige Haftzone verbindet ihn mit dem Altgewebe.
+- **Ökologische Rolle und Grenze:** Die Platte sitzt fest auf Altgewebe; kein Organbestandteil eines Lithonetzwerks.
+- [Einzelbild: Sintergrat-Gelbporenpilz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL42_sintergrat_gelbporenpilz_hoehlenform.webp)
+
+
+## TAL-FL43 · Eisenriss-Achatkrone
+
+- **Gruppe:** Kristallbildende Chemosynthese-Kolonie
+- **Lebensraum:** Höhle, seitlich sickernde Eisenfugen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelte kleine Kolonien entlang beständiger Sickerfugen.
+- **Größe und Nische:** 24–46 cm Höhe | seitlicher Solezufluss an tiefen Eisenwänden.
+- **Körperbau und Wuchs:** Aus einem einzigen roten Haftstiel wächst ein senkrechter Halbkranz aus breiten türkisfarbenen Achatschalen. Junge rote Austauschpolster liegen in den offenen Schalenfugen.
+- **Ökologische Rolle und Grenze:** Nutzt Stoffgefälle der Sickerlösung. Die getrennten Schalen halten Strömungskanäle frei. Kein Wachstum in trockenen Rissen.
+- [Einzelbild: Eisenriss-Achatkrone](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL43_eisenriss_achatkrone.webp)
+
+## TAL-FL44 · Solegrat-Markschlüssel
+
+- **Gruppe:** Chemosynthese-Speicherflor; möglicher Nutzstoffträger
+- **Lebensraum:** Höhle, tiefe Salzreservoire
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an dauerhaft benetzten Reservoirsätteln.
+- **Größe und Nische:** 13–27 cm Breite | niedrige benetzte Stege über ruhiger Sole.
+- **Körperbau und Wuchs:** Eine flache purpurne Grundachse bildet kurze gegabelte Ausläufer. An ihren Enden sitzen eckige bernsteinfarbene Markkapseln mit dunklen Filterporen. Ein offener Keimabschnitt enthält cremefarbene, fest angeheftete Keimkerne.
+- **Ökologische Rolle und Grenze:** Die Kapseln speichern Nährstoffe aus Vliesfiltern am Fuss; freigelegte Keimkerne werden von kleinen Weidern verschleppt. Eine Nutzbarkeit des Marks ist nicht belegt.
+- [Einzelbild: Solegrat-Markschlüssel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL44_solegrat_markschluessel.webp)
+
+## TAL-FL45 · Tiefenstufe-Bleihaarfilz
+
+- **Gruppe:** Flechtenähnlicher porenbewohnender Mineralverbund
+- **Lebensraum:** Höhle, feuchte Sinterstufen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig in schmalen Bändern an benetzten Stufenkanten.
+- **Größe und Nische:** 9–19 cm Durchmesser | rauer mineralischer Stufenrand.
+- **Körperbau und Wuchs:** Flache zackige silbergraue Platte mit einzeln abgesetzten, nach unten gebogenen violetten Filzstreifen. Tiefdunkle Verankerungsfäden treten aus dem Rand in Poren des Sinters.
+- **Ökologische Rolle und Grenze:** Der Filz verweilt im dünnen Flüssigkeitsfilm, ohne die gesamte Stufe zu überziehen. Trockene Kanten unterbrechen die Ausbreitung.
+- [Einzelbild: Tiefenstufe-Bleihaarfilz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL45_tiefenstufe_bleihaarfilz.webp)
+
+## TAL-FL46 · Kammerfirst-Sattelschorf
+
+- **Gruppe:** Pilzähnlicher mineralgestützter Zersetzer
+- **Lebensraum:** Höhle, feuchte hohe Kammerwände
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur wenige Vorkommen bestätigt.
+- **Größe und Nische:** 11–22 cm Breite | Kondenswasserstreifen unter einer Kammerdecke.
+- **Körperbau und Wuchs:** Ein braunroter Sattel sitzt mit einem breiten Stiel über Kopf an der Wand. Die beiden parallelen Ränder hängen nach unten und tragen je eine auffällig weiße, kariös wirkende Porenfläche.
+- **Ökologische Rolle und Grenze:** Zersetzt dünne organische Ablagerungen in der Kondensrinne. Hohe Staubfracht setzt die Poren zu.
+- [Einzelbild: Kammerfirst-Sattelschorf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL46_kammerfirst_sattelschorf.webp)
+
+## TAL-FL47 · Bruchsole-Glimmfenster
+
+- **Gruppe:** Chemosynthese-Kolonienflor
+- **Lebensraum:** Höhle, tiefe Salzreservoire
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an seichten Flüssigkeits-Gestein-Grenzen.
+- **Größe und Nische:** 16–29 cm Länge | flach überströmte Solefugen.
+- **Körperbau und Wuchs:** Drei lilafarbene Haftstiele tragen eine senkrechte honigorange Membran aus zwei übereinanderliegenden abgerundeten Lappen. Graue Adern verzweigen sich im Gewebe; der untere Rand trägt eine feine rote Wachstumsnaht.
+- **Ökologische Rolle und Grenze:** Die Membran hält einen langsamen Stoffaustausch zwischen Nährstofffilm und freier Sole. Sediment setzt zuerst den Spalt zwischen den Haftstielen zu; bei zu starker Strömung reißt die Membran.
+- [Einzelbild: Bruchsole-Glimmfenster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL47_bruchsole_glimmfenster.webp)
+
+
+## TAL-FL48 · Erzfalte-Kupferspange
+
+- **Gruppe:** Chemotropher Sessilflor
+- **Lebensraum:** Höhle; eisenreiche Sickerwände
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Gruppenweise auf aktiven Sickerbahnen
+- **Größe und Nische:** 0,30–0,70 m Einzelkolonie
+- **Körperbau und Wuchs:** Zwei breite rote Riffelblätter sind wie Arme einer Spange am selben schmalen Basiswulst befestigt. Die konkaven Flächen tragen breite türkise Sinteradern.
+- **Ökologische Rolle und Grenze:** Wächst entlang chemischer Mischgradienten im feuchten Wandfilm. Ohne Wasserfluss schließen sich die Platten und die Besiedlung andernorts nimmt ab.
+- [Einzelbild: Erzfalte-Kupferspange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL48_erzfalte_kupferspange.webp)
+
+## TAL-FL49 · Solenische-Granatklammer
+
+- **Gruppe:** Chemosymbiontischer Speicherflor; möglicher Nutzorganismus
+- **Lebensraum:** Höhle; ruhige flüssige Salzreservoire
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an beständigen Solezuflüssen
+- **Größe und Nische:** 0,30–0,62 m Kolonie, Speicherknöpfe 3–6 cm
+- **Körperbau und Wuchs:** Drei abschnittsweise stirnseitig verbundene dunkle Wülste liegen halbkreisförmig auf dem Solegrund. Auf der Außenkante sitzen magentarote Speicherknöpfe mit sichtbaren kurzen Stielen.
+- **Ökologische Rolle und Grenze:** Erhält Reserven an einem chemischen Stoffgradienten. Eine Materialnutzung der Speicherknöpfe ist denkbar, eine Kultivierung nicht festgelegt.
+- [Einzelbild: Solenische-Granatklammer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL49_solenische_granatklammer.webp)
+
+## TAL-FL50 · Tiefenfirst-Plisseesattel
+
+- **Gruppe:** Chemosymbiontischer Deckenflor
+- **Lebensraum:** Höhle; feuchter First über flüssiger Sole
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur einzelne kartierte Deckenbestände
+- **Größe und Nische:** 0,25–0,55 m Breite
+- **Körperbau und Wuchs:** Ein breiter Wulst haftet am Gesteinsfirst. Darunter hängen zwei seitliche Felder fein gefalteter milchweißer Lamellen; ihre Ränder bilden einen einzelnen asymmetrischen Sattel.
+- **Ökologische Rolle und Grenze:** Bindet chemisch nutzbare Stoffe im Kondensatfilm. Meidet austrocknende Abschnitte und wird nicht auf der Oberfläche gefunden.
+- [Einzelbild: Tiefenfirst-Plisseesattel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL50_tiefenfirst_plisseesattel.webp)
+
+## TAL-FL51 · Sinterbach-Eckfenster
+
+- **Gruppe:** Chemotrophe Krustenkolonie
+- **Lebensraum:** Höhle, Boden; Rand feuchter Sinterbäche
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig als einzelne begrenzte Platten
+- **Größe und Nische:** 0,22–0,45 m breite Kolonie
+- **Körperbau und Wuchs:** Ein sechseckiger anthrazitfarbener Bodenüberzug schließt ein einziges großes salbeigrünes Fenster aus biegsamem transparentem Hautfilm ein. Darunter laufen drei orangebraune Rinnen auseinander.
+- **Ökologische Rolle und Grenze:** Wächst in dünnem Flüssigkeitsfilm, während die Rinnen Stoffe aus der umströmten Kante verteilen. Dicker Sinter überwächst alte Nester.
+- [Einzelbild: Sinterbach-Eckfenster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL51_sinterbach_eckfenster.webp)
+
+## TAL-FL52 · Quellbruch-Lotkelb
+
+- **Gruppe:** Chemosymbiontischer Röhrenflor
+- **Lebensraum:** Höhle; schmale Mischzonen unterirdischer Quellen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Kleine Bestände an wenigen stabilen Quellschlitzen
+- **Größe und Nische:** 0,55–1,15 m Höhe
+- **Körperbau und Wuchs:** Eine elfenbeinfarbene, senkrechte aufwärts verengte Röhre mit zwei seitlich versetzten kobaltblauen Siphonöffnungen sitzt auf einem breiten rauen Fuß. Keine Blattspreiten.
+- **Ökologische Rolle und Grenze:** Die wasserdurchströmte Röhre trägt chemisch produktive Partner. Abgeschnittene Zuflüsse lassen das weiche Röhrengewebe einknicken.
+- [Einzelbild: Quellbruch-Lotkelb](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL52_quellbruch_lotkelb.webp)
+
+
+## TAL-FL53 · Erzfirst-Lamellenfalz
+
+- **Gruppe:** Chemotropher Lamellenbildner
+- **Lebensraum:** Höhle
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an nassen eisenreichen Kammerfirsten
+- **Größe und Nische:** Wächst in abgeschirmten Tiefenkammern an benetzten Oberkanten.
+- **Körperbau und Wuchs:** 30–55 cm; rostbraunes Haftband, aus dem einzeln gedrehte weißviolette Lamellen wie gebogene Buchrücken nach unten ragen.
+- **Ökologische Rolle und Grenze:** Das Band wächst in Richtung des wiederkehrenden Sickerfilms; trockene Firstabschnitte bleiben frei.
+- [Einzelbild: Erzfirst-Lamellenfalz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL53_lamellenfalz.webp)
+
+## TAL-FL54 · Solenische-Perlmesskern
+
+- **Gruppe:** Mineralbiologisches Kapselanalog
+- **Lebensraum:** Höhle
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** örtlich häufig an ruhigen Solegrenzen
+- **Größe und Nische:** Wächst oberhalb der Wasserlinie an Wänden, die durch Sohle und Dunst feucht bleiben.
+- **Körperbau und Wuchs:** 25–45 cm; eine blauschwarze mineralische Nährleiste trägt kantige cremegrüne Kapseln an kurzen einzelnen kobaltblauen Stielen.
+- **Ökologische Rolle und Grenze:** Löst die Kapseln bei ansteigender Sole ab; sie setzen sich später an rauen Wandstellen fest.
+- [Einzelbild: Solenische-Perlmesskern](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL54_perlmesskern.webp)
+
+## TAL-FL55 · Sinterlauf-Raspelteller
+
+- **Gruppe:** Solebewohnendes Mattenanalog
+- **Lebensraum:** Höhle
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an dauerhaft kühlen flachen Solerinnen
+- **Größe und Nische:** Haftet vollständig unter Sole an ruhigen Sinterstufen.
+- **Körperbau und Wuchs:** 20–35 cm; dünner kupferfarbener Haftgrund trägt flach anliegende graugrüne Schüsselsegmente mit kurzen goldgelben Raspelrändern.
+- **Ökologische Rolle und Grenze:** Bremst Partikel entlang der flachen Ränder, ohne sich im oszillierenden Strom vom Gestein zu lösen.
+- [Einzelbild: Sinterlauf-Raspelteller](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL55_raspelteller.webp)
+
+## TAL-FL56 · Aderhang-Silbergriesel
+
+- **Gruppe:** Chemotropher Krustenbildner
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in benetzten Erzspalten
+- **Größe und Nische:** Kriecht als Kruste an wechselnd benetzten Erz- und Quarzflächen entlang.
+- **Körperbau und Wuchs:** 15–40 cm; eine durchgehende dunkelblau-graue Kruste mit feinen unregelmäßigen silberweißen Aderrändern und wenigen orangefarbenen Keimbändern.
+- **Ökologische Rolle und Grenze:** Setzt nur an mineralischen Übergängen an. Die Verzweigung ist natürliche Besiedlung, kein Teil eines Lithonetzwerks.
+- [Einzelbild: Aderhang-Silbergriesel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL56_silbergriesel.webp)
+
+## TAL-FL57 · Kammergrat-Fliederflocke
+
+- **Gruppe:** Mineralbiologisches Sporenpolster-Analog
+- **Lebensraum:** Höhle
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nachweise nur in wenigen ruhigen, dauerfeuchten Kammern
+- **Größe und Nische:** Wächst auf seitlichen Tropfkanten an abgekühltem Gestein.
+- **Körperbau und Wuchs:** 12–22 cm; dicht anliegendes lila Kurzvlies, daraus wachsen dunklere, flach gedrückte Sporenbüschel mit kreidefarbenen Enden.
+- **Ökologische Rolle und Grenze:** Das Vlies bindet Feuchtigkeit an Tropfkanten; ausgetrocknete Bereiche bleiben kahl.
+- [Einzelbild: Kammergrat-Fliederflocke](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Flora/TAL-FL57_fliederflocke.webp)

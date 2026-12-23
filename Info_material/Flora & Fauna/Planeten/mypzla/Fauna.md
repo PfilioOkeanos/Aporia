@@ -270,3 +270,339 @@ Vorhangkammflug
 - **Körperbau und Fortbewegung:** Ein aufrechter, wappenschildförmiger Leib trägt zwei kurze, einzeln ansetzende seitliche Schubschwingen. Unten sitzt eine breite, mit Querrippen versehene Sohle; über ihr enden zwei seitlich getrennte kleine, unterschiedlich große Saugmäuler. Zwei dunkle Sehschlitze liegen an den oberen Schultern.
 - **Nahrung, ökologische Rolle und Grenze:** Saugt Biofilm aus verschieden großen Poren; die Schwingen schieben den Körper nach der Ebbe seitwärts. Im dauerhaften offenen Wasser trägt die Sohle nicht.
 - [Einzelbild: Regenrand-Doppelschlucker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA32_regenrand_doppelschlucker.webp)
+
+
+## MYP-FA33 · Riedufer-Lastschreiter
+
+- **Gruppe:** vierbeiniger Großweider
+- **Lebensraum:** Süßwasser, Boden; tragfähige flache Kiesrücken an Binnengewässern
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelne kleine Trupps an verlässlichen Weidezonen
+- **Größe und Nische:** 4–5,5 m Körperlänge; trockene und überspülte Kiesrücken.
+- **Körperbau und Fortbewegung:** Vier weit gespreizte Beine mit breiten ovalen Tritten tragen einen hohen, aber schmalen Rumpf. Am Ende des langen heruntergebogenen Halses sitzen seitliche Augen und ein zweischneidiges Schermaul.
+- **Nahrung, ökologische Rolle und Grenze:** Schneidet Uferbewuchs kurz und schafft offene Keimfenster. Frischer weicher Myzelboden kann unter ihm nachgeben.
+- [Einzelbild: Riedufer-Lastschreiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA33_riedufer_lastschreiter.webp)
+
+## MYP-FA34 · Sporenwind-Fächerschwinger
+
+- **Gruppe:** vogelähnlicher Insektenjäger (aktiver Schlagflug)
+- **Lebensraum:** Luft; Öffnungen zwischen den hohen Pilzplateaus
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Bei trockenem Wind zwischen Regenfronten regelmäßig
+- **Größe und Nische:** 1,5–2,1 m Spannweite; Flug entlang freier Plateaukanäle.
+- **Körperbau und Fortbewegung:** Zwei breite fächerartige Schwingen wachsen aus einem schmalen Brustkörper; zwei kleine Füße greifen Sitzkanten. Das Gesicht hat zwei hochliegende Augen und einen kurzen, abwärts spreizenden Schöpfschnabel.
+- **Nahrung, ökologische Rolle und Grenze:** Pflückt winzige Flieger aus Wolken am Plateaurand; im Dauerregen bleibt er an trockenen Sitzkanten.
+- [Einzelbild: Sporenwind-Fächerschwinger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA34_sporenwind_faecherschwinger.webp)
+
+## MYP-FA35 · Plateaubruch-Backentor
+
+- **Gruppe:** vierbeiniger Großräuber (Falljäger)
+- **Lebensraum:** Boden; feste Ränder mit tiefer liegenden Laufgassen der Pilzplateaus
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an verwachsenen Kanten mit regelmäßigem Beutedurchgang
+- **Größe und Nische:** 2,2–3,2 m Körperlänge; jagt von belastbaren Kanten abwärts.
+- **Körperbau und Fortbewegung:** Vier kurze, extrem kräftige Klammerbeine halten den flach keilförmigen Körper. Zwei empfindliche Stirnfenster liegen über einer tiefen, zentralen Mundöffnung; außen schließen zwei gegeneinander schiebende Backenschalen.
+- **Nahrung, ökologische Rolle und Grenze:** Überfällt Teppichschäler und Randgreifer von festen Kanten. Weiche neue Plateaus können sein Gewicht nicht tragen.
+- [Einzelbild: Plateaubruch-Backentor](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA35_plateaubruch_backentor.webp)
+
+## MYP-FA36 · Myzelrinne-Spiralborster
+
+- **Gruppe:** ringelwurmähnlicher Detritusfresser
+- **Lebensraum:** Boden; luftführende Feuchtrinnen unter Myzelteppichen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig bei hohem Regenabfluss, tagsüber tiefer im Teppich
+- **Größe und Nische:** 20–36 cm; feuchte offene Rinnen in abgestorbenem Filz.
+- **Körperbau und Fortbewegung:** Ein langer heller Körper hat breite Muskelringe mit kurzen schwarzen Bodenborsten. Vorne liegen zwei dunkle Tastsicheln um eine weiche sternförmige Mundscheibe.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt abgestorbene Faserstücke durch den Darm und lockert Feuchtrinnen. Dauerstau lässt sie sauerstoffarm werden.
+- [Einzelbild: Myzelrinne-Spiralborster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA36_myzelrinne_spiralborster.webp)
+
+## MYP-FA37 · Seeboden-Scharnierwächter
+
+- **Gruppe:** krebstierähnlicher Unterwasser-Brutpfleger
+- **Lebensraum:** Süßwasser; sauerstoffreicher Kiesgrund klarer Binnengewässer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** In der Brutzeit an bewachsenen Kiesinseln örtlich häufig
+- **Größe und Nische:** 35–58 cm; untergetauchte Kanten fest verwachsener Kiesinseln.
+- **Körperbau und Fortbewegung:** Ein ziegelroter, seitlich offener Schalenbogen sitzt auf zwei Paar hellen Klammerbeinen. Zwei kurze Augenstiele liegen über einer gezähnten Putzbürste; eine ventrale Brutkammer zeigt helle Gelegekörper.
+- **Nahrung, ökologische Rolle und Grenze:** Hält Kies im Brutspalt frei von Schlamm und weidet einwandernden Aufwuchs ab. Überdüngte Trübzonen setzen die Kammer zu.
+- [Einzelbild: Seeboden-Scharnierwächter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA37_seeboden_scharnierwaechter.webp)
+
+
+## MYP-FA38 · Plateausteg-Schorrenjäger
+
+- **Gruppe:** großer langbeiniger Plateau-Räuber
+- **Lebensraum:** Gebirge, Boden; gefestigte trocknere Trittstufen der Pilzplateaus
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an Wechseln zwischen Hartboden und nassem Myzelfilz
+- **Größe und Nische:** 4,9–6,5 m Körperlänge, 1,7–2,1 m Schulterhöhe; verfolgt vor allem kleinere Weider
+- **Körperbau und Fortbewegung:** Ein muskulöser, gerippter Rücken fällt zu einer niedrigen Hinterhand mit langem, dünn auslaufendem Schwanz ab. Vier hoch ansetzende Läufe tragen breite Greifzehen. In der dunklen Stirnkuppel liegen zwei bernsteinfarbene Augen. Ein heller, dreieckiger Kieferkeil reicht tief nach unten. Die schwarzbraune Haut ist ledrig, an den Gelenken liegen hellere Trockenfalten.
+- **Nahrung, ökologische Rolle und Grenze:** Folgt auf festen Stufen der Beute, statt vom Überhang zu fallen. Das Kopfwerkzeug bricht feste Schalen kleinerer Tiere.
+- [Einzelbild: Plateausteg-Schorrenjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA38_plateausteg_schorrenjaeger.webp)
+
+## MYP-FA39 · Vaelnebel-Pelzraspler
+
+- **Gruppe:** kleiner pelztragender Myzelfresser
+- **Lebensraum:** Gebirge, Boden; zugige kühlere Kanten auf erhöhten trockeneren Plateaus
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in kühlen Nachtstunden an morschen Fruchtkörpern der Wildpilze
+- **Größe und Nische:** 25–40 cm Körperlänge; das Fell isoliert während der kühleren Plateau-Nächte
+- **Körperbau und Fortbewegung:** Ein fast würfelförmiger Leib trägt kurzes dichtes violettes Oberfell, dessen hellere Spitzen am Bauch auslaufen. Ein blassgraues hoch liegendes Gesicht hat zwei gelbe Augen. Unter dem Gesicht sitzen zwei breite waagerecht arbeitende Schabplatten. Vier weit seitlich ausgreifende gegliederte Füße stehen auf deutlich getrennten Haftballen; der Schwanz ist kurz und abgestumpft.
+- **Nahrung, ökologische Rolle und Grenze:** Raspelt abgestorbenes Pilzgewebe ab, ohne lebende Mykonoiden zu fressen. Beine bleiben frei von langem Haar, damit wenig Feuchte haftet.
+- [Einzelbild: Vaelnebel-Pelzraspler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA39_vaelnebel_pelzraspler.webp)
+
+## MYP-FA40 · Riedufer-Nadelwender
+
+- **Gruppe:** vogelartiger Uferjäger (aktiver Schlagflug)
+- **Lebensraum:** Luft, Süßwasser; über flachen Binnengewässern und offenen Binsenanaloga
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an sonnigen Ufern mit Schwärmen kleiner Fluginsekten
+- **Größe und Nische:** 1,5–2,1 m Flügelspannweite; schlägt zwei lang gezogene Schwingen tief abwärts
+- **Körperbau und Fortbewegung:** Der Kopf ist sehr klein und glatt mit zwei seitlichen roten Augen. Ein schmales dunkles Tastpolster läuft spatelförmig aus. Zwei lange, sehr schmale beschwingte Federflügel setzen an einer breiten flachen Brust an. Die äußeren hellen Federbündel laufen in unterschiedlichen Längen aus; zwei lange Zehenfüße und zwei kurze Schwimmhautlappen bleiben sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt kleine Fluginsekten knapp über dem Wasser und kann im Notfall auf der Oberfläche treiben.
+- [Einzelbild: Riedufer-Nadelwender](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA40_riedufer_nadelwender.webp)
+
+## MYP-FA41 · Binnensee-Prismenklaue
+
+- **Gruppe:** krebstierähnlicher Freiwasser-Räuber
+- **Lebensraum:** Süßwasser; etwas tiefere Freiwasserrinnen zwischen den flachen Binnenseen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** einzeln an nährstoffreichen Rinnenübergängen; nicht in den sauerstoffärmsten Bodenzonen
+- **Größe und Nische:** 1,2–1,8 m Körperlänge; schwimmt mit vier seitlichen Ruderplatten
+- **Körperbau und Fortbewegung:** Ein breiter, hochkant abgeflachter gläsern rotbrauner Rumpf hat in der Mitte einen offenen Bauchbogen. Vier längliche Muskelruder kompensieren die schweren hinteren Schalensegmente. Ein Paar eingelassener Augen liegt beidseits einer einzelnen hellen, zweigeteilten Greifspange, die vor dem Kopf horizontal zuklappt.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt weichhäutige Schwimmer im Freiwasser. Sein durchlässiger Bauchbogen ist kein Brutraum.
+- [Einzelbild: Binnensee-Prismenklaue](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA41_binnensee_prismenklaue.webp)
+
+## MYP-FA42 · Mulden-Scheibenwühler
+
+- **Gruppe:** weichtierähnlicher Sedimentwühler
+- **Lebensraum:** Moor, Süßwasser; nasse Ufermatsche an auslaufenden Pilzplateaus
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** zahlreich auf nährstoffreichem Schlamm, fehlt auf trockenen Stufen
+- **Größe und Nische:** 12–20 cm Körperlänge; schiebt sich mit einer breiten durchgehenden Sohle vor
+- **Körperbau und Fortbewegung:** Der mattgrüne, rautenförmige Weichkörper trägt einen nach oben gekrümmten hellen Rückenrand ohne Schale. Vorn liegen zwei dunkle Punktaugen auf seitlichen flachen Lappen; eine einzeln bewegliche dunkelrote schräg stehende Mundscheibe raspelt Faulschlamm ab.
+- **Nahrung, ökologische Rolle und Grenze:** Bringt durch oberflächliches Wühlen Sauerstoff ins Sediment und frisst zerfallende Pflanzenreste.
+- [Einzelbild: Mulden-Scheibenwühler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA42_mulden_scheibenwuehler.webp)
+
+
+## MYP-FA43 · Plateaukante-Sackkehlenjäger
+
+- **Gruppe:** Plateauläufer; Großräuber
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten; vor allem an Übergängen mit stabilen Trittflächen
+- **Größe und Nische:** 3,8–5,4 m Gesamtlänge. Jagd auf nahe Bodenläufer, nicht auf den weichen Matten.
+- **Körperbau und Fortbewegung:** Über zwei langen stämmigen Vorderläufen und zwei tief angewinkelten Hinterläufen steht ein glatter graubrauner Rumpf; der lange flache Ausgleichsschweif ist stumpf. Zwei weit gesetzte grüne Augen über einem schwarzroten aufblähbaren Kehlsack; das eigentliche Maul bleibt eine schmale horizontale Falte.
+- **Nahrung, ökologische Rolle und Grenze:** Zeigt die rote Kehle und stampft vor einem kurzen Vorstoß. Der Sack ist Signal und Atemreserve, kein Fangorgan.
+- [Einzelbild: Plateaukante-Sackkehlenjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA43_plateaukante_sackkehlenjaeger.webp)
+
+## MYP-FA44 · Vaelnebel-Punktfellstapfer
+
+- **Gruppe:** Pelztier; bodenbewohnender Samenfresser
+- **Lebensraum:** Moor, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an trockenen Inseln im Feuchtgebiet
+- **Größe und Nische:** 42–61 cm Gesamtlänge. Feine wasserabweisende Kurzhaare und nackte Trittflächen.
+- **Körperbau und Fortbewegung:** Ein niedriger Körper trägt glattes auberginebraunes Kurzfell mit deutlichen cremefarbenen Punktreihen an den Flanken. Zwei kupferfarbene Augen liegen an einer kurzen runden Stirn; im Zentrum nimmt eine gespaltete weiche Schaufellippe Samen auf. Vier getrennte Spreizfüße stützen den Leib.
+- **Nahrung, ökologische Rolle und Grenze:** Verteilt Samen zwischen trockeneren Inseln, verlässt diese bei Dauerregen nur kurz.
+- [Einzelbild: Vaelnebel-Punktfellstapfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA44_vaelnebel_punktfellstapfer.webp)
+
+## MYP-FA45 · Riedufer-Kappenwacht
+
+- **Gruppe:** Vogelähnlicher Uferjäger
+- **Lebensraum:** Luft, Moor, Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig an offenen Rinneneinläufen
+- **Größe und Nische:** 1,4–1,85 m Flügelspannweite; läuft zwischendurch auf feuchten Rändern.
+- **Körperbau und Fortbewegung:** Lange schmale gelbbeige Flügel haben dunkle Quadrate nur an der Mittellinie. Ein kurzer breiter schieferblauer Kopf mit zwei ockerfarbenen Augen und rautenförmiger Hornspitze wird von zwei niederliegenden Federleisten gerahmt. Zwei lange Füße mit gespreizten Zehen landen am Ufer.
+- **Nahrung, ökologische Rolle und Grenze:** Nutzt kurze Flüge und sicheren Stand, um kleine Tiere am offenen Wasserrand zu fangen.
+- [Einzelbild: Riedufer-Kappenwacht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA45_riedufer_kappenwacht.webp)
+
+## MYP-FA46 · Binnensee-Fensterkiemer
+
+- **Gruppe:** Fischähnliches Freiwassertier
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig im freien oberen Wasser der größeren Seen
+- **Größe und Nische:** 0,75–1,1 m Gesamtlänge; schwimmt dauerhaft im Freiwasser.
+- **Körperbau und Fortbewegung:** Ein tief seitlich abgeplatteter Leib trägt milchig matte Haut und zwei sichtbare bernsteinfarbene Kiemenfenster unterhalb der kleinen schwarzen Augen. Ein schmales horizontales Obermaul und ein langer einteiliger weicher blauvioletter Schwanzlappen bleiben aus der Seitenansicht unterscheidbar.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt Kleinteile aus der warmen oberen Wasserschicht; die sichtbaren Kiemenfenster werden bei erhöhter Aktivität dunkler.
+- [Einzelbild: Binnensee-Fensterkiemer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA46_binnensee_fensterkiemer.webp)
+
+## MYP-FA47 · Teppichnaht-Röhrenschneider
+
+- **Gruppe:** Gliederfüßerähnlicher Zersetzer
+- **Lebensraum:** Boden, Moor
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** stellenweise häufig auf absterbenden Mattenbereichen
+- **Größe und Nische:** 20–31 cm Gesamtlänge; läuft entlang von Fraßrinnen im alten Myzel.
+- **Körperbau und Fortbewegung:** Ein flacher langer Körper aus abgesetzten kupferfarbenen Segmenten trägt sechs dunkle abgeknickte Laufbeine und zwei gelbliche Tastfäden an einem runden Kopf. Zwei kurze gläserne Mundplatten schließen seitlich gegen einen weichen Mittelsteg; am Hinterende liegt eine einzelne abgesetzte Atemröhre.
+- **Nahrung, ökologische Rolle und Grenze:** Schneidet abgestorbene Faserstränge für kleine Nahrungshohlräume frei. Bewusste Mykonoiden und intakte lebende Teppiche werden nicht gefressen.
+- [Einzelbild: Teppichnaht-Röhrenschneider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA47_teppichnaht_roehrenschneider.webp)
+
+
+## MYP-FA48 · Plateaurand-Kehlzangenläufer
+
+- **Gruppe:** terrestrisches Großraubtier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an schmalen Randwegen zwischen Pilzplateaus und offenen Bodensenken
+- **Größe und Nische:** 4,7–6,1 m lang; 1,6–2,1 m hoch
+- **Körperbau und Fortbewegung:** Vier gewichttragende, gewinkelte Beine halten den schweren tiefen Rumpf; breite Vorderfußsohlen greifen am Fels. Am kurzen gekrümmten Hals sitzt ein breiter Kopf mit zwei hoch sitzenden Augen und ausstellbaren, knochig gestützten Seitenkiefern. Über dem Rücken liegt rostfarbenes Borstenhaar.
+- **Nahrung, ökologische Rolle und Grenze:** Schneidet seiner Beute den Wechsel zwischen festen Pilzstufen und weichen Matten ab. Bleibt auf tragfähigem Grund; nasse Trittleisten mit tiefen Abdrücken statt Opferreste als Warnsignal.
+- [Einzelbild: Plateaurand-Kehlzangenläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA48_plateaurand_kehlzangenlaeufer_fangkeil.webp)
+
+## MYP-FA49 · Vaelnebel-Dreifußflaum
+
+- **Gruppe:** pelztragender Kleinweider
+- **Lebensraum:** Boden, Wald
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig nur in kühlen, schattigen Senken am Plateaufuß
+- **Größe und Nische:** 17–23 cm lang
+- **Körperbau und Fortbewegung:** Der rundliche ohrlose Körper trägt kurzes graublaues Fell und einen doppelten kobaltblauen Wirbel über dem Kopf. Zwei helle Sehfelder liegen weit auseinander; zwei kleine Mundplatten sitzen flach im Gesicht. Zwei vordere und ein mittiger hinterer Fuß bilden die drei Stützpunkte.
+- **Nahrung, ökologische Rolle und Grenze:** Liest trocken gewordene Nahrungsteilchen aus Ritzen der verwitterten Mattenränder. Springt nicht weit: setzt sich über die drei Sohlen erst um, bevor es den nächsten Absatz nimmt.
+- [Einzelbild: Vaelnebel-Dreifußflaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA49_vaelnebel_dreifussflaum_wollruecken.webp)
+
+## MYP-FA50 · Riedufer-Rundschnabel-Tastgleiter
+
+- **Gruppe:** membranfliegendes Ufertier
+- **Lebensraum:** Luft, Moor, Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** stellenweise häufig nach Abendregen an offenen Riedsäumen
+- **Größe und Nische:** 1,7–2,4 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei fächerartig versteifte dunkelkirschrote Spannflächen entstehen aus stark verlängerten vorderen Greifstrahlen; keine Federn. Der weitgehend runde Kopf mit zwei seitlich getrennten Augen trägt einen glatten kreisförmigen Schnapprand. Zwei Füße samt hinterem Leitsaum halten beim Landen an Riedstämmen.
+- **Nahrung, ökologische Rolle und Grenze:** Nimmt kleine, oberhalb der Wasseroberfläche bewegte Beute im Vorbeiflug. Fliegt keine Langstrecken über offene Seen.
+- [Einzelbild: Riedufer-Rundschnabel-Tastgleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA50_riedufer_rundschnabel_tastgleiter_landeprofil.webp)
+
+## MYP-FA51 · Binnensee-Glockenruderer
+
+- **Gruppe:** gallertiger Freiwasser-Filtrierer
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** lokal in größeren flachen Seen mit regelmäßigem Oberflächenzufluss
+- **Größe und Nische:** 27–41 cm breit
+- **Körperbau und Fortbewegung:** Ein transparenter milchiger Glockenleib mit dickem porzellanfarbenem Rand enthält einen klar erkennbaren ockergelben Bauchstreifen. Zwei außen befestigte breite bandförmige Ruderlappen falten seitlich gegensinnig; eine längliche Filterfläche sitzt sichtbar unter der vorderen Wölbung.
+- **Nahrung, ökologische Rolle und Grenze:** Bewegt sich dicht unter der Wasseroberfläche über flachen Bodensenken. Verträgt kein trockenfallendes Ufer und keine stark aufgeschwemmten Sedimente.
+- [Einzelbild: Binnensee-Glockenruderer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA51_binnensee_glockenruderer.webp)
+
+## MYP-FA52 · Totholz-Kreuzfüßler
+
+- **Gruppe:** bodenlebender Weichtier-Analog
+- **Lebensraum:** Boden, Wald
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** vereinzelt unter feuchtem, oberseits angewittertem Totholz
+- **Größe und Nische:** 11–19 cm lang
+- **Körperbau und Fortbewegung:** Ein einziges knolliges kieselweißes Mantelgehäuse sitzt schräg auf einem grauvioletten, weichen Leib. Vier seitlich überkreuz ansetzende Haftzungen stützen abwechselnd; zwei achtern liegende rote Atemöffnungen bleiben offen, wenn es mit dem unteren Schabsaum am Holz entlang zieht.
+- **Nahrung, ökologische Rolle und Grenze:** Schabt dünnen Aufwuchs von unbewohntem, feuchtem Totholz. Nicht an lebenden Myzelanschlüssen; in freiem Wasser ohne Halt.
+- [Einzelbild: Totholz-Kreuzfüßler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA52_totholz_kreuzfuessler.webp)
+
+
+## MYP-FA53 · Plateauschatten-Kipprücken
+
+- **Gruppe:** Reptilienartige
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten am Übergang von Plateaustufen zu Deckung
+- **Größe und Nische:** 3,2–4,1 m Gesamtlänge unter erhöhten Pilzplateaus.
+- **Körperbau und Fortbewegung:** Vorn breit, hinten schmal, vier belastbare kurze Beine mit groben Ballen. Dunkle Gegenfärbung, zwei nach vorn gerichtete Augen und kurze kantige Oberlippe. Zwei ockerne Rückenwülste legen sich bei Bewegung seitlich an.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt größere Weidetiere an festen Plateaukanten, kann in weichen Myzelteppichen aber schlecht beschleunigen.
+- [Einzelbild: Plateauschatten-Kipprücken](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA53_kippruecken.webp)
+
+## MYP-FA54 · Teppichrand-Nasenwolle
+
+- **Gruppe:** Säugetierartige
+- **Lebensraum:** Boden, Wald
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an luftigeren Waldsäumen
+- **Größe und Nische:** 18–28 cm lang auf tragfähigem Oberflächenfilz.
+- **Körperbau und Fortbewegung:** Niedrige kompakte Läuferform, bunte kastanienrote Kurzhaare und heller dichter Wollbesatz nur über der doppelten Nasenleiste; zwei kleine dunkle Augen, vier breite Zehenfüße.
+- **Nahrung, ökologische Rolle und Grenze:** Sortiert kleine Samen aus dem Oberfilz; unter stark überstauten Teppichen findet es keine Nahrung.
+- [Einzelbild: Teppichrand-Nasenwolle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA54_nasenwolle.webp)
+
+## MYP-FA55 · Riedufer-Taschenflügel
+
+- **Gruppe:** Vogelartige
+- **Lebensraum:** Luft, Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig im Morgenlicht an Riedgürteln
+- **Größe und Nische:** 1,5–1,9 m Spannweite über ruhigen Riedufern.
+- **Körperbau und Fortbewegung:** Zwei Fächerflügel mit dunkelgrauem Innenfeld, je einer hellen deckfederüberlappten Tasche am Gelenk und smaragdgrünen Spitzen. Der abgeflachte kurze Schnabel trägt hinten zwei weiche Seitenlappen.
+- **Nahrung, ökologische Rolle und Grenze:** Sucht kleine Flieger über stehenden Binnenwässern; bei starkem Regen rastet er im Ried.
+- [Einzelbild: Riedufer-Taschenflügel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA55_taschenfluegel.webp)
+
+## MYP-FA56 · Binnensee-Schöpfmaul
+
+- **Gruppe:** Fischartige
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt am Rand von Laichgründen
+- **Größe und Nische:** 1,15–1,65 m lang in tieferen Trögen zwischen flachen Riedabschnitten.
+- **Körperbau und Fortbewegung:** Rundlicher gelbbrauner Rumpf; breite hängende Unterlippe und eng stehendes seitliches Augenpaar oberhalb eines cremefarbenen Gesichtsschilds. Breite Rückenflosse und kräftiger abgesetzter schwarzer Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt kleine Weichtiere mit der Unterlippe vom Grund ab; aufgewühlter sauerstoffarmer Schlamm vertreibt ihn.
+- [Einzelbild: Binnensee-Schöpfmaul](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA56_schoepfmaul.webp)
+
+## MYP-FA57 · Teppichnaht-Rechenlarve
+
+- **Gruppe:** Insektenartige
+- **Lebensraum:** Boden, Wald
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** stellenweise unter älteren Teppichnähten
+- **Größe und Nische:** 5–11 cm lang zwischen feuchtem Oberfilz und festerem Untergrund.
+- **Körperbau und Fortbewegung:** Durchscheinender graubrauner Leib mit sechs kurzen schwarzen Stützfüßen vorn; zwei kleine helle Tastschaufeln stehen waagerecht unter der dunklen Stirn.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt abgestorbene Fasern zur Seite und frisst weiche Beläge. Überschwemmung lässt es in höhere Nähte ausweichen.
+- [Einzelbild: Teppichnaht-Rechenlarve](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA57_rechenlarve.webp)
+
+
+## MYP-FA58 · Myzelwand-Flankenhebel
+
+- **Gruppe:** Reptilähnlicher Landräuber
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt in alten Myzelrinnen
+- **Größe und Nische:** Jagt an festen Rändern der weichen Myzelteppiche.
+- **Körperbau und Fortbewegung:** 2,5–3,3 m lang; flacher rostgrauer Rumpf, vier tragende stämmige Beine, seitlich hochgezogene elfenbeinfarbene Wangenstreben und kurzer herabhängender Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Stützt ein Vorderbein an festen Rändern ab und zieht Beute aus flachen Myzelrinnen.
+- [Einzelbild: Myzelwand-Flankenhebel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA58_flankenhebel.webp)
+
+## MYP-FA59 · Riedsaum-Scherenschnute
+
+- **Gruppe:** Weichtierähnlicher Uferweider
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** in Gruppen an geschützten Uferkanten
+- **Größe und Nische:** Weidet weiche Biofilme am Süßwasserried.
+- **Körperbau und Fortbewegung:** 16–24 cm; mintgrauer Faltenrücken, vier breite Fußlappen, halb geschlossene Bernsteinaugen und breite violette Schräglippen mit blasser Raspelleiste.
+- **Nahrung, ökologische Rolle und Grenze:** Schabt mit der Raspelleiste Biofilm vom Holz. Die schräg ansetzenden Lippen fangen beim Schaben lose Partikel ab.
+- [Einzelbild: Riedsaum-Scherenschnute](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA59_scherenschnute.webp)
+
+## MYP-FA60 · Vaelhang-Falzschwinge
+
+- **Gruppe:** Vogelähnlicher Gleiter
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an hohen Plateaugraten
+- **Größe und Nische:** Startet aus dem Windschatten hoher Pilzterrassen.
+- **Körperbau und Fortbewegung:** 1,0–1,4 m Spannweite; violettgraue breite trapezförmige Flügel mit dreifach gefalteter Vorderkante, weißer Kehlkeil, orange Greifzehen und kurzer gegabelter Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt beim Gleiten kleine Insektenanaloge über der Plateauoberfläche.
+- [Einzelbild: Vaelhang-Falzschwinge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA60_falzschwinge.webp)
+
+## MYP-FA61 · Binnensee-Wippenstirn
+
+- **Gruppe:** Fischähnlicher Süßwasserbewohner
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** örtlich häufig über staubigen Beckenböden
+- **Größe und Nische:** Lebt vollständig unter Wasser und hält sich zum Fressen knapp über dem Grund.
+- **Körperbau und Fortbewegung:** 0,45–0,75 m; aufrechter blaugrüner Keil mit zwei seitlichen schrägen Ruderflossen und pendelnder Stirnleiste.
+- **Nahrung, ökologische Rolle und Grenze:** Löst Schlamm mit der Stirnleiste; nimmt daraus kleine Wirbellose auf.
+- [Einzelbild: Binnensee-Wippenstirn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA61_wippenstirn.webp)
+
+## MYP-FA62 · Totholz-Zipfelklammer
+
+- **Gruppe:** Krebstierähnlicher Zersetzer
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nachweise nur unter dauerhaft feuchten Stämmen
+- **Größe und Nische:** Lebt in schmalen Spalten zwischen Rinde und feuchtem Totholz.
+- **Körperbau und Fortbewegung:** 9–14 cm; sechs flach angesetzte Gelenkbeine, rosa-violette längliche Platte, zwei breite Stirnzangen mit stumpfen Zipfeln.
+- **Nahrung, ökologische Rolle und Grenze:** Hebelt lockere Rinde auf und frisst zerfallenes Holz sowie Pilzreste.
+- [Einzelbild: Totholz-Zipfelklammer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Fauna/MYP-FA62_zipfelklammer.webp)

@@ -217,3 +217,339 @@ Waldfeenregionen meist 10–20 °C; Archiv rund 1,15 bar und 31 % Sauerstoff. Se
 - **Körperbau und Wuchs:** Aus einem bündigen Wurzelknoten ragt ein einzelnes senkrechtes, vorn gespaltenes Blatt. Die eine Spalthälfte bildet einen massigen geraden Keil; die andere ist aus fünf voneinander getrennten, dünn auslaufenden Blattmessern aufgebaut.
 - **Ökologische Rolle und Grenze:** Fängt kurzes seitliches Licht über der Laubschicht ab. Im dichten Farnfilz bricht der Nachwuchs nicht bis zur Oberfläche durch.
 - [Einzelbild: Farnschliff-Schärblech](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL27_farnschliff_schaerblech.webp)
+
+
+## ORV-FL28 · Schluchtglut-Kammblüte
+
+- **Gruppe:** blütenpflanzenähnliche Felsstaude
+- **Lebensraum:** Wald, Gebirge; feuchte Felsbänder an Wasserfallschluchten
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten; an dauerhaft benetzten und belichteten Felsbändern
+- **Größe und Nische:** 35–65 cm
+- **Körperbau und Wuchs:** Zwei abgeflachte Wurzelschienen folgen getrennten Klüften. Darüber verzahnen sich fächerförmige kobaltblaue Blütenblätter um eine schräge ziegelrote Pollenleiste; darüber wächst kein weiterer Kopf.
+- **Ökologische Rolle und Grenze:** Die pollenführende Innenseite bleibt vor Sprühwasser geschützt. Bei längeren Trockenphasen zieht sich der Bestand auf den Sprühsaum zurück.
+- [Einzelbild: Schluchtglut-Kammblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL28_schluchtglut_kammbluete.webp)
+
+## ORV-FL29 · Reifsaum-Frachtzapfen
+
+- **Gruppe:** nacktsamerähnliches Kronengehölz
+- **Lebensraum:** Wald; lichte Etagen in Riesenbaumwäldern
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal häufig in hellen Kronenetagen
+- **Größe und Nische:** 1,0–1,8 m
+- **Körperbau und Wuchs:** Ein flaches, seitlich aus einer Astgabel wachsendes Gehölz trägt rechts breite blaugrüne Blattkämme. Links sitzt ein offener Samenfächer aus drei rostfarbenen Lamellen; die gelben Samen liegen frei auf deren Oberseiten.
+- **Ökologische Rolle und Grenze:** Im trockeneren Kronenwind lösen sich die Samen. Junge Triebe brauchen feuchte Astgabeln; trockene kahle Zweige bleiben unbesiedelt.
+- [Einzelbild: Reifsaum-Frachtzapfen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL29_reifsaum_frachtzapfen.webp)
+
+## ORV-FL30 · Sohllicht-Röhrenwiese
+
+- **Gruppe:** wasserpflanzenähnliche Rasenbildnerin
+- **Lebensraum:** Süßwasser; durchlichtete Kiesrücken im Oberlauf
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Zerstreut; in geschützten Zwischenräumen klarer Bäche
+- **Größe und Nische:** 10–24 cm
+- **Körperbau und Wuchs:** Ein lila, fest verwurzeltes Quergeflecht trägt schmale mintgrüne röhrenartige Blätter. Ihre klaren Längsnähte lassen Licht ins geschützte Innengewebe fallen; die äußeren Enden bleiben geschlossen.
+- **Ökologische Rolle und Grenze:** Gibt Kleintieren zwischen den Röhren Halt. Feiner Schlamm setzt die lichtdurchlässigen Nähte zu.
+- [Einzelbild: Sohllicht-Röhrenwiese](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL30_sohllicht_roehrenwiese.webp)
+
+## ORV-FL31 · Kiefernaht mit Samtbeeren
+
+- **Gruppe:** blütenpflanzenähnlicher Fruchtstrauch
+- **Lebensraum:** Wald; lichte Säume zwischen Wurzeltälern und höherem Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig; an lichtreichen Waldsäumen
+- **Größe und Nische:** 55–90 cm
+- **Körperbau und Wuchs:** Zwei lange bastige Triebe laufen schräg aufeinander zu. Außen hängen drei flache samtrote Früchte an kräftigen Fruchtstielen. Eine reife Frucht klappt an der Unterseite auf und legt ihren weißen Samenstreifen frei.
+- **Ökologische Rolle und Grenze:** Waldtiere öffnen reife Früchte von unten. Der Strauch bildet in dauerhaft dunkler Streu keine Früchte.
+- [Einzelbild: Kiefernaht mit Samtbeeren](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL31_kiefernaht_mit_samtbeeren.webp)
+
+## ORV-FL32 · Totholz-Federrechen
+
+- **Gruppe:** ständerpilzähnlicher Holzzersetzer
+- **Lebensraum:** Wald, Boden; feuchtes, gut belüftetes Totholz in Nebelwäldern
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; Fruchtkörper nur nach anhaltend feuchter Witterung sichtbar
+- **Größe und Nische:** 14–30 cm
+- **Körperbau und Wuchs:** Von einer flachen gelblichen Pilzhaut schieben sich zwei seitliche knochenweiße Gitterleisten ab. Nur die unteren Kanten tragen jeweils eine Schicht dicht stehender ultramarinblauer Sporenzähnchen.
+- **Ökologische Rolle und Grenze:** Zersetzt mürbes Holz. Die sichtbaren Fruchtleisten wachsen nur knapp über dem Waldboden; fehlende Sichtungen erlauben keine Aussage zum unterirdischen Geflecht.
+- [Einzelbild: Totholz-Federrechen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL32_totholz_federrechen.webp)
+
+
+## ORV-FL33 · Schluchtseide-Laternenquaste
+
+- **Gruppe:** blütenpflanzenähnliche Schluchtstaude
+- **Lebensraum:** Wald, Süßwasser; hohe Spritzwasserkanten seitlich von Wasserfällen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Zerstreut an lichten, regelmäßig benetzten Felsstufen
+- **Größe und Nische:** 58–84 cm Wuchshöhe
+- **Körperbau und Wuchs:** Ein langer geknickter Stängel mit freiliegenden Wurzelgriffen trägt zwei limettengrüne durchbrochene Blätter. An seinem freien Ende hängt eine einzelne karminrote Blüte; das Blütenblatt wickelt sich um eine offene cremefarbene Pollenquaste.
+- **Ökologische Rolle und Grenze:** Die Blütenhülle hält Spritzwasser von der Quaste fern, ohne die Öffnung für Bestäuber zu schließen. Eine anhaltend austrocknende Spritzkante unterbricht die Blüte.
+- [Einzelbild: Schluchtseide-Laternenquaste](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL33_schluchtseide_laternenquaste.webp)
+
+## ORV-FL34 · Kupfergrat-Flechtmark
+
+- **Gruppe:** faserbildende Sprosspflanze; mögliche Nutzpflanze
+- **Lebensraum:** Wald, Kulturland; lichte Wurzelsäume und luftige Feuchtbeete
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Wild an sonnigen Wurzellichtungen; in Beeten als Nutzpflanzenvorschlag
+- **Größe und Nische:** 1,0–1,6 m Wuchshöhe
+- **Körperbau und Wuchs:** Drei senkrechte kupferfarbene Sprossleisten stehen auf einer gemeinsamen Wurzelplatte. Ihre Außenrippen springen im unteren Drittel auf und legen glatte, lange strohhelle Faserzüge frei. An den Spitzen sitzen kleine dunkelgrüne Blattfahnen.
+- **Ökologische Rolle und Grenze:** Die Fasern eignen sich für feine Flechtbänder und Pflanzenhalter. Für den Nutzanbau bieten sich Feuchtbeete an, solange der Wurzelfuß nicht dauerhaft überstaut.
+- [Einzelbild: Kupfergrat-Flechtmark](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL34_kupfergrat_flechtmark.webp)
+
+## ORV-FL35 · Süßquell-Kronenscheibe
+
+- **Gruppe:** blütenpflanzenähnliche Fruchtstaude; mögliche Nahrungspflanze
+- **Lebensraum:** Boden, Kulturland; feuchte, aber nicht überstaute Uferterrassen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Wild vereinzelt an hellen Uferterrassen; gut auffindbarer Anbaukandidat
+- **Größe und Nische:** 48–76 cm Wuchshöhe
+- **Körperbau und Wuchs:** Breite violettgrüne Basalblätter rahmen einen festen Mittelstamm. Oben ragen vier kurze Seitenstiele nach außen und tragen abgeflachte apricotfarbene Früchte. In einem aufgeplatzten Segment sitzen weiche rubinrote Kerne in einem deutlich abgetrennten hellen Fruchtmantel.
+- **Ökologische Rolle und Grenze:** Der weiche reife Fruchtmantel ist ein Vorschlag für eine Nahrungspflanze der Flussgemeinschaft. Nach Regen bleibt die Frucht über dem Boden, dauernde Staunässe schädigt die Wurzeln.
+- [Einzelbild: Süßquell-Kronenscheibe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL35_suessquell_kronenscheibe.webp)
+
+## ORV-FL36 · Reifsporen-Doppelwiege
+
+- **Gruppe:** farnähnlicher Sporenbildner
+- **Lebensraum:** Wald, Höhle; diffuse Lichtzone an feuchten Höhleneingängen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; Fortpflanzung bisher nur an belichteten Felsrändern beobachtet
+- **Größe und Nische:** 34–57 cm Breite
+- **Körperbau und Wuchs:** Ein niedriger schiefergrüner Wurzelkranz verzweigt sich in zwei gegenläufige starre Stiele. Jeder trägt eine dicht gezahnte silberblaue Spreite, die zur Mitte zurückgebogen ist. Goldockerfarbene Sporennäpfe sitzen frei an der Außenseite der Spreiten.
+- **Ökologische Rolle und Grenze:** Die gewölbten Spreiten leiten Wasser an der Basis vorbei. Im dunklen Höhleninneren ist keine Entwicklung der Sporennäpfe belegt.
+- [Einzelbild: Reifsporen-Doppelwiege](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL36_reifsporen_doppelwiege.webp)
+
+## ORV-FL37 · Laubbrand-Violettkelch
+
+- **Gruppe:** blütenpflanzenähnlicher Lichtungskeimer
+- **Lebensraum:** Wald, Boden; feuchte Humusränder alter Brandlichtungen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an alt und kleinräumig gestörten, wieder feuchten Stellen
+- **Größe und Nische:** 22–38 cm Wuchshöhe
+- **Körperbau und Wuchs:** Fünf kurze kupferhelle Blätter liegen um einen dunklen Zwillingsstängel. Zwei unterschiedlich große violette Blüten sitzen getrennt auf den Stängeln. Jede besitzt einen weißen, steil herausragenden Spaltkiel mit sichtbarem orangefarbenem Pollen.
+- **Ökologische Rolle und Grenze:** Wächst bei mehr Licht am wieder feuchten Rand älterer Brandstellen. Anhaltende Trockenheit und wiederholte Feuer lassen die Standorte verschwinden.
+- [Einzelbild: Laubbrand-Violettkelch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL37_laubbrand_violettkelch.webp)
+
+
+## ORV-FL38 · Flussprisma-Klavierblüte
+
+- **Gruppe:** Blütenpflanzen
+- **Lebensraum:** Wald, Süßwasser; nasse Kiesbänke gleichmäßig strömender Waldflüsse
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt in offenen Kiesfenstern, nicht im tiefen Flussbett.
+- **Größe und Nische:** 22–40 cm Wuchshöhe; wurzelt oberhalb der üblichen Wasserlinie in nassem Kies.
+- **Körperbau und Wuchs:** Aus zwei seitlichen Wurzelfächern steigt eine rote Sprossgabel mit dunkelgrünen gerippten Blättern. Auf den beiden Ästen sitzen je drei flache korallrosa Zungenblüten; weiße Pollenpolster sind am Ansatz jeder Zunge sichtbar.
+- **Ökologische Rolle und Grenze:** Flache Blüten bleiben im Sprühwasser gut abtrocknend und werden von kleinen Uferfliegern besucht. Verschlammte Kiesbänke verlieren Jungpflanzen.
+- [Einzelbild: Flussprisma-Klavierblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL38_flussprisma_klavierbluete.webp)
+
+## ORV-FL39 · Nebelrinde-Saphirpflaume
+
+- **Gruppe:** Blütenpflanzen; potenzielle Nutzpflanze
+- **Lebensraum:** Wald; lichte Zwischenebenen der Riesenbaumwälder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an lichten, feuchten Astgabeln.
+- **Größe und Nische:** 45–75 cm Höhe; wurzelt in feuchtem Humus großer Astgabeln.
+- **Körperbau und Wuchs:** Ein flach verzweigter, korkbrauner Strauch mit gezähnten lindgrünen Blättern. An der Unterseite der Äste sitzen glatte, tropfenförmige kobaltblaue Früchte an kräftigen ockergelben Stielen; eine aufgeplatzte Frucht zeigt orangefarbenes Fruchtfleisch und einen dunklen Kern.
+- **Ökologische Rolle und Grenze:** Fruchtfresser verbreiten die einzelnen Kerne. Erst eine Verträglichkeitsprüfung würde zeigen, ob Waldfeen das Fruchtfleisch als Farbstoff nutzen können.
+- [Einzelbild: Nebelrinde-Saphirpflaume](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL39_nebelrinde_saphirpflaume.webp)
+
+## ORV-FL40 · Sohlenstern-Quellgras
+
+- **Gruppe:** Wasserpflanzen; grasähnliche Blütenpflanzen
+- **Lebensraum:** Süßwasser; lichtreiche Quellbäche mit steinigem Grund
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig in gut belichteten, flachen Quellrinnen.
+- **Größe und Nische:** 14–28 cm Blatthöhe unter Wasser; wächst auf gut verankertem Schotter.
+- **Körperbau und Wuchs:** In türkisgrünen Viererbüscheln steigen flache, an der Spitze sternförmig geschlitzte Blattbänder auf. Sehr dünne lange Blütenstiele tragen gelbe kugelrunde Blütenstände oberhalb der Wasserlinie.
+- **Ökologische Rolle und Grenze:** Geschlossene Wurzelmatten halten Feinkies zurück. Die dünnen Blütentriebe wachsen nur bei längeren ruhigen Pegeln bis an die Luft.
+- [Einzelbild: Sohlenstern-Quellgras](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL40_sohlenstern_quellgras.webp)
+
+## ORV-FL41 · Violettsohle-Sporenschuh
+
+- **Gruppe:** Moosähnliche Sporenpflanzen
+- **Lebensraum:** Höhle, Wald; lichte feuchte Höhleneingänge über Waldwasserläufen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** An wenigen Eingängen beobachtet; entlang wenig erkundeter Standorte nicht vorhersagbar.
+- **Größe und Nische:** 7–13 cm Wuchshöhe je Polster; nur bis zur hellen Zone des Eingangs bekannt.
+- **Körperbau und Wuchs:** Flache olivgrüne Stämmchen bilden dicht geschlossene, niedrige Bänder. Auf senkrechten, lilafarbenen Sporenträgern stehen seitwärts geöffnete, weiße Taschen mit violetten Lippen; grüne Fiederchen bleiben am Grund sichtbar.
+- **Ökologische Rolle und Grenze:** Nutzt periodische Kondensation; bildet keine Polster in der lichtlosen Tiefenzone. Lokaler Bestandstrend ist unbekannt.
+- [Einzelbild: Violettsohle-Sporenschuh](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL41_violettsohle_sporenschuh.webp)
+
+## ORV-FL42 · Silbermast-Sprenkelbaum
+
+- **Gruppe:** Nacktsamerähnliche Gehölze
+- **Lebensraum:** Gebirge, Wald; felsige Nebelrücken mit offenen Waldlücken
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten, an einzelnen gut belichteten Felsrücken in kleinen Beständen.
+- **Größe und Nische:** 2,0–3,3 m Wuchshöhe; kleine Gehölze auf flachgründigen Windkanten.
+- **Körperbau und Wuchs:** Ein hellgrauer, in der Mitte dicker Stamm ist unten völlig astfrei. Oben wachsen fünf seitwärts abstehende pflaumenviolette Zweige mit jeweils einer Reihe matt silbriger, stäbchenförmiger Assimilationsorgane. Offene grün gesprenkelte Samenschuppen sitzen direkt an den obersten Zweiggabeln.
+- **Ökologische Rolle und Grenze:** Offene Samenschuppen geben Samen mit dem Wind ab, doch Jungwuchs bleibt an feuchte offene Felsrücken gebunden; Erosion unterspült solche Standorte.
+- [Einzelbild: Silbermast-Sprenkelbaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL42_silbermast_sprenkelbaum.webp)
+
+
+## ORV-FL43 · Borkenbogen-Tintentellerblüte
+
+- **Gruppe:** blütenähnlicher Astspaltenaufsitzer
+- **Lebensraum:** Wald; ständig taufeuchte Gabeln großer Bäume
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich nur in lichten hohen Astgabeln.
+- **Größe und Nische:** 31–48 cm breit, vom Befestigungspunkt bis zur breitesten Blüte.
+- **Körperbau und Wuchs:** Ein rauer heller Hakenfuß spannt eine feste hellorange Sprossachse über die Astgabel. Daran sitzen zwei flache dunkelblaue Blütenteller mit blassrosa gefalteten Deckblättern. Aus der Mitte stehen rote Staubfäden dicht beieinander.
+- **Ökologische Rolle und Grenze:** Nutzen im Herbstnebel punktuelle Lichtfenster. Je Blütenteller nimmt ein zentraler Speicher kurzfristig Tau auf. Kein bewohnbarer Großbaum an sich.
+- [Einzelbild: Borkenbogen-Tintentellerblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL43_borkenbogen_tintentellerbluete.webp)
+
+## ORV-FL44 · Nebeltal-Perlkornleiter
+
+- **Gruppe:** fruchttragender feuchter Randwuchs; Nutzpflanzenvorschlag
+- **Lebensraum:** Wald, Boden; helle Ränder milder Nebeltäler
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Punktuelle Funde, nicht alle Nebeltäler untersucht.
+- **Größe und Nische:** 80–125 cm hoch, auf einer festen Wurzelplatte.
+- **Körperbau und Wuchs:** Zwei zinnoberrote Stützsprosse mit kurzen Querbrücken bilden eine offene Leiter. Aus ihren Knoten wachsen außen dicke gelbgrüne Schalenfrüchte; eine aufgebrochene Frucht zeigt perlmuttweiße Körner, die entlang einer zentralen orangenen Rippe befestigt sind.
+- **Ökologische Rolle und Grenze:** Licht und Wind lösen reife Körner aus geöffneten Früchten. Verwendung der Schalenfasern ist ein Vorschlag, kein etablierter Anbau.
+- [Einzelbild: Nebeltal-Perlkornleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL44_nebeltal_perlkornleiter.webp)
+
+## ORV-FL45 · Quellgeröll-Saphirschattenfarn
+
+- **Gruppe:** farnähnlicher Quellfelswuchs
+- **Lebensraum:** Gebirge, Süßwasser; nasse Quellschiefer am Fuß kleiner Schluchten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig im Sprühsaum langsam fließender Quellen.
+- **Größe und Nische:** 26–46 cm breit, nur 10–18 cm über Grund.
+- **Körperbau und Wuchs:** Von einem flach haftenden dunkelgrünen Rand wächst ein Kranz aus fünf kobaltblauen, unregelmäßig eingerollten Wedeln. Die silbernen dünnen Wedelkanten schirmen eine matte Sporenleiste ab.
+- **Ökologische Rolle und Grenze:** Bindet feinen Schlamm in den leicht erhöhten Quellfugen. Der Sporenwuchs bricht zusammen, wenn Geröll ihn dauerhaft bedeckt.
+- [Einzelbild: Quellgeröll-Saphirschattenfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL45_quellgeroell_saphirschattenfarn.webp)
+
+## ORV-FL46 · Moortau-Pfirsichschuppenschirm
+
+- **Gruppe:** moosähnlicher Moorplattenwuchs
+- **Lebensraum:** Moor; feuchte feste Uferpolster abseits des offenen Wassers
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In geschützten lichten Moorwinkeln häufig.
+- **Größe und Nische:** 22–42 cm Deckenausladung, bis 9 cm hoch.
+- **Körperbau und Wuchs:** Matte pfirsichfarbene Schuppen stehen seitlich unter türkisgrauen aufgewölbten Kammerdecken. Ein dunkles zottiges Hartgeflecht zieht sich außen auf den Torf hinaus.
+- **Ökologische Rolle und Grenze:** Wölbt junge Sprosse über eine gespannte Deckschicht und fängt Tau darunter. Übersteht keine längere vollständige Überflutung.
+- [Einzelbild: Moortau-Pfirsichschuppenschirm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL46_moortau_pfirsichschuppenschirm.webp)
+
+## ORV-FL47 · Stammschatten-Kupferreifporling
+
+- **Gruppe:** pilzähnlicher Totholzzersetzer
+- **Lebensraum:** Wald; tief beschattete Seitenflächen toter Stämme
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an alten dauerfeuchten Stammseiten.
+- **Größe und Nische:** 27–52 cm entlang der Rinde.
+- **Körperbau und Wuchs:** Ein faseriger wollweißer Strang verbindet mehrere niedrig aufsteigende dunkelrote Sporenplatten, deren perforierte Unterkanten matt kupferfarben sind. Jede Platte hebt sich am äußeren Rand wie ein flach gefalteter Fächer an.
+- **Ökologische Rolle und Grenze:** Zersetzt morsches, liegendes Holz. Die feinen Lamellen fallen bei trockenem Zugwind ab und wachsen erst nach längerem Nebel zurück.
+- [Einzelbild: Stammschatten-Kupferreifporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL47_stammschatten_kupferreifporling.webp)
+
+
+## ORV-FL48 · Nebelkante-Kreuzfahnenblüte
+
+- **Gruppe:** Blütenpflanzen
+- **Lebensraum:** Wald, Gebirge; feuchte Kanten an Nebellichtungen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gruppen an feuchten Lichtungen, nicht auf trockenen Graten
+- **Größe und Nische:** 0,7–1,15 m hoch.
+- **Körperbau und Wuchs:** Vier fleischige orange Blütenbänder wachsen an einem versetzten Kreuz aus dunkelrotem Bast. Blaue schalenförmige Staubpolster sitzen nur auf den beiden unteren Bändern. Breite grauolive Blätter stehen unterhalb der Blüte.
+- **Ökologische Rolle und Grenze:** Nebelwasser läuft seitlich ab und lässt die Pollenschalen trocken; Stärkemangel begrenzt die Blütenbildung im dunklen Waldinneren.
+- [Einzelbild: Nebelkante-Kreuzfahnenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL48_kreuzfahnenbluete.webp)
+
+## ORV-FL49 · Moorsteg-Saatbürste
+
+- **Gruppe:** Sumpfgräser; mögliche Nutzpflanze
+- **Lebensraum:** Moor; belüftete Torfwälle an Seen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig auf alten Torfwällen
+- **Größe und Nische:** 48–79 cm hoch; Samenstände 7–12 cm.
+- **Körperbau und Wuchs:** Eine lange blaugrüne Halmkante stützt seitlich drei kurze Querkämme aus aufgefächerten rosavioletten Gliederkapseln mit sichtbaren hellen Körnern. Blätter entspringen als schmale gerippte Büschel am Halmfuß.
+- **Ökologische Rolle und Grenze:** Beim Zurückweichen des Wassers fallen die Körner in offene Torfrinnen. Die trockenen Kapseln sind als Polsterfasern denkbar, ohne bestätigten Anbau.
+- [Einzelbild: Moorsteg-Saatbürste](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL49_saatbuerste.webp)
+
+## ORV-FL50 · Quellschatten-Wasserpäckchen
+
+- **Gruppe:** Untergetauchte Farnanaloga
+- **Lebensraum:** Süßwasser; kalte flache Seeeinläufe mit Lichtflecken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vor allem am Rand klarer Bachmündungen
+- **Größe und Nische:** 23–42 cm hoch.
+- **Körperbau und Wuchs:** Ein trichterartig aufsteigender, schlanker Wedel trägt abgeflachte, hellgrüne Pakete aus längs verwachsenen Fiedern; am Ende jedes Pakets sitzt ein kleiner kastanienfarbener Sporenfalz.
+- **Ökologische Rolle und Grenze:** Die kompakten Wedel fangen wenig Treibgut; bei längerem Sauerstoffmangel unter Schlamm kommt kein Nachwuchs durch.
+- [Einzelbild: Quellschatten-Wasserpäckchen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL50_wasserpaeckchen.webp)
+
+## ORV-FL51 · Kronenloch-Amberkissen
+
+- **Gruppe:** Krustenflechten mit Wasserspeichern
+- **Lebensraum:** Wald; Nebellöcher auf alten waagerechten Kronenästen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Lokal auf dauerhaft feuchten Altästen; fehlt nach Kronenbränden
+- **Größe und Nische:** Zusammenhängende Auflage 35–60 cm lang.
+- **Körperbau und Wuchs:** Ein harter, kohlegrauer Sockel mit scharfem hellem Saum trägt stumpfbernsteinfarbene, porige, flach gedrückte Wasserspeicher in Vertiefungen.
+- **Ökologische Rolle und Grenze:** Nutzt Nebelfeuchte und kurze Lichtfenster. Beschädigter Altast lässt die gesamte langsam wachsende Auflage absterben.
+- [Einzelbild: Kronenloch-Amberkissen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL51_amberkissen.webp)
+
+## ORV-FL52 · Waldsaum-Glaskeilsporer
+
+- **Gruppe:** Ständerpilzähnliche Totholzzersetzer
+- **Lebensraum:** Wald, Boden; feuchtes Windbruchholz
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur bei passenden Regenphasen sichtbar, Verbreitung nicht geklärt
+- **Größe und Nische:** 13–24 cm hoch.
+- **Körperbau und Wuchs:** Zwei dicke, transparente Pflaumenkeile wachsen horizontal aus einem gedrehten, feinkörnigen Sockel. Undurchsichtige beigefarbene Porensäume liegen unter beiden Keilen.
+- **Ökologische Rolle und Grenze:** Besiedelt mürbe Fasern frisch gebrochener Stämme und bildet bei Austrocknung keine Fruchtkörper.
+- [Einzelbild: Waldsaum-Glaskeilsporer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL52_glaskeilsporer.webp)
+
+
+## ORV-FL53 · Laublicht-Karminscharnier
+
+- **Gruppe:** Blütenpflanzenähnliche Waldkräuter
+- **Lebensraum:** Wald, Boden; helle Schneisen im Herbstwald
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** In kleinen Gruppen an lichten Schneisen
+- **Größe und Nische:** 27–43 cm hoch
+- **Körperbau und Wuchs:** Bodennah liegt ein kantiger Blattquirl. Über ihm stehen auf kurzen Stielen karminrote Winkelflügel mit blassblauen Falten und einer amberfarbenen Nektarnaht.
+- **Ökologische Rolle und Grenze:** Besucher drücken beim Landen die Klappflügel auseinander. Auf dunklem Waldboden bildet das Kraut keine Blüten.
+- [Einzelbild: Laublicht-Karminscharnier](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL53_karminscharnier.webp)
+
+## ORV-FL54 · Borkensattel-Wachsmedlar
+
+- **Gruppe:** Fruchttragende Waldgehölze; mögliche Nutzpflanzen
+- **Lebensraum:** Wald; lichte alte Hangwälder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Einzeln an sonnigeren Waldhängen
+- **Größe und Nische:** 1,0–1,6 m hoch
+- **Körperbau und Wuchs:** Zwei breit gedrückte, gegabelte Achsen tragen an den Außenseiten matte gelbe Früchte mit burgunderfarbenem Gürtel. Jede Frucht hängt einzeln an einem bogenförmigen Fruchtstiel. Schmale Blätter liegen eng an den Endzweigen an.
+- **Ökologische Rolle und Grenze:** Tiere tragen abgefallene Früchte hangabwärts. Ob die Waldfeen sie anbauen, ist offen.
+- [Einzelbild: Borkensattel-Wachsmedlar](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL54_wachsmedlar.webp)
+
+## ORV-FL55 · Seebrand-Rußleiter
+
+- **Gruppe:** Wasserpflanzenähnliche Seebodenwurzler
+- **Lebensraum:** Süßwasser; beschattete steinige Seeufer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In dunkleren Flachwasserzonen häufig
+- **Größe und Nische:** 35–64 cm hoch
+- **Körperbau und Wuchs:** Ein flach haftender Wurzelstock trägt je Trieb zwei dunkle Blattbänder, die durch weiche Querrippen verbunden sind. Blattspitzen sind messingfarben und frei beweglich.
+- **Ökologische Rolle und Grenze:** Sammelt Feinsediment zwischen den Rippen; keimt nur auf steinigem Untergrund.
+- [Einzelbild: Seebrand-Rußleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL55_russleiter.webp)
+
+## ORV-FL56 · Rindennische-Seidenbogen
+
+- **Gruppe:** Schlauchpilzähnliche Totholzzersetzer
+- **Lebensraum:** Wald; regengeschützte Hohlseiten alter Spaltstämme
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** In feuchten Stammspalten verstreut
+- **Größe und Nische:** Einzelbögen 9–18 cm breit
+- **Körperbau und Wuchs:** Ein blauer Belag im Holzspalt trägt flache, weit geschwungene weiße Bögen mit braunroten Fruchträndern. Jeder Bogen bleibt auf einer Seite am Holz angewachsen.
+- **Ökologische Rolle und Grenze:** Zersetzt morsches, noch stehendes Holz. Die Bögen kollabieren bei langem direkten Regen.
+- [Einzelbild: Rindennische-Seidenbogen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL56_seidenbogen.webp)
+
+## ORV-FL57 · Uferkamm-Messingknoten
+
+- **Gruppe:** Moosähnliche Uferpolster
+- **Lebensraum:** Süßwasser, Boden; feuchte mineralische Uferstufen oberhalb des Sees
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Nur an einzelnen stabilen Wasserlinien dicht
+- **Größe und Nische:** Polster 8–17 cm hoch
+- **Körperbau und Wuchs:** Breite olivfarbene Polster bilden rundliche Knöchelchen. Zwischen ihnen sitzen kurze rostgelbe Sporenkeulen, die sich zur trockeneren Landseite neigen.
+- **Ökologische Rolle und Grenze:** Festigt vom Wellenrücklauf feuchten Kies; durch Überstauung lösen sich die älteren Polster ab.
+- [Einzelbild: Uferkamm-Messingknoten](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/orvaya/Flora/ORV-FL57_messingknoten.webp)

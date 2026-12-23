@@ -205,3 +205,339 @@ Lebensschicht etwa 18 °C und rund 1 bar; überwiegend Wasserstoff und Helium, d
 - **Körperbau und Wuchs:** Zwei getrennte kurze Gewebeleisten stehen im spitzen Winkel zueinander und sind NUR am unteren Ende durch einen dicken glatten Sack verbunden. Eine Leiste trägt eine innere Reihe freier weißer Fasern, die Gegenseite bleibt grobporig.
 - **Ökologische Rolle und Grenze:** Weiße Filamente lenken feine Feuchte zwischen die beiden Leisten; anhaltender Reif beschwert aber den sackförmigen Auftriebskörper.
 - [Einzelbild: Tröpfchen-Reifnaht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL27_troepfchen_reifnaht.webp)
+
+
+## BAB-FL28 · Schichtnaht-Kreuzsteg
+
+- **Gruppe:** Wurzelfreie Strömungskolonien
+- **Lebensraum:** Luft, beständige drucknahe Mischschichten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig auf mittleren Driftbahnen mit gleichmäßigem Aufwind.
+- **Größe und Nische:** Hält sich in einem Mischstrom, in dem trockene Luft auf tröpfchenreiche Luft trifft.
+- **Körperbau und Wuchs:** Drei flache, farblich abgestufte rote Gewebestreifen kreuzen einen gemeinsamen türkisblauen Schwimmkiel schräg und mit deutlich sichtbaren Ansatzstellen. Nur an ihren freien Enden sitzt eine matte gelbliche Faserkante.
+- **Ökologische Rolle und Grenze:** Verlangsamt und bindet Tröpfchenspur an den Faserkanten, ohne dass seine Mitte zum dichten Schirm wird.
+- [Einzelbild: Schichtnaht-Kreuzsteg](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL28_schichtnaht_kreuzsteg.webp)
+
+## BAB-FL29 · Wolkensaum-Hülsenwickler
+
+- **Gruppe:** Fasergebundene Keimkapselkolonien
+- **Lebensraum:** Luft, geschützte Kammbereiche treibender Faserpolster
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig auf langlebigen Faserpolstern, fehlt im freien Scherband.
+- **Größe und Nische:** Befestigt sich an noch intakten Wolkenfasern in ruhigen Windschatten.
+- **Körperbau und Wuchs:** Ein dunkelviolettes Haftgeflecht umfasst zwei parallele Trägerfasern. Aus dem Geflecht hängen drei matte grüne Keimhülsen an jeweils sichtbaren gebogenen Stielen. Eine offene Hülse zeigt an der Innenseite die lilafarbenen Keimkörper, die mit kurzen Ansätzen an der Hülse befestigt bleiben.
+- **Ökologische Rolle und Grenze:** Die Hülle schützt Keimkörper im Windschatten; gelöste Keime können sich in nahen Fasern wieder festsetzen.
+- [Einzelbild: Wolkensaum-Hülsenwickler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL29_wolkensaum_huelsenwickler.webp)
+
+## BAB-FL30 · Kaltfahnen-Tropfenrosette
+
+- **Gruppe:** Freischwebende Reifkolonien
+- **Lebensraum:** Luft, kalte tröpfchenreiche Rückströmungen oberer Lebensschichten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in stabilen Reifschwaden, außerhalb davon nur als Trümmer.
+- **Größe und Nische:** Verteilt Masse im kalten Luftstrom, ohne an festem Material zu hängen.
+- **Körperbau und Wuchs:** Vier graublaue Kammerlappen stehen schräg gegeneinander in zwei verschiedenen Höhen. Ihr kurzer, hellroter Mittelpunkt besteht aus einem zusammenhängenden gasreichen Gewebe. Die Lappen sind außen matt und tragen schmale durchscheinende Auslaufleisten unterseits.
+- **Ökologische Rolle und Grenze:** Sammelt sehr kleine Tröpfchen in Randleisten und körnt überschüssige Flüssigkeit ab, bevor der Körper zu schwer wird.
+- [Einzelbild: Kaltfahnen-Tropfenrosette](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL30_kaltfahnen_tropfenrosette.webp)
+
+## BAB-FL31 · Strömungspore-Kammfalte
+
+- **Gruppe:** Aerosolfangende Schwammkolonien
+- **Lebensraum:** Luft, stille Innenränder langlebiger Wolkenwirbel
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** In wenigen intakten Wirbelkernen punktuell dicht; nach Schichtumlagerungen fehlend.
+- **Größe und Nische:** Hält in langsam umlaufender Luft, die abgeschiedene Nahrungspartikel wieder zuführt.
+- **Körperbau und Wuchs:** Eine breite ockerfarbene poröse Rumpffalte ist wie ein offener, abgeknickter Spangenrücken gebogen. Außen wachsen zwei tiefblaue gewellte Nebenkämme aus derselben Gewebenaht. An der Unterkante sitzt eine einzelne gelbliche feinmaschige Sammlungslippe, kein Beutel.
+- **Ökologische Rolle und Grenze:** Filtert Partikel an der umgespülten Innenkante und gibt sie an kleinere Sammler ab, wenn sich die Lippe beim Drehen nach außen biegt.
+- [Einzelbild: Strömungspore-Kammfalte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL31_stroemungspore_kammfalte.webp)
+
+## BAB-FL32 · Schattendrift-Korknaht
+
+- **Gruppe:** Faserzersetzende Luftorganismen
+- **Lebensraum:** Luft, feuchte untere Driftlinien mit zerfallenden Faserstücken
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur an einzelnen Schattendriften bestätigt; Häufigkeit darüber hinaus offen.
+- **Größe und Nische:** Wächst auf abgestorbenem Fasergewebe, das in feuchter, langsam sinkender Luft verdriftet.
+- **Körperbau und Wuchs:** Binseförmige stumpfe roségraue Kurzriemen falten sich dicht um ein einziges horizontales Faserbruchstück. Zwei abgeflachte violette Sporenwülste wachsen an einem Ende auf der Faser, begleitet von feinen cremefarbenen Ausläufern.
+- **Ökologische Rolle und Grenze:** Zersetzt alte Faserreste. Die kurzen Ausläufer streichen über benachbarte Fasern, bevor sich der Restverband löst.
+- [Einzelbild: Schattendrift-Korknaht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL32_schattendrift_korknaht.webp)
+
+
+## BAB-FL33 · Böensaum-Laternenblüte
+
+- **Gruppe:** Fasergebundene Brutkolonien
+- **Lebensraum:** Luft, feuchte Fasernetze im Wolkenlee
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig auf intakten Trägerfasern.
+- **Größe und Nische:** 22–36 cm breit, ohne Boden oder Wurzeln.
+- **Körperbau und Wuchs:** Ein rubinroter Haftsteg umschließt eine alte Trägerfaser. Drei waagerechte, leuchtend blaue Blütenlappen ruhen auf einem einzigen seitlichen Gewebearm über einer orangefarbenen Keimfläche.
+- **Ökologische Rolle und Grenze:** Der seitliche Aufbau hält den Keimsaum im Windschatten; blütenähnlich, keine Erdblüte.
+- [Einzelbild: Böensaum-Laternenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL33_boeensaum_laternenbluete.webp)
+
+## BAB-FL34 · Mischsaum-Faserpfand
+
+- **Gruppe:** Faserbildende Speicherkolonien
+- **Lebensraum:** Luft, mäßig feuchte Mischschicht zwischen Wolkengeflechten
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt in ruhigen Mischschichten; kaum in harter Scherung.
+- **Größe und Nische:** 32–48 cm lang; treibt frei an der Grenze zweier Wolkenlagen.
+- **Körperbau und Wuchs:** Zwei senkrechte bernsteinfarbene Lamellen schließen ein längliches, milchweißes Gewebestück seitlich ein. Die ganze Form hängt an einem kurzen Gewebestiel unter einem dunklen, weit ausgreifenden Auftriebsbogen. Kurze rote Kontaktfasern schieben sich durch die Naht.
+- **Ökologische Rolle und Grenze:** Das biegsame Gewebe wäre als Reparaturfaser für leichte Filter denkbar; Anbau nicht belegt.
+- [Einzelbild: Mischsaum-Faserpfand](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL34_mischsaum_faserpfand.webp)
+
+## BAB-FL35 · Strömungspore-Tropfenrad
+
+- **Gruppe:** Freischwebende Aerosolkolonien
+- **Lebensraum:** Luft, tröpfchenreiche Luftschichten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In gleichmäßig feuchter Drift regelmäßig.
+- **Größe und Nische:** 18–29 cm Durchmesser; treibt frei im Gas.
+- **Körperbau und Wuchs:** Ein kreisrundes türkisfarbenes Schwammgewebe besitzt eine nach unten offene Unterbrechung. Kobaltblaue Porenbänder liegen nur auf der Innenseite; eine kurze bernsteinfarbene Lippe fängt ablaufende Tropfen auf.
+- **Ökologische Rolle und Grenze:** Filtert Aerosole und wird in ruhigere Schleifen des Wolkensaums getragen.
+- [Einzelbild: Strömungspore-Tropfenrad](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL35_stroemungspore_tropfenrad.webp)
+
+## BAB-FL36 · Schwebeknospe-Dornschale
+
+- **Gruppe:** Wurzelfreie Brutkörperkolonien
+- **Lebensraum:** Luft, abgegrenzte trockene Nachbarschicht an Wolkenkanten
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** An passenden Schichtgrenzen auffindbar, Verbreitung unklar.
+- **Größe und Nische:** 11–17 cm breit; hält Auftrieb in einem dichten mittleren Band.
+- **Körperbau und Wuchs:** Eine flache karminrote Doppelschale öffnet sich seitlich. Vier kantige hellgrüne Keimstücke sind an einer einzigen verzweigten Innenleiste angewachsen.
+- **Ökologische Rolle und Grenze:** Die helle Keimleiste bleibt vor Austrocknung im Inneren geschützt; nur reife Stücke lösen sich.
+- [Einzelbild: Schwebeknospe-Dornschale](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL36_schwebeknospe_dornschale.webp)
+
+## BAB-FL37 · Kaltfahnensamt mit Sporenfalz
+
+- **Gruppe:** Faserzersetzende Luftorganismen
+- **Lebensraum:** Luft, kühle feuchte Rückströmung
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an bereits abgestorbenen, aber noch tragenden Fasern.
+- **Größe und Nische:** 9–14 cm breit; sitzt ausschließlich auf altem Treibgewebe.
+- **Körperbau und Wuchs:** Aus einer stumpfvioletten Haftmasse ragen zwei unterschiedlich breite pfirsichfarbene Platten steil aus dem Gewebe. Reife Sporen liegen als dunkler kurzer Balken quer in der unteren Falz.
+- **Ökologische Rolle und Grenze:** Zersetzt alte Faserstücke und nutzt deren verbleibenden Auftrieb.
+- [Einzelbild: Kaltfahnensamt mit Sporenfalz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL37_kaltfahnensamt_mit_sporenfalz.webp)
+
+
+## BAB-FL38 · Schichtlicht-Scherkerze
+
+- **Gruppe:** Blütenpflanzenähnliche Luftflora
+- **Lebensraum:** Luft · An feuchten Mischschichtfasern in gedämpftem Licht
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an den geschützten Leeseiten großer lebender Netze
+- **Größe und Nische:** 34–48 cm hoch; Tröpfchen werden entlang des Stiels zur Haftbasis geleitet, bewegliche Gäste verteilen Pollen.
+- **Körperbau und Wuchs:** Schwarzer hakenförmiger Fuß um eine luftgetragene Faser, weißer gegabelter Stiel, zwei lange kupferrote gegenläufig gewellte Blätter; genau zwei karminrote schmale Blütenhüllen mit gelben Pollensäumen öffnen senkrecht gegeneinander.
+- **Ökologische Rolle und Grenze:** Rosige Pollenfäden zeigen eine ruhige Route durchs Nebelfeld.
+- [Einzelbild: Schichtlicht-Scherkerze](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL38_schichtlicht_scherkerze.webp)
+
+## BAB-FL39 · Tropfentausch-Kobaltfrucht
+
+- **Gruppe:** Fruchttragende Luftflora; potenzielle Nutzpflanze
+- **Lebensraum:** Luft · Warme, feuchte Aufwindtaschen an lebenden Trägergeflechten
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; gelegentlich an einzelnen gut belüfteten Netztaschen beobachtet
+- **Größe und Nische:** 42–63 cm von Haftwulst bis Fruchtspitze; Kammern speichern Tropfen; eine Nutzung des reifen Gels durch Aeromorphen ist nicht belegt.
+- **Körperbau und Wuchs:** Drei rinnige farnartige Blattfinger in Kupfergrün gehen aus einem blassvioletten Haftpolster hervor. An drei getrennten lang gebogenen blassen Fruchtstielen darüber sitzen kantige kobaltblaue Früchte, eine mit aufgeplatzter Wand und sichtbarem orangefarbenem Mark um fest an der Innenwand sitzende Samen.
+- **Ökologische Rolle und Grenze:** Potenzielle Sammelpflanze mit eindeutig am Organismus erkennbarer Reife.
+- [Einzelbild: Tropfentausch-Kobaltfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL39_tropfentausch_kobaltfrucht.webp)
+
+## BAB-FL40 · Kammspalt-Bürstenfarn
+
+- **Gruppe:** Farnähnliche Luftflora
+- **Lebensraum:** Luft · Kühle, mäßig feuchte Driftgrenzen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Regional, in ruhigen Fenstern entlang scharf begrenzter Schichtkanten
+- **Größe und Nische:** 55–80 cm vertikale Ausdehnung; die unterschiedlichen Wedel lenken Feuchtigkeit zum gemeinsamen Gewebezylinder.
+- **Körperbau und Wuchs:** Ein horizontaler dunkler gasreicher Zylinder trägt drei voneinander getrennte helle Wedel mit stumpfen violetten Enden nach oben und einen kurzen dicht eingeschnittenen gelbgrünen Wedel nach unten; kleine Sporangien nur an dessen Unterseite.
+- **Ökologische Rolle und Grenze:** Die ungleich gewachsenen Wedel kennzeichnen kühle Schichtgrenzen.
+- [Einzelbild: Kammspalt-Bürstenfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL40_kammspalt_buerstenfarn.webp)
+
+## BAB-FL41 · Flugkiel-Säureflor
+
+- **Gruppe:** Flechtenähnliche Luftflora
+- **Lebensraum:** Luft · Trockene Schichtfenster auf altem, frei treibendem Fasermaterial
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten, auch innerhalb bekannter Schichtfenster nur punktuell
+- **Größe und Nische:** 18–32 cm breiter Verbund; nutzt wechselnde Feuchtigkeit auf der windabgewandten Faserfläche, ohne das Fasermaterial selbst zu bilden.
+- **Körperbau und Wuchs:** Neongrüne und rosa schmale Bänder sind in dicken, reliefartigen Bahnen auf eine dunkelbraune sichelförmige alte Faser aufgewachsen; die Ränder enden in eingerollten, dickhäutigen Enden; kein rundes Polster.
+- **Ökologische Rolle und Grenze:** Farbiges Relief macht geeignete trockene Fasern im Spiel lesbar.
+- [Einzelbild: Flugkiel-Säureflor](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL41_flugkiel_saeureflor.webp)
+
+## BAB-FL42 · Leewirbel-Sporenregal
+
+- **Gruppe:** Ständerpilzähnlicher Schwebepilz
+- **Lebensraum:** Luft · leeseitige Taschen feuchter, alter Schwebegerüste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig auf alten Fasern unterhalb feuchter Aufwinde
+- **Größe und Nische:** 20–31 cm längs; zersetzt abgelagerte organische Reste auf dem Gerüst, Sporen lösen sich aus offenen Röhrchen.
+- **Körperbau und Wuchs:** An einer kurzen senkrecht hängenden alten hellen Faser sitzen vier dünne schwarze, U-förmig aufgebogene Fruchtkörper auf verschiedenen Höhen. Unter jeder Basis verläuft ein scharlachroter Saum offener kurzer Sporennäpfe, keine Lamellen.
+- **Ökologische Rolle und Grenze:** Kleiner Zersetzer mit auffälligen roten Poren im Nebel.
+- [Einzelbild: Leewirbel-Sporenregal](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL42_leewirbel_sporenregal.webp)
+
+
+## BAB-FL43 · Böenfalz-Feuerlanzenblüte
+
+- **Gruppe:** Blütenähnlicher Schwebeflor
+- **Lebensraum:** Luft, helle Randaufwinde
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal in kleinen Gruppen entlang mäßiger Böen.
+- **Größe und Nische:** 38–64 cm Länge | warme Aufwindnähte.
+- **Körperbau und Wuchs:** Drei längliche leuchtend orange Spiegelflächen zeigen nach hinten und sind unter einem breiten matten weißen Kissen verankert. Auf der Vorderseite jedes Spiegels sitzt ein schmaler schwarzpurpurner Fortpflanzungssaum.
+- **Ökologische Rolle und Grenze:** Das Kissen verteilt Last in der Böe; die Spiegelflächen erhöhen den Luftwiderstand. Ohne Aufwind sinkt der Flor ab. Keine Verbrennung.
+- [Einzelbild: Böenfalz-Feuerlanzenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL43_boeenfalz_feuerlanzenbluete.webp)
+
+## BAB-FL44 · Taukehle-Granatklammer
+
+- **Gruppe:** Kapselflor; möglicher Nutzstoffträger
+- **Lebensraum:** Luft, mäßig feuchte Schichtgrenzen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig unter langsam aufsteigenden Wolkenwalzen.
+- **Größe und Nische:** 25–45 cm Breite | Feuchtigkeitsnähte mit schwachem Aufwind.
+- **Körperbau und Wuchs:** Zwei breite jadefarbene Hohlleisten bilden einen flachen schiefen Winkel. Außen an einem kurzen gemeinsamen Rückenkiel hängen rote, eckige Vorratskapseln mit mattweißem Mark und fest sitzenden dunklen Samen.
+- **Ökologische Rolle und Grenze:** Die Leisten kondensieren Tröpfchen, der Kiel führt sie zu den Kapseln. Ein möglicher Nutzstoffträger, keine bekannte Kulturpflanze.
+- [Einzelbild: Taukehle-Granatklammer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL44_taukehle_granatklammer.webp)
+
+## BAB-FL45 · Leesaum-Kreidestriegel
+
+- **Gruppe:** Moosähnlicher Aerosolprimärproduzent
+- **Lebensraum:** Luft, geschützte Leewirbel
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Verbreitet in geschützten Leewirbeln, kleinere Kolonien schwer sichtbar.
+- **Größe und Nische:** 8–19 cm Breite | ruhige Leequerströmung.
+- **Körperbau und Wuchs:** Ein flacher heller Organismus trägt schlanke, voneinander getrennte Leisten mit nach unten gerichteten kupferfarbenen Borsten. Die Leisten laufen nur an einem bläulichen Basalfächer zusammen.
+- **Ökologische Rolle und Grenze:** Bindet Aerosolpartikel im Borstensaum und dient kleinen Weidern als Nahrung. Wird nur in langsamen Aufwinden getragen und reißt bei starkem Scherwind.
+- [Einzelbild: Leesaum-Kreidestriegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL45_leesaum_kreidestriegel.webp)
+
+## BAB-FL46 · Dunstschere-Lackporling
+
+- **Gruppe:** Pilzähnlicher Aerosol-Zersetzer
+- **Lebensraum:** Luft, geschützte Taschen tragfähiger Florateppiche
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Einzelne gesicherte Funde; Gesamtbestand unbekannt.
+- **Größe und Nische:** 12–22 cm Breite | abgestorbene Rückseiten tragfähiger Schwebeflorstücke.
+- **Körperbau und Wuchs:** Zwei dunkle violette Speichen bilden eine ungleiche X-Form aus einem einzigen bräunlichen Haftpolster. Nur die beiden kurzen Speichen tragen tief magentafarbene porige Verdickungen.
+- **Ökologische Rolle und Grenze:** Verwertet tote Florareste. Gibt Sporen bei ruhiger Strömung ab; kann nach Verlust der tragfähigen Unterlage nicht eigenständig hochsteigen.
+- [Einzelbild: Dunstschere-Lackporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL46_dunstschere_lackporling.webp)
+
+## BAB-FL47 · Schichtwende-Aderblende
+
+- **Gruppe:** Partikelfangender Schwebeflor
+- **Lebensraum:** Luft, feuchte aber langsam ziehende Aufwindtaschen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Seltene Kleinbestände an beständigen Aufwindtaschen.
+- **Größe und Nische:** 21–34 cm Höhe | Rand feuchter, langsam aufsteigender Taschen.
+- **Körperbau und Wuchs:** Eine rote breite senkrechte Strebe trägt abwechselnd gelbe und blaue, außen dick und innen dünn gerandete Klappen. Bei höherer Feinstaubdichte neigen sich die Klappen zur Strebe.
+- **Ökologische Rolle und Grenze:** Bildet einen geschützten Stofffilm zwischen den Klappen. Der geöffnete Flor hat mehr Luftwiderstand und braucht Aufwind; abrupte Scherung trennt die Klappen.
+- [Einzelbild: Schichtwende-Aderblende](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL47_schichtwende_aderblende.webp)
+
+
+## BAB-FL48 · Wolkenbruch-Safranspeiche
+
+- **Gruppe:** Schwebeflor
+- **Lebensraum:** Luft; aufsteigende Ränder der Lebensschicht
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in sonnennahen Aufwinden
+- **Größe und Nische:** 0,6–1,15 m Breite
+- **Körperbau und Wuchs:** Ein dunkler flacher Zentralknoten trägt fünf ungleiche orangegelbe Gewebespeichen. Jede endet in einem breiten nach innen gebogenen Samtfächer.
+- **Ökologische Rolle und Grenze:** Die Speichen bremsen das Sinken und richten Sammelflächen in die Strömung. Bei Wirbelabriss faltet das Gewebe nach innen.
+- [Einzelbild: Wolkenbruch-Safranspeiche](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL48_wolkenbruch_safranspeiche.webp)
+
+## BAB-FL49 · Leetaschen-Perlmuttbarren
+
+- **Gruppe:** Schwebeflor; möglicher Nutzorganismus
+- **Lebensraum:** Luft; kondensatreiche Leewirbel
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal an langsam umlaufenden Bänken
+- **Größe und Nische:** 0,4–0,75 m Breite; Speicherkörper 3–6 cm
+- **Körperbau und Wuchs:** Zwei gegeneinander geneigte blaugraue Fensterflächen sitzen auf einer fleischigen Gabel. Entlang der Außenseiten hängen korallenweiße kantige Speicherbarren an deutlich sichtbaren kurzen Einzelstielen.
+- **Ökologische Rolle und Grenze:** Fängt Tröpfchen in der ruhigen Umlaufströmung und speichert Stoffe in den Barren. Materialnutzung denkbar, Kultivierung nicht festgelegt.
+- [Einzelbild: Leetaschen-Perlmuttbarren](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL49_leetaschen_perlmuttbarren.webp)
+
+## BAB-FL50 · Schichtwende-Rippenkasten
+
+- **Gruppe:** Aerosolbindende Schwebekolonie
+- **Lebensraum:** Luft; Übergänge zwischen Strömungsschichten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Maßvoll häufig in stabilen Übergängen
+- **Größe und Nische:** 1,0–1,9 m Gesamtlänge
+- **Körperbau und Wuchs:** Drei parallele violette Wände mit porigen, grau gerippten Kanten bilden einen einzigen offenen keilförmigen Körper. Weiche Zwischenfalze verändern die Stirnweite.
+- **Ökologische Rolle und Grenze:** Sammelt Material im Aufwind bei offener Stirnseite und klappt bei abrupter Scherung teilweise zusammen. Ohne Aufwind sinkt der Verband.
+- [Einzelbild: Schichtwende-Rippenkasten](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL50_schichtwende_rippenkasten.webp)
+
+## BAB-FL51 · Dunstkamm-Raupenflor
+
+- **Gruppe:** Schwebeflor; faseriger Tröpfchenfänger
+- **Lebensraum:** Luft; taufeuchte Randbänder
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Wenige kartierte saisonale Fundzüge
+- **Größe und Nische:** 0,18–0,36 m Länge
+- **Körperbau und Wuchs:** Eine kurze türkise Spindel trägt vier ockerfarbene borstentragende Kragen, immer nur auf der durchströmten Hälfte. Die Oberfläche bleibt zwischen den Kragen offen.
+- **Ökologische Rolle und Grenze:** Hält Tröpfchen an den Borsten zurück und gibt überschüssige Flüssigkeit ab. Die genaue Verbreitung bleibt offen.
+- [Einzelbild: Dunstkamm-Raupenflor](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL51_dunstkamm_raupenflor.webp)
+
+## BAB-FL52 · Wolkensaum-Schlitzfacet
+
+- **Gruppe:** Schwebeflor; federnde Flächenkolonie
+- **Lebensraum:** Luft; schmale Gegenstromzonen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an beständigen schmalen Aufwindnähten
+- **Größe und Nische:** 0,55–1,0 m äußerer Durchmesser
+- **Körperbau und Wuchs:** Ein flaches karminrotes Dreieck besteht aus sechs breiten, voneinander durch offene Schlitze getrennten Gewebefacetten. Drei gelbliche elastische Knoten halten die Winkel zusammen.
+- **Ökologische Rolle und Grenze:** Leitet Strömung durch die Schlitze und richtet die Fläche passiv wieder aus. Lang anhaltende Turbulenz löst die Knoten.
+- [Einzelbild: Wolkensaum-Schlitzfacet](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL52_wolkensaum_schlitzfacet.webp)
+
+
+## BAB-FL53 · Schichtkehle-Kreideklang
+
+- **Gruppe:** Schwebendes Sporenorganismus-Analog
+- **Lebensraum:** Luft
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt in trockenen, ruhigen Leezonen
+- **Größe und Nische:** Driftet in trockeneren Luftlagen in windgeschützten Wolkenkehlen.
+- **Körperbau und Wuchs:** 35–65 cm; zwei ungleiche orangefarbene Gaskeile tragen eine Reihe kreideweißer Rippenschuppen, deren dunkle Nähte flach übereinanderliegen.
+- **Ökologische Rolle und Grenze:** In trockenen Wirbeln treten kleine Sporen aus den Schuppenrändern aus.
+- [Einzelbild: Schichtkehle-Kreideklang](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL53_kreideklang.webp)
+
+## BAB-FL54 · Leeband-Harzschopfkapsel
+
+- **Gruppe:** Schwebendes Kapselpflanzenanalog
+- **Lebensraum:** Luft
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** örtlich häufig in langsam ziehenden Leebändern
+- **Größe und Nische:** Treibt in mäßig feuchten Lee-Schichten.
+- **Körperbau und Wuchs:** 25–45 cm; eine lange blaugrüne Tragader mit vier goldbraunen gezackten Kapseln an eigenen kurzen lilafarbenen Stielen.
+- **Ökologische Rolle und Grenze:** Die Kapseln lösen sich einzeln, wenn die Tragader aus ruhigeren Strömungen steigt.
+- [Einzelbild: Leeband-Harzschopfkapsel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL54_harzschopfkapsel.webp)
+
+## BAB-FL55 · Taufront-Seidenklaviatur
+
+- **Gruppe:** Schwebendes Filamentanalog
+- **Lebensraum:** Luft
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an dauerhaft feuchten Taufronten
+- **Größe und Nische:** Schwebt in Aerosolbändern an stabilen feuchten Schichtgrenzen.
+- **Körperbau und Wuchs:** 0,7–1,3 m; unregelmäßige türkise Faserzungen stehen dicht an einem cremefarbenen Tragpolster und biegen violett gefärbt am Ende um.
+- **Ökologische Rolle und Grenze:** Der Auftrieb hält die Zungen quer zur Strömung; bei wechselnden Winden trocknen sie rasch.
+- [Einzelbild: Taufront-Seidenklaviatur](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL55_seidenklaviatur.webp)
+
+## BAB-FL56 · Dunstkeil-Porzellanriss
+
+- **Gruppe:** Aerosolgebundener Krustenbildner
+- **Lebensraum:** Luft
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nur in tieferen, dicht gepackten Aerosolzonen gefunden
+- **Größe und Nische:** Wächst in langsam verknoteten feuchten Aerosolballen ohne Bodenkontakt.
+- **Körperbau und Wuchs:** 15–30 cm; feines schwarzes organisches Vlies verbindet blassrosa, dünne geborstene Keilflächen. An wenigen Kanten sitzt gelbbrauner Neuwuchs.
+- **Ökologische Rolle und Grenze:** Hier bindet ein zusammenhängender Organismus Aerosolpartikel, keine frei schwebende Steinplatte.
+- [Einzelbild: Dunstkeil-Porzellanriss](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL56_porzellanriss.webp)
+
+## BAB-FL57 · Sturmferne-Rotbandstaffel
+
+- **Gruppe:** Schwebendes Sporenpolster-Analog
+- **Lebensraum:** Luft
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an beruhigten Randwirbeln großer Sturmsysteme
+- **Größe und Nische:** Driftet in eher dunklen, feuchten Randwirbeln und meidet abrupte Windscherung.
+- **Körperbau und Wuchs:** 40–75 cm; mehrere abwechselnd dunkelrote und schwarze Kammflächen liegen auf einem bogenförmigen grauen Auftriebskörper.
+- **Ökologische Rolle und Grenze:** Fängt feine Wolkentröpfchen am weicheren Kammrand ab und gibt Sporen in benachbarte Wirbel ab.
+- [Einzelbild: Sturmferne-Rotbandstaffel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Flora/BAB-FL57_rotbandstaffel.webp)

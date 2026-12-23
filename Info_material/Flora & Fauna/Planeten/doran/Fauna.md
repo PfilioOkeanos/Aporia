@@ -270,3 +270,339 @@ Beckenoberhautfalter
 - **Körperbau und Fortbewegung:** Vorn trägt ein dunkelroter hochgewölbter Leib einen flachen waagerechten Tastschirm. Unter seiner Kante liegt getrennt eine kurze U-förmige Fresslippe. Niedrige Klemmfüße halten die Flanken fest.
 - **Nahrung, ökologische Rolle und Grenze:** Pflückt Kleinstnahrung von feuchten Filmflächen. Für echte Schwimmstrecken fehlen dem Tier tragende Schwimmflächen.
 - [Einzelbild: Rinnensaum-Spiegelpicker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA32_rinnensaum_spiegelpicker.webp)
+
+
+## DOR-FA33 · Perlmutt-Breittrittweider
+
+- **Gruppe:** großer amphibisch lebender Beckenweider
+- **Lebensraum:** Süßwasser, Boden; tragfähige flache Warmufer der Perlmuttbecken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** In größeren warmen Becken lokal regelmäßig, fern davon selten
+- **Größe und Nische:** 4,9–6,5 m Körperlänge, 1,5–2,1 m Rückenhöhe; feste abgekühlte Uferstufen
+- **Körperbau und Fortbewegung:** Vier breite, tief angesetzte Gelenkbeine mit flachen geteilten Sohlen tragen einen hochgewölbten perlgrauen Leib. Die vorn tief sitzenden Augen überschauen einen quer gerillten doppelten Kauwulst. Schulterkanten tragen kleinere wärmespeichernde Gewebefelder, keine Koloniallamellen.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet feuchte organische Matten im flachen Randwasser. Geht nicht in tiefes Heißwasser und braucht durchgängig tragfähige Uferstufen.
+- [Einzelbild: Perlmutt-Breittrittweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA33_perlmutt_breittrittweider.webp)
+
+## DOR-FA34 · Terrassen-Kupferschwinge
+
+- **Gruppe:** vogelartiger aktiver Oasenflieger
+- **Lebensraum:** Luft, Gebirge; milde aufsteigende Luft über warmen Schluchten der Schwarzen Terrassen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten über geeigneten Schluchten, meidet kalte Außenkanten
+- **Größe und Nische:** 1,7–2,5 m Spannweite, 0,68–0,96 m Körperlänge; ruhige Aufwinde
+- **Körperbau und Fortbewegung:** Breite zweigelenkige Flügel tragen überlappende bernsteinfarbene Federlamellen mit schwarzen Enden. Der flache türkisweiße Kopf besitzt zwei deutlich seitliche runde Augen und einen kurzen, unten ausgekehlten Schnabel. Ein festes Fächerende steuert beim Abflachen.
+- **Nahrung, ökologische Rolle und Grenze:** Sucht kleine aktive Flieger über warmen Schluchten. Kein Flug während Staubstürmen; Nistspalten außerhalb milder Warmluft sind zu kalt.
+- [Einzelbild: Terrassen-Kupferschwinge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA34_terrassen_kupferschwinge.webp)
+
+## DOR-FA35 · Türkisader-Quermauljäger
+
+- **Gruppe:** fischähnlicher großer Warmwasser-Ansitzräuber
+- **Lebensraum:** Süßwasser; tiefe, beständig fließende Strömungsschatten der Türkisadern
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Lokal selten hinter großen stabilen Basaltbänken
+- **Größe und Nische:** 3,2–4,7 m Körperlänge; zusammenhängende warme tiefe Rinnen
+- **Körperbau und Fortbewegung:** Ein druckfester länglicher dunkelgrüner Rumpf hat vorne einen abgeplatteten Kopf mit breitem abwärts gekehrtem Fangschlitz. Drei kurze Flossenplatten auf jeder Seite bremsen das Tier am Boden; zwischen den seitlichen Augen steht eine blasse Stirnnaht. Hinten schlägt eine orange quergerippte Heckflosse.
+- **Nahrung, ökologische Rolle und Grenze:** Hält im Strömungsschatten still und stößt auf vorbeikommende kleinere Schwimmer. Braucht tiefere dauerhafte Fließrinnen mit sauerstoffhaltigen Randzonen.
+- [Einzelbild: Türkisader-Quermauljäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA35_tuerkisader_quermauljaeger.webp)
+
+## DOR-FA36 · Bruchzonen-Kissenpelzer
+
+- **Gruppe:** nagerähnlicher pelztragender Felssaumweider
+- **Lebensraum:** Gebirge, Boden; trockene vor Frostwind geschützte Kammern am Rand der Kalten Bruchzone
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal häufig bei trockenen Warmfenstern; draußen selten
+- **Größe und Nische:** 0,29–0,48 m Körperlänge; trockene Refugien über saisonalem Eis
+- **Körperbau und Fortbewegung:** Ein rundlicher Leib trägt dichtes graubraunes Fell bis an die Hinterflanke. Vier kurze nackte Hakenfüße stehen beim Fressen auf dem Kammerboden. Zwei dunkle seitliche Augen liegen in blaugrünen Falten; unter der flachen Stirn arbeiten zwei helle dreieckige Nageplatten.
+- **Nahrung, ökologische Rolle und Grenze:** Löst trockene Pflanzenschichten von gemäßigten Felskanten. Zieht sich bei nassem Quellnebel tief in trockene Spalten zurück; Bodengänger, kein Überhanghänger.
+- [Einzelbild: Bruchzonen-Kissenpelzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA36_bruchzonen_kissenpelzer.webp)
+
+## DOR-FA37 · Quarzrand-Sohlenrechen
+
+- **Gruppe:** gliederfüßerähnlicher Detritusfresser
+- **Lebensraum:** Boden, Mineralwüste; trocken geschützte Schuttmulden am Rand der Weißen Quarzmeere
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; sichere Spuren nur in geschützten Leemulden
+- **Größe und Nische:** 0,21–0,39 m Körperlänge; feste grobkörnige Mulden
+- **Körperbau und Fortbewegung:** Ein niedriger birnenförmiger Leib trägt sechs kurze, einzeln geknickte Lastfüße unter einer stumpfen rostvioletten Panzerhaut. Unter zwei hellen punktförmigen Sehfeldern kämmen zwei kurze nach unten gerichtete borstentragende Rechenplatten.
+- **Nahrung, ökologische Rolle und Grenze:** Kämmt groben Quarz nach trockenem organischem Abrieb. Die kurzen Füße greifen nur in grobem Schutt; auf offenem losem Sand werden sie zugeschüttet.
+- [Einzelbild: Quarzrand-Sohlenrechen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA37_quarzrand_sohlenrechen.webp)
+
+
+## DOR-FA38 · Schwarzterrassen-Keilbrecher
+
+- **Gruppe:** Mehrgliedriger Großräuber
+- **Lebensraum:** Gebirge, Boden; Übergänge warmer Schluchten in die kalten Schwarzen Terrassen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger; wiederkehrend an Engstellen saisonaler Oasenwechsel.
+- **Größe und Nische:** 5,4–7,0 m Gesamtlänge; tragfähige Basaltstufen mit kurzen Rampen zwischen zwei Wärmenischen.
+- **Körperbau und Fortbewegung:** Ein langgezogener schultertiefer Leib mit acht kurzen, einzeln abgewinkelten Beinen besitzt zwei matte basaltähnliche Rückenkeile, die durch einen beweglichen Rückenabschnitt getrennt sind. Vorne sitzt ein dunkler Oberkiefer über zwei beweglichen unteren Fangkeilen; die Augen sind bernsteinfarbene Seitenpunkte. Ein neutraler kleiner externer Markierclip am hinteren Rückenkeil ist eine mögliche Forschungsvariante.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt sich in Deckung bis an die Wechsel heran und holt größere Terrassenweider im kurzen Sturmlauf ein. Tiefe paarige Schleifkerben an der Felskante sind ein Warnsignal. Er kann auf breiten Eisflächen nicht sicher wenden.
+- [Einzelbild: Schwarzterrassen-Keilbrecher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA38_schwarzterrassen_keilbrecher.webp)
+
+## DOR-FA39 · Perlmutt-Flaumring
+
+- **Gruppe:** Gliederfüßerähnlicher kleiner Ansitzräuber mit isolierenden Haarfasern
+- **Lebensraum:** Boden, Moor; kühle, windgeschützte Krautsäume oberhalb der Perlmuttbecken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an kühlen schattigen Uferbänken; selten im dichten warmen Beckenboden.
+- **Größe und Nische:** 0,25–0,38 m Körperlänge; feste Mineralbänke mit niedriger dichter Krautschicht.
+- **Körperbau und Fortbewegung:** Ein weißoranger wolliger Rand umhüllt den flachen dunklen Körper; zwei runde dunkelgrüne Linsen liegen unter einer hellen Stirnkappe. Vier nackte Stützbeine und ein kurzes hinteres Kipppolster halten ihn tief am Boden. Beim Ansitz rollen zwei flache seitliche Hautlappen den Flaum auf und geben eine durchgehende innen dunkelorange Tastkante frei.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt kleine Blattweider, die im flachen Sitz nahe an die Tastkante kommen. Vor dem kurzen seitlichen Zugriff wird die orange Linie sichtbar; keine neue Gliedmaße wächst aus.
+- [Einzelbild: Perlmutt-Flaumring](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA39_perlmutt_flaumring.webp)
+
+## DOR-FA40 · Thermen-Lamellenreiher
+
+- **Gruppe:** Vogelähnlicher aktiver Flachwasserjäger
+- **Lebensraum:** Luft, Süßwasser; offene milde Rinnen über geothermischen Schluchten
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig bei geeigneter Warmluft über weiten Quellrinnen.
+- **Größe und Nische:** 1,7–2,45 m Spannweite, 0,68–0,96 m Körperlänge; warmes, seichtes Fließwasser.
+- **Körperbau und Fortbewegung:** Ein tiefer Rumpf trägt zwei offene zweigeteilte Flugflächen, vorn kurze elastische Haut und hinten lange weiße Federbänder mit violetter Außenkante. Zwei kurze Beine besitzen je einen breiten Spreizfuß. Am angewinkelten Hals sitzt ein kleiner dunkelroter Kopf mit flacher geneigter Fressgabel.
+- **Nahrung, ökologische Rolle und Grenze:** Schlägt aktiv und setzt kurz auf, wenn Kleinfauna über die Wasserfläche treibt. Zu enge Thermalspalten lassen keine Landung zu.
+- [Einzelbild: Thermen-Lamellenreiher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA40_thermen_lamellenreiher.webp)
+
+## DOR-FA41 · Bruchsaum-Schneefellweider
+
+- **Gruppe:** Pelztragender mittelgroßer Frostsaum-Weider
+- **Lebensraum:** Gebirge, Polargebiet, Boden; geschützte trockene Rinnen im Übergang zwischen Eis und Wärme der Kalten Bruchzone
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Verbreitet an verbundenen frostfreien Saumzügen außerhalb instabiler Fugen.
+- **Größe und Nische:** 1,4–2,25 m Körperlänge; saisonal gefrorene, windgeschützte Trittwege.
+- **Körperbau und Fortbewegung:** Ein schmaler hoher Rücken trägt dichten aschgrauen Langpelz, der sich nur in zwei tiefen Flankenstreifen bis zum Stand absenkt. Vier sichtbare leicht gebogene Beine mit stumpfen breiten Greifballen und ein schmaler Nagevorderkopf mit grünen seitlichen Augen bleiben frei.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst Wurzelteile und harte Flechten außerhalb der Hauptbrüche und hält sich bei starkem Quarzwind im Lee. Felskanten wandert er ab, statt über blankes Eis zu laufen.
+- [Einzelbild: Bruchsaum-Schneefellweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA41_bruchsaum_schneefellweider.webp)
+
+## DOR-FA42 · Türkisader-Schiebefilter
+
+- **Gruppe:** Weichtierähnlicher Süßwasser-Sedimentfresser
+- **Lebensraum:** Süßwasser; flacher Kiesgrund in langsam fließenden türkisen Außenrinnen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in ruhigen Randmulden mit mittlerer Strömung.
+- **Größe und Nische:** 0,72–1,22 m Körperlänge; warme, nicht heiße flache Rinnen.
+- **Körperbau und Fortbewegung:** Ein breiter blaugrauer weicher Brückenkörper liegt mit zwei langen durchgehend flexiblen Kriechsohlen auf dem Kies. Die abstehende faserige Vorderkante lässt sich zwischen zwei bernsteinfarbenen Stützringen nach oben ziehen. Darüber sitzt ein kleiner tief liegender Blickschlitz.
+- **Nahrung, ökologische Rolle und Grenze:** Filtert organische Schwebstoffe, ohne den Untergrund aufzuwühlen. Der weiche Körper löst sich bei starker Hauptströmung vom Kies.
+- [Einzelbild: Türkisader-Schiebefilter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA42_tuerkisader_schiebefilter.webp)
+
+
+## DOR-FA43 · Schwarzschlucht-Quetschgrat
+
+- **Gruppe:** Reptilienähnlicher Ansitzräuber
+- **Lebensraum:** Gebirge, Boden · dunkle Schluchteingänge zwischen geothermalen Rückzugsräumen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten; an Engstellen deutliche Schleifspuren
+- **Größe und Nische:** 3,2–4,5 m Körperlänge; vier kurze breit angesetzte Gelenkbeine.
+- **Körperbau und Fortbewegung:** Breiter, niedriger Basaltkörper mit polsternden Hautfalten. Vier Augen liegen unter zwei festen Stirnwülsten, der kurze seitlich aufklappende Mund besitzt innen zwei breite Druckleisten.
+- **Nahrung, ökologische Rolle und Grenze:** Greift Weider in Felsengen von der Seite, nicht als Dauerverfolger. Doppelte Sohlenabdrücke und seitlich verschobene Kiesfächer verraten den Ansitz.
+- [Einzelbild: Schwarzschlucht-Quetschgrat](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA43_schwarzschlucht_quetschgrat.webp)
+
+## DOR-FA44 · Quarzmulden-Backenfächer
+
+- **Gruppe:** Nagerähnlicher Steppenbewohner
+- **Lebensraum:** Boden · feuchtere Leemulden am Rand der Quarzflächen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in windstillen Mulden
+- **Größe und Nische:** 25–38 cm Kopf-Rumpf-Länge, fast ebenso langer borstiger Schwanz.
+- **Körperbau und Fortbewegung:** Schmaler dunkelpflaumiger Körper, ausgespreizte beige Backenhaare in drei scharf getrennten Streifen, zwei kleine hellblaue Augen und nackte schwarze Grabschuhe.
+- **Nahrung, ökologische Rolle und Grenze:** Scharrt Samen und Fruchtfasern aus dem Sand. Der Backenfächer hält beim Scharren Quarzstaub von den Augen und bleibt beim Fressen seitlich.
+- [Einzelbild: Quarzmulden-Backenfächer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA44_quarzmulden_backenfaecher.webp)
+
+## DOR-FA45 · Dampfbecken-Rostschwinge
+
+- **Gruppe:** Vogelähnlicher Thermikflieger
+- **Lebensraum:** Luft, Süßwasser · strömungsarme warme Becken mit niedrigen Brutwänden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an dauerhaft eisfreien Becken
+- **Größe und Nische:** 2,9–3,7 m Spannweite bei 0,85–1,15 m Körperlänge; nutzt die Aufwinde über warmem Wasser.
+- **Körperbau und Fortbewegung:** Zwei breite rostbraune Federflügel mit hellen, schuppenartig geformten Vorderkanten; kurzer Hals, breit abgeflachter blaugrüner Schöpferschnabel und grauer gegabelter Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Zieht dicht über der Wasserhaut kleine Beute heraus. Brütet in tiefen Wandscharten, die beim Abkühlen eines Beckens unbrauchbar werden.
+- [Einzelbild: Dampfbecken-Rostschwinge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA45_dampfbecken_rostschwinge_weite_ansicht.webp)
+
+## DOR-FA46 · Thermenrand-Tellerstampfer
+
+- **Gruppe:** Amphibienähnlicher Großweider
+- **Lebensraum:** Süßwasser, Boden · niedrige Erdterrassen warmer Becken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** gelegentlich an stabil warmen Beckenrändern
+- **Größe und Nische:** 2,4–3,1 m Körperlänge und 1,0–1,3 m Rückenhöhe; sechs tragende Stempelbeine.
+- **Körperbau und Fortbewegung:** Tief liegender gelblichbrauner Körper mit breiten napfförmigen Sohlen und schlankem vorn erhöhtem Kopf. Drei bewegliche graue Kauleisten liegen quer unter dem Maul.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet Schachblätter ab und drückt Sediment mit den Fußtellern fest. Winterabkühlung zwingt zum Wechsel in dauerhaft warme Becken.
+- [Einzelbild: Thermenrand-Tellerstampfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA46_thermenrand_tellerstampfer.webp)
+
+## DOR-FA47 · Türkisader-Blasenlöffel
+
+- **Gruppe:** Weichtierähnlicher Bodenfiltrierer
+- **Lebensraum:** Höhle, Süßwasser · langsam fließende unterirdische Warmrinnen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nur in wenigen beobachteten Höhlenabschnitten belegt
+- **Größe und Nische:** 25–39 cm Länge; bewegt sich mit einer breiten einzelnen Fußsohle.
+- **Körperbau und Fortbewegung:** Tiefer blaugrauer weicher Leib mit einem durchscheinenden blassen Kiemenlöffel oben am Rücken und zwei stumpfen bronzenen Tastknöpfen an der Vorderseite.
+- **Nahrung, ökologische Rolle und Grenze:** Führt Fließwasser über den offenstehenden Kiemenlöffel, der die feinen Nahrungspartikel abtrennt. Außerhalb verdünnter Warmrinnen verkleben die Lamellen.
+- [Einzelbild: Türkisader-Blasenlöffel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA47_tuerkisader_blasenloeffel.webp)
+
+
+## DOR-FA48 · Kluftsohlen-Fersenräuber
+
+- **Gruppe:** vierbeiniges Raubtier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an schmalen Aufstiegen zwischen Warmbecken
+- **Größe und Nische:** Das Tier steigt mit langen Sohlen auf Quarzschutt, ohne lose Steine weit wegzutreten. Von erhöhten Vorsprüngen späht es nach Beute an den Engpässen.
+- **Körperbau und Fortbewegung:** 3,7–4,8 m Körperlänge. Ein tief hängender Rumpf verbindet vier deutlich gegliederte Beine mit langen flachen Fersenauflagen. Der Keilkopf besitzt zwei kleine seitlich vorgerückte Augen und eine seitlich überlappende Hornscheide am Maul. Trockene Schuppen am Rücken gehen an den Ellenbogen in fleischige Falten über.
+- **Nahrung, ökologische Rolle und Grenze:** Versetzte, ungewöhnlich lange Fersenspuren warnen vor dem Revier. Keine Ausrüstung.
+- [Einzelbild: Kluftsohlen-Fersenräuber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA48_kluftsohlen_fersenraeuber.webp)
+
+## DOR-FA49 · Warmbruch-Satinwühler
+
+- **Gruppe:** säugetierähnlicher Grabnager
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** örtlich häufig an losen, sonnenwarmen Übergängen
+- **Größe und Nische:** Der Wühler sortiert Kies mit seinen Tastwülsten und schiebt Feinboden mit den langen Vorderzehen nach hinten. Unter sonnenwarmen Felsvorsprüngen sammelt er abgefallene Samen.
+- **Körperbau und Fortbewegung:** 29–42 cm Körperlänge. Dichtes kupferfarbenes Deckhaar liegt in seitlich sichtbaren Bahnen über dem niedrigen Rumpf. Zwei breite Vorderpfoten, zwei kurze Hinterpfoten, zwei dunkle Augen und ein doppelter abgeflachter Tastwulst bilden eine erkennbare, nicht erdtypische Grabform.
+- **Nahrung, ökologische Rolle und Grenze:** Vier Kratzfächer am Höhleneingang geben einen lesbaren Hinweis auf aktive Grabgänge.
+- [Einzelbild: Warmbruch-Satinwühler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA49_warmbruch_satinwuehler.webp)
+
+## DOR-FA50 · Quarzwind-Spaltsegler
+
+- **Gruppe:** vogelähnliches Flügeltier
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an langen, trockenen Thermikkanten
+- **Größe und Nische:** Der Segler nutzt die Aufwinde vor den Quarzhängen und sammelt an den Kanten aufgewirbelte Kleintiere. Die Spaltfedern können bei Fallböen unabhängig auffächern.
+- **Körperbau und Fortbewegung:** 2,1–2,6 m Spannweite. Zwei außen schmale Flügel tragen innen dichte hakenförmige Rauchfedern und an der Spitze je einen weiten Spalt zwischen zwei orangebraunen Federfingern. Ein kurzer Kopf trägt zwei Augen und einen seitlich flachen Hackenschnabel; zwei kleine Füße sind unter dem Rumpf eingezogen.
+- **Nahrung, ökologische Rolle und Grenze:** Am Luftzug über einem warmen Hang zeigt der Fächerwechsel die Richtung der nächsten Böe.
+- [Einzelbild: Quarzwind-Spaltsegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA50_quarzwind_spaltsegler.webp)
+
+## DOR-FA51 · Sinterader-Schlitzschwimmer
+
+- **Gruppe:** fischähnliches Quelltier
+- **Lebensraum:** Süßwasser, Höhle
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** nur an wenigen dauerhaft warmen Seitenbecken
+- **Größe und Nische:** Das Tier kippt sich entlang schmaler Sinterrinnen auf die Seite und schabt dort Beläge ab. An den warmen Einläufen drehen sich die gekerbten Schwanzlappen versetzt.
+- **Körperbau und Fortbewegung:** 44–63 cm Körperlänge. Der dünne Seitenkörper ist vor dem Schwanz tief eingeschnitten. Zwei gegenüberliegende Schwimmsäume gehen direkt aus dem Rumpf hervor; ein separates, niedriges Augenpaar und ein quer geriefter Schabsaum sitzen am flachen Kopf.
+- **Nahrung, ökologische Rolle und Grenze:** Die seitlichen Fraßstreifen können warme Unterwasserzugänge verraten.
+- [Einzelbild: Sinterader-Schlitzschwimmer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA51_sinterader_schlitzschwimmer.webp)
+
+## DOR-FA52 · Quarzkies-Schaufelroller
+
+- **Gruppe:** krebstierähnlicher Bodenzersetzer
+- **Lebensraum:** Boden, Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig unter Steinen am Quellrand, meist dämmerungsaktiv
+- **Größe und Nische:** Das Tier schiebt kleine abgestorbene Pflanzenteile in feuchte Mulden. Bei Störung zieht es die Beine ein und kippt auf den stabilen Schildrand, ohne sich zu einer Kugel zu rollen.
+- **Körperbau und Fortbewegung:** 15–24 cm Körperlänge. Ein flacher elfenbeinfarbener Panzer endet seitlich in zwei versetzten, starren Schilden. Sechs blaubraune Laufbeine sind unter dem Rand frei beweglich; zwei kurze vordere Tastschaufeln und zwei kleine Augen sitzen in einem schmalen Vorsprung.
+- **Nahrung, ökologische Rolle und Grenze:** Kleine Haufen aus Pflanzenresten lassen sich an feuchten Quellrändern dem Tier zuordnen.
+- [Einzelbild: Quarzkies-Schaufelroller](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA52_quarzkies_schaufelroller.webp)
+
+
+## DOR-FA53 · Schwarzterrassen-Keilbuckel-Warmweider
+
+- **Gruppe:** Große bodenlebende Pflanzenfresser
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Kleine Gruppen wechseln zwischen nahen Warmterrassen.
+- **Größe und Nische:** 4,4–5,8 m Gesamtlänge | frostgeschützte mineralische Senken.
+- **Körperbau und Fortbewegung:** Vier kurze Pfeilerbeine tragen einen hohen Keilbuckel mit graubraunen Doppellamellen. Tief sitzender Kopf mit schwarzgrüner Scheitelleiste und breiter weicher Zupflippe.
+- **Nahrung, ökologische Rolle und Grenze:** Speichert Wärme im gut durchbluteten Buckel und weidet flache Krusten und Polster ab. Nur kurze Wechsel durch ungeschützte Kälte.
+- [Einzelbild: Schwarzterrassen-Keilbuckel-Warmweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA53_schwarzterrassen_keilbuckel_warmweider.webp)
+
+## DOR-FA54 · Perlmuttbecken-Seidenstirn-Klammerpelz
+
+- **Gruppe:** Felltragende Kleintiere · Nageranalog
+- **Lebensraum:** Boden, Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig entlang trockener Geländekanten im Warmbecken.
+- **Größe und Nische:** 21–34 cm Körperlänge | kondensationsreiche Ufer mit trockenem Gestein.
+- **Körperbau und Fortbewegung:** Kompakter dunkler Fellkörper mit silbernem Stirnwirbel, zwei klaren dunklen Augen und orangebraunen abgeflachten Wangentaschen neben dem Maul. Vier kurze, unabhängige Klammerpfoten.
+- **Nahrung, ökologische Rolle und Grenze:** Trägt kleine Samen in Wangentaschen in eine trockene Felsspalte. Meidet ständige Überflutung, Fell isoliert nur trocken gut.
+- [Einzelbild: Perlmuttbecken-Seidenstirn-Klammerpelz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA54_perlmuttbecken_seidenstirn_klammerpelz.webp)
+
+## DOR-FA55 · Kaltbruch-Doppelkeil-Sturzgleiter
+
+- **Gruppe:** Membrangleiter
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Über warmen Kluftaufwinden, selten außerhalb davon.
+- **Größe und Nische:** 1,7–2,25 m Spannweite | offene Ränder temperierter Schluchten.
+- **Körperbau und Fortbewegung:** Zwei honigfarbene Membranflügel sind je durch eine sichtbare Abstützung in zwei ungleiche Keile geteilt. Kleiner fahlgrauer Kopf mit kurzer Schneidkante, blauschwarzer Körper und rautenförmiger Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich mit Aufwind knapp über der Bruchzone, meidet den freien Staubsturm. In kalter sinkender Luft verliert er schnell Höhe.
+- [Einzelbild: Kaltbruch-Doppelkeil-Sturzgleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA55_kaltbruch_doppelkeil_sturzgleiter.webp)
+
+## DOR-FA56 · Türkisadern-Querblatt-Schnappkiemer
+
+- **Gruppe:** Fischähnliche Süßwasserfauna
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Abschnittsweise in beschatteten Ufermischzonen.
+- **Größe und Nische:** 0,85–1,3 m Körperlänge | kühle Mischbereiche mineralreicher Warmflüsse.
+- **Körperbau und Fortbewegung:** Brotlaibförmiger dunkeltürkiser Rumpf; direkt hinter dem Maul zwei rostrote, waagerechte Kiemendeckel. Seitlich zwei cremefarbene Flossen und ein langes, schmales, flaches Schwanzblatt.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt kleine Tiere zwischen Steinen durch kurze Vorstöße. Braucht Sauerstoffeintrag aus kühlem Zufluss und bleibt dem heißen Quellkopf fern.
+- [Einzelbild: Türkisadern-Querblatt-Schnappkiemer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA56_tuerkisadern_querblatt_schnappkiemer.webp)
+
+## DOR-FA57 · Perlmuttbecken-Kupferpelz-Steinspange
+
+- **Gruppe:** Krebstierähnliche Süßwasserfauna
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Ortsweise dicht unter standfesten flachen Steinen.
+- **Größe und Nische:** 9–15 cm Länge | klare mineralische Flachufer.
+- **Körperbau und Fortbewegung:** Schmaler gekrümmter kalkbrauner Rückenschirm mit feinem kupferfarbenen Borstenfeld. Drei Paare schwarzer Haftfüßchen und zwei Paare ungleich langer Taststäbchen an abgeflachter Stirn.
+- **Nahrung, ökologische Rolle und Grenze:** Bürstet aufgewachsene organische Filme aus der Fuge. Stark bewegliches Sediment nimmt Halt und Nahrungsfläche.
+- [Einzelbild: Perlmuttbecken-Kupferpelz-Steinspange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA57_perlmuttbecken_kupferpelz_steinspange.webp)
+
+
+## DOR-FA58 · Schwarzterrassen-Doppelfersen-Steppenschinder
+
+- **Gruppe:** Reptilienähnliches Raubtier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten
+- **Größe und Nische:** 2,9–3,8 m lang, 1,4–1,8 m Hüfthöhe; warme Schluchtböden
+- **Körperbau und Fortbewegung:** Massiver tiefblauer zweibeiniger Körper mit zwei kraftvollen geknickten Hinterbeinen, breite flache zweiendige Füße; zwei kleinere aber greifende kurze Vorderarme; länglicher horizontaler Kopf mit dreiteiligem Lippenkamm, seitliches schmales Auge, massiver breiter Gegenschwanz; harte geraute Haut, rostfarbene Brustplatte.
+- **Nahrung, ökologische Rolle und Grenze:** Lauert zwischen Basaltstufen auf große Weidetiere; flüchtet bei Dauerfrost in Thermalhöhlen. Warnsignal tiefe Kehllautfolge. Die Jagdreviere sind auf dauerhaft warme Schluchten beschränkt.
+- [Einzelbild: Schwarzterrassen-Doppelfersen-Steppenschinder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA58_schwarzterrassen-doppelfersen-steppenschinder.webp)
+
+## DOR-FA59 · Perlmuttbecken-Weißbärtchen-Korknaser
+
+- **Gruppe:** Säugetierähnlicher Kleinsammler
+- **Lebensraum:** Boden, Moor
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regional häufig
+- **Größe und Nische:** 18–27 cm lang; warmfeuchte Mulden und niedrige Wurzeln
+- **Körperbau und Fortbewegung:** Niedriger länglicher Rumpf mit dichter violettgrauer samtiger Wolle, zwei weiße gebogene Bartbüschel unter kurzem breitem Korknasenpolster; zwei feine längliche seitliche Augen, keine Knopfaugen; vier kurze breitfüßige Beine, kurzer flacher Paddelschwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt kleine Samen und abgestorbene Wurzelfasern; grabt in warmen lockeren Moospolstern, flieht bei Gefahr.
+- [Einzelbild: Perlmuttbecken-Weißbärtchen-Korknaser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA59_perlmuttbecken-weissbaertchen-korknaser.webp)
+
+## DOR-FA60 · Quarzmeer-Bleichkamm-Rudersegler
+
+- **Gruppe:** Vogelähnliches Flugtier
+- **Lebensraum:** Luft, Polargebiet
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten
+- **Größe und Nische:** 1,1–1,5 m Rumpflänge; Flügelspannweite 2,7–3,5 m; warme Aufwinde über kalter Wüste
+- **Körperbau und Fortbewegung:** Langer schmaler cremefarbener Hals, dunkelvioletter gedrungener Rumpf, zwei breite hellgraue Federflügel an gut sichtbaren Schultern mit langen kammartig getrennten äußeren Schwungfedern, gegabelter schwarzer Schwanz; zwei kräftige faltbare Landebeine; kurzer abgeflachter heller Löffelschnabel.
+- **Nahrung, ökologische Rolle und Grenze:** Quert kalte Quarzlandschaft auf thermischen Aufwinden, sucht Larven an Oasenrändern; kann ohne Aufwind nur kurze Distanzen fliegen. Abhängigkeit von wenigen stabilen Thermikzonen erschwert die Verbreitung.
+- [Einzelbild: Quarzmeer-Bleichkamm-Rudersegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA60_quarzmeer-bleichkamm-rudersegler.webp)
+
+## DOR-FA61 · Türkisadern-Spirallippe-Doppelpaddler
+
+- **Gruppe:** Weichtierähnliches Wassertier
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regional häufig
+- **Größe und Nische:** 0,6–0,95 m lang; flache ruhige Thermalflüsse
+- **Körperbau und Fortbewegung:** Weicher aerodynamischer türkisgrauer Rumpf mit dichtem schwarzen Mantelkamm; zwei deutlich abgegrenzte breite orangefarbene seitliche muskulöse Paddellappen, zwei kleine hintere Stabilisatoren; spiralig gewölbter heller Mundrand, seitliche dunkle Sehpunkte.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet Aufwuchs ab und bewegt sich mit kontinuierlichen Paddelschlägen; empfindlich auf Auskühlung.
+- [Einzelbild: Türkisadern-Spirallippe-Doppelpaddler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA61_tuerkisadern-spirallippe-doppelpaddler.webp)
+
+## DOR-FA62 · Kaltbruch-Schneewolle-Rahmengreifer
+
+- **Gruppe:** Säugetierähnliches Großtier
+- **Lebensraum:** Gebirge, Polargebiet
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** regional selten
+- **Größe und Nische:** 4,7–6,0 m lang, 2,0–2,8 m Schulterhöhe; kalte Bruchzone, Wanderung zu Warmquellen
+- **Körperbau und Fortbewegung:** Breiter tiefhängender Leib, vier robuste säulenartige Beine mit breiten zweiteiligen Hornsohlen; langes weißgraues zottiges Isolationsfell am Rücken, dunkle blanke Unterbeine; niedriger breiter Kopf mit zwei seitlich nach hinten gebogenen knöchernen Rahmenkämmen und flachen fleischigen Greiflippen.
+- **Nahrung, ökologische Rolle und Grenze:** Grast frostresistente Nadel- und Polsterflora, wandert zwischen Thermalbecken, lockert durch schwere Sohlen Mineralboden. Kein aggressives Raubtier. Verlust von warmen Rasthabitaten begrenzt Wanderrouten.
+- [Einzelbild: Kaltbruch-Schneewolle-Rahmengreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/doran/Fauna/DOR-FA62_kaltbruch-schneewolle-rahmengreifer.webp)

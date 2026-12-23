@@ -203,3 +203,339 @@ Etwa 31 °C, 1,1 bar N₂/O₂, nur rund 4 % offene Gewässer, tiefe Schluchten 
 - **Körperbau und Wuchs:** Aus einer sichtbaren gekrümmten Wurzelferse wächst ein flacher verholzter Leittrieb. Er trägt nur an einem Ende einen kurzen geschichteten Kamm aus breiten, an der Spitze zweifach eingerollten Blättern. Nackte Holzschäfte halten die gefalteten Blattköpfe einzeln auseinander.
 - **Ökologische Rolle und Grenze:** Die eingerollten Buchten bewahren den jungen Blattrand hinter einer dicken Wachsschicht. Bloßliegende heiße Plateaus sind zu trocken für neue Triebe.
 - [Einzelbild: Basalt-Schachtkamm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL26_basalt_schachtkamm.webp)
+
+
+## HAL-FL27 · Sichelkelch der Schichtwüste
+
+- **Gruppe:** Blütenpflanze (trockenruhender Sichelkelchzweig)
+- **Lebensraum:** Boden; feste Tonfugen der Schichtwüsten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Nach kurzen Regenphasen auf stabilen Terrassen regelmäßig
+- **Größe und Nische:** 0,6–1,1 m; Tonfugen auf erhöhten Sedimentterrassen.
+- **Körperbau und Wuchs:** Ein liegender dunkelblauer Spross richtet einen einzigen seitlich offenen scharlachroten Sichelkelch über einer hellen Pollenkante auf. Drei separate graublaue Blattkeile starten am Wurzelhals.
+- **Ökologische Rolle und Grenze:** Bei trockenem Wind schützen die eingerollten Petalen den Pollen. Im losen Sand fehlt Halt.
+- [Einzelbild: Sichelkelch der Schichtwüste](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL27_sichelkelch_der_schichtwueste.webp)
+
+## HAL-FL28 · Bernstein-Satteltraube
+
+- **Gruppe:** Blütenpflanze (Salzsaum-Sattelfrüchtler)
+- **Lebensraum:** Boden, Küste; erhöhte Lehmrippen an wandernden Salzmeeren
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Wo die Salzfront nicht dauerhaft steht, truppweise
+- **Größe und Nische:** 40–80 cm; trocknende Lehmrippen am Binnensalzmeer.
+- **Körperbau und Wuchs:** Drei bernsteinfarbene Doppelfrüchte sitzen einzeln auf sichtbaren Fruchtstielen an der Außenseite eines violetten Sattelsprosses. Eine reife Hülle spreizt sich und zeigt sitzende dunkle Samen.
+- **Ökologische Rolle und Grenze:** Ableitfurchen bringen verdünntes Sickerwasser an die Wurzel. Mehrjährige Überflutung in konzentrierter Sole verhindert Verjüngung.
+- [Einzelbild: Bernstein-Satteltraube](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL28_bernstein_satteltraube.webp)
+
+## HAL-FL29 · Nebelgrat-Zangenblüte
+
+- **Gruppe:** Blütenpflanze (Fangblütler)
+- **Lebensraum:** Gebirge; belichtete, taureiche Kanten der singenden Schluchten
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten, kleine Bestände an weniger windexponierten Nebelnischen
+- **Größe und Nische:** 22–45 cm; untere besonnte Schluchtkanten mit beständigem Tau.
+- **Körperbau und Wuchs:** Zwei violette Blütenblätter bilden einen oberen Fächer. Zwei Paare separater kobaltblauer Fangblätter knicken an Gelenkzonen über einer tiefen Fangrinne ein.
+- **Ökologische Rolle und Grenze:** Bestäuber finden oben Pollen; bodennahe Kleinkriecher geraten in die tiefer liegende Blattfalle. Staub verschließt sie bei anhaltender Trockenheit.
+- [Einzelbild: Nebelgrat-Zangenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL29_nebelgrat_zangenbluete.webp)
+
+## HAL-FL30 · Kalksicker-Fadenharfe
+
+- **Gruppe:** farnähnliche Sporenpflanze (Sickerwedler)
+- **Lebensraum:** Höhle; Tageslichtzone der Wassergewölbe
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig auf dauerhaft feuchtem Kalk mit Streulicht
+- **Größe und Nische:** 0,3–0,7 m; an schrägen, schwach belichteten Kalkwänden.
+- **Körperbau und Wuchs:** Aus einem flachen Rhizom steigen versetzte Fiedern in kurzen offenen Rahmen auf; innen tragen feine gelbe Fäden dunkelblaue Sporenpolster.
+- **Ökologische Rolle und Grenze:** Sammelt Tropfen im Fiedergerüst; wächst nicht in völligem Dunkel.
+- [Einzelbild: Kalksicker-Fadenharfe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL30_kalksicker_fadenharfe.webp)
+
+## HAL-FL31 · Basalt-Knopfschaft
+
+- **Gruppe:** ständerpilzähnlicher Zersetzer
+- **Lebensraum:** Boden, Gebirge; kühle Felsnischen auf schwarzen Mineralplateaus
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur nach Kondensationsphasen auffällig; Gesamtbestand unbekannt
+- **Größe und Nische:** 8–18 cm; unter hohl liegenden organischen Resten auf kühlem Basalt.
+- **Körperbau und Wuchs:** Ein orangefarbener Fruchtstiel verzweigt unten in ein sichtbares Fadengeflecht; sein Kopf ist einseitig gerieft, mit bleierner trockener Kruste und rosa Sporensäumen.
+- **Ökologische Rolle und Grenze:** Zersetzt alte Fasern in Spalten. Auf nacktem, heißem Fels ohne organische Einträge bildet er keine Fruchtkörper.
+- [Einzelbild: Basalt-Knopfschaft](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL31_basalt_knopfschaft.webp)
+
+
+## HAL-FL32 · Schichtwüsten-Faltkandel
+
+- **Gruppe:** Blütenpflanze (trockenruhender Kandelzweig)
+- **Lebensraum:** Boden; überrieselte Eisensteinrinnen am Rand der Schichtwüste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** nach Regen in lockeren Gruppen; in Trockenruhe kaum sichtbar
+- **Größe und Nische:** 22–38 cm Wuchshöhe nach Überspülung; der Spross überdauert trocken im Boden
+- **Körperbau und Wuchs:** Drei fast senkrechte türkise Stammleisten bilden eine schmale offene Gabel. An ihren Enden sitzen violette Blüten aus radial gefalteten, unterschiedlich langen Flächen mit einer sichtbaren gelben Pollenplatte. Schuppige graue Blätter stehen vom verwurzelten Sockel ab.
+- **Ökologische Rolle und Grenze:** Nach Niederschlägen locken die Blüten Kleintiere an. Die rauen grauen Blätter rollen bei Trockenheit dicht an den Stamm.
+- [Einzelbild: Schichtwüsten-Faltkandel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL32_schichtwuesten_faltkandel.webp)
+
+## HAL-FL33 · Salzfaust-Ölschote
+
+- **Gruppe:** fruchttragender Xerophyt; potenzielle Nutzpflanze
+- **Lebensraum:** Küste, Boden; trockene Stufen oberhalb salzhaltiger Binnengewässer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** zerstreut im mittleren Salzgradienten; nicht auf der blanken Salzkruste
+- **Größe und Nische:** 55–85 cm Wuchshöhe; reife Früchte 8–12 cm breit
+- **Körperbau und Wuchs:** Ein sandfarbener kurzer Holzstock trägt vier flach ausladende Stiele und schmale blauschwarze Blattschuppen. An kräftigen gebogenen Fruchtstielen sitzen raue olivbraune Kapseln; an einem Ende spreizt sich je eine Klappe und zeigt cremeweiße Kerne.
+- **Ökologische Rolle und Grenze:** Der ölreiche Kern ist ein möglicher Rohstoff für Schutzwachse. Anbau, Sammelnutzung und Essbarkeit sind nicht belegt.
+- [Einzelbild: Salzfaust-Ölschote](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL33_salzfaust_oelschote.webp)
+
+## HAL-FL34 · Nebeltal-Dochtgras
+
+- **Gruppe:** grasähnlicher Taugraszweig; potenzielle Nutzpflanze
+- **Lebensraum:** Gebirge, Boden; windgeschützte Feuchtrinnen des Nebeltals
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an Rinnenkanten, fehlt im trockenen Beckenboden
+- **Größe und Nische:** 38–60 cm Wuchshöhe; niedrige Blattkissen fangen Morgentau ab
+- **Körperbau und Wuchs:** Aus einem sichtbaren dicken Wurzelteller wachsen fünf breite waagerecht geknickte Blätter mit glatten dunkelorangen Rückseiten. Silbrige aufrechte Ähren stehen einzeln mittig und zeigen an der Spitze ausgekämmte cremefarbene Fasern.
+- **Ökologische Rolle und Grenze:** Tau läuft über die mittleren Blattfalten zum Wurzelhals zurück. Reife, trocken abfallende Fasern ließen sich als Dochtmaterial prüfen.
+- [Einzelbild: Nebeltal-Dochtgras](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL34_nebeltal_dochtgras.webp)
+
+## HAL-FL35 · Sickersee-Glaskelchsaat
+
+- **Gruppe:** Wasserpflanze (wurzelnder Süßwasserspross)
+- **Lebensraum:** Süßwasser; seichte Süßwasserlinsen an dauerhaft aktiven Kalksickern
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** nur in geeigneten Süßwasserlinsen, dort örtlich gruppenweise
+- **Größe und Nische:** 14–25 cm Wuchshöhe unter Wasser; toleriert keine starke Versalzung
+- **Körperbau und Wuchs:** Ein fächerförmiger Haftfuß sitzt auf Kalk. Dicht an einem kurzen roten Spross öffnen sich zwei waagerechte blassgrüne Blattflächen. Darüber tragen zwei lange kräftige Stiele je eine durchscheinende bernsteinfarbene Fortpflanzungshülle mit einem dunkelvioletten, klar verbundenen Samensteg.
+- **Ökologische Rolle und Grenze:** Die Hülle federt Sedimentstöße und öffnet sich erst nach der Reife. Dauerhafte Trübung setzt dem Bestand zu.
+- [Einzelbild: Sickersee-Glaskelchsaat](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL35_sickersee_glaskelchsaat.webp)
+
+## HAL-FL36 · Basalt-Kammkrume
+
+- **Gruppe:** pilzähnlicher Feuchtrinnenzersetzer
+- **Lebensraum:** Höhle, Boden; feuchte Felsrinnen am Eingang alter Lava- und Grundwasserhöhlen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** in einzelnen nassen Rinnen nachweisbar, weitere Verbreitung offen
+- **Größe und Nische:** 5–11 cm Wuchshöhe; nutzt abgestorbenes eingespültes Pflanzengewebe
+- **Körperbau und Wuchs:** Ein rostbraunes Geflecht sitzt im Riss einer abgestorbenen Pflanzenfaserplatte. Kurze dicke Stiele tragen je einen einzigen, horizontal flachen, hellblauen Fruchtkamm mit grobgezahntem Rand. Nur unter den Zähnen sitzen schmale schwarze Porenfelder.
+- **Ökologische Rolle und Grenze:** Zersetzt nasse Fasern. Überdauert Trockenphasen im geschützten Geflecht; wächst ohne Licht und leuchtet nicht.
+- [Einzelbild: Basalt-Kammkrume](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL36_basalt_kammkrume.webp)
+
+
+## HAL-FL37 · Nebeltal-Farbenfalter
+
+- **Gruppe:** Blütenpflanze
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an Nebelfängerkanten
+- **Größe und Nische:** 28–47 cm hoch. Öffnet sich erst nach Fronten mit dichtem Nebel.
+- **Körperbau und Wuchs:** Drei dicke mattgrüne Grundblätter fassen einen weißen verzweigten Stängel. Zwei seitlich aufrechte magentafarbene Hälften gehören zu derselben Blüte; dazwischen stehen türkisfarbene Röhren mit gelbem Pollen.
+- **Ökologische Rolle und Grenze:** Blütenröhren bieten kleinen Lufttieren eine Nahrungsquelle, wenn das Tal feucht genug ist.
+- [Einzelbild: Nebeltal-Farbenfalter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL37_nebeltal_farbenfalter.webp)
+
+## HAL-FL38 · Salzsaum-Blaulehmquitte
+
+- **Gruppe:** Fruchttragendes Gehölz
+- **Lebensraum:** Boden, Kulturland
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt am Salzrand; Anbau nur als Vorschlag
+- **Größe und Nische:** 0,7–1,15 m hoch; wurzelt oberhalb der salzigsten Bodenschicht.
+- **Körperbau und Wuchs:** Ein heller rauer Lehmborkenstamm trägt kurze angehobene Äste, graugrüne schuppenförmige Laubblätter und einzelne ovale blaue Früchte. Jede Frucht sitzt an einem erkennbaren rötlichen Stiel; eine klaffende Frucht trägt orangefarbene Samen im trockenen Inneren.
+- **Ökologische Rolle und Grenze:** Speichert Feuchtigkeit nach Nebelphasen. Die Erprobung als Faser- oder Fruchtpflanze ist offen.
+- [Einzelbild: Salzsaum-Blaulehmquitte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL38_salzsaum_blaulehmquitte.webp)
+
+## HAL-FL39 · Basalt-Kettenraspel
+
+- **Gruppe:** Sukkulente
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** stellenweise zahlreich an der Schattenseite von Basaltkämmen
+- **Größe und Nische:** 25–40 cm hoch. Wächst büschelig auf porösem Gestein.
+- **Körperbau und Wuchs:** Fünf bis sieben kurzstielige Blattketten tragen dicke graugrüne Quersegmente mit rosigen Zacken. Die Ketten sind über einen sichtbaren rostbraunen Wurzelstock verbunden.
+- **Ökologische Rolle und Grenze:** Die segmentierten Blätter speichern Tau; ein gebrochener Alttrieb bleibt am Grund trocken stehen.
+- [Einzelbild: Basalt-Kettenraspel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL39_basalt_kettenraspel.webp)
+
+## HAL-FL40 · Sickersee-Schlammkrone
+
+- **Gruppe:** Wasserpflanze
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten; in einzelnen geschützten sickerwassergespeisten Becken
+- **Größe und Nische:** 32–64 cm hoch; nur im dauerhaft süßen flachen Beckenrand.
+- **Körperbau und Wuchs:** Ein roter Haftstamm trägt vier seitlich gekrümmte durchscheinende grüne Blattflächen mit wenigen dicken braunen Adern. In der Mitte steht auf eigenem Stängel eine kompakte hellgelbe Samenkrone oberhalb der Wasserlinie.
+- **Ökologische Rolle und Grenze:** Verlangsamt die Wasserbewegung am Rand und fängt Sediment; verschwindet bei anhaltender Versalzung.
+- [Einzelbild: Sickersee-Schlammkrone](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL40_sickersee_schlammkrone.webp)
+
+## HAL-FL41 · Gewölbe-Zunderkragen
+
+- **Gruppe:** Porlingähnliches Pilzgewächs
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** punktuell an organischen Ablagerungen am Höhlenmund
+- **Größe und Nische:** 13–25 cm hoch; wächst an abgeschwemmten abgestorbenen Pflanzenteilen.
+- **Körperbau und Wuchs:** Ein einzelner elfenbeinfarbener offener Seitentrichter mit ungleich dicken blaugrauen Leisten knickt beim Übergang zum kurzen Stiel horizontal um. Trockene rostfarbene Faserbartstränge hängen an seinem Rand.
+- **Ökologische Rolle und Grenze:** Zersetzt pflanzliche Fasern in feuchten Schlupfwinkeln während der Nebelzeit.
+- [Einzelbild: Gewölbe-Zunderkragen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL41_gewoelbe_zunderkragen.webp)
+
+
+## HAL-FL42 · Nebelabbruch-Korallfahne
+
+- **Gruppe:** schluchtbewohnende Blütenpflanze
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an abgeschatteten Nebeltal-Abbrüchen
+- **Größe und Nische:** 34–53 cm hoch
+- **Körperbau und Wuchs:** Ein flacher Ansatzstock treibt eine seitwärts gebogene kobaltblaue Blütenfahne. Unter vier rot eingefassten Einbuchtungen hängt je eine orangefarbene Samenkapsel sichtbar am Blütenträger. Wenige aschgraue dreieckige Blätter sitzen an der Basis.
+- **Ökologische Rolle und Grenze:** Die Fahne ragt in die feuchte Luftströmung. Der Wurzelstock stirbt bei anhaltender Austrocknung.
+- [Einzelbild: Nebelabbruch-Korallfahne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL42_nebelabbruch_korallfahne.webp)
+
+## HAL-FL43 · Salzterrassen-Scherenschote
+
+- **Gruppe:** salzverträglicher Trockenstrauch
+- **Lebensraum:** Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** zerstreut im abtrocknenden Randbereich saisonaler Salzbecken
+- **Größe und Nische:** 48–79 cm hoch
+- **Körperbau und Wuchs:** Ein kurzer sandfarbener Spiralstamm trägt vier seitliche gelbe, scherenförmige Fruchtkörper. An der Gelenkgabel jeder geöffneten Schote sitzen violette keilförmige Samen sichtbar an einem eigenen Tragstrang.
+- **Ökologische Rolle und Grenze:** Quellender Regenboden aktiviert den Austrieb; getrocknete Schalen geben Samen an rutschende Salzsplitter ab. Nutzung nicht belegt.
+- [Einzelbild: Salzterrassen-Scherenschote](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL43_salzterrassen_scherenschote.webp)
+
+## HAL-FL44 · Kalkquell-Porzellanlinie
+
+- **Gruppe:** untergetauchter Wasserfarn-Analog
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** lokal an langsam fließenden kühlen Quellrinnen mit Kalkgrund
+- **Größe und Nische:** 23–52 cm lange Wedel
+- **Körperbau und Wuchs:** Ein halb liegendes Rhizom bildet dünne rückwärts gebogene Wedel mit paarigen, leicht durchscheinenden weinroten Fiederplatten und eierschalenfarbenen Rückkielen; keine Blüten.
+- **Ökologische Rolle und Grenze:** Die Fiedern führen Wasser über die hellen Kiele. Nur in ständig benetzten Rinnen; kein Tiefwasser- oder Salzgewächs.
+- [Einzelbild: Kalkquell-Porzellanlinie](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL44_kalkquell_porzellanlinie.webp)
+
+## HAL-FL45 · Basaltblenden-Taurad
+
+- **Gruppe:** trockenheitsangepasster Nacktsamer-Analog
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** vereinzelt auf windgeschützten Basaltterrassen mit Nachtkondensat
+- **Größe und Nische:** 0,85–1,3 m breit
+- **Körperbau und Wuchs:** Ein knorriger niedriger Grundkörper trägt sechs in niedrigen Winkeln abgehende Triebe mit dicht anliegenden zitronengrünen schalenförmigen Blättern. Einzelne bernsteinfarbene Samenzapfen sitzen körpernah an tiefen Gabeln.
+- **Ökologische Rolle und Grenze:** Trichterflächen leiten einzelne Tautropfen zum verankerten Ansatz. Nicht in den heißen Zentralwüsten.
+- [Einzelbild: Basaltblenden-Taurad](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL45_basaltblenden_taurad.webp)
+
+## HAL-FL46 · Gewölbe-Graphitfächer
+
+- **Gruppe:** lamellenbildendes Pilzgewächs
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** unregelmäßig an feuchten Schuttkanten des Höhlenübergangs
+- **Größe und Nische:** 19–36 cm breit
+- **Körperbau und Wuchs:** Ein dunkelvioletter Fuß trägt drei leicht gegeneinander versetzte senkrechte, gezackte Graphitflächen. An ihren kreidig weißen Unterseiten verlaufen matte rote Sporenlamellen bis ans Gestein.
+- **Ökologische Rolle und Grenze:** Wächst auf dünnen Resten organischer Ablagerungen. Neue Vorkommen sind in dauerhaft trockenem Basalt nicht zu erwarten.
+- [Einzelbild: Gewölbe-Graphitfächer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL46_gewoelbe_graphitfaecher.webp)
+
+
+## HAL-FL47 · Nebeltal-Feuerkammblüte
+
+- **Gruppe:** Blütenpflanzenartige
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an nebelfeuchten Schluchtenkanten
+- **Größe und Nische:** 24–42 cm hoch an der beschatteten Nebeltalkante.
+- **Körperbau und Wuchs:** Gedrehter dickfleischiger Stängel mit flachen türkisen Blättern und einem waagerechten, ockerfarbenen Blütenkamm. Kleine korallrote Kelche öffnen seitlich unter der Kammkante.
+- **Ökologische Rolle und Grenze:** Nutzt kurze Feuchteschübe zum Blühen. Ohne Nebel trocknen die Blütenknospen ein.
+- [Einzelbild: Nebeltal-Feuerkammblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL47_feuerkammbluete.webp)
+
+## HAL-FL48 · Salzmeer-Mosaikkürbis
+
+- **Gruppe:** Blütenpflanzenartige (Nutzpflanzenkandidat)
+- **Lebensraum:** Boden, Küste (Binnengewässer)
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt am Rand verdünnter Salzbecken
+- **Größe und Nische:** 55–90 cm breite Ranke auf zeitweise verdünnten Salzmeerufern.
+- **Körperbau und Wuchs:** Eine rote Bodenranke mit hellen runden Blättern trägt wenige deutlich gestielte, flach gedrückte, kastaniengroße Früchte. Blaue und gelbe Platten liegen mosaikartig auf der Schale.
+- **Ökologische Rolle und Grenze:** Früchte reifen nur nach niederschlagsreichen Jahren; trockenes Schalenmaterial wäre als Pigmentquelle denkbar, Anbau nicht belegt.
+- [Einzelbild: Salzmeer-Mosaikkürbis](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL48_mosaikkuerbis.webp)
+
+## HAL-FL49 · Gewölbe-Perlmuttpolster
+
+- **Gruppe:** Ständerpilzartige
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** selten an kühlen feuchten Gewölbeufern
+- **Größe und Nische:** 16–35 cm breit am Rand mineralreicher Gewölbeseen mit eingeschwemmtem Pflanzenmaterial.
+- **Körperbau und Wuchs:** Zwei dicke steife weiße Kissen mit violetten Porenreihen und rauem grauem Ansatz, erkennbar an altem Treibholz befestigt.
+- **Ökologische Rolle und Grenze:** Verwertet organische Reste oberhalb des Wassers; überschwemmte Fruchtkörper sterben ab.
+- [Einzelbild: Gewölbe-Perlmuttpolster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL49_perlmuttpolster.webp)
+
+## HAL-FL50 · Sickersee-Scheidenwedel
+
+- **Gruppe:** Wasserpflanzenartige
+- **Lebensraum:** Süßwasser, Höhle
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** lokal am belichteten Rand weniger Sickerseen
+- **Größe und Nische:** 12–26 cm hoch vollständig unter Wasser am belichteten Eingang mineralischer Sickerseen.
+- **Körperbau und Wuchs:** Ein basaler grüner Schopf trägt vier tafelartige starre Blattspreiten; weißliche Blattbasen umgreifen den rötlichen kurzen Spross.
+- **Ökologische Rolle und Grenze:** Bindet feinen Silt in langsamem Wasser. Fehlt im dauerhaft dunklen oder stark versalzten Teil.
+- [Einzelbild: Sickersee-Scheidenwedel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL50_scheidenwedel.webp)
+
+## HAL-FL51 · Basalt-Knickkragenmoos
+
+- **Gruppe:** Moosartige
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** zerstreut unter dunklen Überhängen
+- **Größe und Nische:** 4–11 cm hohe Streifen auf tauerreichbaren Kanten beschatteter Basaltüberhänge.
+- **Körperbau und Wuchs:** Kurze bleiche Stiele tragen knickbare, grüne Blattkrägen und orangefarbene Sporenkapseln knapp über dem Moosfilz.
+- **Ökologische Rolle und Grenze:** Hält feinen Staub und Tau; wächst nicht flächig auf freiliegenden Plateaus.
+- [Einzelbild: Basalt-Knickkragenmoos](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL51_knickkragenmoos.webp)
+
+
+## HAL-FL52 · Nebeltal-Amethystwiege
+
+- **Gruppe:** Blütenpflanzen-Analoga
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt am Fuß heller Nebelrinnen
+- **Größe und Nische:** 28–52 cm; schattige, gegenüber dem Wüstenplateau kühlere Nebelmulden
+- **Körperbau und Wuchs:** Auf einem kurzen graugrünen Stängel sitzen zwei gegeneinander gebogene amethystfarbene Blütenplatten. Zwischen ihnen ist eine gelbe staubtragende Schale aufgehängt.
+- **Ökologische Rolle und Grenze:** Fängt Niederschlag aus dichtem Morgendunst; neben ungeschützten Felswänden verdorrt der lange Blütenrand.
+- [Einzelbild: Nebeltal-Amethystwiege](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL52_amethystwiege.webp)
+
+## HAL-FL53 · Salzterrassen-Saftkammer
+
+- **Gruppe:** Sukkulenten-Analoga; potenzielle Nutzpflanze
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig im staunässefreien Leeschatten salziger Terrassen
+- **Größe und Nische:** 0,4–0,8 m; feuchte Salzrandfugen mit regelmäßigen kurzen Kondensphasen
+- **Körperbau und Wuchs:** Drei senkrechte, blaugrüne Kammersprosse stehen über einer grauen Basalknolle. Orangefarbene flache Früchte sitzen jeweils einzeln an sichtbar auswärts gebogenen Stielen.
+- **Ökologische Rolle und Grenze:** Die Sprosskammern überstehen Trockenphasen. Die Früchte sind ein Nutzungsentwurf; stabile Kultivierung gilt nicht als belegt.
+- [Einzelbild: Salzterrassen-Saftkammer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL53_saftkammer.webp)
+
+## HAL-FL54 · Sickersee-Bronzeadergras
+
+- **Gruppe:** Wasserpflanzen-Analoga
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** In wenigen flachen, dauerhaft offenen Süßwasserabschnitten
+- **Größe und Nische:** 24–49 cm; seichte Sickerseen mit geringem Salzgehalt
+- **Körperbau und Wuchs:** Fünf bis acht schmale ockerbronze Blätter sind an einer gepolsterten einzelnen Basis befestigt. Die Mittelader verdickt sich zu einem kupferfarbenen Lochsaum um jede Spitze.
+- **Ökologische Rolle und Grenze:** Gibt den Blättern in langsamer Strömung Halt. Wachsende Salinität verringert Keimung und Blattfläche.
+- [Einzelbild: Sickersee-Bronzeadergras](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL54_bronzeadergras.webp)
+
+## HAL-FL55 · Gewölbe-Zwielichtsaum
+
+- **Gruppe:** Flechten-Analoga
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Spärlich oberhalb langsam tropfender Quellen
+- **Größe und Nische:** 20–46 cm; feuchter Rand von Wassergewölben mit einfallendem Streiflicht
+- **Körperbau und Wuchs:** Eine rotbraune Kruste sitzt am Kalk und wirft schmale hellgraue, filzige Brücken über kleinste Risse. Die Brücken sind mit der Kruste an beiden Enden verwachsen.
+- **Ökologische Rolle und Grenze:** Staut Kondensfeuchte an der Wand. Dauerhaft dunkle und zu trockene Bereiche weiter im Gewölbe bleiben frei.
+- [Einzelbild: Gewölbe-Zwielichtsaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL55_zwielichtsaum.webp)
+
+## HAL-FL56 · Basalt-Leesaite
+
+- **Gruppe:** Sukkulenten-Analoga
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelne Büschel an taufeuchten Steilrissen im Windschatten
+- **Größe und Nische:** 15–31 cm; kühle Felsnische mit kurzzeitiger Kondensation
+- **Körperbau und Wuchs:** Eine blaue, dicht am Boden sitzende Knospe trägt mehrere breite elfenbeinfarbene Blattsaiten. Die Blätter ziehen sich zu einer flachen Schleife zurück, statt aufrecht in den Wind zu ragen.
+- **Ökologische Rolle und Grenze:** Nutzt kurze Tauphasen und wechselt bei Hitze in einen flachen Ruhezustand. Kein Wuchs auf blanken heißen Plateauflächen.
+- [Einzelbild: Basalt-Leesaite](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Flora/HAL-FL56_leesaite.webp)

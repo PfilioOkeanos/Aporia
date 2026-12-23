@@ -264,3 +264,339 @@ Schlotkrümmer
 - **Körperbau und Fortbewegung:** Der pummelige keilförmige Leib sitzt vorn auf zwei getrennten Laufpranken. Eine breite, sich nach hinten verjüngende Heckplatte liegt am Boden; bei trockenem Kies zieht sie den Körper nach. Unter einer Stirn mit zwei hellen Seitenaugen wächst ein zweigelenkiger Schöpflöffel aus der unteren Mundlippe.
 - **Nahrung, ökologische Rolle und Grenze:** Hebt leichte, aufgeweichte Fruchthüllen zur Mundspalte und schluckt die Reste. In dickem Schlamm verstopft der kurze Löffelschlitz.
 - [Einzelbild: Nebeltal-Kapselheber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA31_nebeltal_kapselheber.webp)
+
+
+## HAL-FA32 · Schichtterrassen-Breittritt
+
+- **Gruppe:** sechsbeiniger Großweider
+- **Lebensraum:** Boden; produktive Übergänge von Schichtwüste zu Nebeltal
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Kleine wandernde Trupps an frischen Weidesäumen, in Kernwüsten fehlend
+- **Größe und Nische:** 5–7 m Körperlänge; rastet auf tragfähigen Lehmterrassen.
+- **Körperbau und Fortbewegung:** Langer säulenloser Rumpf; sechs abgestufte Tragebeine mit breiten fächernden Trittpolstern. Eine niedrige rechteckige Kopfplatte mit seitlichen Augen verdeckt eine ausfahrbare Reibleiste.
+- **Nahrung, ökologische Rolle und Grenze:** Wandert zwischen saisonalen Vegetationssäumen und weidet faserigen Aufwuchs. Kann nicht auf unterspülten Salzkrusten laufen.
+- [Einzelbild: Schichtterrassen-Breittritt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA32_schichtterrassen_breittritt.webp)
+
+## HAL-FA33 · Schluchtkamm-Schlagsegler
+
+- **Gruppe:** vogelähnlicher Flieger (aktiver Schlagflug)
+- **Lebensraum:** Luft, Gebirge; Aufwindkanten der singenden Schluchten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig bei Morgenaufwind, selten weit ab vom Fels
+- **Größe und Nische:** 2,1–3 m Spannweite; bodenfern an Aufwindbändern.
+- **Körperbau und Fortbewegung:** Zwei an einem gedrungenen Brustkiel ansetzende Flügel mit überlappenden hellen Schwingen. Der dunkle, helmartige Kopf trägt zwei seitliche Augen und einen kantigen, seitlich öffnenden Schnabel; darunter zwei angelegte Greiffüße und ein kurzer Spaltschwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt fliegende Kleintiere im Aufwind und weicht bei Sandsturm in Felshöhlungen aus.
+- [Einzelbild: Schluchtkamm-Schlagsegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA33_schluchtkamm_schlagsegler.webp)
+
+## HAL-FA34 · Salzsaum-Bruchmaul
+
+- **Gruppe:** vierbeiniger Großräuber (Lauerjäger)
+- **Lebensraum:** Boden, Küste; feste Abrisskanten der wandernden Salzmeere
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Vereinzelte Reviere dort, wo Beute feste Uferkanten quert
+- **Größe und Nische:** 3,2–4,5 m Körperlänge; über festen Uferpfaden, nicht auf offener Salzkruste.
+- **Körperbau und Fortbewegung:** Niedrige vierbeinige Gestalt mit massigem Schulterblock. Drei kleine Augen liegen über einem diagonal aufklappenden Kopfstück; zwei seitlich getrennte Greifplatten schließen versetzt anstelle einer Zahnreihe.
+- **Nahrung, ökologische Rolle und Grenze:** Lauert Salzstegläufern und anderen mittelgroßen Tieren im Schatten von Abrisskanten auf. Wandernde Salzfronten entwerten alte Reviere.
+- [Einzelbild: Salzsaum-Bruchmaul](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA34_salzsaum_bruchmaul.webp)
+
+## HAL-FA35 · Quellschlot-Stromschleife
+
+- **Gruppe:** fischähnlicher Quellschwimmer
+- **Lebensraum:** Höhle, Süßwasser; sauerstoffführende Quellarme der Wassergewölbe
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Bei kurzzeitig einfallender Strömung sichtbar; Verbreitung unbekannt
+- **Größe und Nische:** 45–75 cm; schnellere Seitenarme kühler natürlicher Quellen.
+- **Körperbau und Fortbewegung:** Ein flach gedrehter Rumpf trägt je Seite eine schmale durchlaufende Flosse, vorne zwei eingelassene Augen und eine dünne Bartsichel.
+- **Nahrung, ökologische Rolle und Grenze:** Unter der Haut zeichnen wenige Leuchtzellen in Bewegung einen kurzen Bogen nach. Sammelt treibende Nahrung; stilles sauerstoffarmes Wasser meidet er.
+- [Einzelbild: Quellschlot-Stromschleife](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA35_quellschlot_stromschleife.webp)
+
+## HAL-FA36 · Nebeltal-Wollkappengräber
+
+- **Gruppe:** pelztragender Grabtierzweig
+- **Lebensraum:** Boden; kühle Lehmböschungen geschützter Nebeltäler
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Nach Tau entlang weicher Böschungen regelmäßig
+- **Größe und Nische:** 25–40 cm; gräbt tagsüber im feuchten, aber nicht nassen Lehm.
+- **Körperbau und Fortbewegung:** Kurzer bogenförmiger Leib mit zwei flachen Grabschaufeln vorn und zwei breiten Stützfüßen hinten. Die dichte rostrote Stirnwolle lässt zwei helle Halbmondaugen und ein dreiteiliges, stumpfes Mundpolster frei.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst kleine Wirbellose im gelockerten Lehm. Die nackten Sohlen geben Wärme ab; offene heiße Flächen sind ungeeignet.
+- [Einzelbild: Nebeltal-Wollkappengräber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA36_nebeltal_wollkappengraeber.webp)
+
+
+## HAL-FA37 · Schluchten-Stelzenfang
+
+- **Gruppe:** großer vierbeiniger Schluchtenräuber
+- **Lebensraum:** Gebirge, Boden; produktive obere Schluchten an saisonalen Wasserläufen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an Wechseln der Großweider, fehlt in reinen Sandfeldern
+- **Größe und Nische:** 6,5–8,2 m Körperlänge, 2,3–2,8 m Schulterhöhe; die geringe Schwerkraft erlaubt lange, dennoch breite Tragebeine
+- **Körperbau und Fortbewegung:** Der hohe längliche Rumpf ruht auf vier kräftigen Läufen mit breiten Dreilappensohlen. Der abgeflachte Kopf trägt zwei große bernsteinfarbene Augen. Ein tiefer, länglicher Unterkiefer hebt sich wie eine Fangrinne nach oben; glatte Hornränder schließen über der Beute. Die matte graue Rückenfläche ist ungepanzert, an den Flanken liegen feine hellbraune Wärmefenster.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt kleine und mittelgroße Weider auf offenen Stufen statt im Salzsaum zu lauern. Ein langer flacher Schwanz stabilisiert Richtungswechsel.
+- [Einzelbild: Schluchten-Stelzenfang](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA37_schluchten_stelzenfang.webp)
+
+## HAL-FA38 · Hochland-Blindwollpicker
+
+- **Gruppe:** kleiner pelztragender Nischenkletterer
+- **Lebensraum:** Gebirge, Boden; nachts ausgekühlte Felsspalten der mineralischen Hochländer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an schattigen Spalten mit trockenen Samen und Kleintieren
+- **Größe und Nische:** 24–36 cm Körperlänge ohne Schwanz; keine Blindheit, der Name verweist auf versteckte Punktaugen
+- **Körperbau und Fortbewegung:** Ein rundlicher, senkrecht gedehnter Leib trägt dichtes fahlblaues Fell. Unter hellem Brauenflaum sitzen zwei kleine schwarze Augen voneinander getrennt. Vier sehr kurze, sichtbare Kletterfüße mit dünnen Klauen sind gegenständig; drei orange Hornzungen ragen wie ein Pickwerkzeug vorn aus dem kleinen Mundsaum. Ein nackter, breiter Schwanz stützt seitlich am Stein.
+- **Nahrung, ökologische Rolle und Grenze:** Löst harte Samen und kleine Wirbellose aus engen Fugen. Die Schulterwolle schützt in kalten Nächten; der nackte Schwanz erleichtert das Klettern.
+- [Einzelbild: Hochland-Blindwollpicker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA38_hochland_blindwollpicker.webp)
+
+## HAL-FA39 · Nebelgrat-Zwillingsfächer
+
+- **Gruppe:** vogelartiger Hochlandflieger (aktiver Schlagflug)
+- **Lebensraum:** Luft, Gebirge; über kühlen Nebeltalrändern und windgeschützten Hochlandstufen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig zur Samenreife, sonst in losen Trupps
+- **Größe und Nische:** 1,45–1,95 m Flügelspannweite; setzt die zwei breiten Flügel im Schlag und im Bremsflug ein
+- **Körperbau und Fortbewegung:** Zwei breite ockerfarbene Fächerflügel mit dunkler kürzerer Vorderkante teilen sich zum Ende sichtbar in gegeneinander verschiebbare Federbüschel. Vorne trägt ein glatt gedrückter weinroter Kopf zwei schwarze seitliche Augen und seitlich greifende kurze Mundleisten. Zwei gefingerte Füße liegen tief unter dem Körper.
+- **Nahrung, ökologische Rolle und Grenze:** Folgt kurzen Aufwinden und landet aktiv bremsend nahe Samenständen. Leben und Nahrung sind nicht an Technik gebunden.
+- [Einzelbild: Nebelgrat-Zwillingsfächer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA39_nebelgrat_zwillingsfaecher.webp)
+
+## HAL-FA40 · Kalkquellen-Schieberschere
+
+- **Gruppe:** krebstierähnlicher Süßwasserräuber
+- **Lebensraum:** Süßwasser; flache ständig wasserführende Kalkrinnen und Sickerseen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** örtlich an wenigen dauerhaft strömenden Rinnen; nicht in Salzwasser
+- **Größe und Nische:** 33–51 cm Körperlänge; fünf Ruderpaare statt laufender Stelzen
+- **Körperbau und Fortbewegung:** Ein kurzer orangegrauer Rumpf hat viele schmale, fingerbreit versetzte Halbschalen. Fünf Paare weicher Ruderfüße schieben über dem Stein. Der Kopf hat zwei tief eingelassene dunkle Augen und ein asymmetrisches Scherwerkzeug: eine lilafarbene untere Greifplatte schiebt seitlich gegen einen festen Gegenrand.
+- **Nahrung, ökologische Rolle und Grenze:** Bejagt bodennahe Kleintiere im Süßwasser. Stoßweises Austrocknen trennt seine Rückzugsräume.
+- [Einzelbild: Kalkquellen-Schieberschere](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA40_kalkquellen_schieberschere.webp)
+
+## HAL-FA41 · Grundwasser-Flachband
+
+- **Gruppe:** ringelwurmartiger Grundwasser-Zersetzer
+- **Lebensraum:** Höhle, Süßwasser; kühle, dunkle, stetig gespeiste Grundwasserrinnen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** in bekannten geeigneten Rinnen abschnittsweise häufig; Verbreitung außerhalb nicht belegt
+- **Größe und Nische:** 14–23 cm Körperlänge; flaches Band mit sechs großen Segmentbögen
+- **Körperbau und Fortbewegung:** Sechs rosagraue Bögen gehen in einen durchgehenden, klar gefurchten Bauchsaum über. Vorn steuert ein waagerechtes Doppeltastblatt; Augen fehlen. Ein kleines unterständiges Bürstenmaul arbeitet von den frei beweglichen Tastlappen getrennt.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt lockeres Sediment beiseite und frisst zerfallende Pflanzenreste. Nie direktes Sonnenlicht; keine Eigenleuchtaktivität.
+- [Einzelbild: Grundwasser-Flachband](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA41_grundwasser_flachband.webp)
+
+
+## HAL-FA42 · Schichtwüsten-Bügeljäger
+
+- **Gruppe:** Wüstenläufer; Großräuber
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten; Spuren häufig an wenigen Übergängen nach Sonnenuntergang
+- **Größe und Nische:** 4,4–6,0 m Gesamtlänge. Nutzt geräumige Korridore zwischen Terrassen.
+- **Körperbau und Fortbewegung:** Ein vorn hoch und hinten niedrig gelagerter Rumpf ruht auf vier kräftigen Läufen mit breiten fächernden Trittpolstern. Zwei kleine kupferne Augen sitzen in der schmalen Kopfpartie mit versetzten Packleisten. Helle Ringflecken an Schulter und Flanke sind keine zusätzlichen Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Trittpolster verteilen Gewicht auf mürbem Gestein; warnt mit bodennahen rhythmischen Atemstößen, bevor er offen verfolgt.
+- [Einzelbild: Schichtwüsten-Bügeljäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA42_schichtwuesten_buegeljaeger.webp)
+
+## HAL-FA43 · Nebeltal-Flormaus
+
+- **Gruppe:** Pelztier; nagerähnlich
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig an geschützten feuchteren Talwänden
+- **Größe und Nische:** 28–43 cm Gesamtlänge. Sammelt Samen in Mulden.
+- **Körperbau und Fortbewegung:** Dunkles schokobraunes Borstenfell mit einer hellen beige gefleckten Stirn. Zwei große tiefgrüne Augen liegen unter kurzen nackten Ohrmulden. Vor dem breiten fleischfarbenen Nasenschild sitzen zwei flache seitliche Nageleisten; verwachsene breite Griffzehen stützen das Tier auf Fels.
+- **Nahrung, ökologische Rolle und Grenze:** Schleppt leichte Keime in Vorratsverstecke, ohne Schnee- oder Tieflandwüste als Dauerlebensraum zu nutzen.
+- [Einzelbild: Nebeltal-Flormaus](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA43_nebeltal_flormaus.webp)
+
+## HAL-FA44 · Basalt-Nachtbandflieger
+
+- **Gruppe:** Vogelähnlicher Insektenjäger
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig am Hang nach Einsetzen des kühlen Abwinds
+- **Größe und Nische:** 1,5–2,1 m Flügelspannweite; fliegt an schroffen Plateaurändern.
+- **Körperbau und Fortbewegung:** Breite kastanienfarbene Flügel mit weißen gezackten Querbändern und scharf geknickten Handfedern. Unter einem flachen dunkelblauen Kopf sitzt ein gegabelter kurzer Feldschnabel; zwei braune Augen blicken schräg nach vorn. Breiter querstehender Schwanzfächer und zwei zurückgelegte Beine.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt kleine Lufttiere am Übergang zwischen oberem Wind und tiefer liegendem Nebel.
+- [Einzelbild: Basalt-Nachtbandflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA44_basalt_nachtbandflieger.webp)
+
+## HAL-FA45 · Sickerquell-Spatenmolch
+
+- **Gruppe:** Amphibienähnliches Quelltier
+- **Lebensraum:** Süßwasser, Höhle
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten; abhängig von wenigen dauerhaften Quellaustritten
+- **Größe und Nische:** 0,65–1,05 m Gesamtlänge; hält sich im nassen Grund der Quellbecken.
+- **Körperbau und Fortbewegung:** Kurzer rötlicher Kopf mit zwei kobaltblauen Augen, vier unterschiedlich breite Beine mit Schaufelzehen, dunkelgraue Haut mit lokal feuchtem Glanz und flacher quer gerippter Schwanz. Ein kleiner querovaler Saugrand sitzt vorn am Kopf.
+- **Nahrung, ökologische Rolle und Grenze:** Sucht weiche Beute am Grund, schiebt Lehm zur Seite und verkriecht sich bei sinkendem Wasser in noch feuchten Rinnen.
+- [Einzelbild: Sickerquell-Spatenmolch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA45_sickerquell_spatenmolch.webp)
+
+## HAL-FA46 · Salzrand-Hohlsporn
+
+- **Gruppe:** Gliederfüßerähnliches Detritustier
+- **Lebensraum:** Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** stellenweise häufig an der kühlen Unterseite von Salzplatten
+- **Größe und Nische:** 18–29 cm Gesamtlänge. Wechselt nachts zwischen Bodenritzen.
+- **Körperbau und Fortbewegung:** Drei sandfarbene sattelförmige Rückenplatten decken einen flachen weichen Körper mit acht muskulösen gegliederten Beinen. Je ein schmaler grüner Sinnesstreifen sitzt seitlich am Vorderrand; zwei kurze perforierte Hintersporne sind tragende Auswüchse.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt abgesprengte organische Krusten unter Salzschollen; ungeschützt in Kernwüsten nicht dauerhaft lebensfähig.
+- [Einzelbild: Salzrand-Hohlsporn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA46_salzrand_hohlsporn.webp)
+
+
+## HAL-FA47 · Nebeltal-Kielstufenräuber
+
+- **Gruppe:** sechsbeiniges terrestrisches Großraubtier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an schmalen Dämmerwechseln zwischen feuchten Schluchten und Geröll
+- **Größe und Nische:** 5,2–6,5 m lang, 2,0–2,6 m hoch
+- **Körperbau und Fortbewegung:** Zwei weit vorgestellte Knie-Fangarme ohne Laufsohlen, vier lange gegliederte Lastbeine auf getrennten Aufsetzpunkten. Der flache, weit vorgestreckte Kopf trägt kleine Seitenaugen und zweiteilige Wangenkiefer. Trockene erdgraue Schulterrippen brechen die hohe Silhouette.
+- **Nahrung, ökologische Rolle und Grenze:** Wechselt zwischen geschützten Talstufen und Geröllrändern. Beutezüge bleiben kurz; frei liegende tiefe Fußabdrücke mit zwei separaten Schleifrinnen weisen auf sein Revier.
+- [Einzelbild: Nebeltal-Kielstufenräuber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA47_nebeltal_kielstufenraeuber.webp)
+
+## HAL-FA48 · Kalknebel-Saumflaumer
+
+- **Gruppe:** kleiner felltragender Kletterer
+- **Lebensraum:** Gebirge, Höhle
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** lokal in kalten Nebeltaschen an Höhlenausgängen
+- **Größe und Nische:** 18–27 cm lang
+- **Körperbau und Fortbewegung:** Ein flatternder Vorhang aus hellem, dichtem Fallhaar wärmt den länglichen ohrlosen Leib. Eine abgeschrägte Kopfplatte lässt graue Augen und seitliches Schabmaul frei. Vier Greiffüße klammern sich an den Überhang; am Gegenende stehen zwei schwarze Haarpinsel.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst dünnen Film auf kaltem Kalk. Füße greifen Überhänge, schwarzes Schwanzpaar bremst beim Wechsel der Stufe. Meidet die warmen Tallagen.
+- [Einzelbild: Kalknebel-Saumflaumer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA48_kalknebel_saumflaumer.webp)
+
+## HAL-FA49 · Hochland-Trommelflügler
+
+- **Gruppe:** vogelähnlicher Schwebegänger
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an kühlen nachmittäglichen Aufwinden über Basaltkämmen
+- **Größe und Nische:** 2,9–3,7 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei breite cremefarbene Flügel haben je zwei versetzte zimtfarbene Spangen und abgestufte, ausfransende Spitzen. Ein nach vorne geschobener Keilkopf endet in einem breiten, seitwärts öffnenden Greifkeil. Zwei stark angewinkelte Beine drücken den Körper vor dem Abheben vom Boden weg; ein langer fächernder Schwanz stabilisiert gegen Seitenwind.
+- **Nahrung, ökologische Rolle und Grenze:** Wendet mit flexiblen Flügelenden im Aufwind und greift schwebend lose Nahrung von Kanten. Iris und Greifkeil keine leuchtenden Organe.
+- [Einzelbild: Hochland-Trommelflügler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA49_hochland_trommelfluegler_startkeil.webp)
+
+## HAL-FA50 · Sickersee-Backenschieber
+
+- **Gruppe:** fischähnlicher Schlickfiltrierer
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an stillen Sickerseeufern mit dauerhaft kühler Wasserzufuhr
+- **Größe und Nische:** 46–68 cm lang
+- **Körperbau und Fortbewegung:** Breiter scheibenförmiger Körper mit abgeflachter Zeichnung, aufragender dunkler Stirnfalte und zwei hörnchenfreien Augen. Vor dem schlangenartig kurzen Schwanz bewegen zwei blassgelbe seitliche Schubflossen das Tier wenige Millimeter über Grund. Zwei dachförmige Wangenklappen begrenzen den nach unten offenen Filterspalt.
+- **Nahrung, ökologische Rolle und Grenze:** Siebt kleine Nahrungsreste aus kühlem Schlick, stößt feines Sediment seitlich aus. Verträgt kein Salzwasser oder ausgetrocknete Rinnen.
+- [Einzelbild: Sickersee-Backenschieber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA50_sickersee_backenschieber.webp)
+
+## HAL-FA51 · Salzrand-Hakenschlitten
+
+- **Gruppe:** gliederfüßerähnlicher Salzrandweider
+- **Lebensraum:** Boden, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** stellenweise häufig an schlammigen salzhaltigen Binnenmeerrändern
+- **Größe und Nische:** 10–17 cm breit
+- **Körperbau und Fortbewegung:** Ein steiler, mit der Spitze nach vorne geneigter pfeffergrüner Rumpf ruht auf sechs kurzen hellen Stempelbeinen. Zwei starre kupferrote Rückenblätter entlasten die hitzeempfindliche Senke dazwischen. Über der schwarzen, beweglichen Schabplatte sitzen zwei getrennte kurze Taster.
+- **Nahrung, ökologische Rolle und Grenze:** Breite Fußpolster verteilen das Gewicht auf dünner Salzkruste; die Schabplatte grast feuchte Mikrobeläge. Zieht sich bei Austrocknung in Schlammrisse zurück.
+- [Einzelbild: Salzrand-Hakenschlitten](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA51_salzrand_hakenschlitten.webp)
+
+
+## HAL-FA52 · Schichtwüsten-Stelzenkauer
+
+- **Gruppe:** Reptilienartige
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an kühlen Schluchtenübergängen
+- **Größe und Nische:** 2,9–3,6 m Rumpflänge ohne Schwanz, an Schluchträndern mit tieferen Felsschatten.
+- **Körperbau und Fortbewegung:** Schmaler hochgetragener Rumpf; zwei kräftige lange Hinterbeine und zwei kürzere, greiffähige Vorderbeine. Zwei vornliegende Augen und eine stumpfe schwarze Querkauplatte sitzen an einem flachen, würfelförmigen Kopf.
+- **Nahrung, ökologische Rolle und Grenze:** Nutzt günstige Gelegenheiten auf Tierreisen zwischen Schatteninseln. Bleibt in der Mittagshitze in Felsnischen.
+- [Einzelbild: Schichtwüsten-Stelzenkauer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA52_stelzenkauer.webp)
+
+## HAL-FA53 · Nebeltal-Sandplüsch
+
+- **Gruppe:** Säugetierartige
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig im kühlen Morgen unter Felsüberhängen
+- **Größe und Nische:** 17–24 cm lang, an kühlen Nebeltalrändern mit Staub- und Samennischen.
+- **Körperbau und Fortbewegung:** Birnenförmiger Leib mit hellsandfarbenem Kurzflaum und dunkelbraunem Keil im Gesicht, vier greifende kurze Füße, keine Ohrmuscheln; zwei schwarze Augen über einer durchgehenden, weichen Schieberlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt Samen mit der querliegenden Lippe, verkriecht sich in der Tageshitze.
+- [Einzelbild: Nebeltal-Sandplüsch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA53_sandpluesch.webp)
+
+## HAL-FA54 · Kalknebel-Graukiel
+
+- **Gruppe:** Vogelartige
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig über Nebeltal-Luvkanten
+- **Größe und Nische:** 1,4–1,8 m Spannweite; kreist in dünneren Nebelschichten.
+- **Körperbau und Fortbewegung:** Sehr schlanker, pyritfarbener Rumpf, zwei breite graue Armflügel mit stumpfen Spitzen, extrem kurzer Schwanz und ein senkrechter Längskiel an der Brust. Schmaler Tastsaum am breiten stumpfen Schnabel.
+- **Nahrung, ökologische Rolle und Grenze:** Liest kleine Flieger über der Nebelgrenze aus der Luft; meidet Tage mit starker Staubfracht.
+- [Einzelbild: Kalknebel-Graukiel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA54_graukiel.webp)
+
+## HAL-FA55 · Sickersee-Fersenflosser
+
+- **Gruppe:** Fischartige
+- **Lebensraum:** Süßwasser, Höhle
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** lokal in stabilen kühlen Gewölbegumpen
+- **Größe und Nische:** 48–67 cm lang, in gut durchströmten Bereichen unterirdischer Sickerseen.
+- **Körperbau und Fortbewegung:** Schlanker brauner Rumpf mit tief ansetzenden fersenartigen Brust- und Bauchflossen sowie einer weißen Rückenlinie; kleiner unterständiger Schlürfmund und milchglasfarbene reduzierte Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich mit den Flossen kurz am kiesigen Grund, um kleine Tiere aus den Poren zu saugen; fehlt in stagnierendem Wasser.
+- [Einzelbild: Sickersee-Fersenflosser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA55_fersenflosser.webp)
+
+## HAL-FA56 · Salzsaum-Kieselwiege
+
+- **Gruppe:** Krebstierartige
+- **Lebensraum:** Küste (Binnengewässer), Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** lokal nach Regen am flachen Beckensaum
+- **Größe und Nische:** 11–18 cm breit auf stellenweise nassem Salzmeerkies.
+- **Körperbau und Fortbewegung:** Zwei helle gekrümmte Deckplatten bilden eine breite flache Wiege; sechs kleine rostfarbene Laufbeine liegen paarig darunter. Ein kurzer mittiger Bürstensaum führt Beläge ins Maul.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet feuchte Kiesel ab, ruht während trockener Wochen in abgeschatteten Rinnen.
+- [Einzelbild: Salzsaum-Kieselwiege](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA56_kieselwiege.webp)
+
+
+## HAL-FA57 · Salzgrat-Langspange
+
+- **Gruppe:** Reptilien-Analoga; Raubtier
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger an schattigen Kanten über der Salzebene
+- **Größe und Nische:** 3,2–4,5 m Gesamtlänge; Felskanten mit tragfähigen Salzlehmbändern
+- **Körperbau und Fortbewegung:** Ein hoher schlanker Hinterleib balanciert auf zwei robusten Hinterfüßen; vorn stützen zwei lange, ausstellbare Greifläufe auf breiten Salzplatten. Der grauockerfarbene Kopf hat zwei stark biegsame dunkle Kieferbögen und große seitliche Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Erreicht Kleintiere in breiten Salzfugen. Meidet heißes offenes Gestein mittags und zieht sich in feste Felsüberhänge zurück.
+- [Einzelbild: Salzgrat-Langspange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA57_langspange.webp)
+
+## HAL-FA58 · Kalknebel-Mandelpfote
+
+- **Gruppe:** Säugetier-Analoga; Kleintier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig im kühlen Morgen unter Kalküberhängen
+- **Größe und Nische:** 18–26 cm; windstiller Nebeltalrand mit kühlen Bodenrissen
+- **Körperbau und Fortbewegung:** Staubgelbes Fell über einem niedrigen mandelförmigen Körper und vier breiten Fransenfüßen. Die weit außen sitzenden bernsteinfarbenen Schlitzaugen liegen unter langen hellen Brauenborsten. Die gekerbte Oberlippe und die schaufelförmige Unterlippe halten Samen zum Knacken.
+- **Nahrung, ökologische Rolle und Grenze:** Liest abgefallene Samen an Kalkklüften aus und versteckt sich bei direkter Hitze in luftigen Bodenrissen.
+- [Einzelbild: Kalknebel-Mandelpfote](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA58_mandelpfote.webp)
+
+## HAL-FA59 · Schlucht-Lamellenflieger
+
+- **Gruppe:** Vogel-Analoga
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt über intakten Nebelschluchten
+- **Größe und Nische:** 1,5–2,1 m Spannweite; Gleitwege zwischen Schattenbändern
+- **Körperbau und Fortbewegung:** Zwei weit geschwungene, weinrote Flügel sind sternseitig hellgrau getupft; sechs steife helle Randlamellen an jedem Flügel bleiben beim Gleiten sichtbar. Der Kopf hat einen niedrigen geraden Schnabel.
+- **Nahrung, ökologische Rolle und Grenze:** Gleitet im schwachen Aufwind über Nebelschluchten und rastet bei trockener heißer Mittagsluft am Fels.
+- [Einzelbild: Schlucht-Lamellenflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA59_lamellenflieger.webp)
+
+## HAL-FA60 · Sickersee-Tellernacken
+
+- **Gruppe:** Fisch-Analoga
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in wenigen beständig gefüllten Sickerseen
+- **Größe und Nische:** 32–46 cm; dauerhaft klares Süßwasser unter dem Tageslicht
+- **Körperbau und Fortbewegung:** Ein ockergrauer Fisch mit auffällig rundem, oberhalb der Augen leicht abgeflachtem Nacken und zwei niedrigen schwefelgelben Seitenflossen. Ein breiter schwarzer Schwanz besitzt einen deutlich kürzeren Unterlappen.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet feine Beläge an geschützten Steinen. Versalzene Randbecken bleiben unbesiedelt.
+- [Einzelbild: Sickersee-Tellernacken](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA60_tellernacken.webp)
+
+## HAL-FA61 · Salzrand-Noppenkrabbler
+
+- **Gruppe:** Insekten-Analoga
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Sporadisch nach kurzer Kondensation am Morgen
+- **Größe und Nische:** 7–12 cm; verdichteter Salzsand am Fuß eines Felsrands
+- **Körperbau und Fortbewegung:** Sechs dunkle Knickbeine tragen eine feste, blassviolette Haut. Auf dem Rücken liegt ein langer orangefarbener Noppenstreifen. Zwei niedrige Seitenaugen und kurze vorn aufliegende Tastfühler.
+- **Nahrung, ökologische Rolle und Grenze:** Zieht trockene Blattreste in flache Ritzen. Offene Salzspiegel ohne festen Untergrund bieten keine Deckung.
+- [Einzelbild: Salzrand-Noppenkrabbler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/halvorn-i/Fauna/HAL-FA61_noppenkrabbler.webp)

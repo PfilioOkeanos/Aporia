@@ -249,3 +249,339 @@
 - **Körperbau und Fortbewegung:** Am hinteren Ende des schmalen Körpers sitzt eine halbkreisförmige, durchbrochene Manschette mit mehreren kurzen weichen Tastzipfeln. Vorn liegt der tief angesetzte, breite Kopf fast am Boden; kleine Augenflecken sitzen beidseits über der geraden Unterlippe. Zwei kurze Seitenfalten drücken gegen das Geröll.
 - **Nahrung, ökologische Rolle und Grenze:** Setzt rückwärts in Verstecke zurück und prüft mit der Manschette, ob der Durchlass frei ist. Frisst Kleintiere an den Mündungen, meidet tiefen Schlamm.
 - [Einzelbild: Norrat-Schubmanschette](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA32_norrat_schubmanschette.webp)
+
+
+## VEY-FA33 · Brandungsfirst-Wandler
+
+- **Gruppe:** großer amphibischer Weidegänger
+- **Lebensraum:** Küste; felsige Weidestufen zwischen Ebbe und Brandung
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt entlang geeigneter niedriger Weidestufen
+- **Größe und Nische:** 5–7,5 m lang
+- **Körperbau und Fortbewegung:** Ein walzenförmiger Leib ruht auf sechs kurzen, breit gespreizten Laufgliedern mit Haftpolstern. Zwei versetzte kleine Augenschlitze liegen hinter einem breiten Unterkamm, der Algen vom Fels schabt.
+- **Nahrung, ökologische Rolle und Grenze:** Nutzt nur zusammenhängende flache Felsbänke. Abrutschende Küstenstufen zerteilen die Futterroute.
+- [Einzelbild: Brandungsfirst-Wandler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA33_brandungsfirst_wandler.webp)
+
+## VEY-FA34 · Mirael-Sturmzehrer
+
+- **Gruppe:** vogelartiger Küstenflieger
+- **Lebensraum:** Luft; Windauftrieb vor den Inselbögen von Mirael
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig vor windoffenen Felsbögen
+- **Größe und Nische:** 3,2–4,1 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei schwarze Lamellenflügel schlagen aus dicken Schulterwurzeln. Helle Fenster in den Endlamellen lassen Licht durch. Das Gesicht hat zwei versetzte Augen und eine konkave kurze Schaufel unter der Stirn.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt über der Gischt aufgewirbelte Kleintiere; die Flügel übernehmen auch bei schwachem Aufwind den Antrieb.
+- [Einzelbild: Mirael-Sturmzehrer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA34_mirael_sturmzehrer.webp)
+
+## VEY-FA35 · Norrat-Falttor
+
+- **Gruppe:** monsterartiger mariner Ansaugjäger
+- **Lebensraum:** Meer; steile Spalten an verdunkelten Norrat-Schelfrändern
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an tiefen Kanten mit engen Durchgängen
+- **Größe und Nische:** 4,5–6 m lang
+- **Körperbau und Fortbewegung:** Der flache Leib verkeilt sich mit zwei kurzen Seitengriffen im Riff. Vorne klappt ein eckiges Maul mit einzeln sichtbaren dreieckigen Backensegeln auf. Drei Augen sitzen oberhalb der Öffnung unter einer matten Stirnplatte.
+- **Nahrung, ökologische Rolle und Grenze:** Ein schneller Mundhub saugt nah vorbeischwimmende Tiere in die Öffnung. Feine Sichttrübung stört wenig; Verlust fester Spalten begrenzt den Bestand.
+- [Einzelbild: Norrat-Falttor](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA35_norrat_falttor.webp)
+
+## VEY-FA36 · Ihsarek-Wollhorcher
+
+- **Gruppe:** säugetierähnlicher Felskletterer
+- **Lebensraum:** Gebirge; trockene kühle Felssimse an oberflächennahen Ihsarek-Brüchen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig auf absonnigen Simsen
+- **Größe und Nische:** 0,45–0,75 m
+- **Körperbau und Fortbewegung:** Die graublaue Wollschulter setzt abrupt an schieferfarbenen nackten Füßen ab. Vier kurze Läufe spreizen sich unabhängig; ein schmales Maul sitzt zwischen zwei breiten unbehaarten Wangenrinnen.
+- **Nahrung, ökologische Rolle und Grenze:** Spürt kleine Beute über Erschütterungen im Fels auf und klemmt sich beim Graben mit den Hinterfüßen in eine Fuge.
+- [Einzelbild: Ihsarek-Wollhorcher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA36_ihsarek_wollhorcher.webp)
+
+## VEY-FA37 · Sivem-Glutsteg
+
+- **Gruppe:** lichtsendender brackwasserlebender Filtrierer
+- **Lebensraum:** Höhle; Brackwasser unter den Mirael-Bögen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; am ehesten bei ruhigem Wasser erkennbar
+- **Größe und Nische:** 34–62 cm
+- **Körperbau und Fortbewegung:** Ein offenes bernsteinfarbenes Gerüst trägt zwei weich bewegliche Häute. Kleine Lichtzellen sitzen entlang einer geraden Brücke in klar erkennbarem Gewebe. Zwei dunkle Tastlappen reichen über den vorderen Filterwulst.
+- **Nahrung, ökologische Rolle und Grenze:** Lichtpulse werden bei Kontakt sichtbar. Die Häute erzeugen den Wasserstrom für die Nahrungsaufnahme; ohne Körpergerüst gibt es keine freischwebenden Lichtbögen.
+- [Einzelbild: Sivem-Glutsteg](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA37_sivem_glutsteg.webp)
+
+
+## VEY-FA38 · Norrat-Zangenkiel
+
+- **Gruppe:** großer mariner Freiwasser-Räuber
+- **Lebensraum:** Meer; freie Wassersäule vor den Felskanten des Norrat-Beckens
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt am Rand von Schwarmzügen
+- **Größe und Nische:** 5,2–7,1 m Körperlänge
+- **Körperbau und Fortbewegung:** Ein tiefer graublauer Rumpf hat einen schrägen roten Schwanzausschlag und zwei kurze Brustflügel. Zwei fleischige Fangwülste öffnen sich getrennt nach außen und halten Beute vor dem mittigen Schlund fest; zwei schmale Augen liegen hinter den Ansätzen.
+- **Nahrung, ökologische Rolle und Grenze:** Treibt Schwarmtiere an die Schelfkante und greift Einzeltiere beim Ausweichen. Kein riffgebundener Ansaugjäger.
+- [Einzelbild: Norrat-Zangenkiel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA38_norrat_zangenkiel.webp)
+
+## VEY-FA39 · Ihsarek-Federmaul
+
+- **Gruppe:** felltragender Spaltenräuber
+- **Lebensraum:** Gebirge; trockene kühle Felsterrassen über den Ihsarek-Spalten
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten bei geringer Störung auf oberen Felsterrassen
+- **Größe und Nische:** 1,25–1,8 m Körperlänge
+- **Körperbau und Fortbewegung:** Ein geschmeidiger keilförmiger Leib trägt Fellbüschel in einem umgekehrten V über der hinteren Hüfte. Vier lange, klar artikulierte Beine laufen auf gespaltenen Hornsohlen. Zwei seitliche schwarze Augen und eine gefiederte Tastnaht rahmen das stumpfe, vertikal öffnende Maul.
+- **Nahrung, ökologische Rolle und Grenze:** Lokalisiert kleine Felsspaltenbewohner über nahe Bodenvibrationen. Loses Geröll stört die Ortung.
+- [Einzelbild: Ihsarek-Federmaul](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA39_ihsarek_federmaul.webp)
+
+## VEY-FA40 · Mirael-Keilkehlvogel
+
+- **Gruppe:** vogelartiger Fischjäger
+- **Lebensraum:** Luft; steile Mirael-Küsten mit vorgelagertem flachem Wasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig über ruhigen Buchten und halbtrockenen Flachwasserfelsen
+- **Größe und Nische:** 1,15–1,55 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei breite mit echten Federanaloga besetzte, kastanienrote Flügel schlagen aktiv. Lange Hinterzehen fächern beim Start, ein einzelnes Paar schwarzer Augen sitzt über einer silbrig gestreiften Kehle mit vorstreckbarer kurzer Fangspange.
+- **Nahrung, ökologische Rolle und Grenze:** Liest bei Niedrigwasser kleine Schwimmer aus klaren Wasserfilmen. Benötigt flache Startstellen abseits starker Brandung.
+- [Einzelbild: Mirael-Keilkehlvogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA40_mirael_keilkehlvogel.webp)
+
+## VEY-FA41 · Khavyr-Senkwollmaus
+
+- **Gruppe:** nagerähnlicher Samenfresser
+- **Lebensraum:** Grasland; kiesige windgeschützte Senken der Khavyr-Hochländer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig in trockenen Senken nach dem Samenfall
+- **Größe und Nische:** 24–34 cm Körperlänge
+- **Körperbau und Fortbewegung:** Das tropfenförmige Tier hat eine weiche dunkle Wollunterseite und vier frei abgesetzte orange Hornfüße. Der hoch angesetzte, tiefblaue Kopf zeigt zwei goldene Rundaugen, kurze waagerechte Kauplatten und einen breiten gefiederten Tastsaum. Der dünne sichere Schwanz liegt meist auf dem Boden.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt abgefallene Trockenfrüchte in windgeschützten Spalten und verteilt Samen entlang der Senken.
+- [Einzelbild: Khavyr-Senkwollmaus](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA41_khavyr_senkwollmaus.webp)
+
+## VEY-FA42 · Gezeiten-Furchenweber
+
+- **Gruppe:** amphibischer Vielborster-Analog
+- **Lebensraum:** Küste; zähe Schlickbetten zwischen niedrigen Felswällen der Talarküste
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Über Bauten auffindbar; Zahl der Tiere pro Fläche unbekannt
+- **Größe und Nische:** 35–60 cm Körperlänge
+- **Körperbau und Fortbewegung:** Ein bauchiger, cremefarbener Kopf mit vier kleinen roten Augen und kurzen Taststummeln geht in einen flachen dunkelgrünen gegliederten Leib über. Seitliche gelbe Borstenbündel rollen sich in schrägen Reihen aus und drücken im Schlick nach hinten.
+- **Nahrung, ökologische Rolle und Grenze:** Gräbt flache Luft- und Ablaufkanäle, wodurch Hochwasser schneller in Sedimentlagen dringt; meidet grobes Geröll.
+- [Einzelbild: Gezeiten-Furchenweber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA42_gezeiten_furchenweber.webp)
+
+
+## VEY-FA43 · Mirael-Brandungstorker
+
+- **Gruppe:** großer amphibischer Küstenräuber
+- **Lebensraum:** Küste; küstennahe Basaltkanäle der Mirael-Bögen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an strömungsreichen Engstellen; rege bei einlaufender Flut
+- **Größe und Nische:** 3,2–4,5 m lang; Passagenjäger, der kurze Strecken entreißt und in tieferen Kanälen schwimmt
+- **Körperbau und Fortbewegung:** Ein hoch gebauter ockergrauer Leib steht auf vier kräftigen Beinen mit klaren Knie- und Sprunggelenken und breiten, dreizehigen Schwimmsohlen. Zwei trübe blaue Augen sitzen flach an der rotbraunen Stirn. Der helle Vorderkiefer zieht sich zu einem geschlossenen knöchernen Löffel vor; kompaktes Schwanzruder.
+- **Nahrung, ökologische Rolle und Grenze:** Die gelockerten kleinen Steine nahe Wasserlinie verraten häufig die Laufwege. Kalte offene Wellenhänge meidet er.
+- [Einzelbild: Mirael-Brandungstorker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA43_mirael_brandungstorker.webp)
+
+## VEY-FA44 · Khavyr-Samtgriff
+
+- **Gruppe:** felltragender, nagerähnlicher Samenknacker
+- **Lebensraum:** Grasland; kiesige windgeschützte Hochlandmulden auf Khavyr
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal häufig an Stellen mit trockenem Samenvorrat
+- **Größe und Nische:** 28–41 cm lang; sammelt harte Samen, kein Jagd- oder Verwandlungstier
+- **Körperbau und Fortbewegung:** Ein kurzer rundlicher Körper hat zimtfarbenes Wollfell und eine breite helle Rückenbinde. Das flache nackte Gesicht trägt zwei dunkle Augen und zwei getrennte rechteckige Kieferplättchen unter einer pflaumenfarbenen Nasenfalte. Vier kurzgliedrige Füße tragen das Gewicht; der Schwanz bleibt breit und sehr kurz.
+- **Nahrung, ökologische Rolle und Grenze:** Versteckte Samen, die nicht wiedergefunden werden, keimen in feuchten Kiesmulden.
+- [Einzelbild: Khavyr-Samtgriff](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA44_khavyr_samtgriff.webp)
+
+## VEY-FA45 · Mirael-Schwungsegel
+
+- **Gruppe:** vogelartiger Klippeninsektjäger
+- **Lebensraum:** Luft; Windkanten über den landseitigen Hängen der Mirael-Bögen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Tagsüber häufig in ruhigen Aufwindlinien
+- **Größe und Nische:** 1,4–1,9 m Spannweite; jagt Fluginsekten und vermeidet Wasserlandungen
+- **Körperbau und Fortbewegung:** Breite pinkrote Armschwingen gehen in türkise gespreizte Handschwingen über. Der graue Brustkorb trägt zwei hoch sitzende schwarze Augen über einem stumpfen gespaltenen Silberbeißwerk. Zwei kurze dunkle Greiffüße und ein länglicher flacher Schwanzfächer.
+- **Nahrung, ökologische Rolle und Grenze:** Wechselt zwischen kurzem Aktivflug und engen Kurven über dem Hang, nicht fischend wie der Keilkehlvogel.
+- [Einzelbild: Mirael-Schwungsegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA45_mirael_schwungsegel.webp)
+
+## VEY-FA46 · Norrat-Glasbrust-Schlinger
+
+- **Gruppe:** mariner, tintenfischähnlicher Freiwasserjäger
+- **Lebensraum:** Meer; schwach beleuchtete Freiwasserzonen des Norrat-Beckens
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unregelmäßig bei kurzen Aufstiegen; keine belastbare Bestandsangabe
+- **Größe und Nische:** 1,3–1,8 m Körperlänge; erbeutet frei driftende Kleintiere
+- **Körperbau und Fortbewegung:** Der aufrechte, bernsteinfarbene Rumpf hat unten ein durchsichtiges blaues Mantelfenster. Zwei breite waagerechte Seitenflossen steuern die Lage; sechs kurze versetzt sitzende Fangarme rahmen den vorderen Oralkegel. Ein dunkles Augenpaar liegt dicht über den Armen.
+- **Nahrung, ökologische Rolle und Grenze:** Wartet mit stillen Flossen zwischen wechselnden Wasserströmungen; starke Bodenturbulenz vertreibt ihn.
+- [Einzelbild: Norrat-Glasbrust-Schlinger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA46_norrat_glasbrust_schlinger.webp)
+
+## VEY-FA47 · Ihsarek-Rieselpanzer
+
+- **Gruppe:** asselartiger Gliederfüßer-Analog
+- **Lebensraum:** Boden; feuchtes Geröll unter bewaldeten Flanken der Ihsarek-Spalten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Unter morschem Holz und feuchten Prallsteinen regelmäßig
+- **Größe und Nische:** 16–24 cm lang; Detritusfresser der unteren Hangbereiche
+- **Körperbau und Fortbewegung:** Fünf mattgrüne Rückenplatten enden seitlich in dünnen kupferfarbenen Rändern. Vier Laufbeinpaare stehen unterhalb der Kanten; vorn liegen zwei kurze, hellblaue Tastkeulen mit dunklen Spitzen und zwei tief sitzende Augen. Unter der kurzen Stirn sitzt ein drehendes Paar Kauschalen.
+- **Nahrung, ökologische Rolle und Grenze:** Zerkleinert weiches Falllaub und schiebt es in die Zwischenräume, wo es schneller zerfällt.
+- [Einzelbild: Ihsarek-Rieselpanzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA47_ihsarek_rieselpanzer.webp)
+
+
+## VEY-FA48 · Khavyr-Gratwürger
+
+- **Gruppe:** sechsbeiniges landlebendes Großraubtier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten; feste Jagdkanten über Geröllwechseln
+- **Größe und Nische:** 3,2–4,1 m Gesamtlänge, 1,4–1,7 m Schulterhöhe
+- **Körperbau und Fortbewegung:** Schieferblaue, gedrungene Vorderhälfte, schmales Becken; vier tragende Trittbeine und zwei flach anlegbare Greifbeine unter der Brust. Schmale seitliche Augen liegen in ockerfarbenen Mulden. Das Maul ist ein steiler schmaler Spalt mit rauen Haltekanten.
+- **Nahrung, ökologische Rolle und Grenze:** Wartet unter Gratkanten auf größere Beute; teilt Jagdreviere durch markante Doppelscharrspuren. Beim Klettern prüfen die Greifbeine den nächsten Halt, während die schweren Trittbeine tragen.
+- [Einzelbild: Khavyr-Gratwürger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA48_khavyr_gratwuerger.webp)
+
+## VEY-FA49 · Mirael-Kammsprungvogel
+
+- **Gruppe:** vogelähnlicher Inselbogenflieger
+- **Lebensraum:** Luft, Küste
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** in kleinen Gruppen an geschützten Bruchkanten der Inselbögen
+- **Größe und Nische:** 70–100 cm Spannweite, 25–32 cm Rumpf einschließlich Kopf
+- **Körperbau und Fortbewegung:** Kompakter dunkler Rumpf mit kurzen gerundeten, beim Landen kräftig bremsenden Flügeln. Helle aufgefächerte Schwanzfedern, chartreuse Wangenfedern und ein kurzer Spaltschnabel sind vom dunklen Kopf abgesetzt. Spreizzehen sichern den Stand auf schrägem Fels.
+- **Nahrung, ökologische Rolle und Grenze:** Fliegt zwischen niedrigen Felskanten in kurzen Bögen. Klaubt an den windgeschützten Landepunkten Samen aus Sprüngen und nimmt Kleintiere vom Fels; der Schwanzfächer hilft beim Abbremsen.
+- [Einzelbild: Mirael-Kammsprungvogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA49_mirael_kammsprungvogel.webp)
+
+## VEY-FA50 · Ihsarek-Zwirnbacke
+
+- **Gruppe:** kleines felltragendes Nageranalog
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig an geschützten Bruchschultern
+- **Größe und Nische:** 26–35 cm Körperlänge ohne 12–16 cm Schwanz
+- **Körperbau und Fortbewegung:** Rostbraunes, flach gedrehtes Deckhaar fällt in schmalen Strähnen über puderblauen Unterflaum. Zwei kurze Augenstiele stehen oberhalb eines seitlich versetzten Kieferpaars. Drei Greifzehen öffnen nach außen.
+- **Nahrung, ökologische Rolle und Grenze:** Kämmt mit zwei gegenläufigen Kieferkanten kleine Samen aus trockenen Spalten. Die buschigen Flanken isolieren das Tier vor den nächtlich kühlen Gesteinsflächen.
+- [Einzelbild: Ihsarek-Zwirnbacke](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA50_ihsarek_zwirnbacke.webp)
+
+## VEY-FA51 · Norrat-Schluffhufeisen
+
+- **Gruppe:** manteltierähnlicher aktiver Schelfgräber
+- **Lebensraum:** Meer, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** nur an wenigen intakten Übergängen zwischen grobem und feinem Bodensediment
+- **Größe und Nische:** 85–120 cm Abstand zwischen den äußersten Mantelkanten, flacher Meeresboden
+- **Körperbau und Fortbewegung:** Zwei breite rostrote Mantellappen umschließen eine offene U-förmige Bucht. Ein Einlass zieht Wasser mit Schwebstoffen an; die erhabene Auslasslippe wirft ausgesiebten Schluff wieder aus. Flexible Bauchfransen schieben die Lappen langsam über Sand.
+- **Nahrung, ökologische Rolle und Grenze:** Sortiert organische Flocken aus feinem Sand. Die schluffige Auslassfahne zeigt seine Bewegung an; zu starke Strömung unterbricht das Fressen, dann hält sich der weiche Körper dicht am Grund.
+- [Einzelbild: Norrat-Schluffhufeisen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA51_norrat_schluffhufeisen.webp)
+
+## VEY-FA52 · Talarküsten-Treppenschere
+
+- **Gruppe:** krebsgliedertierähnlicher Flutsaum-Weider
+- **Lebensraum:** Küste, Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in Gruppen auf gezeitengeprägten Felstreppen
+- **Größe und Nische:** 40–60 cm Körperlänge, Felstreppen der unteren Küste
+- **Körperbau und Fortbewegung:** Ein hochkant gestellter, kalkweißer Körper sitzt auf acht dünnen ziegelroten Beinen. Zwei vorne übereinander angeordnete, unterschiedlich geformte Scheren halten und schaben unabhängig. Kleine schwarze Augen liegen seitlich an einer flachen Stirnleiste.
+- **Nahrung, ökologische Rolle und Grenze:** Haftet bei ansteigendem Wasser in Sohlrillen; eine Schere hält weiche Beläge, die zweite weidet sie seitlich ab. Hinterbeine wechseln beim Klettern zwischen Abstützen und Schieben.
+- [Einzelbild: Talarküsten-Treppenschere](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA52_talarkuesten_treppenschere.webp)
+
+
+## VEY-FA53 · Mirael-Doppelstirnläufer
+
+- **Gruppe:** Amphibienähnliche Brandungsräuber
+- **Lebensraum:** Küste, Höhle
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an breiten Höhlenausgängen unterhalb der Flutmarke
+- **Größe und Nische:** 5,2–6,7 m lang, Brandungsdurchlässe mit festen Felsbänken
+- **Körperbau und Fortbewegung:** Vier massive, an den Ellenbogen seitlich abstehende Beine mit breiten nassen grauen Plattensohlen. Gabelige senkrechte Vorderstirn mit vier kleinen Augen und einem asymmetrisch abwärts klappenden braunen Fressschieber. Kurzer kompakter aufwärts gerichteter Ruderschwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Wartet mit kräftigen Sohlen zwischen Flutpulsen, bis Futtertiere die Engstelle passieren. In weichen Sandbuchten sinkt er mit den Vorderbeinen zu tief ein.
+- [Einzelbild: Mirael-Doppelstirnläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA53_doppelstirnlaeufer.webp)
+
+## VEY-FA54 · Khavyr-Kieselkragen
+
+- **Gruppe:** Säugetierähnliche Felsweider
+- **Lebensraum:** Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig auf störungsarmen Felskämmen
+- **Größe und Nische:** 25–40 cm, trockene windgeschützte Hochlandspalten
+- **Körperbau und Fortbewegung:** Keilförmiger Körper mit hohem Rücken in schieferfarbenem wattigem Fell mit hellem borstigem Kragen. Zwei nach vorn gehende schwarze Augen oberhalb eines flachen ockerfarbenen dreiteiligen Schabkiels, kein Gesicht nach irdischem Nagermuster. Vier getrennte kurze Sohlen tragen die Last.
+- **Nahrung, ökologische Rolle und Grenze:** Reinigt mineralstaubigen Aufwuchs von Nischenrändern. Den lose einrieselnden Feinschutt hält der Kragen vom Fresskiel fern.
+- [Einzelbild: Khavyr-Kieselkragen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA54_kieselkragen.webp)
+
+## VEY-FA55 · Talarwatt-Glockenflieger
+
+- **Gruppe:** Vogelähnliche Gezeitenflieger
+- **Lebensraum:** Luft, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig über der Ebbelinie
+- **Größe und Nische:** 1,5–2,05 m Spannweite, Aufwind über flachen Gezeitenflächen
+- **Körperbau und Fortbewegung:** Seitlich breite, glockenartige Flügel im Sinkflug; je drei lange außen getrennte Propellerfedern in mattem Blau. Rundlicher ockerfarbener Kopf mit zwei schräg unter ihm liegenden dunklen Augen und kurzem senkrechtem Hackkiel. Bei der Landung folgen zwei helle Greiffüße und ein kurzer Waagerechtschwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Er liest Kleinlebewesen von trockenfallenden Flutlinien. Das kurze Zeitfenster zwischen zwei Fluten bestimmt den Rhythmus seiner Nahrungssuche.
+- [Einzelbild: Talarwatt-Glockenflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA55_glockenflieger.webp)
+
+## VEY-FA56 · Norrat-Scherenflosse
+
+- **Gruppe:** Fischähnliche Freiwasserfilterer
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an stabilen Grenzschichten im offenen Becken
+- **Größe und Nische:** 1,1–1,6 m, freie Wasserschicht oberhalb des Beckengrunds
+- **Körperbau und Fortbewegung:** Kompakter schieferblauer Rumpf; eine breite obere Flossenschere aus zwei verschieblichen eckigen Blättern erzeugt den Vortrieb. Zwei rötliche Augen sitzen oberhalb des fast senkrechten ovalen Vordersiebs, als Schwanz dient ein kurzes bräunliches Steuerband.
+- **Nahrung, ökologische Rolle und Grenze:** Bleibt an Schichtgrenzen mit treibender Nahrung. Eine aufgelöste Grenzschicht verteilt die Tiere und lässt den Schwarm verschwinden.
+- [Einzelbild: Norrat-Scherenflosse](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA56_scherenflosse.webp)
+
+## VEY-FA57 · Ihsarek-Querklammer
+
+- **Gruppe:** Krebstierähnliche Spaltenräumer
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** wenige Sichtungen auf feuchten Felsbrücken
+- **Größe und Nische:** 11–22 cm, ruhige feuchte Spalten im Lichteinfall
+- **Körperbau und Fortbewegung:** Schmaler grüner Rumpf liegt quer über zwei felsumgreifenden vorderen Gelenken und vier kleineren angesetzten Hinterläufen. Vorn zwei matte schwarze Augen auf einer gemeinsamen kupfernen Platte oberhalb eines waagerechten zweiteiligen Rechens.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich bei kleinen Erschütterungen an Kanten, statt sich in den Geröllströmen treiben zu lassen. Unbesiedelbar sind über lange Zeiträume vollständig geflutete Kanten.
+- [Einzelbild: Ihsarek-Querklammer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA57_querklammer.webp)
+
+
+## VEY-FA58 · Mirael-Breitkeiljäger
+
+- **Gruppe:** Reptilien-Analoga; Raubtier
+- **Lebensraum:** Küste, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger auf abgelegenen Brandungsterrassen
+- **Größe und Nische:** 3,2–4,0 m; felsige, feste Wege oberhalb der Brandung
+- **Körperbau und Fortbewegung:** Die vier Beine sitzen weit außen an einem breiten niedrigen Schultergürtel. Der lange Kopf endet vorn mit einem stumpfen schwarzen Oberkiefer und einem kupferfarbenen beweglichen Kinnlappen. Großflächiger Schuppensattel; spitze Zehen.
+- **Nahrung, ökologische Rolle und Grenze:** Meldet sich am Fels durch schwere Tritte an. Hält Beute auf trockenem Fels fest; tiefe Wasserrinnen begrenzen das Revier.
+- [Einzelbild: Mirael-Breitkeiljäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA58_breitkeiljaeger.webp)
+
+## VEY-FA59 · Khavyr-Wollschaufler
+
+- **Gruppe:** Säugetier-Analoga; Kleintier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufiger an erdgefüllten Gesteinsrinnen
+- **Größe und Nische:** 23–32 cm; trockene Hochlandterrassen
+- **Körperbau und Fortbewegung:** Violettgrauer Wollkörper mit flach ovalem schwarzen Gesichtsfeld, zwei großen hellen Augen und rötlicher spitzer Nase. Vorderfüße bilden breite Grabschaufeln, hintere Füße bleiben schmal.
+- **Nahrung, ökologische Rolle und Grenze:** Gräbt Saatgut zwischen Felsplatten aus; auffällige ovale Tritte markieren seine Sammelpfade. Nasser Schluff verstopft die Grabklauen.
+- [Einzelbild: Khavyr-Wollschaufler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA59_wollschaufler.webp)
+
+## VEY-FA60 · Talar-Rietbügelvogel
+
+- **Gruppe:** Vogel-Analoga
+- **Lebensraum:** Küste, Luft, Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In manchen Buchten bei Ebbe regelmäßig
+- **Größe und Nische:** 1,4–1,8 m Spannweite; Rand der offenen Wattfläche
+- **Körperbau und Fortbewegung:** Die zwei dunkelgrünen Flügel besitzen je einen abgewinkelten äußeren Handflügel mit weißem Saum. Ein kurzes, helles Gesicht mit schwarzem Hakenschnabel sitzt tief zwischen den Schultern; zwei breite Zehenfüße.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt angeschwemmte Kleintiere im Wattschlamm. Nutzt aufgefächerte Schwingen, um ohne tiefes Einsinken abzubremsen.
+- [Einzelbild: Talar-Rietbügelvogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA60_rietbuegelvogel.webp)
+
+## VEY-FA61 · Norrat-Flachkiel
+
+- **Gruppe:** Fisch-Analoga
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig in ruhigen tieferen Abschnitten des Beckens
+- **Größe und Nische:** 0,8–1,2 m; nahe dem Boden im Norrat-Becken
+- **Körperbau und Fortbewegung:** Ein platter silberner Rumpf hat vorne abgeflachte Wangen und zwei dunkelbraune seitliche Bauchflossen. Ein kurzer hoher Schwanzkiel wird seitlich bewegt.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt Sand mit dem abgerundeten Kopf vor sich her und liest Kleintiere daraus ab. Starke bodennahe Strömung verhindert die Nahrungssuche.
+- [Einzelbild: Norrat-Flachkiel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA61_flachkiel.webp)
+
+## VEY-FA62 · Ihsarek-Tastkerbe
+
+- **Gruppe:** Ringelwurm-Analoga
+- **Lebensraum:** Höhle, Süßwasser
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Einzeln in längeren ruhigeren Pegelphasen
+- **Größe und Nische:** 16–30 cm; flaches Sickerwasser an geschützten Bruchflächen
+- **Körperbau und Fortbewegung:** Ein dunkelvioletter Körper aus klaren Ringen besitzt breite seitliche Haftleisten und ein ockerfarbenes Kopfende mit zwei tiefen Tastkerben statt langer Fühler.
+- **Nahrung, ökologische Rolle und Grenze:** Folgt kurzen Erschütterungen von eingeschwemmtem Geröll. Bei anhaltend starker Bewegung bleibt das Tier in seiner Rückzugsfuge.
+- [Einzelbild: Ihsarek-Tastkerbe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Fauna/VEY-FA62_tastkerbe.webp)

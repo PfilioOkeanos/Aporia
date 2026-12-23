@@ -267,3 +267,339 @@ Kapselwachtler
 - **Körperbau und Fortbewegung:** Ein kurzer kugeliger Hinterleib sitzt unter nur einer weit ausladenden, unregelmäßig rechteckigen Gleitmembran. Vor ihrem Ansatz liegen zwei besonders breite dunkle Nahaugen und ein asymmetrischer Kauschnabel. Zwei kurze, nebeneinander aufsetzende Hakenfüße tragen das Tier beim Absetzen.
 - **Nahrung, ökologische Rolle und Grenze:** Überquert kleine Risslücken mit kurzen Gleitsprüngen. Bei schweren Regentropfen bleiben Flugfläche und Augen über längere Zeit beeinträchtigt.
 - [Einzelbild: Mineralrücken-Schlitzfalter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA32_mineralruecken_schlitzfalter.webp)
+
+
+## KYR-FA33 · Schieferbuckel-Auenweider
+
+- **Gruppe:** Große amphibische Weidegänger
+- **Lebensraum:** Boden und Süßwasser, tragfähige Uferstufen der Flutwechsel-Ebenen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt in kleinen Gruppen an verbundenen Uferstufen.
+- **Größe und Nische:** Ein 3,5–5 m langer Weidegänger zieht bei Hochwasser auf feste Uferabsätze.
+- **Körperbau und Fortbewegung:** Ein hoher bronzebrauner Schulterbuckel sitzt über drei Paar kurzen Kniefüßen und stumpfen Sohlen. Vorn sitzen zwei tief versetzte schwarze Augen über einer quer laufenden grasartigen Schneidelippe, deren Enden ausweichen.
+- **Nahrung, ökologische Rolle und Grenze:** Kürzt Ufertriebe über dem Wurzelansatz und transportiert haftende Samen über trockene Kiesstreifen.
+- [Einzelbild: Schieferbuckel-Auenweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA33_schieferbuckel_auenweider.webp)
+
+## KYR-FA34 · Kiesstrom-Paddelräuber
+
+- **Gruppe:** Fischähnliche Lauerjäger
+- **Lebensraum:** Süßwasser, strömungsberuhigte Kolke hinter Schieferstufen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an unverbauten, nahrungsreichen Kolken.
+- **Größe und Nische:** Ein 1,4–2,1 m langer Lauerjäger packt kleinere Rinnenblättrer hinter überströmten Kanten.
+- **Körperbau und Fortbewegung:** Ein fester flachgedrückter Vorderleib mit olivfarbenen Seitenplatten trägt eine senkrechte rotbraune Kieferöffnung zwischen zwei seitlich abgesetzten schwarzen Augen. Vier paarig am Hinterleib ansetzende flache Muskelpaddel arbeiten zeitlich versetzt.
+- **Nahrung, ökologische Rolle und Grenze:** Kann einen kurzen Stoß gegen die Strömung abfangen; breitere offene Flüsse meidet er.
+- [Einzelbild: Kiesstrom-Paddelräuber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA34_kiesstrom_paddelraeuber.webp)
+
+## KYR-FA35 · Regenrand-Doppelschwinger
+
+- **Gruppe:** Vogelartige Aktivflieger
+- **Lebensraum:** Luft und Wald, windgeschützte Säume oberhalb der Flutwechsel-Ebenen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig nach schwächerem Regen, bei starkem Gewitter abwesend.
+- **Größe und Nische:** Ein Flieger mit 1–1,8 m Spannweite jagt Kleintiere zwischen Ufergehölzen.
+- **Körperbau und Fortbewegung:** Zwei selbstständig schlagende Schwingen tragen gestaffelte kupfergraue Außenlamellen. Der flache kurze violette Kopf besitzt zwei bernsteinfarbene, nach außen gerichtete Augen und ein stumpfes zweigeteiltes Greifmaul. Zwei faltbare Füße sitzen vor dem kurzen quer liegenden Bremsfächer.
+- **Nahrung, ökologische Rolle und Grenze:** Die Schwingen tragen ihn aktiv durchs Kronendach; bei Starkregen sucht er dichte Ufergehölze auf.
+- [Einzelbild: Regenrand-Doppelschwinger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA35_regenrand_doppelschwinger.webp)
+
+## KYR-FA36 · Trockensaum-Sattelpelzer
+
+- **Gruppe:** Säugetierähnliche Spaltenkletterer
+- **Lebensraum:** Gebirge und Boden, trockene windgeschützte Mineralstufen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** An trockenen Steinunterständen regelmäßig.
+- **Größe und Nische:** Ein 30–55 cm langer Kleinkletterer nutzt kühle Schattenränder und trockene Spaltengänge.
+- **Körperbau und Fortbewegung:** Über einem kurzen kobaltblauen Leib liegt ein breiter hellgrauer Rückensattel aus kurzen wasserabweisenden Haaren. Vier kahle Kniefüße enden in runden zweigeteilten Ballen. Mit einer einzelnen dunklen Stirnlinse und zwei flachen Hörwülsten ortet er Beute; die kurze seitliche Kauschaufel bleibt im Profil sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Erntet kleine Spaltenbewohner und weicht bei starkem Regen in trockene Hohlräume aus.
+- [Einzelbild: Trockensaum-Sattelpelzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA36_trockensaum_sattelpelzer.webp)
+
+## KYR-FA37 · Kontaktkeil-Nahspäher
+
+- **Gruppe:** Kontaktfühlende Uferläufer
+- **Lebensraum:** Boden, feuchte Übergänge zwischen Ton und Schiefer
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Bisher nur an einzelnen Kontaktbändern sicher bestimmt.
+- **Größe und Nische:** Ein 18–30 cm langer Läufer sucht dünnen Biofilm entlang ungleich leitender Böden.
+- **Körperbau und Fortbewegung:** Ein tiefroter, gepolsterter Keilrumpf steht auf vier klar getrennten kurzen Gelenkbeinen. Vorn reichen zwei kurze helle Kontaktfinger zum Boden, die kein Gewicht tragen. Zwei dunkle seitliche Augen liegen oberhalb einer beweglichen violetten Schabmulde.
+- **Nahrung, ökologische Rolle und Grenze:** Vergleicht bei Kontakt schwache Signale beider Bodentypen; er erzeugt keine sichtbaren Entladungen und benötigt den Tastkontakt.
+- [Einzelbild: Kontaktkeil-Nahspäher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA37_kontaktkeil_nahspaeher.webp)
+
+
+## KYR-FA38 · Flutrand-Sohlenspeer
+
+- **Gruppe:** Große amphibische Flutuferjäger
+- **Lebensraum:** Süßwasser, Boden, abgeschnittene Seitenarme der Flutwechsel-Ebenen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an tiefen Engstellen mit größerer Beute; meidet trockene Becken.
+- **Größe und Nische:** Körperlänge 4,2–5,7 m; Schulterhöhe 0,9–1,3 m, braucht breite Schlammbänke und überflutete Ausweichrinnen.
+- **Körperbau und Fortbewegung:** Ein sehr langer schieferblauer Leib ruht auf vier kräftigen Läufen mit langgezogenen Spreizsohlen. Am breiten Keilkopf klappt ein kurzes weißes Unterkieferschild vor; zwei flache kupferfarbene Augen bleiben darüber frei.
+- **Nahrung, ökologische Rolle und Grenze:** Riegelt bei sinkendem Wasser Durchlässe ab und jagt kleine Flutufergänger. Eine auffällige weiße Kieferkante wird vor dem Vorstoß sichtbar.
+- [Einzelbild: Flutrand-Sohlenspeer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA38_flutrand_sohlenspeer.webp)
+
+## KYR-FA39 · Schieferflor-Kernknacker
+
+- **Gruppe:** Säugetierähnliche Nageranaloge
+- **Lebensraum:** Gebirge, Boden, kühle trockene Nischen in Mineralrücken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In trockenen Spalten mit gutem Samenangebot regelmäßig.
+- **Größe und Nische:** Körperlänge 26–39 cm; meidet vernässte Hänge.
+- **Körperbau und Fortbewegung:** Ein kompakter haselnussbrauner Körper trägt kurze graue Wollfasern an den Flanken und vier feste Greiffüße. Unter zwei beinahe senkrecht versetzten runden Augen sitzen drei helle, stumpfe Knackmeißel.
+- **Nahrung, ökologische Rolle und Grenze:** Bricht dicke Samenhüllen und legt trockene Vorräte an. Nicht identisch mit dem räuberischen Sattelpelzer.
+- [Einzelbild: Schieferflor-Kernknacker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA39_schieferflor_kernknacker.webp)
+
+## KYR-FA40 · Böenfalz-Keilrufer
+
+- **Gruppe:** Vogelartige Aktivflieger
+- **Lebensraum:** Luft, Gebirge, ruhige Leefenster an Gewitterkanten
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an beständigen Leeöffnungen zwischen Wetterfronten.
+- **Größe und Nische:** Spannweite 1,4–2,1 m; nutzt bodennahe Leewinde ohne in den elektrischen Sturmkern zu fliegen.
+- **Körperbau und Fortbewegung:** Zwei geknickte schmale Flügel tragen lange silberne Federstäbe. Am tiefroten Kopf ragt ein flacher, schräg getrennter Schöpfschnabel vor. Ein dunkles spatenförmiges Heck hält den Flug in Seitenböen stabil.
+- **Nahrung, ökologische Rolle und Grenze:** Erbeutet in ruhigeren Luftsäumen Schwarmkleintiere und weicht vor Gewittern aktiv aus.
+- [Einzelbild: Böenfalz-Keilrufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA40_boeenfalz_keilrufer.webp)
+
+## KYR-FA41 · Rinnenpelz-Schattenklappe
+
+- **Gruppe:** Pelztragende Sickerhang-Lauerjäger
+- **Lebensraum:** Wald, Gebirge, kühle trockene Unterstände oberhalb nasser Rinnen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an weitgehend ungestörten Unterschlüpfen mit Kleintierverkehr.
+- **Größe und Nische:** Körperlänge 48–67 cm; jagt im trockeneren Randbereich, kein Schwimmtier.
+- **Körperbau und Fortbewegung:** Ein kurzer flaumiger cremefarbener Leib zeigt zwei große dunkle Augen und vier kurze kräftige Kletterfüße. Die bernsteinfarbene Stirnklappe ist ein Tastschirm. Beim ersten Vorschieben drehen sich zwei tiefliegende rote Greifplatten an der Brust nach vorne.
+- **Nahrung, ökologische Rolle und Grenze:** Ein unscheinbarer Lauerjäger, der in der Ruheform rund und harmlos wirkt. Beim Auftauchen der Beute werden zuerst die Brustgreifer sichtbar; kein Fangkragen am Kopf.
+- [Einzelbild: Rinnenpelz-Schattenklappe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA41_rinnenpelz_schattenklappe.webp)
+
+## KYR-FA42 · Uferflut-Dornsohler
+
+- **Gruppe:** Schnelle gepanzerte Uferweider
+- **Lebensraum:** Süßwasser, Boden, Kiesinseln und hohe Ufersäume
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig auf Kiesplattformen nach fallendem Wasser.
+- **Größe und Nische:** Körperlänge 1,6–2,4 m; wechselt nur kurz über flache Durchläufe.
+- **Körperbau und Fortbewegung:** Ein kompakter orangegrauer Rumpf ruht auf zwei mächtigen Hinterläufen und zwei deutlich kürzeren Vorderläufen. Breite gespreizte Hornsohlen fassen zwischen Steine. Eine rauhe dunkle Kaukehle grast Beläge vom Kies ab.
+- **Nahrung, ökologische Rolle und Grenze:** Stabilisiert die Nahrungskette als größerer Uferweider und zieht bei anschwellendem Flutarm auf trockene Inseln.
+- [Einzelbild: Uferflut-Dornsohler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA42_uferflut_dornsohler.webp)
+
+
+## KYR-FA43 · Schieferstufen-Panzerpicker
+
+- **Gruppe:** Terrestrischer Großräuber
+- **Lebensraum:** Gebirge · breite, trockene Mineralstufen an feuchten Talmündungen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Selten, gefährlich an wenigen breiten Kanten im eigenen Revier
+- **Größe und Nische:** 2,0–2,6 m hoch. Hebt mit je zwei kräftigen Greifern lockere Schieferplatten an und hält darunter fliehende Kleintiere mit den beiden anderen Armen fest. Kein Dauerläufer.
+- **Körperbau und Fortbewegung:** Gedrungener kobaltblauer Stehrumpf ohne Schwanz mit zwei kräftigen gebogenen Tragbeinen und dreizehigen Füßen. Unter dem flachen elfenbeinfarbenen Kopfschild setzen in zwei Höhen je zwei kurze türkisgrüne Greifarme an. Drei bernsteinfarbene Augen liegen am oberen Schildrand, in der Mitte schließen drei übereinander liegende irisierende Fressplatten.
+- **Nahrung, ökologische Rolle und Grenze:** Umgedrehte Schieferplatten und stumpfes Steinpoltern verraten das Revier. Bei Bedrängung kann er kräftig nach vorne greifen.
+- [Einzelbild: Schieferstufen-Panzerpicker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA43_schieferstufen_panzerpicker.webp)
+
+## KYR-FA44 · Rindenwiegen-Seidenmaus
+
+- **Gruppe:** Nagerähnlicher Knospenweider
+- **Lebensraum:** Wald · trockene Hohlräume oberhalb feuchter Waldböden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich, vor allem an Unterholzstufen ohne Staunässe
+- **Größe und Nische:** 22–31 cm ohne Schwanz. Schabt Knospen und weiche Rinde; Doppelgreifer halten am Ast, während die beiden anderen Füße weiterreichen.
+- **Körperbau und Fortbewegung:** Breiter, niedriger kastanienrosa Leib mit stumpf dreieckigem Kopf, zwei grauvioletten großen Ohrenfalten, kupferfarbenen nach außen gerichteten Augen, kurzer blassblauer Seitenraspel und vier einzeln sichtbaren Füßen. Zwei blassgrüne dichte Seidenstreifen liegen getrennt beidseits des Rückens; langer abgeflachter kahler Heckfächer.
+- **Nahrung, ökologische Rolle und Grenze:** Süße, klare Kopfpartie mit seitlichem Fressorgan. Sichtbare Greifschritte statt einer schwebenden Pose.
+- [Einzelbild: Rindenwiegen-Seidenmaus](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA44_rindenwiegen_seidenmaus.webp)
+
+## KYR-FA45 · Niederschlag-Dreikiel
+
+- **Gruppe:** Vogelähnlicher aktiver Flieger
+- **Lebensraum:** Luft · lichte Waldsäume und trockene Stufen über feuchten Becken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig vor und nach Niederschlägen in niedriger Flughöhe
+- **Größe und Nische:** 1,0–1,4 m Spannweite; schlägt mit zwei breiten Schwingen und klappt vor dem Aufsetzen drei kurze Schwanzkiele auf. Nimmt Kleintiere vom feuchten Boden auf.
+- **Körperbau und Fortbewegung:** Gedrungene elfenbeinfarbene Brust und kräftig gefiederte mango- und grünfarbene breite Schwingen mit abgeknickten Außenschaufeln. Flacher blau-schwarzer Kopf mit zweiteiligem dunklem Pickstutzen; hinten drei kleine einzeln bewegliche grüne Schwanzkiele. Zwei gelbe Greiffüße reichen beim Landen nach vorne.
+- **Nahrung, ökologische Rolle und Grenze:** Ganzansicht im Landeanflug zeigt Schwingen, Füße und Heckstellung zugleich.
+- [Einzelbild: Niederschlag-Dreikiel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA45_niederschlag_dreikiel.webp)
+
+## KYR-FA46 · Schwemmbett-Zwiehakler
+
+- **Gruppe:** Amphibienähnlicher Kleintierjäger
+- **Lebensraum:** Süßwasser · flache ufernahe Schluffrinnen und zeitweilig trockene Ränder
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Regional; in Rückzugstümpeln bei Niedrigwasser lokal gut sichtbar
+- **Größe und Nische:** 34–52 cm; geht mit vier niedrigen Gliedmaßen im Flachwasser und schwimmt mit waagerechten Körperwellen. Ortet Wirbellose anhand kurzer mechanischer Reize in Schluff und Wasser.
+- **Körperbau und Fortbewegung:** Niedrige violettgraue Rumpfkapsel mit langer flacher gelblich gespaltener Maulschnauze, seitlich graue Augen. Zwei kurze ockergelbe Tastfinnen zeigen schräg nach oben. Vier moosgrüne belastbare Hautgelenke setzen nahe an den Körperrändern an, ein langer nackter Ruderschwanz läuft schmal aus.
+- **Nahrung, ökologische Rolle und Grenze:** Stumpfer niedrig geführter Körper mit nachvollziehbarem Übergang zwischen Ufergang und Schwimmen.
+- [Einzelbild: Schwemmbett-Zwiehakler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA46_schwemmbett_zwiehakler.webp)
+
+## KYR-FA47 · Kantenfilz-Runzelsieber
+
+- **Gruppe:** Weichtierähnlicher Uferfiltrierer
+- **Lebensraum:** Süßwasser · Quellhaare und halb geflutete Schieferfugen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; gelegentlich unter den Rändern kleiner Rinnen gefunden
+- **Größe und Nische:** 12–20 cm. Bleibt mit einem zusammenhängenden Saugpolster im schwachen Strom und filtert am geschützten Ufer Randpartikel.
+- **Körperbau und Fortbewegung:** Ein weicher dunkeloliver rechteckiger Körper ohne Schale liegt an einer dunklen Unterwasserwand. Drei in der Breite versetzte helle schräge Mundsäume mit jeweils kurzen bernsteinfarbenen Filterfransen gehen aus dem selben vorderen Muskelende hervor. Ein einzelner roter Fühlerknopf am obersten Saum.
+- **Nahrung, ökologische Rolle und Grenze:** Eine vollständige Seitenansicht lässt drei Filteröffnungen und die Unterlage des Haftpolsters erkennen.
+- [Einzelbild: Kantenfilz-Runzelsieber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA47_kantenfilz_runzelsieber.webp)
+
+
+## KYR-FA48 · Schieferwacht-Bügelschlund
+
+- **Gruppe:** Terrestrisches Großraubtier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Selten, einzelne Reviere an trockeneren Durchlässen zwischen Felsrinnen.
+- **Größe und Nische:** 4,4–5,4 m Körperlänge | breite Schieferterrassen.
+- **Körperbau und Fortbewegung:** Aufgerichtete Schulter mit zwei schweren vorderen Spreizfüßen, dahinter zwei kürzere, doppelt geknickte Stützbeine. Oberhalb der bügelartig gewölbten Unterkieferkante sitzen zwei tiefe seitliche Augen. Trockene borstige Mähne nur auf der Schulter, bewegliche matte Flankenhaut.
+- **Nahrung, ökologische Rolle und Grenze:** Pirscht im Flutschatten und packt mit dem kräftigen Unterkiefer. Auf glatt überströmten Platten verliert es Halt; Abdrücke und ausgeriebene Schulterkanten verraten das Revier.
+- [Einzelbild: Schieferwacht-Bügelschlund](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA48_schieferwacht_buegelschlund.webp)
+
+## KYR-FA49 · Regennaht-Pelzschneuzer
+
+- **Gruppe:** Säugetierähnlicher Kleinsamenfresser
+- **Lebensraum:** Boden, Wald
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig auf sturmgeschützten Wurzelinseln.
+- **Größe und Nische:** 21–32 cm Körperlänge | lockere Laubauflagen nach Regen.
+- **Körperbau und Fortbewegung:** Kompakter seitlich abgeflachter Körper in zimtfarbenen, langen senkrechten Wollsträhnen. Vier kurze Hände mit fächernden Breitfingern tragen das Tier; zwei runde Augen stehen neben einem flachen geteilten Nasenlappen. Ein kurzer nackter Stützbart sitzt hinten über dem Boden.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt Blattschichten und schiebt Samen mit dem geteilten Nasenlappen zwischen die Kauplatten. Nasse Einstreu verfilzt die Wolle; das Tier sucht trockene Hohlräume.
+- [Einzelbild: Regennaht-Pelzschneuzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA49_regennaht_pelzschneuzer.webp)
+
+## KYR-FA50 · Rinnenbogen-Lackschwirrer
+
+- **Gruppe:** Vogelähnliches Flügeltier
+- **Lebensraum:** Luft, Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an bewachsenen Engstellen oberhalb von Bächen.
+- **Größe und Nische:** 1,25–1,55 m Spannweite | feuchte Querwinde über engen Rinnen.
+- **Körperbau und Fortbewegung:** Ein breiter kurzer Brustkörper trägt ein Paar ungleich abgewinkelter Schwingen mit abgerundeten Enden. Zwei sehr kurze gegeneinander gerichtete Schnabelhälften schließen quer; ein kurzer Keilschwanz richtet sich bei der Kurve auf.
+- **Nahrung, ökologische Rolle und Grenze:** Pflückt schwebende Insekten aus Leewirbeln. Bei Starkregen unterbricht er die Jagd und setzt sich unter Felsüberhänge.
+- [Einzelbild: Rinnenbogen-Lackschwirrer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA50_rinnenbogen_lackschwirrer.webp)
+
+## KYR-FA51 · Quarzsaum-Achtanker
+
+- **Gruppe:** Krebstierähnlicher Bachbewohner
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig unter flachen, schwach durchströmten Bänken.
+- **Größe und Nische:** 39–55 cm breit | harte feuchte Felswände unter Wasser.
+- **Körperbau und Fortbewegung:** Ein kantiger breiter Panzer trägt acht kurze Hakenbeine, vier pro Seite, die an zwei Höhen angelenkt sind. Zwei kleine dunkle Augen stecken geschützt im gelben Vorderwinkel; zwei abgeflachte Schabplatten falten sich unter dem Kopf auf.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich in Neigungswechseln gleichzeitig an Wand und Überhang und weidet Biofilm ab. Weicher Sand bietet den Haken keinen Halt.
+- [Einzelbild: Quarzsaum-Achtanker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA51_quarzsaum_achtanker.webp)
+
+## KYR-FA52 · Schlickfalz-Dreizipfler
+
+- **Gruppe:** Amphibienähnlicher Uferbewohner
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Nach Regen regelmäßig in flachen abgetrennten Flutmulden.
+- **Größe und Nische:** 28–41 cm Körperlänge | zeitweilig überstaute Schlickkanten.
+- **Körperbau und Fortbewegung:** Ein heller fast dreieckiger weicher Körper endet hinten in drei breiten flexiblen Steuerzipfeln. Vier breite kurze Gliedmaßen stützen den Leib in weichem Schlamm, zwei hoch sitzende lilagraue Augen bleiben über Wasser; der Mund öffnet sich seitlich.
+- **Nahrung, ökologische Rolle und Grenze:** Sucht kleine Wirbellose im dünnen Wasserfilm und stochert seitlich unter tote Blattreste. Glatte Hartflächen meidet er.
+- [Einzelbild: Schlickfalz-Dreizipfler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA52_schlickfalz_dreizipfler.webp)
+
+
+## KYR-FA53 · Schiefersturz-Doppelkielschlund
+
+- **Gruppe:** Ufernaher Großräuber
+- **Lebensraum:** Boden, Gebirge, Süßwasser; Wechselzonen zwischen Schieferstufen und Ufer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger an schmalen Uferdurchgängen
+- **Größe und Nische:** 2,9–3,9 m Rumpflänge; Schwanz bis 0,95 m
+- **Körperbau und Fortbewegung:** Vier stützende Beine: breite kurze Vorderbeine und längere gebeugte Hinterbeine. Zwei graublaue Längskiele fassen den tiefen Kopf mit kleinen Seitenaugen und bodennaher orangefarbener aufklappbarer Kehle ein.
+- **Nahrung, ökologische Rolle und Grenze:** Drängt sich zwischen schrägen Platten vor und geht auf kleinteilige Bewegung hin aus der Deckung. Nasser Schluff trägt sein Gewicht nicht.
+- [Einzelbild: Schiefersturz-Doppelkielschlund](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA53_schiefersturz_doppelkielschlund.webp)
+
+## KYR-FA54 · Lehmnest-Samtwipper
+
+- **Gruppe:** Felltragender Bodenweider
+- **Lebensraum:** Boden, Grasland; trockeneres Lehmufer abseits blanker Felsflächen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in kleinen Familiengruppen
+- **Größe und Nische:** 0,18–0,25 m Kopf-Rumpf-Länge
+- **Körperbau und Fortbewegung:** Gedrungener pflaumenfarbener Fellkörper mit schwefelgelber Stirnbürste und seitlich auseinanderliegendem Augenpaar. Vier kurze breite Fersenfüße tragen den Körper; zwei vordere Tastpolster halten Nahrungsstücke.
+- **Nahrung, ökologische Rolle und Grenze:** Kratzt nach weichen Keimlingen in lockerem Lehm und richtet sich dabei kurz auf die Hinterfüße. Zieht sich bei starkem Regen in höherliegende Nischen zurück.
+- [Einzelbild: Lehmnest-Samtwipper](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA54_lehmnest_samtwipper.webp)
+
+## KYR-FA55 · Gewitterrand-Gabelreiter
+
+- **Gruppe:** Vogelähnlicher Wetterflieger
+- **Lebensraum:** Luft, Gebirge; Windkanten abseits aktiver Gewitterkerne
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig vor und nach schwachen Wetterfronten
+- **Größe und Nische:** 1,45–2,05 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei breit gefächerte dunkelgraue Flügel haben helle schräge Bänder und einen deutlich sichtbaren Gabelsporn. Der Kopf reicht unter die Tragflächen; die vorne sitzende rote Schöpflippe ist dreigeteilt. Der Schwanz läuft kurz stumpf aus.
+- **Nahrung, ökologische Rolle und Grenze:** Nutzen von Randaufwinden für kurze Jagdflüge nach verdrifteter Kleinstfauna. Vermeidet besonders starke Ladungswechsel.
+- [Einzelbild: Gewitterrand-Gabelreiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA55_gewitterrand_gabelreiter.webp)
+
+## KYR-FA56 · Quarzwasser-Stufenroche
+
+- **Gruppe:** Fischähnlicher Bodenflosser
+- **Lebensraum:** Süßwasser; kiesige, bewegte Flachwasserarme
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in flachen Strömungsschatten
+- **Größe und Nische:** 0,57–0,89 m Gesamtlänge
+- **Körperbau und Fortbewegung:** Ein verkürzter kupfergrüner Keilkörper mit zwei untereinander gestaffelten flachen Brustpaddelpaaren. Zwei blaugraue flache Augen vorn, kurze stumpfe gelbe Stützflosse hinten.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich über den Steinen und tastet nach Beute. Eine schwache natürliche Reizwahrnehmung unterstützt die Ortung bei geringer Sicht; keine Blitzentladung.
+- [Einzelbild: Quarzwasser-Stufenroche](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA56_quarzwasser_stufenroche.webp)
+
+## KYR-FA57 · Totholz-Klappkneter
+
+- **Gruppe:** Weichtierähnlicher Zersetzer
+- **Lebensraum:** Wald, Boden; feuchte Innenfugen von Totholz
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal vereinzelt in älteren Holzbeständen
+- **Größe und Nische:** 8–15 cm Gesamtlänge
+- **Körperbau und Fortbewegung:** Ein blassgrauer elastischer Sohlengürtel läuft unter zwei seitenversetzten rosa Mantelklappen hindurch. Vorn führt ein dicker seitlich beweglicher kurzer Lippensporn; zwei matte Sensorpunkte flankieren ihn.
+- **Nahrung, ökologische Rolle und Grenze:** Zieht weiches Holzmaterial zwischen den Mantelklappen ab und hält sich mit der Sohle am Stamm. Trockene Rinde trennt geeignete Fressstellen.
+- [Einzelbild: Totholz-Klappkneter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA57_totholz_klappkneter.webp)
+
+
+## KYR-FA58 · Schiefersturz-Kreuzfersenjäger
+
+- **Gruppe:** Säugetierähnlicher Landräuber
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an stabilen Schieferabsätzen
+- **Größe und Nische:** Pirscht an Felsabsätzen in mäßig warmen mineralreichen Höhenlagen.
+- **Körperbau und Fortbewegung:** 2,6–3,5 m; vier klar belastete Gliedmaßen, nach außen gerichtete geteilte Fersen, hochgestellter dunkelbrauner Brustkragen, kurzer elfenbeinfarbener Keilkopf, stumpfer Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Stemmt die Fersen in seitliche Spalten und hält bodennahen Beutetieren den Rückweg ab; tiefe versetzte Fersenabdrücke markieren Jagdpfade.
+- [Einzelbild: Schiefersturz-Kreuzfersenjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA58_kreuzfersenjaeger.webp)
+
+## KYR-FA59 · Lehmfenster-Wachslöffler
+
+- **Gruppe:** Krebstierähnlicher Uferweider
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** örtlich häufig an flachen Lehmufern
+- **Größe und Nische:** Sitzt auf benetzten Uferkanten und schabt weiche Aufwüchse.
+- **Körperbau und Fortbewegung:** 14–21 cm; gewölbter dreieckiger wachsgelber Kopf, vier kleine matte, milchige Sehperlen ungleichmäßig entlang eines flachen Stirnbogens, anstelle einer Lippe zwei seitlich einklappbare breite lila Schaber.
+- **Nahrung, ökologische Rolle und Grenze:** Klammert sich mit sechs weichen schiefergrauen Laufbeinen an Lehmkanten; führt den Schaber von beiden Seiten zur Mitte.
+- [Einzelbild: Lehmfenster-Wachslöffler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA59_wachsloeffler.webp)
+
+## KYR-FA60 · Gewitterhang-Kupfertritt
+
+- **Gruppe:** Vogelähnlicher Segler
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten in ruhigen Windfenstern an Gewitterkanten
+- **Größe und Nische:** Jagt kleine Flieger über erhöhten Felsrücken, nicht im Gewitterkern.
+- **Körperbau und Fortbewegung:** 1,1–1,6 m Spannweite; breite dunkelblaue Flügel mit schmalen hellen Spitzen, schlanker violetter Hals und kurze kupferfarbene Greifzehen. Die Flügel können beim Kurvenflug unterschiedlich stark angewinkelt werden.
+- **Nahrung, ökologische Rolle und Grenze:** Bremst mit versetzt gekippten Flügeln am Fels; dunkle Flecken der Brutplätze sind nur von der windstillen Seite erreichbar.
+- [Einzelbild: Gewitterhang-Kupfertritt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA60_kupfertritt.webp)
+
+## KYR-FA61 · Quarzrinne-Flossenscharnier
+
+- **Gruppe:** Fischähnlicher Süßwasserweider
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an langsam umströmten Quarzstufen
+- **Größe und Nische:** Lebt vollständig unter Wasser am Rand kühler, klarer Kiesrinnen.
+- **Körperbau und Fortbewegung:** 0,42–0,66 m; blaugrüner gedrungener Rumpf mit zwei tief ansetzenden breiten orangeroten Schwenkflossen, kurzem gelben Keilkinn und dunkler flacher Schwanzplatte.
+- **Nahrung, ökologische Rolle und Grenze:** Klappt die Flossen beim Weiden unter sich und stützt sich am Kies ab, statt über den Grund zu schlittern.
+- [Einzelbild: Quarzrinne-Flossenscharnier](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA61_flossenscharnier.webp)
+
+## KYR-FA62 · Borkensaum-Wechselsohle
+
+- **Gruppe:** Weichtierähnlicher Zersetzer
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nur an wenigen ständig feuchten Rindenbrüchen nachgewiesen
+- **Größe und Nische:** Kriecht über die Innenseiten umgebrochener, nasser Borkenplatten.
+- **Körperbau und Fortbewegung:** 11–18 cm; matt karminroter bogenförmiger Rücken und zwei hellblau marmorierte, abwechselnd haftende Bauchzonen.
+- **Nahrung, ökologische Rolle und Grenze:** Schabt dünnen Aufwuchs ab und nutzt beide Zonen, um auf unregelmäßiger Borke Halt zu behalten.
+- [Einzelbild: Borkensaum-Wechselsohle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kyreth/Fauna/KYR-FA62_wechselsohle.webp)

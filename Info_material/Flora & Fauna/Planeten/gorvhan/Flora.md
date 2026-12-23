@@ -211,3 +211,339 @@ Vulkanische Erzwelt, Archivmittel etwa 46 °C, Tiefländer teils bis 90 °C. Run
 - **Körperbau und Wuchs:** Ein niedriger schuppiger Querspross hält sich mit zwei eingewachsenen Haarwurzelsäumen an einer kleinen Schlackenplatte fest. Aus nur einem Ende wächst eine einzelne dicke blattlose fleischige Röhre senkrecht nach oben, mit einem seitlich auslaufenden roten Lappen am Rand.
 - **Ökologische Rolle und Grenze:** Der Seitenlappen spendet der Keimzone im Röhrenhals Schatten. Das innere Gewebe zieht Feuchte vom Faserstock nach. Glühende oder stark schwefelgasführende Ränder werden nicht besiedelt.
 - [Einzelbild: Kraterrand-Randhorn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL27_kraterrand_randhorn.webp)
+
+
+## GOR-FL28 · Aschenkante-Kobaltblüte
+
+- **Gruppe:** Blütenpflanzenanalog (Taukeim-Kelchzweig)
+- **Lebensraum:** Gebirge, Boden; lichte abgekühlte Schlackenleisten mit Tau
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an stabilen Kondensatkanten fern von Gasaustritten
+- **Größe und Nische:** 18–39 cm; abgekühlte erhöhte Sedimenttaschen.
+- **Körperbau und Wuchs:** Ein schwarzer kurzer Stängel trägt drei tiefblaue dicke Kronsegmente mit hellgelben Keimkornkämmen. Zwei kleine vitale türkisgrüne Blattflächen stehen getrennt am Boden.
+- **Ökologische Rolle und Grenze:** Kronfalten beugen sich bei trockenem Seitenwind über die Fortpflanzungsflächen. Heiße Gase trocknen den ganzen Ansatz aus.
+- [Einzelbild: Aschenkante-Kobaltblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL28_aschenkante_kobaltbluete.webp)
+
+## GOR-FL29 · Tauleiste-Orangenspalt
+
+- **Gruppe:** Fruchtpflanzenanalog (schalenbildender Taukeimzweig)
+- **Lebensraum:** Gebirge; belichtete kühle Sickerfugen in oxidierten Hochlandrändern
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzeln an dauerhaften Tauleisten, bei Sickerverlust rückläufig
+- **Größe und Nische:** 22–45 cm; in feinen humusarmen Faserpolstern eines Vorsprungs.
+- **Körperbau und Wuchs:** Zwei getrennte kurze dunkelrote Faserstiele tragen orange flache Spaltfrüchte seitlich vom moosgrünen Haupttrieb. Die helle Innenhaut einer geöffneten Frucht hält drei fest sitzende violette Keimkörper.
+- **Ökologische Rolle und Grenze:** Die geschlossene Kapsel wird vorübergehend vom dünnen Taufilm versorgt. Auf heißen Rinnen verkohlt die feine Haftwurzel.
+- [Einzelbild: Tauleiste-Orangenspalt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL29_tauleiste_orangenspalt.webp)
+
+## GOR-FL30 · Sickerwand-Flechtkamm
+
+- **Gruppe:** chemosymbiotischer Wandrasen
+- **Lebensraum:** Höhle; kühl benetzte Erzsimse mit schwachem mineralischen Zulauf
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Auf geologisch geschützten Leisten örtlich dicht
+- **Größe und Nische:** 5–14 cm über der Wand; in lichtlosen Fugen.
+- **Körperbau und Wuchs:** Zwei dicht verwachsene graugrüne senkrechte Streifen wachsen aus einem fast schwarzen Halteseil. Nur an drei kleinen Abknickungen tragen sie violette Zellsaumwülste.
+- **Ökologische Rolle und Grenze:** Hält den Feuchtigkeitsfilm an den rauen Zellrändern, an denen chemotrophe Symbionten Stoffe aufnehmen. Keine Besiedelung an heißen trockenen Stößen.
+- [Einzelbild: Sickerwand-Flechtkamm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL30_sickerwand_flechtkamm.webp)
+
+## GOR-FL31 · Schlackensims-Seidensporer
+
+- **Gruppe:** schlauchpilzähnlicher Randsaumzersetzer
+- **Lebensraum:** Höhle, Boden; kühle Faserreste unter abgewitterten Schlackensimsen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Sichtbar nach längeren Tauphasen; Ausdehnung der Vorkommen unklar
+- **Größe und Nische:** 7–19 cm; an toten Faserpolstern im Schatten.
+- **Körperbau und Wuchs:** Aus weißlichem verzweigtem Fadengeflecht wächst ein einzelner dicker brauner Stiel in einen tief geöffneten petrolfarbenen Trichter. Dessen rötliche Sporentaschen liegen nur in den steilen Innenfalten.
+- **Ökologische Rolle und Grenze:** Zersetzt alte Fasern entlang feuchter Randspalten statt metallisches Erz zu verdauen. Benötigt periodische Abtrocknung für die Sporenausbreitung.
+- [Einzelbild: Schlackensims-Seidensporer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL31_schlackensims_seidensporer.webp)
+
+## GOR-FL32 · Quellkies-Taukörnerteppich
+
+- **Gruppe:** moosähnlicher Sporenrasen
+- **Lebensraum:** Boden, Gebirge; dauerfeuchte kleine Quellspalten oberhalb erhitzter Senken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an eng begrenzten, dauerhaft kühlen Quellaustritten
+- **Größe und Nische:** 2–8 cm hoch; an dünn benetztem rauem Erzschotter.
+- **Körperbau und Wuchs:** Ein breiter violettgrauer Haftfilz breitet blaue Blattknorpel in zwei sich davon absetzenden Rippen. Dünne gelbe Stiele tragen je einen rauen weißen Sporenkopf.
+- **Ökologische Rolle und Grenze:** Mindert Erosion lockerer Feinsedimente bei schwachem Zulauf. Zu viel Schwefelgas und Hitze töten die Sporenstiele.
+- [Einzelbild: Quellkies-Taukörnerteppich](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL32_quellkies_taukoernerteppich.webp)
+
+
+## GOR-FL33 · Schlackenkrone-Samtfächer
+
+- **Gruppe:** lichtnutzender Sprossbildner (blütenähnliche Fortpflanzung)
+- **Lebensraum:** Gebirge, Boden; offene kühle Ascheterrassen mit Kondensat
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig auf klammen, lichten Hochterrassen
+- **Größe und Nische:** 28–45 cm hoch an lichten, kühlen Ascheböschungen.
+- **Körperbau und Wuchs:** Ein drahtiger dunkelroter Spross trägt einen einseitigen, breiten Zitronenfächer mit flachem Faltenrelief. Entlang der oberen Kante sitzen magentafarbene Keimkammern. Zwei kleine, ledrige Schuppenblätter stehen am Fuß.
+- **Ökologische Rolle und Grenze:** Die eingefassten Keimkammern öffnen sich bei Kondensat; brütend heiße, trockene Böschungen bleiben unbesiedelt.
+- [Einzelbild: Schlackenkrone-Samtfächer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL33_schlackenkrone_samtfaecher.webp)
+
+## GOR-FL34 · Quellfuge-Kittperle
+
+- **Gruppe:** Sprossbildner (Speicherkeimträger); Nutzflora-Kandidat
+- **Lebensraum:** Gebirge, Boden; kühle, dampffeuchte Ränder gefasster Sickerquellen und natürlicher Quellfugen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an kühlen, dauerhaft feuchten Quellrändern
+- **Größe und Nische:** 35–58 cm breit auf stabiler zerklüfteter Schlacke.
+- **Körperbau und Wuchs:** Ein magentabrauner, waagerechter Leitbogen trägt vier direkt am Gewebe angewachsene, türkis marmorierte Keimperlen. Eine aufgeplatzte Perle zeigt einen einzelnen bernsteinfarbenen Keimkörper in mattem, hellgrauem Kitt. Ein flaches Haftgeflecht umgreift das Gestein.
+- **Ökologische Rolle und Grenze:** Der Kitt puffert Feuchteverlust. Seine Nutzung als Ausgangsstoff für austauschbare Fugendichtungen in kühlen Bereichen wäre prüfbar, ist aber kein etablierter Anbau.
+- [Einzelbild: Quellfuge-Kittperle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL34_quellfuge_kittperle.webp)
+
+## GOR-FL35 · Sulfidnaht-Kreuzspeicher
+
+- **Gruppe:** chemotropher Erzkrustenbildner
+- **Lebensraum:** Höhle, Boden; dunkle Sickerflanken an abgekühlten Erzfugen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an stoffreichen dunklen Feuchtsäumen
+- **Größe und Nische:** 20–36 cm sichtbare Breite an kühlen bis mäßig warmen Sickerflanken.
+- **Körperbau und Wuchs:** Eine flache, zusammenhängende anthrazitfarbene Kruste sendet fünf ungleich lange breite Adern über den Stein. Jede Ader trägt eine rostgrüne, schwammige Sammelzone und röhrenförmige gelbe Schutzsäume.
+- **Ökologische Rolle und Grenze:** Nutzt chemische Gradienten am Übergang zwischen Gestein und Sickerfilm; bei dichter heißer Schwefelausströmung keine Ausbreitung.
+- [Einzelbild: Sulfidnaht-Kreuzspeicher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL35_sulfidnaht_kreuzspeicher.webp)
+
+## GOR-FL36 · Kraterschatten-Schalenwedel
+
+- **Gruppe:** sporenbildender Blattanalog (Schalenwedler)
+- **Lebensraum:** Gebirge, Boden; tageslichte kühle Kraterlippen, windgeschützte Feuchtnischen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** kleine Gruppen an geschützten Kraterlippen, fällt nach Ascheumlagerung aus
+- **Größe und Nische:** 42–68 cm hoch, auf nicht erhitztem, rissigem Schlackensand.
+- **Körperbau und Wuchs:** Drei breitovale, dunkelblaue Blattplatten hängen geschichtet nach unten aus einem aufrechten, gefalteten, rötlichen Schaft. Die unteren Ränder tragen runde orange Sporenhöfe in eingesenkt liegenden Schalen. Breite raue Haltewurzeln liegen am Boden an.
+- **Ökologische Rolle und Grenze:** Die nach unten gerichteten Sporenhöfe sind gegen Aschebelag geschützt. Trockenheit und wiederholtes Zuschütten der Basis verhindern die Vermehrung.
+- [Einzelbild: Kraterschatten-Schalenwedel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL36_kraterschatten_schalenwedel.webp)
+
+## GOR-FL37 · Dampfsaum-Faltenkork
+
+- **Gruppe:** schlauchpilzähnlicher Höhlenzersetzer
+- **Lebensraum:** Höhle; feuchte Altfaserlagen auf kühlen Felsabsätzen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** unbekannt; am ehesten unter dauerfeuchten Faserkrusten
+- **Größe und Nische:** 14–26 cm breiter Verbund auf Altfaserinseln nahe Nebelnischen.
+- **Körperbau und Wuchs:** Ein schwarzes Filzmyzel durchzieht einen alten Faserrest. Fünf weich gegeneinander gefaltete orangebraune Korkplatten stehen einzeln an kurzen Stielen; weißliche Sporenfelder sitzen unter den Falten.
+- **Ökologische Rolle und Grenze:** Zerlegt alte Zellfasern statt lebende Technoiden zu besiedeln. Austrocknung unterbricht oberirdische Fruchtkörperbildung.
+- [Einzelbild: Dampfsaum-Faltenkork](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL37_dampfsaum_faltenkork.webp)
+
+
+## GOR-FL38 · Erzregen-Karminorgel
+
+- **Gruppe:** Blütenähnliche mineralbiologische Flora
+- **Lebensraum:** Gebirge · Geschützte Kondensatnischen auf kalten Basaltterrassen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an dauerhaft taufeuchten Felsnähten.
+- **Größe und Nische:** 38–57 cm Wuchshöhe; besiedelt feuchte Felsnähte außerhalb heißer Schlotöffnungen.
+- **Körperbau und Wuchs:** Zwei getrennte gebogene Bronzestiele wachsen aus einer verwachsenen dunkelblauen Haftwurzel. Beide tragen aufrechte rote Röhrenblüten mit violetten Lippen; aus deren oberen Öffnungen ragen staubige goldene Kornbüschel.
+- **Ökologische Rolle und Grenze:** Die Röhren halten Tropfen kurz fest; kräftige Farben nur an den Fortpflanzungsteilen.
+- [Einzelbild: Erzregen-Karminorgel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL38_erzregen_karminorgel.webp)
+
+## GOR-FL39 · Aschenterrassen-Wabenkern
+
+- **Gruppe:** Fruchttragende mineralbiologische Flora · mögliche Nutzpflanze
+- **Lebensraum:** Boden · Ruhige kalte Aschenrinnen nahe auslaufender Quellen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In feuchten Rinnen regelmäßig, auf offenen Lavafeldern nicht vorhanden.
+- **Größe und Nische:** 45–67 cm Wuchshöhe; knapp über dem Boden behaarter Hohltrieb mit korkigen Speicherfrüchten.
+- **Körperbau und Wuchs:** Breite dunkelblaue, verwundene Triebe entspringen einem staubbraunen Wurzelstock. Fünf matte goldorange Fruchtkapseln sitzen sichtbar an einzelnen violetten Stielchen an der Außenseite. Eine Kapsel klafft und zeigt einzeln fest angewachsene dunkle Keime in violetten Nischen.
+- **Ökologische Rolle und Grenze:** Die trockene, federnde Fruchtwand könnte als Polsterstoff erprobt werden; kein etablierter Anbau.
+- [Einzelbild: Aschenterrassen-Wabenkern](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL39_aschenterrassen_wabenkern.webp)
+
+## GOR-FL40 · Kluftdach-Säulenvlies
+
+- **Gruppe:** Flechtenähnlicher Mineralbewuchs
+- **Lebensraum:** Höhle · Gut belüftete Quellhöhlen, Unterseiten poröser Erzleisten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig an tropfenden Erzleisten.
+- **Größe und Nische:** 30–50 cm breit; bindet Mineralstaub vor der Ablagerung im Quellbecken.
+- **Körperbau und Wuchs:** Eine olivgrüne, stark gefaltete Haftmatte zieht sich unter einer Erzleiste entlang. Zwischen den gerippten Falten stehen viele kurze, stumpfe, blaugraue Säulchen; am Ansatz liegt eine schmale rotbraune Körnchennaht.
+- **Ökologische Rolle und Grenze:** An Tropfkanten raue dunkelgraue Bereiche und ruhiger Glanz nur im dünnen Flüssigkeitsfilm.
+- [Einzelbild: Kluftdach-Säulenvlies](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL40_kluftdach_saeulenvlies.webp)
+
+## GOR-FL41 · Sintersteig-Perlenzungen
+
+- **Gruppe:** Wedelflora · Kondensatfänger
+- **Lebensraum:** Gebirge · Kühle Sinterstufen am Dampfsaum
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an Stufen, an denen Kondensation lange erhalten bleibt.
+- **Größe und Nische:** 58–78 cm von der Haftplatte bis zur längsten Blattspitze; leitet Kondensat abwärts.
+- **Körperbau und Wuchs:** Ein breiter violetter Stiel teilt sich unten in drei einzelne dünne gelbe Blätter. Jedes besitzt eine sichtbare rinnige Oberseite, die unter der Spitze in einer beerenartigen Verdickung endet. Flacher dunkler Wurzelfuß am senkrechten Fels.
+- **Ökologische Rolle und Grenze:** Die Endtaschen sind Speicherorgane, keine freischwebenden Früchte.
+- [Einzelbild: Sintersteig-Perlenzungen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL41_sintersteig_perlenzungen.webp)
+
+## GOR-FL42 · Kammergriff-Rosenschwamm
+
+- **Gruppe:** Pilzähnlicher Sinterzersetzer
+- **Lebensraum:** Höhle · Rand eines ruhigen geothermischen Sickerbeckens
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; nur geschützt am kühlen Rand von Sickerkammern vermutet.
+- **Größe und Nische:** 16–29 cm Breite; wächst auf dünnen Schalen abgestorbener Mineralflora.
+- **Körperbau und Wuchs:** Ein mattrosa bis korallenroter Körper bildet eine offene spiralförmige Falte mit tiefen Querrippen. Das spröde wirkende Stützgewebe geht an der Unterseite sichtbar in eine helle, faserige Haftzone auf der alten Schale über.
+- **Ökologische Rolle und Grenze:** Vermindert harte organisch-mineralische Restschalen, keine Zuordnung zu Technoidenresten.
+- [Einzelbild: Kammergriff-Rosenschwamm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL42_kammergriff_rosenschwamm.webp)
+
+
+## GOR-FL43 · Sinterstufen-Tintenlippe
+
+- **Gruppe:** Blütenähnlicher Röhrenflor
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal an feuchten Sinterstufen.
+- **Größe und Nische:** 32–48 cm Höhe | seitlich beschattete Sinterstufen.
+- **Körperbau und Wuchs:** Ein kurzer gekerbter Stamm trägt versetzt drei nach außen offene, indigoblaue Blütenröhren mit breiter cremerosa Unterlippe. Basale rote Haftwurzeln liegen frei.
+- **Ökologische Rolle und Grenze:** Tau sammelt sich in Rinnen außen an den Röhren. Kleinste Spaltenbesucher erreichen die orangefarbenen Pollenpolster von vorn; in trockenem Aschenwind klappt die Unterlippe ein.
+- [Einzelbild: Sinterstufen-Tintenlippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL43_sinterstufen_tintenlippe.webp)
+
+## GOR-FL44 · Taugrat-Mondkapsel
+
+- **Gruppe:** Markfruchtflor; möglicher Nutzpflanzen-Kandidat
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Unregelmäßig in Grüppchen an kühlen Taubänken.
+- **Größe und Nische:** 40–65 cm Breite | kühle luftdurchlässige Bänke unter Überhängen.
+- **Körperbau und Wuchs:** Ein gedrungener purpurner Stamm verzweigt sich in steife Dreiecksgabeln. An ihrer Außenseite hängen grün-schwarze Früchte in Form dicker Halbmonde; an einer geöffneten Frucht liegt cremefarbenes Mark mit im inneren Gewebe befestigten roten Kernen offen.
+- **Ökologische Rolle und Grenze:** Abgeworfenes Mark ernährt kleine Weider. Das bindende Mark wäre als Nutzstoff zu untersuchen; keine etablierte Kultivierung.
+- [Einzelbild: Taugrat-Mondkapsel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL44_taugrat_mondkapsel.webp)
+
+## GOR-FL45 · Schlackenschatten-Schnürfarn
+
+- **Gruppe:** Farnähnlicher Sporenflor
+- **Lebensraum:** Gebirge, Höhle
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig im lichten Eingangsbereich nasser Spalten.
+- **Größe und Nische:** 50–80 cm Höhe | Streulicht im Eingangsbereich dunkler Felsspalten.
+- **Körperbau und Wuchs:** Ein flacher Haftfuß trägt zwei aufrechte dicht gerippte, ockerfarbene Bogenwedel, die oben durch lebende Querbänder verbunden sind. Einzelne grüne Sporenpolster sitzen außen an den Querbändern.
+- **Ökologische Rolle und Grenze:** Die Bögen leiten Tropfen zum Haftfuß; Sporen lösen sich bei schwacher Luftbewegung. Kein Wachstum im lichtlosen Inneren.
+- [Einzelbild: Schlackenschatten-Schnürfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL45_schlackenschatten_schnuerfarn.webp)
+
+## GOR-FL46 · Gasrand-Schachflechte
+
+- **Gruppe:** Flechtenähnlicher Mineralverbund
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Seltene Nachweise; Bestand ungeklärt.
+- **Größe und Nische:** 15–30 cm Durchmesser | kühle Tauschneisen außerhalb aktiver Gasaustritte.
+- **Körperbau und Wuchs:** Schwarzviolette, sternförmige Haftkolonie mit abwechselnd punktierten gelben Feldern und eng gegitterten dunklen Feldern. Ein heller Saum markiert den jüngsten Zuwachs.
+- **Ökologische Rolle und Grenze:** Toleriert kurze Schwankungen der Umgebung; bleibt auf feuchten Stein und etwas Streulicht angewiesen. Die auffällige Zeichnung ist kein verlässliches Warnsignal für akuten Gasaustritt.
+- [Einzelbild: Gasrand-Schachflechte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL46_gasrand_schachflechte.webp)
+
+## GOR-FL47 · Quellschlitz-Wimperkelch
+
+- **Gruppe:** Partikelfangender Quellrandflor
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an beständigen kühlen Quellrinnen.
+- **Größe und Nische:** 14–26 cm Höhe | am abgekühlten, schwach durchströmten Quellrand.
+- **Körperbau und Wuchs:** Ein im Kies verankerter knorpeliger Schuh trägt nur einen seitlichen orange-roten Sammelkelch, der als Gegenstück einen deutlich gefassten blasslila Reusenkranz besitzt.
+- **Ökologische Rolle und Grenze:** Fängt vom Wasser herangetragene Schwebstoffe in der nach außen offenen Reuse. Bei stark mineralbelastetem Durchfluss schließt sie sich; Austrocknung führt zum Verlust des Kelchs.
+- [Einzelbild: Quellschlitz-Wimperkelch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL47_quellschlitz_wimperkelch.webp)
+
+
+## GOR-FL48 · Tauklippen-Prismenfahne
+
+- **Gruppe:** Blütenpflanzen-Analogon
+- **Lebensraum:** Gebirge; belichtete kühle Tauklippen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gruppen an wenigen dauerhaft feuchten Graten
+- **Größe und Nische:** 0,7–1,3 m Höhe
+- **Körperbau und Wuchs:** Ein einziger senkrechter Trieb trägt drei gegeneinander versetzte, geschlitzte türkisfarbene Keile mit fuchsiafarbenen Nektarleisten; breit verankerte rötliche Basis in der Steinfuge.
+- **Ökologische Rolle und Grenze:** Fängt Tau an den Keilunterseiten; offene Schlitze mindern Windlast. Heiße Abgase dörren die Nektarleisten aus.
+- [Einzelbild: Tauklippen-Prismenfahne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL48_tauklippen_prismenfahne.webp)
+
+## GOR-FL49 · Aschenhang-Pfandkoralle
+
+- **Gruppe:** Fruchtpflanzen-Analogon, mögliche Nutzpflanze
+- **Lebensraum:** Boden; feuchte Leetaschen von Aschenhängen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Stellenweise dicht in Sickerinseln
+- **Größe und Nische:** 25–49 cm Höhe, reife Speicherfrüchte 3–6 cm
+- **Körperbau und Wuchs:** Breit verzweigter cremefarbener Bodenfächer mit nach unten gekrümmten Seitenarmen. Außen sitzen kantige karmesinrote Früchte an kurzen sichtbar verdickten Stielen.
+- **Ökologische Rolle und Grenze:** Früchte speichern Wasser und Nährstoffe; möglicher Rohstoff, keine bestätigte Kultivierung oder Essbarkeit. Nur auf kühler, verfestigter Asche.
+- [Einzelbild: Aschenhang-Pfandkoralle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL49_aschenhang_pfandkoralle.webp)
+
+## GOR-FL50 · Schwefellee-Klappschuppen
+
+- **Gruppe:** Farnähnliche Sporenpflanze
+- **Lebensraum:** Boden, Gebirge; feuchte abgewandte Sinterrinnen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig entlang schattiger Sickerpfade
+- **Größe und Nische:** 0,4–0,85 m Breite
+- **Körperbau und Wuchs:** Vom waagerechten hellgrünen Grundtrieb stehen abwechselnd flache trapezförmige Blattplatten ab. Trocken biegen sie sich über die Sporenrinnen, feucht klappen sie flach auseinander.
+- **Ökologische Rolle und Grenze:** Verringert Wasserverlust in trockenen Windphasen. Weiter vom Sickerweg bleibt der Austrieb aus.
+- [Einzelbild: Schwefellee-Klappschuppen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL50_schwefellee_klappschuppen.webp)
+
+## GOR-FL51 · Kluftquell-Glasbalg
+
+- **Gruppe:** Pilzähnlicher Röhrenzersetzer
+- **Lebensraum:** Höhle; dunkle Sickerwände neben kühlen Quellen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Wenige bestätigte Fundstellen
+- **Größe und Nische:** 9–22 cm Vorwölbung aus der Wand
+- **Körperbau und Wuchs:** Drei senkrechte, gefaltete veilchenfarbene Röhrenbälge sitzen nebeneinander auf einem matten dunklen Haftpolster. Mündungen öffnen schräg nach unten.
+- **Ökologische Rolle und Grenze:** Zersetzt in Spalten eingetragenes organisches Material. Überdauerung außerhalb feuchter Wände nicht belegt.
+- [Einzelbild: Kluftquell-Glasbalg](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL51_kluftquell_glasbalg.webp)
+
+## GOR-FL52 · Erzfuge-Orangerillenhaut
+
+- **Gruppe:** Flechtenähnlicher Krustenverbund
+- **Lebensraum:** Boden, Gebirge; kühle Fugen in belichteten Erzplatten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an den passenden Gesteinsrändern
+- **Größe und Nische:** 12–34 cm flacher Überzug; Ränder nur wenige Millimeter hoch
+- **Körperbau und Wuchs:** Zusammenhängendes, flaches moosgrünes Gewebe mit drei breiten, verzweigten orangefarbenen Rinnenbögen und abgegrenztem rauem Saum; keine aufragenden Fruchtkörper.
+- **Ökologische Rolle und Grenze:** Führt Tau hangabwärts in vorhandene Vertiefungen. In trockenen Rinnen zieht sich das Wachstum auf den Saum zurück.
+- [Einzelbild: Erzfuge-Orangerillenhaut](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL52_erzfuge_orangerillenhaut.webp)
+
+
+## GOR-FL53 · Sintergrat-Korallfahne
+
+- **Gruppe:** Mineralbiologisches Sporenorganismus-Analog
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an steinigen Kanten im windgeschützten Sintergrat
+- **Größe und Nische:** Wächst in mineralreichem Kondensat an abgekühlten Terrassen.
+- **Körperbau und Wuchs:** 35–60 cm; eine steife himbeerrote Fläche besteht aus asymmetrisch versetzten organischen Rippen, die in einem dunklen Haftsockel zusammenlaufen.
+- **Ökologische Rolle und Grenze:** Fängt Tau an ihren quer geneigten Rippen; Trockenheit stoppt das Wachstum an Außenkanten.
+- [Einzelbild: Sintergrat-Korallfahne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL53_korallfahne.webp)
+
+## GOR-FL54 · Kondensbank-Bernsteinschnur
+
+- **Gruppe:** Mineralbiologisches Kapselanalog; mögliche Nutzflora
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** örtlich häufig an tropfenden Quellbänken
+- **Größe und Nische:** Haftet an abgekühlten Quellrändern oberhalb der Wasserlinie.
+- **Körperbau und Wuchs:** 25–45 cm; eine niedrig gebogene petrolfarbene Nährleiste trägt honiggelbe spindelförmige Kapseln an eigenen schwarzen Stielen.
+- **Ökologische Rolle und Grenze:** Die Schalen schließen bei Trockenheit; Nutzung der mineralischen Hülle ist nicht belegt.
+- [Einzelbild: Kondensbank-Bernsteinschnur](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL54_bernsteinschnur.webp)
+
+## GOR-FL55 · Kluftquell-Farbscherben
+
+- **Gruppe:** Chemotropher Wasserbelagbildner
+- **Lebensraum:** Höhle, Süßwasser
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten in ruhigen Abschnitten klarer geothermischer Quellausläufe
+- **Größe und Nische:** Sitzt vollständig unter Wasser an einem abgekühlten hydrothermalen Auslauf.
+- **Körperbau und Wuchs:** 15–30 cm; rötliches Haftpolster mit kurzen rauchblauen, teilweise milchigweißen Lamellen, die parallel zur Strömung ausgerichtet sind.
+- **Ökologische Rolle und Grenze:** Der Bestand hängt vom lokalen Mineralstrom ab; zu heiße Schübe lösen das Haftpolster ab.
+- [Einzelbild: Kluftquell-Farbscherben](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL55_farbscherben.webp)
+
+## GOR-FL56 · Erzmulden-Weißnahtkruste
+
+- **Gruppe:** Mineralbiologisches Krustenanalog
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an dunklen Sinter- und Erzinnenwänden
+- **Größe und Nische:** Wächst als dünner Film an Erzflächen mit wechselndem Kondensat.
+- **Körperbau und Wuchs:** 30–65 cm; eng anliegender schwarzer Film, durchsetzt mit welligen elfenbeinfarbenen Vertiefungen und wenigen kobaltblauen Keiminseln.
+- **Ökologische Rolle und Grenze:** Folgt den feuchten Teilen der Erzmatrix; kein Tier und kein Ableger der Technoiden.
+- [Einzelbild: Erzmulden-Weißnahtkruste](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL56_weissnahtkruste.webp)
+
+## GOR-FL57 · Aschensaum-Porphyrsaiten
+
+- **Gruppe:** Mineralbiologisches Filamentanalog
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** bisher an wenigen stabilen Ascherissen dokumentiert
+- **Größe und Nische:** Überspannt schmale Risse im abgekühlten Aschesaum.
+- **Körperbau und Wuchs:** 25–55 cm; dickere blauviolette Fasern spannen sich von flachen kupferfarbenen Haftplatten aus in lockeren, unterschiedlich hohen Bögen.
+- **Ökologische Rolle und Grenze:** Lagert Staub an den frei stehenden Bögen ab; frisch ausfließendes Material zerstört die Fasern.
+- [Einzelbild: Aschensaum-Porphyrsaiten](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/gorvhan/Flora/GOR-FL57_porphyrsaiten.webp)

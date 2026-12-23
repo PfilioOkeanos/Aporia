@@ -244,3 +244,339 @@ Etwa 14 °C, 1,1 bar N₂/O₂, 61 % Wasser, aktive Tektonik und wandernde Delta
 - **Körperbau und Fortbewegung:** Der flache schräg viereckige Rumpf läuft vorn in ein schmaleres Keilgesicht mit zwei dunklen Augen. Ein Paar langer gegliederter Außenfüße sitzt ausschließlich vorne; hinten läuft das Tier auf einem breiten fein gezahnten Muskelwulst.
 - **Nahrung, ökologische Rolle und Grenze:** Hebt mit den langen Füßen trockene Randplatten an. Frisst abgefallene Samen darunter. In dauerfeuchten Becken fehlt die feste Kante als Hebelauflage.
 - [Einzelbild: Trockenstufe-Saumschleifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA31_trockenstufe_saumschleifer.webp)
+
+
+## KHL-FA32 · Delta-Hohlsohler
+
+- **Gruppe:** großer amphibischer Weidegänger
+- **Lebensraum:** Grasland; saisonal abgetrocknete Sedimentinseln der Großen Terrassenbecken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt auf breiten, zusammenhängenden Deltawiesen
+- **Größe und Nische:** 5–7 m lang
+- **Körperbau und Fortbewegung:** Das Tier trägt einen breiten, nach hinten abflachenden Brustkorb auf vier kräftigen Läufen mit tellerförmigen Füßen. Unter zwei dunklen Seitenaugen liegen seitlich versetzte, breite Weidelippen.
+- **Nahrung, ökologische Rolle und Grenze:** Die flachen Sohlen verteilen Last auf gemischtem Sediment. Frisst krautigen Aufwuchs nach Wasserstandsrückgang; tiefe neue Flutarme können Gruppen trennen.
+- [Einzelbild: Delta-Hohlsohler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA32_delta_hohlsohler.webp)
+
+## KHL-FA33 · Orim-Furchensegler
+
+- **Gruppe:** vogelartiger Delta-Jäger
+- **Lebensraum:** Luft; niedriger Luftraum über den Wanderdeltas
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig über strömungsreichen offenen Deltaarmen
+- **Größe und Nische:** 2,2–3,1 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei breite Flügel tragen an den Vorderkanten eine tiefe Furche und an den Spitzen breite schwarze Fahnen. Vorn sitzt eine flache orangefarbene Greifrille unter weit getrennten silbrigen Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt Kleintiere knapp über dem Wasser. Eine zusätzliche quer liegende Schwanzplatte stabilisiert den Flügelschlag.
+- [Einzelbild: Orim-Furchensegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA33_orim_furchensegler.webp)
+
+## KHL-FA34 · Schlickbruch-Kantenschlund
+
+- **Gruppe:** monsterartiger Küstenlauerjäger
+- **Lebensraum:** Küste; tiefe Schlickkanten zwischen wandernden Flussarmen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten dort, wo steile natürliche Uferkanten bleiben
+- **Größe und Nische:** 3,2–4,8 m lang
+- **Körperbau und Fortbewegung:** Ein dunkler zylindrischer Leib mit zwei nach hinten versetzten Stemmfüßen endet in einem breiten diagonal öffnenden Maul. Zwei kurze Seitenstützen halten den Kopf beim Vorstoß; vier kleine Augenschlitze liegen in einer hellen Stirnfurche.
+- **Nahrung, ökologische Rolle und Grenze:** Lauert bei Rückströmung an Schlickabbrüchen und ergreift vorbeiziehende Schwimmer. Befestigte Ufer bieten weniger Deckung.
+- [Einzelbild: Schlickbruch-Kantenschlund](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA34_schlickbruch_kantenschlund.webp)
+
+## KHL-FA35 · Nebelwald-Flankenklammer
+
+- **Gruppe:** pelztragender Stammkletterer
+- **Lebensraum:** Wald; breite Stammgabeln im unteren Nebelwald
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an trockeneren Stammgabeln
+- **Größe und Nische:** 42–74 cm lang
+- **Körperbau und Fortbewegung:** Ein abgeflachter Körper hat vier getrennte auswärts greifende Haftfüße. Kurzer rostroter Flankenflaum endet vor der nackten grauen Gesichtsplatte mit kleinen seitlichen Augen und zwei runden Tasthöckern.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet kleine Rindenorganismen in überdachten Gabeln. Bei langem Regen zieht er unter Wurzeldächer.
+- [Einzelbild: Nebelwald-Flankenklammer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA35_nebelwald_flankenklammer.webp)
+
+## KHL-FA36 · Deyra-Glasschärpe
+
+- **Gruppe:** weichtierähnlicher Randmeer-Filtrierer
+- **Lebensraum:** Meer; schwach beleuchtete Abbruchkanten im flachen Randmeer
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; am Ufer nach nächtlicher Strömung auffindbar
+- **Größe und Nische:** 35–67 cm
+- **Körperbau und Fortbewegung:** Der querovale Körper besitzt einen gefalteten Glasrand und eine matte breitere Mitte. Eine kleine Linie goldener Lichtzellen sitzt nur innerhalb einer unteren Falte; drei taströhrenartige Vorderfortsätze flankieren den Filter.
+- **Nahrung, ökologische Rolle und Grenze:** Bleibt am oberen Teil der Kante und filtert aufsteigende Partikel. Die Lichtsignale sind körpergebunden und strömen nicht frei umher.
+- [Einzelbild: Deyra-Glasschärpe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA36_deyra_glasschaerpe.webp)
+
+
+## KHL-FA37 · Trockenbecken-Scheitelhetzer
+
+- **Gruppe:** großer vierbeiniger Ausdauerräuber
+- **Lebensraum:** Grasland; trockene Stufen zwischen den Inneren Trockenbecken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzeln an weiträumigen trockenen Tierwechseln
+- **Größe und Nische:** 3,9–5,4 m Körperlänge; 1,3–1,7 m Schulterhöhe
+- **Körperbau und Fortbewegung:** Ein keilförmiger grauer Rumpf ruht auf vier schlanken, gelenkigen Läufen mit zwei nach vorne gespreizten Hornzehen je Fuß. Der hohe matte Stirnkamm trägt zwei hochgesetzte schwarze Augen. Das Maul öffnet zwei lange waagerechte Schnittränder.
+- **Nahrung, ökologische Rolle und Grenze:** Verfolgt mittelgroße Trockenbeckenweider auf festem Sediment; tiefer Schluff der Wanderdeltas bremst es stark.
+- [Einzelbild: Trockenbecken-Scheitelhetzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA37_trockenbecken_scheitelhetzer.webp)
+
+## KHL-FA38 · Frostrand-Flaumsteg
+
+- **Gruppe:** pelztragender Samenfresser
+- **Lebensraum:** Polargebiet; windgeschützte Felstaschen am saisonalen Frostsaum
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig in trockenen Senken nach kurzer Samenreife
+- **Größe und Nische:** 32–47 cm Körperlänge ohne Schwanz
+- **Körperbau und Fortbewegung:** Ein kleiner gewölbter Körper trägt wollige weißgraue Flanken und nackte schwarze Trittsohlen. Vier getrennte kurze Läufe tragen ihn auch am Fels. Zwei rötliche Augen sitzen breit neben einer stumpfen, senkrecht geteilten Nageplatte. Ein heller, langer Schwanz dient am Hang als Gegengewicht.
+- **Nahrung, ökologische Rolle und Grenze:** Legt Samenvorräte in trockenen Nischen ab; die tiefsten Felshöhlen meidet er wegen fehlender Nahrung.
+- [Einzelbild: Frostrand-Flaumsteg](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA38_frostrand_flaumsteg.webp)
+
+## KHL-FA39 · Nebelwald-Doppelfederjäger
+
+- **Gruppe:** vogelartiger Waldjäger
+- **Lebensraum:** Luft; niedrige Baumkronen und offene Schneisen im Nebelwald
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig einzeln an kleinen Kronenlücken
+- **Größe und Nische:** 1,45–2,05 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei kräftig schlagende, breite Flügel tragen überlappende olivfarbene Federn mit zwei weißen Endspitzen. Der Schwanz ist kurz und einklappbar. Tiefblaue Augen liegen beidseitig eines stumpfen breiten Hakenschnabels.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt kleine Stammtiere aus kurzen Anflügen. Enge Kronenräume nutzt er dank kurzer Bremsstrecken mit rasch aufgefächerten Flügeln.
+- [Einzelbild: Nebelwald-Doppelfederjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA39_nebelwald_doppelfederjaeger.webp)
+
+## KHL-FA40 · Deyra-Schlammbacke
+
+- **Gruppe:** großer fischähnlicher Flussmündungsjäger
+- **Lebensraum:** Küste; tiefere gezeitengefüllte Flussmündungsrinnen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten bei klarem Niedrigwasser in breiten Außendeltas
+- **Größe und Nische:** 3,1–4,6 m Rumpflänge
+- **Körperbau und Fortbewegung:** Der Rücken ist stumpf olivgrün, der abgeflachte Kopf breit und mit zwei seitlichen roten Augen versehen. Ein Paar breite weiche Fangbacken leitet Beute in den schmalen mittleren Mund. Die große doppellappige Schwanzflosse und zwei lange schmale Brustflossen treiben und stabilisieren den frei schwimmenden Leib.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt kleine Schwarmtiere entlang der Mündungsarme. Er schwimmt frei, statt aus dem Schlamm heraus mit Stemmfüßen anzusitzen.
+- [Einzelbild: Deyra-Schlammbacke](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA40_deyra_schlammbacke.webp)
+
+## KHL-FA41 · Terrassen-Silberringler
+
+- **Gruppe:** ringelwurmähnlicher Sedimentwühler
+- **Lebensraum:** Süßwasser; nasse Schluffflächen in ruhigen Terrassenaltarmen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Besatz unbekannt; frische Fraßgänge nach ablaufendem Wasser auffindbar
+- **Größe und Nische:** 18–32 cm lang
+- **Körperbau und Fortbewegung:** Kurze silbrige Körperringe bleiben durch feine rotbraune Muskelnähte getrennt. Vorn stehen zwei stumpfe Fühlkegel mit je einem winzigen dunklen Sehfleck. Unter dem Kopf streicht eine breite gerillte Lippe über den Schluff.
+- **Nahrung, ökologische Rolle und Grenze:** Lockert den Boden, indem er organische Reste aus flachem Schlick frisst. Sichtungen außerhalb der Gänge sind selten.
+- [Einzelbild: Terrassen-Silberringler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA41_terrassen_silberringler.webp)
+
+
+## KHL-FA42 · Wanderdelta-Ufergratwürger
+
+- **Gruppe:** großer amphibischer Ansitzräuber
+- **Lebensraum:** Küste; Trichterbuchten und verengte brackige Hauptarme der Wanderdeltas
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelne Tiere an flachen mündungsnahen Wechseln während der Flut
+- **Größe und Nische:** 4,1–5,8 m lang; hält Uferpfade an der Wasserlinie besetzt
+- **Körperbau und Fortbewegung:** Ein hoher dunkelmoosgrüner Brustkorb steht auf vier breiten Gelenkbeinen. Hinter den Augen spannt sich eine feste gelbe Querleiste bis an beide Wangen, darunter öffnen zwei versetzte Hornhälften seitlich. Ein langer flacher Schwanzkiel führt ins Wasser.
+- **Nahrung, ökologische Rolle und Grenze:** Fächerförmige Dreizehenabdrücke und abgeriebene Uferkanten warnen vor dem Revier. In winterkalten Buchten wandert das Tier zum offenen Randmeer.
+- [Einzelbild: Wanderdelta-Ufergratwürger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA42_wanderdelta_ufergratwuerger.webp)
+
+## KHL-FA43 · Nebelwald-Samtknospenkauer
+
+- **Gruppe:** felltragender, nagerähnlicher Knospenfresser
+- **Lebensraum:** Wald; untere Astgabeln und liegende Stämme der Nebelwälder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Morgens häufig an tiefen Kronenrändern
+- **Größe und Nische:** 24–37 cm lang
+- **Körperbau und Fortbewegung:** Ein gedrungener Leib trägt kupferrosa weiche Rückenwolle mit zwei schmalen dunklen Querlinien. Vier einzeln angesetzte, breite helle Kletterfüße halten am Holz. Zwei smaragdgrüne Augen sitzen auf einem kurzen nackten grauen Stirnkeil über einem kleinen, quer geteilten Kaumaul.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst nasse weiche Knospen und wechselt bei Starkregen in ein trockenes Astloch. Kein Jagdtier und kein getarntes Monster.
+- [Einzelbild: Nebelwald-Samtknospenkauer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA43_nebelwald_samtknospenkauer.webp)
+
+## KHL-FA44 · Terrassen-Spiegelfeder
+
+- **Gruppe:** vogelartiger Samenflieger
+- **Lebensraum:** Luft; niedrige Flugbahnen entlang trockener Kanten der Terrassenbecken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig bei trockenen Samenständen und ruhigen Winden
+- **Größe und Nische:** 1,05–1,45 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei schmalwurzelige breite Flügel tragen auf der Vorderkante matte orangefarbene Federn, die zwischen breiten schieferblauen Schwungfedern tief eingeschnitten sind. Die Heckfedern formen einen gespreizten asymmetrischen Fächer. Die kurze helle Pickklemme sitzt unter zwei runden braunen Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Zieht harte Samen aus hohen Pflanzenständen und verbreitet sie zwischen Flutstufen. Nistet nicht unter der saisonalen Hochwassermarke.
+- [Einzelbild: Terrassen-Spiegelfeder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA44_terrassen_spiegelfeder.webp)
+
+## KHL-FA45 · Deyra-Rippenfilter
+
+- **Gruppe:** untergetauchter Filtrierer; Weichtier-Analog
+- **Lebensraum:** Meer; lichtarme tiefe Flachlandrinnen an der Deyra-geprägten Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Gruppenweise auf Felskanten mit regelmäßiger Strömung
+- **Größe und Nische:** 45–68 cm breit
+- **Körperbau und Fortbewegung:** Ein dunkelvioletter, am Rand geschlossener Doppelbalken-Körper haftet mit zwei fleischigen grauen Füßen an einer Steinkante. Zwischen den fast waagerechten Körperhälften liegen sechs helle fleischige Filterrippen und zwei kleine orange Tasthöcker.
+- **Nahrung, ökologische Rolle und Grenze:** Filtert planktonreiche Strömung; bei starkem Eintrag feiner Sedimente schließt das Tier die Filterspalte.
+- [Einzelbild: Deyra-Rippenfilter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA45_deyra_rippenfilter.webp)
+
+## KHL-FA46 · Basaltstufen-Sprungschale
+
+- **Gruppe:** insektenähnlicher Kleinräuber
+- **Lebensraum:** Boden; feuchte obere Stufenfugen mit lockeren Laubresten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** An warmen Stufenrändern einzeln regelmäßig
+- **Größe und Nische:** 13–20 cm lang
+- **Körperbau und Fortbewegung:** Ein glänzend rostgrüner Leib schließt hinten mit drei überlappenden halbkreisförmigen Schalen. Zwei breite dunkle Sprungbeine falten seitlich unter den Hinterkörper, vier kürzere vordere Beine halten Stand. Unter zwei dunklen Stirnaugen sitzen schmale, ganz vorn auseinanderliegende Fangzangen.
+- **Nahrung, ökologische Rolle und Grenze:** Springt nur zum Wechsel zwischen Felsstufen. Die Beute wird zu Fuß zwischen feuchten Blättern gesucht.
+- [Einzelbild: Basaltstufen-Sprungschale](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA46_basaltstufen_sprungschale.webp)
+
+
+## KHL-FA47 · Terrassen-Halsbandwalter
+
+- **Gruppe:** sechsbeiniges weidetierähnliches Großtier
+- **Lebensraum:** Grasland, Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** saisonal größere Herden an flachen Überschwemmungswegen
+- **Größe und Nische:** 5–7 m Körperlänge und 2,0–2,7 m Schulterhöhe
+- **Körperbau und Fortbewegung:** Sechs breite Lastbeine tragen einen ausladenden Rumpf. Auf dem Hals liegen zwei rostrote gerippte Hautfelder. Der Kopf trägt seitliche Augen und eine stumpfe Kehrlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Senkt den Kopf und schiebt weiche Uferblätter zusammen, ohne den Boden tief aufzuwühlen. Wandert nach hohem Wasser auf natürlichen Terrassenrändern; feine Trittlöcher halten kurz Wasser.
+- [Einzelbild: Terrassen-Halsbandwalter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA47_terrassen_halsbandwalter.webp)
+
+## KHL-FA48 · Frostrand-Breitsohlenflaum
+
+- **Gruppe:** kleiner felltragender Felshüpfer
+- **Lebensraum:** Polargebiet, Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** kleine Gruppen an geschützten Felsrücken
+- **Größe und Nische:** 29–43 cm Rumpf, 10–17 cm kurzer flacher Tastschwanz
+- **Körperbau und Fortbewegung:** Dichtes dunkles Winterfell bis an vier breite Sohlen. Seitlich sitzen zwei rötliche Falten, die beim kurzen Sprung anströmen. Das flache Gesicht trägt zwei dunkle Augen und blaue Polster; der kurze Schwanz dient als Tastkante.
+- **Nahrung, ökologische Rolle und Grenze:** Setzt bei kurzen Sprüngen zwischen Felsstufen die seitlichen Falten als Bremse ein. Frostharte Pflanzenteile werden in geschützten Taschen gesammelt.
+- [Einzelbild: Frostrand-Breitsohlenflaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA48_frostrand_breitsohlenflaum.webp)
+
+## KHL-FA49 · Orim-Riemenflügelstecher
+
+- **Gruppe:** küstenlebendes Vogelanalog
+- **Lebensraum:** Luft, Küste, Meer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** wenige kleine Brutkolonien an zerfurchten Küstenbuchten
+- **Größe und Nische:** 1,3–1,8 m Spannweite, 65–82 cm Rumpflänge
+- **Körperbau und Fortbewegung:** Schmale olivschwarze Flügel besitzen am hinteren Drittel breite, gelenkig fächernde hellgrüne Federn. Dunkles Dreiecksprofil mit weißem Augenwinkel. Der untere Schnabelteil klappt seitwärts auf, damit die kurze obere Spitze kleine Beute hält.
+- **Nahrung, ökologische Rolle und Grenze:** Fliegt knapp über örtlichen Wasserwirbeln. Beim Beutefang bremst er mit spreizbaren Schwanzfedern, statt tief einzutauchen; ruhigere Buchten sind Brutplätze.
+- [Einzelbild: Orim-Riemenflügelstecher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA49_orim_riemenfluegelstecher.webp)
+
+## KHL-FA50 · Trockenbecken-Schaufelkeil
+
+- **Gruppe:** kleines sechsbeiniges grabendes Raubtier
+- **Lebensraum:** Boden, Höhle, Grasland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** vereinzelt in trockenen, schattigen Rinnen
+- **Größe und Nische:** 60–93 cm Körperlänge, schmale Rinnen und verlassene Baue
+- **Körperbau und Fortbewegung:** Sechs abgewinkelte Beine schieben einen gedrungenen Körper. Ockerfarbene eng anliegende Schuppen wechseln seitlich zu grauen Platten. Eine kurze paarige Schaufellippe und seitlich erhöhte Augen liegen am flachen Keilkopf.
+- **Nahrung, ökologische Rolle und Grenze:** Treibt kleine Beute in sandige Seitengänge und schiebt lose Kiesel mit Lippen und vorderen Gliedmaßen beiseite. Tiefe feuchte Einschnitte halten den Trockenlandjäger selten.
+- [Einzelbild: Trockenbecken-Schaufelkeil](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA50_trockenbecken_schaufelkeil.webp)
+
+## KHL-FA51 · Deyra-Kreuzsaumlotse
+
+- **Gruppe:** weichtierähnlicher benthischer Filtrierer
+- **Lebensraum:** Meer, Küste, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** nur an wenigen intakten Übergängen zwischen Sand und Schlick
+- **Größe und Nische:** 65–100 cm Querspannweite im flachen Randmeer
+- **Körperbau und Fortbewegung:** Vier fleischige am Zentrum verwachsene Arme bilden ein ungleiches Kreuz. Auf zwei gegenüberliegenden Armen sitzen grünliche ledrige Randfalten, auf dem dritten eine feine schwarze Siebleiste. Kleingliedrige Füßchen im Zentrum halten den Körper an Ort und Stelle.
+- **Nahrung, ökologische Rolle und Grenze:** Dreht den asymmetrischen Fächer nach dem Gezeitenwechsel in die Strömung und filtert kleine Flocken. Bei sehr starkem Schluffeintrag rollt er die empfindliche Siebleiste ein.
+- [Einzelbild: Deyra-Kreuzsaumlotse](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA51_deyra_kreuzsaumlotse.webp)
+
+
+## KHL-FA52 · Terrassen-Schlickkragenfänger
+
+- **Gruppe:** Amphibienähnliche Großjäger
+- **Lebensraum:** Süßwasser, Grasland
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an großen Deltastufen mit tragfähigem Grund
+- **Größe und Nische:** 5,0–6,4 m Körperlänge, kräftige Schlickterrassen oberhalb tiefer Rinnen
+- **Körperbau und Fortbewegung:** Großer dunkler bauchhoher Körper mit vier breiten dreigelenkigen Beinen. Kopf sitzt tief unter einer fast waagerechten ölgrünen Schulterkappe. Zwei weiße seitliche Linsen und ein kleineres Frontauge, zweigeteilte halbkreisförmige breite Fangkante. Kurzes dickes Endband als Ruder.
+- **Nahrung, ökologische Rolle und Grenze:** Räumt lockeren Schlick mit der Fangkante auf, wenn Beutetiere knapp unter dem Rand sitzen. Bricht tiefer lockerer Boden weg, sucht das schwere Tier die höhere Bank.
+- [Einzelbild: Terrassen-Schlickkragenfänger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA52_schlickkragenfaenger.webp)
+
+## KHL-FA53 · Nebelwald-Saumkissengreifer
+
+- **Gruppe:** Säugetierähnliche Rindenweider
+- **Lebensraum:** Wald
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in zusammenhängenden Nebelwaldkronen
+- **Größe und Nische:** 28–44 cm, dicke Zweige oberhalb des häufigen Nebelbands
+- **Körperbau und Fortbewegung:** Kupferbrauner Plüschkörper mit länglicher flacher Rückenplatte in hellem Grau. Vier Greiffüße klammern sich außen um Zweige, dunkle Augen sitzen dicht nebeneinander über einer waagerechten Schabplatte mit grünem Rand. Zwei seitliche Flechtsäume hängen am Hals, keine Ohrmuscheln.
+- **Nahrung, ökologische Rolle und Grenze:** Erreicht im Nebelwald die feuchten Unterseiten von Zweigen und löst Algenbeläge. Starke Kronenverluste zerschneiden die Wege.
+- [Einzelbild: Nebelwald-Saumkissengreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA53_saumkissengreifer.webp)
+
+## KHL-FA54 · Orim-Flutsaum-Dachgleiter
+
+- **Gruppe:** Vogelähnliche Küstenflieger
+- **Lebensraum:** Luft, Küste
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt über unverbauten Flutkanten
+- **Größe und Nische:** 1,4–1,95 m Flügelspannweite, seewärts gelegene Fluttaschen
+- **Körperbau und Fortbewegung:** Breiter waagerechter Leib in grauem Gefieder, stark rückwärts gewinkelte mattkupferne Flügel mit je einem langen grauen Gelenkstreifen. Zwei freie dunkle Krallenfüße, helles rundes Ohrfeld an der Schläfe und ein schwarzer flacher Zweiplattenschnabel.
+- **Nahrung, ökologische Rolle und Grenze:** Bricht aus dem Aufwind dicht über die Wasserfläche hinunter, um kleine treibende Tiere zu sammeln. Rastet an Fluträndern, die nicht künstlich versteilt sind.
+- [Einzelbild: Orim-Flutsaum-Dachgleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA54_flutsaum_dachgleiter.webp)
+
+## KHL-FA55 · Deyra-Keilriemen-Weider
+
+- **Gruppe:** Fischähnliche Gezeitenweider
+- **Lebensraum:** Küste, Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in unbelasteten Gezeitenarmen
+- **Größe und Nische:** 0,7–1,1 m, flache strömende Brackwasserbänke
+- **Körperbau und Fortbewegung:** Ein schräger silbriger Keilkopf mit vorne liegender halbkreisförmiger dunkler Weideplatte und zwei grünen Augen. Hinter dem rotbraunen gedrungenen Rumpf steht ein einziger flacher seitlich auslaufender Riemenschwanz, Vorderflossen sind kurz und abgerundet.
+- **Nahrung, ökologische Rolle und Grenze:** Setzt nur die Weideplatte auf, nicht den übrigen Kopf. Weicht bei starken Trübungsphasen in Nebenbecken mit geringerer Strömung aus.
+- [Einzelbild: Deyra-Keilriemen-Weider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA55_keilriemen_weider.webp)
+
+## KHL-FA56 · Delta-Schlickzange
+
+- **Gruppe:** Krebstierähnliche Schlickräumer
+- **Lebensraum:** Küste, Süßwasser, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** wenige Funde an regelmäßig umgelagerten Rinnen
+- **Größe und Nische:** 8–18 cm, oberes Ufer der flachen Sedimentrinnen
+- **Körperbau und Fortbewegung:** Sechs durchscheinend goldene Winkelbeine stehen über einem breiten matten Moosgrünrumpf. Vorn bilden zwei kurze kammförmige Mundglieder eine seitlich schließende Zange; zwei weinrote Augen auf niedrigen Stielen sitzen dahinter.
+- **Nahrung, ökologische Rolle und Grenze:** Sortiert abgestorbene Pflanzenreste aus grobem Schlick. Rinnen mit dauerndem Durchfluss sind zu instabil für seinen Sitzplatz.
+- [Einzelbild: Delta-Schlickzange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA56_schlickzange.webp)
+
+
+## KHL-FA57 · Terrassen-Blockwangenjäger
+
+- **Gruppe:** Reptilien-Analoga; Raubtier
+- **Lebensraum:** Grasland, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger auf breiten natürlichen Sedimentterrassen
+- **Größe und Nische:** 3,2–4,2 m; harte Lehmrippen einer regelmäßig verlagerten Flussaue
+- **Körperbau und Fortbewegung:** Zwei hohe, stark geknickte Hinterläufe und zwei tiefer stehende Vorderläufe tragen einen längs gefalteten, dunkelrotbraunen Rumpf. Der lange segmentierte Schwanz gleicht die tiefe Kopfhaltung aus; zwei blassgraue Wangenplatten rahmen das spitze Kinn.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt größere Kleintiere an Bodenrissen. Bei weichem Überflutungsschlick weicht die Art auf höher gelegene Terrassen aus.
+- [Einzelbild: Terrassen-Blockwangenjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA57_blockwangenjaeger.webp)
+
+## KHL-FA58 · Nebelwald-Samtstakser
+
+- **Gruppe:** Säugetier-Analoga; Kleinweider
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig zwischen niedrigen Zweigen und lockerem Laub
+- **Größe und Nische:** 24–34 cm; niedrige Äste im feuchten Nebelwald
+- **Körperbau und Fortbewegung:** Kleiner graugrüner, kurzfellig behaarter Körper mit hellem Stirnfleck und abwärts gedrehten Ohren. Vier auffallend hohe dünne Beine versteifen sich unter Gewicht; der kurze Schwanz endet in einer weißen Quaste.
+- **Nahrung, ökologische Rolle und Grenze:** Stelzt mit dünnen Füßen durch niedriges Strauchwerk und sammelt junge Blattspitzen. Klettert nicht auf senkrechte Borke.
+- [Einzelbild: Nebelwald-Samtstakser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA58_samtstakser.webp)
+
+## KHL-FA59 · Orim-Kieselwinkelvogel
+
+- **Gruppe:** Vogel-Analoga
+- **Lebensraum:** Küste, Luft, Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig über freiliegenden Sandbänken
+- **Größe und Nische:** 1,4–1,8 m Spannweite; freie Wattbänke und flache Gezeitenarme
+- **Körperbau und Fortbewegung:** Ein dunkler flacher Kopf mit blassem Halbkegelschnabel liegt weit vor dem Rumpf. Die breiten goldbraunen Flügel haben eine eckige dunkelgraue Außenkante; zwei kurze langzehige Beine bleiben zurückgestreckt.
+- **Nahrung, ökologische Rolle und Grenze:** Liest Beute von flachen Bänken, solange sie trockenfallen. Kehrt bei starken Wellen auf höher gelegene Ruheplätze zurück.
+- [Einzelbild: Orim-Kieselwinkelvogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA59_kieselwinkelvogel.webp)
+
+## KHL-FA60 · Deyra-Muldenspan
+
+- **Gruppe:** Fisch-Analoga
+- **Lebensraum:** Küste, Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in ruhigen Randsenken der Gezeitenarme
+- **Größe und Nische:** 52–73 cm; flaches brackiges Wasser über Sand
+- **Körperbau und Fortbewegung:** Schlanker und seitlich flacher silbergrüner Fisch mit zwei deutlich erhöhten, dunkelrot gepunkteten kurzen Rückenfeldern. Breite vordere Unterlippe und hohe kurze Schwanzflosse.
+- **Nahrung, ökologische Rolle und Grenze:** Nimmt kleine, durch Pegelwechsel freigespülte Nahrung vom Rinnenboden auf. In schnellsten Rinnen kann er nicht am Grund fressen.
+- [Einzelbild: Deyra-Muldenspan](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA60_muldenspan.webp)
+
+## KHL-FA61 · Deltalehm-Punktbuckler
+
+- **Gruppe:** Insekten-Analoga
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Vereinzelt auf jungen Uferwällen nach Rückgang des Wassers
+- **Größe und Nische:** 9–17 cm; nur kurz trockene Flächen neben Süßwasserrinnen
+- **Körperbau und Fortbewegung:** Sechs hellbraune Hakenbeine tragen einen langen flachen dunklen Rumpf. Jeder der drei Rückenabschnitte hat einen mittigen blauen Fleck; zwei seitliche Augen liegen am glatten abgerundeten Frontschild.
+- **Nahrung, ökologische Rolle und Grenze:** Sucht aufgeweichte abgestorbene Blätter an der Feuchtgrenze. Wird bei Hochwasser verdriftet und kann dort nicht dauerhaft weiterfressen.
+- [Einzelbild: Deltalehm-Punktbuckler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/khaluun/Fauna/KHL-FA61_punktbuckler.webp)

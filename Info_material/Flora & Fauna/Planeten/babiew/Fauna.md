@@ -265,3 +265,339 @@ Schwadenwechsler
 - **Körperbau und Fortbewegung:** Ein breiter, waagerecht liegender, zweilappiger dunkler Leib trägt am äußeren Ende eines Lappens eine seitlich herausragende raue Brutleiste mit wenigen eingelassenen hellen Kapseln. Zwei kurze Muskelpaddel sitzen unter der Brutleiste. Das Gesicht liegt schräg unter dem gegenüberliegenden Lappen: ein dunkles Auge und eine kleine doppelflügelige Fresslippe.
 - **Nahrung, ökologische Rolle und Grenze:** Die Brutplatte schützt wenige eingelassene Kapseln vor kräftigem Luftstrom; Paddel gleichen langsame seitliche Drift aus. Starke Scherung gefährdet die Brut.
 - [Einzelbild: Lichtschacht-Brutschild](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA32_lichtschacht_brutschild.webp)
+
+
+## BAB-FA33 · Schichtstrom-Doppelsieber
+
+- **Gruppe:** Große lufthaltende Schwebefiltrierer
+- **Lebensraum:** Luft, großräumige nährstoffreiche Mischzonen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Selten, aber regelmäßig an wenigen beständigen tröpfchenreichen Driftbahnen.
+- **Größe und Nische:** Ein 3,5–6 m langer Schwebefiltrierer nutzt Aufwind und großvolumige gasreiche Körperkammern.
+- **Körperbau und Fortbewegung:** Der waagerechte blassgraue Doppelkörper besteht aus zwei hintereinander liegenden Schwebebäuchen mit beweglicher Taille. Zwei breite dunkelorange Filterpolster stehen parallel aus seiner Unterseite hervor. Am vorderen Pol liegen zwei kleine schwarze Queraugen; ein kurzer Fächer am Heck dämpft Drehungen.
+- **Nahrung, ökologische Rolle und Grenze:** Entzieht dem Mischstrom Schweborganismen und gibt schwere Partikel in tiefere Schichten ab. Heftige Querwinde meidet er.
+- [Einzelbild: Schichtstrom-Doppelsieber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA33_schichtstrom_doppelsieber.webp)
+
+## BAB-FA34 · Scherstrom-Wangenfänger
+
+- **Gruppe:** Aktiv fliegende Wolkenräuber
+- **Lebensraum:** Luft, Schergrenzen benachbarter mittlerer Gasströmungen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an erschlossenen Scherstrecken mit stabiler Beutedrift.
+- **Größe und Nische:** Ein 1,4–2,6 m langer Räuber fängt Tropferntler und jüngere Nebelhebel in kurzen Sprints um Wirbelkanten.
+- **Körperbau und Fortbewegung:** Auffällig hoher, schmaler und stumpfer Vorderleib mit zwei versetzten Drucklinsen. Den vertikalen Fangschlitz begleiten zwei kurze, nach innen klappende korallenrote Wangenpolster. Hinten schlägt ein Paar niedrig sitzender, langer zäher Flossen mit sichtbarem Ansatz, während eine dritte kleine Steuerzunge über dem Leib kippt.
+- **Nahrung, ökologische Rolle und Grenze:** Wendet über die zwei tiefen Flossen und fängt Beute mit den gegenüberliegenden Wangenpolstern. Er folgt ihr nicht in die stärksten Fallströme.
+- [Einzelbild: Scherstrom-Wangenfänger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA34_scherstrom_wangenfaenger.webp)
+
+## BAB-FA35 · Nebelbruch-Fächerruderer
+
+- **Gruppe:** Vogelartige Aktivflieger der Wolkensäume
+- **Lebensraum:** Luft, ruhigere Seitenarme der mittleren Wolkenschichten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** An ruhigen Nebenströmen regelmäßig; meidet Sturmkerne.
+- **Größe und Nische:** Ein Flieger mit 1–1,8 m Spannweite kann zwischen kurzen Aufwinden mit aktivem Flügelschlag Strecke gewinnen.
+- **Körperbau und Fortbewegung:** Kompakte weinrote Brust mit blaugrüner Sensormaske und zwei cremefarbenen Augenleisten über einer kurzen flachen Sauglippe. Zwei breite gegenüberliegende Schwingen bestehen aus je einer großen elastischen Tragfläche und einer Reihe hoher stumpfer Außenlamellen. Ein dünner waagerechter Balken am Heck dreht sich beim Bremsen.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt kleine Driftorganismen und reguliert Richtung mit dem Heckbalken unabhängig vom Flügelschlag.
+- [Einzelbild: Nebelbruch-Fächerruderer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA35_nebelbruch_faecherruderer.webp)
+
+## BAB-FA36 · Faserast-Sattelgreifer
+
+- **Gruppe:** Faserkletternde Klemmentiere
+- **Lebensraum:** Luft, dichte lebende Fasergerüste unter ruhigen Wolkenrändern
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig an kräftigen Knoten lebender Gerüste.
+- **Größe und Nische:** Kleintier, das freitragende Hauptfasern entlangklettert, statt in freien Sturmraum abzudriften.
+- **Körperbau und Fortbewegung:** Ein ziegelroter Längsrumpf liegt schräg auf einer einzelnen dicken Faser. Sechs kleine eng angewinkelte Beine greifen in Folge mit stumpfen Doppelklemmen um dieselbe Faser. Ein kurzes elfenbeinfarbenes Stirnsegel schützt zwei blaue Augen; seitlich reicht ein einziger runder Nahrungsstutzen über den Rand.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt Pilz- und Biofilmreste von Faserknoten. Bei Wind setzt es nur zwei Beine gleichzeitig um.
+- [Einzelbild: Faserast-Sattelgreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA36_faserast_sattelgreifer.webp)
+
+## BAB-FA37 · Dunkeldrift-Laternentaucher
+
+- **Gruppe:** Biolumineszente Luftschweber
+- **Lebensraum:** Luft, dunkle Trennschichten unter dichten Tröpfchenfeldern
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Sichtungen nur in einzelnen ruhigen, dunklen Schichten; Häufigkeit darüber hinaus offen.
+- **Größe und Nische:** Lebt in dunkleren, gleichmäßig strömenden Zwischenlagen und orientiert sich über Druckänderungen.
+- **Körperbau und Fortbewegung:** Zwei ungleiche rundliche Gewebekammern hängen schräg unter einem waagerechten Körpersteg. Nur in der schwereren vorderen Kammer sitzt ein einzelnes bernsteinfarbenes Leuchtorgan. Am rückwärtigen Ende drückt ein breiter knickbarer Schwanzfächer Luft seitlich aus; an der Stirn sitzt ein kleines blaues Sensorgewebe über einer gelappten Sammellippe.
+- **Nahrung, ökologische Rolle und Grenze:** Nimmt kleinere Schwebfracht an der gelappten Vorderlippe auf. Das örtlich begrenzte Lichtorgan sendet in dunklen Schichten kurze Signale zur Partnerfindung.
+- [Einzelbild: Dunkeldrift-Laternentaucher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA37_dunkeldrift_laternentaucher.webp)
+
+
+## BAB-FA38 · Sturmrinnen-Querriegel
+
+- **Gruppe:** Große lufthaltende Wolkenräuber
+- **Lebensraum:** Luft, windabgewandte Rinnen an beständigen Sturmwirbeln
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt, am Übergang von Jagdrinne und ruhiger Drift.
+- **Größe und Nische:** 3,2–4,5 m Körperlänge; rinnenabhängig, nicht mitten in der stärksten Scherung.
+- **Körperbau und Fortbewegung:** Ein langer kalkgrauer Rumpf verbindet eine flache Auftriebskammer vorn mit einem gekerbten, breiten Steuerblatt hinten. Seitlich verdickte Fangbacken begrenzen den breiten, innen gerippten Schlund. Zwei ovale Druckaugen liegen seitlich.
+- **Nahrung, ökologische Rolle und Grenze:** Schneidet kleineren Schwimmern in ruhigen Gegenströmen den Weg ab. Eine winzige glatte, neutrale Messmarke am seitlichen Gewebe ist eine optionale Forschungsvariante.
+- [Einzelbild: Sturmrinnen-Querriegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA38_sturmrinnen_querriegel.webp)
+
+## BAB-FA39 · Windpuder-Blitzgreifer
+
+- **Gruppe:** Faserkletternde Lauerjäger
+- **Lebensraum:** Luft, feuchtes Lee alter Fasernetze
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig an strukturreichen Netzen mit driftender Kleinstfauna.
+- **Größe und Nische:** 18–26 cm Körperlänge; bleibt an tragender Faser festgeklammert.
+- **Körperbau und Fortbewegung:** Ein weicher blauer Tropfenkörper zeigt ein kleines helles Gesicht mit zwei bernsteinfarbenen Augen. Drei dunkle Haken halten die Faser. Zwei zusammengefaltete Rückenbänder springen seitlich vor und schließen kleine Beute über dem Kopf ein.
+- **Nahrung, ökologische Rolle und Grenze:** Das erste Aufrichten der Rückenbänder verrät den Fangreflex; in Ruhe liegen sie verdeckt zwischen feinen Tastfasern, kein Säugetierfell.
+- [Einzelbild: Windpuder-Blitzgreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA39_windpuder_blitzgreifer.webp)
+
+## BAB-FA40 · Nebelbruch-Fallkiel
+
+- **Gruppe:** Aktiv fliegende Wolkenjäger
+- **Lebensraum:** Luft, obere ruhige Säume über der feuchten Drift
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an windruhigen Fenstern über stabiler Kleintierdrift.
+- **Größe und Nische:** 1,9–2,6 m Spannweite; nutzt aktive Flügelschläge und kurze Sturzflüge.
+- **Körperbau und Fortbewegung:** Ein schlanker dunkler Vorderleib mit einer hellen V-förmigen Stirn trägt zwei nach hinten geknickte, dünne Tragflügel. Unter dem kurzen Kopf sitzen zwei stumpfe Fangklemmen. Ein runder Heckring dient als Bremssaum.
+- **Nahrung, ökologische Rolle und Grenze:** Stürzt durch dünne Wolkenfenster und fängt Beute mit den Klemmen. Das Ausstellen des Hecksaums kündigt die Wende an.
+- [Einzelbild: Nebelbruch-Fallkiel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA40_nebelbruch_fallkiel.webp)
+
+## BAB-FA41 · Dunstkiesel-Randweider
+
+- **Gruppe:** Weidende Luftschweber
+- **Lebensraum:** Luft, feuchte schwebende Gewebematten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an unversehrten Matten im Dunstsaum.
+- **Größe und Nische:** 28–46 cm Körperlänge, besitzt einen schaumreichen Rücken.
+- **Körperbau und Fortbewegung:** Ein rundlicher helllila Leib ruht quer auf einer groben Faser. Zwei breite weiche Klemmlappen greifen neben einem seitlichen raspelnden Rinnenmaul; der Rücken bleibt blass und porig.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet Aufwuchs ab, ohne die tragende Faser zu zerbeißen.
+- [Einzelbild: Dunstkiesel-Randweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA41_dunstkiesel_randweider.webp)
+
+## BAB-FA42 · Dämmerlot mit Schubsaum
+
+- **Gruppe:** Lufthaltende Dämmerungsfiltrierer
+- **Lebensraum:** Luft, lichtschwächere stabile Rückstromschichten
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nachweis vor allem in ruhigen Rückstromfenstern; Verbreitung unbekannt.
+- **Größe und Nische:** 62–88 cm Körperlänge; eine flache Auftriebskammer hält den Körper senkrecht.
+- **Körperbau und Fortbewegung:** Eine schmale flache Silhouette trägt auf der Vorderseite eine verschließbare violette Schlundrinne, im geschlossenen Zustand nur als Naht sichtbar. Ein seitlich auslenkbarer Längssaum drückt Gas aus der Umgebung nach hinten. Ein winziges orangefarbenes Leuchtgewebe liegt hinter einer matten Deckhaut.
+- **Nahrung, ökologische Rolle und Grenze:** Siebt Partikel aus dem gemächlichen Rückstrom; kein körperloses Leuchtwesen.
+- [Einzelbild: Dämmerlot mit Schubsaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA42_daemmerlot_mit_schubsaum.webp)
+
+
+## BAB-FA43 · Scherensturz-Kreuzgreifer
+
+- **Gruppe:** Fliegender Großräuber
+- **Lebensraum:** Luft · dicht bewölkte und seitlich windberuhigte Scherkorridore
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Selten, an besetzten Querungen akute Gefahr
+- **Größe und Nische:** 3,2–4,7 m lang. Holt nach einem kontrollierten Sinkflug größere Schweber ein; nach kurzem Fangaufwand muss er wieder Auftrieb aufbauen.
+- **Körperbau und Fortbewegung:** Hochkantazurfarbener Brustkeil, hintereinander zwei verschieden große Paare ockerbrauner aktiver Ruderlappen mit breiten Ansätzen. Zwei lange, deutlich gegliederte Fangarme kreuzen sich unterhalb des Kopfs; der kleine Schlitzmund dahinter besitzt zwei stumpfe Zerkleinerungsleisten. Vier messingfarbene Seitenaugen in zwei Höhen.
+- **Nahrung, ökologische Rolle und Grenze:** Ein vertikaler Keilschatten mit ruckartig einfaltenden Lappen kündigt den Jagdstoß an.
+- [Einzelbild: Scherensturz-Kreuzgreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA43_scherensturz_kreuzgreifer.webp)
+
+## BAB-FA44 · Florpolster-Dreiklappe
+
+- **Gruppe:** Faserbewohnender Kleintierjäger
+- **Lebensraum:** Luft · geschützte Unterseiten feuchter Fasergerüste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich, bevorzugt in verdichteten Leetaschen
+- **Größe und Nische:** 15–22 cm breit. Sitzt auf freitragenden Fasergeflechten und schnappt mit drei ausklappenden Mundsegmenten nach Kleinstfliegern, ohne seine Stellung zu verlassen.
+- **Körperbau und Fortbewegung:** Drei breite rosa Tastflorlappen sitzen auf drei eigenständig greifenden cremefarbenen Füßen. Die äußeren Lappen tragen jeweils ein weit außen liegendes schwarzes Auge und drei indigoblaue Tastblätter; in der Mitte schließt eine dreiteilige violette Klappe das Fangmaul.
+- **Nahrung, ökologische Rolle und Grenze:** Die Tastblätter spreizen sich vor dem kurzen Fangschnappen. Von Weitem wirkt die Ruheform weich und harmlos.
+- [Einzelbild: Florpolster-Dreiklappe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA44_florpolster_dreiklappe.webp)
+
+## BAB-FA45 · Höhensaum-Bogenläufer
+
+- **Gruppe:** Vogelähnlicher Luftwanderer
+- **Lebensraum:** Luft · kühle Trockenschichten über feuchten Aufwinden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regional häufig, als Einzeltiere an Schichtoberkanten
+- **Größe und Nische:** 1,5–2,1 m Spannweite; schlägt in dünneren Luftschichten kräftig, gleitet beim Absinken und pickt kleinere Tröpfchentiere aus dem Nebelsaum.
+- **Körperbau und Fortbewegung:** Schmale kohlschwarze Körperachse mit zwei großen geschwungenen karmesinroten Schwingen aus dicht aneinanderliegenden breiten elastischen Federleisten; zwei kleiner angesetzte hintere Beckenflossen steuern, ein einzelner kurzer weißer Schnabel hat drei sichtbare Endlappen.
+- **Nahrung, ökologische Rolle und Grenze:** Weiter Flügelbogen und auslenkbare Beckenflossen geben eine klare Vorlage zum Modellieren.
+- [Einzelbild: Höhensaum-Bogenläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA45_hoehensaum_bogenlaeufer.webp)
+
+## BAB-FA46 · Tiefendunst-Siebschiene
+
+- **Gruppe:** Kiemenähnlicher Schwebefiltrierer
+- **Lebensraum:** Luft · dichte, langsam aufsteigende und feuchte Tiefenschichten
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt, Einzelbegegnungen bei ruhigem Aufstieg aus dichten Schichten
+- **Größe und Nische:** 72–95 cm; zieht Tröpfchen über passive Siebfelder; kleine Querflossen halten die Stellung.
+- **Körperbau und Fortbewegung:** Ein länglicher senkrechter Aubergine-Leib sitzt hinter drei quer verlaufenden flachen, horizontalen cremefarbenen Filterleisten. Die Leisten spreizen sich nach außen zu beiden Seiten, sind einseitig geriffelt und nicht zu einem Ring geschlossen. Ein bernsteinfarbenes Sensorfeld sitzt ganz unten.
+- **Nahrung, ökologische Rolle und Grenze:** Die gestuften Siebleisten sind als Silhouette aus mehreren Richtungen ablesbar.
+- [Einzelbild: Tiefendunst-Siebschiene](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA46_tiefendunst_siebschiene.webp)
+
+## BAB-FA47 · Wolkengerüst-Sohlenwippe
+
+- **Gruppe:** Faserbewohnender Detritusweider
+- **Lebensraum:** Luft · untere schwach bewegte Verzweigungen dichter Schwebegerüste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal häufig an alten Faserverzweigungen
+- **Größe und Nische:** 28–43 cm; setzt zwei vordere und zwei hintere breitflächige Greifsohlen versetzt auf und löst organische Krusten von den Fasern.
+- **Körperbau und Fortbewegung:** Gedrungene ovale lindgrüne Rückenplatte in zwei seitlich getrennten Hälften mit rauen dunklen Kanten; vier klar gelenkige cremefarbene Beinhebel enden in schwarzen gummiartigen Bogenfüßen (zwei greifen einen Ast, zwei den daneben). Breite unterständige blaurote Bürstenlippe; zwei türkisfarbene Fühlknöpfe.
+- **Nahrung, ökologische Rolle und Grenze:** Schreitstellung an zwei benachbarten Fasern statt schwebender Pose.
+- [Einzelbild: Wolkengerüst-Sohlenwippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA47_wolkengeruest_sohlenwippe.webp)
+
+
+## BAB-FA48 · Kammsturz-Faustsegler
+
+- **Gruppe:** Großer räuberischer Sturmgleiter
+- **Lebensraum:** Luft, Rand großer Aufwindkorridore
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Seltene Einzeltiere an großen umlaufenden Kämmen.
+- **Größe und Nische:** 3,7–5,0 m Spannweite | breite Aufwindkämme außerhalb der stärksten Scherung.
+- **Körperbau und Fortbewegung:** Zwei breite, nach vorn rechtwinklig geknickte Schwingen stehen an einem gedrungenen blaugrauen Leib. Hinten liegt ein Kolben aus zwei kurzen gegeneinander spreizbaren Steuerfedern. Unter dunklen Seitenaugen liegen zwei dicke, gepolsterte Fanglappen.
+- **Nahrung, ökologische Rolle und Grenze:** Setzt bei Beuteannäherung die Steuerfedern als Bremse ein. Die Fanglappen schließen sich von unten; braucht große Räume zum Wenden.
+- [Einzelbild: Kammsturz-Faustsegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA48_kammsturz_faustsegler.webp)
+
+## BAB-FA49 · Leefaser-Rotbartkletterer
+
+- **Gruppe:** Borstenpelziger Schwebeflorweider
+- **Lebensraum:** Luft, dicke schwebende Floramatten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig an älteren, tragfähigen Matten.
+- **Größe und Nische:** 20–31 cm Körperlänge | dicke Matten in feuchter Leelage.
+- **Körperbau und Fortbewegung:** Ein langer senkrecht abgeflachter grauer Leib mit vier seitlich greifenden Haftpfoten. Unter zwei hellen Seitenaugen sitzt ein langer rostfarbener Borstenbart. Ein schmaler Wimpelsaum stabilisiert kurze Hüpfer.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich an Mattenrändern und raspelt organische Fasern. Versteckt sich bei Sturm in dichtem Flor und ist ohne tragfähige Matten kein Dauerflieger.
+- [Einzelbild: Leefaser-Rotbartkletterer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA49_leefaser_rotbartkletterer.webp)
+
+## BAB-FA50 · Wolkenbruch-Silbertrommler
+
+- **Gruppe:** Vogelähnlicher Schwebesucher
+- **Lebensraum:** Luft, helle Ränder offener Windschneisen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig vor stabilen, hellen Aufwindfronten.
+- **Größe und Nische:** 1,1–1,6 m Spannweite | offene Ränder zwischen Windschneisen.
+- **Körperbau und Fortbewegung:** Schlanker tiefblauer Leib mit kurzem orangefarbenem stumpfem Löffelschnabel und einem einzigen Paar abgerundeter gebänderter Schwingen. Statt eines langen Schwanzes trägt er einen kurzen aufstellbaren hellen Randfächer.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt treibende Organismen im langsamen Quergleitflug. Der helle Randfächer klappt zur Richtungsänderung aus und erzeugt bei kurzen Flügelschlägen hörbare Luftstöße.
+- [Einzelbild: Wolkenbruch-Silbertrommler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA50_wolkenbruch_silbertrommler.webp)
+
+## BAB-FA51 · Nebelkante-Stiftkrabber
+
+- **Gruppe:** Krebstierähnlicher Mattenbewohner
+- **Lebensraum:** Luft, tragfähige Schwebeflorinseln
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten, vereinzelte Kolonien in sicheren Leewirbeln.
+- **Größe und Nische:** 9–16 cm Breite | Unterränder dichter Florafasern.
+- **Körperbau und Fortbewegung:** Zwei kantige graupinke Panzerhälften decken einen schlanken Korpus. Drei lange Beinpaare greifen gekrümmt nach oben in den Flor; zwei kurze Stiftfühler sitzen getrennt neben einem grünlichen Filterkamm.
+- **Nahrung, ökologische Rolle und Grenze:** Erntet Tröpfchen am unteren Ende der Matten und filtert Mikroorganismen. Kann zum nächstgelegenen Florstück schwingen, aber nicht eigenständig fliegen.
+- [Einzelbild: Nebelkante-Stiftkrabber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA51_nebelkante_stiftkrabber.webp)
+
+## BAB-FA52 · Tropfennaht-Falzrechen
+
+- **Gruppe:** Weichkörperiger Aerosolfilter
+- **Lebensraum:** Luft, feuchte Wolkenunterseiten
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Wenige Sichtungen; Bestand nicht eingeschätzt.
+- **Größe und Nische:** 30–46 cm Länge | Tropfenfahnen unter kompakten Wolkenlagen.
+- **Körperbau und Fortbewegung:** Ein sehr flacher, unregelmäßig rechteckiger cremefarbener Körper trägt seitlich nur eine große dunkelviolette Faltleiste. Die zwei kurzen, breiten Steuerlappen am Hinterende können unabhängig kippen.
+- **Nahrung, ökologische Rolle und Grenze:** Richtet den breiten Körper quer zur Tropfenfahne und sammelt Mikroorganismen mit der Faltleiste. Hält sich nur in schwachen aufwärts gerichteten Strömen.
+- [Einzelbild: Tropfennaht-Falzrechen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA52_tropfennaht_falzrechen.webp)
+
+
+## BAB-FA53 · Sturmkehle-Sechspunktjäger
+
+- **Gruppe:** Scherstrom-Großräuber
+- **Lebensraum:** Luft; eng begrenzte Scherkanten
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger bei beständigen Aufwindwechseln
+- **Größe und Nische:** 3,2–4,0 m Länge; 4,3–5,4 m breit mit geöffneten Tragflächen
+- **Körperbau und Fortbewegung:** Ein tiefer Rumpf hat sechs seitliche Sinnespunkte und zwei unabhängige Paare schmaler schaufelförmiger Flügel. Der senkrecht geteilte Rachen wird von zwei hellen Bürstenleisten eingefasst. Ein kurzer breiter Schwanzspatel stabilisiert den Körper.
+- **Nahrung, ökologische Rolle und Grenze:** Nutzt kurze Abwärtsstöße über häufig beflogenen Verbindungsbahnen. Abseits tragender Scherschichten erschöpft er schnell.
+- [Einzelbild: Sturmkehle-Sechspunktjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA53_sturmkehle_sechspunktjaeger.webp)
+
+## BAB-FA54 · Nebelpolster-Mohnpelz
+
+- **Gruppe:** Fasertragender Florweider
+- **Lebensraum:** Luft; auf dichtem Schwebeflor an feuchten Leeseiten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Gruppenweise auf langlebigen Kolonien
+- **Größe und Nische:** 16–24 cm Länge
+- **Körperbau und Fortbewegung:** Runder himbeerroter Flaumkörper mit flachem milchweißem Gesicht, zwei dunklen kommaförmigen Augen und einem schmalen darunterliegenden Schabsteg. Vier auffallend breite seitliche Haftfüße klammern sich zwischen dünne Tragfäden.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst ältere Tröpfchenbeläge und bleibt im Windschatten seines Trägers. Abseits eines geeigneten Florverbands kann er nur kurze Strecken fallen und gleiten.
+- [Einzelbild: Nebelpolster-Mohnpelz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA54_nebelpolster_mohnpelz.webp)
+
+## BAB-FA55 · Dunstgrat-Schleifensegler
+
+- **Gruppe:** Vogelähnlicher Hautsegler
+- **Lebensraum:** Luft; Übergänge an Dunstgraten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig als einzelnes gleitendes Tier
+- **Größe und Nische:** 1,1–1,6 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei helle, leicht perforierte Schleifenflügel mit sichtbaren inneren Stützbögen sitzen auf einem kurzen stahlblauen Rumpf. Unter den beiden Augen liegt eine breite gelbe Sammellippe. Der Schwanz ist kurz und geteilt.
+- **Nahrung, ökologische Rolle und Grenze:** Gleitet an Schichtgrenzen und sammelt an dieser Stelle aufgetriebene Kleinstfauna. Die großen Öffnungen verschlechtern den Geradeausflug in schwachem Wind.
+- [Einzelbild: Dunstgrat-Schleifensegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA55_dunstgrat_schleifensegler.webp)
+
+## BAB-FA56 · Tauleisten-Klippkrabbler
+
+- **Gruppe:** Krebstierähnlicher Florbodenbewohner
+- **Lebensraum:** Luft; stabile großflächige Schwebeflorträger
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an tröpfchenreichen Kolonierändern
+- **Größe und Nische:** 7–12 cm Rumpflänge
+- **Körperbau und Fortbewegung:** Zwei breite mintgrüne, hochkant stehende Rückenschilde überlappen sich. Sechs kurze bernsteinfarbene Greifbeine und zwei flache gedrehte Tastlöffel sitzen niedrig am Körper.
+- **Nahrung, ökologische Rolle und Grenze:** Klettert außen an den Strängen und löst Partikel von ihrem Saum. Ohne Verbindung der Träger kann die Art nicht selbstständig zwischen Wolkenbändern wechseln.
+- [Einzelbild: Tauleisten-Klippkrabbler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA56_tauleisten_klippkrabbler.webp)
+
+## BAB-FA57 · Tropfendrift-Seidenzunge
+
+- **Gruppe:** Dunstfiltrierer
+- **Lebensraum:** Luft; tieferes Dunstband nahe Rückströmungen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Punktuelle Begegnungen an langsamem Wolkenwechsel
+- **Größe und Nische:** 0,45–0,78 m Länge
+- **Körperbau und Fortbewegung:** Ein langes cremefarbenes Gewebetier mit flacher Schaufel am Kopf und einer seitlich ausrollbaren grünlich gefransten Filterzunge. Zwei kurze Rückensegel begrenzen das Rollen; der Schwanz verjüngt sich ohne weitere Flügel.
+- **Nahrung, ökologische Rolle und Grenze:** Siebt beim passiven Absinken Tröpfchen und driftet in langsam aufsteigende Nachbarbänder zurück. Fortbestehen über kräftigen Abwind ist nicht belegt.
+- [Einzelbild: Tropfendrift-Seidenzunge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA57_tropfendrift_seidenzunge.webp)
+
+
+## BAB-FA58 · Schergrat-Kielklaffer
+
+- **Gruppe:** Luftjagendes Schwebeorganismus-Analog
+- **Lebensraum:** Luft
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an Übergängen stabiler und turbulenter Strömungen
+- **Größe und Nische:** Jagt im Windschatten großer Wolkenwirbel.
+- **Körperbau und Fortbewegung:** 3,6–5,0 m; länglicher geschwungener grauer Doppelrumpf, zwei breite graublaue Steuersegel, dunkler trompetenförmiger Fangtrichter mit zwei hellen Seitenriegeln.
+- **Nahrung, ökologische Rolle und Grenze:** Nutzt einen kurzen Strömungswechsel, um größere Schwebetiere abzupassen. Der gespreizte Heckfächer kündigt den Jagdwechsel an.
+- [Einzelbild: Schergrat-Kielklaffer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA58_kielklaffer.webp)
+
+## BAB-FA59 · Nebeltaschen-Rüsselklöppel
+
+- **Gruppe:** Aerosolweichtier-Analog
+- **Lebensraum:** Luft
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** örtlich häufig in ruhigen feuchten Nebeltaschen
+- **Größe und Nische:** Sammelt Tröpfchen in langsamen feuchten Aufwinden.
+- **Körperbau und Fortbewegung:** 15–22 cm; grüner, hochgezogener Hakenschädel mit einer einzigen breiten, samtig blassen Lichtfläche an der Rückseite des Hakens. Ein kurzer weißlicher Rüssel endet in einem quer schließenden kleinen Doppellöffel.
+- **Nahrung, ökologische Rolle und Grenze:** Kippt sich leicht nach vorn, wenn die Löffelspitzen einzelne Tröpfchen zusammenführen; drei flache transparente Stabilisatoren halten ihn im Aufwind.
+- [Einzelbild: Nebeltaschen-Rüsselklöppel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA59_ruesselkloeppel.webp)
+
+## BAB-FA60 · Windsattel-Viersaumgleiter
+
+- **Gruppe:** Segelndes Lufttieranalog
+- **Lebensraum:** Luft
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten in stabilen schrägen Aufwinden
+- **Größe und Nische:** Wechselt zwischen ruhigen Luftschichten und schräg aufsteigenden Strömen.
+- **Körperbau und Fortbewegung:** 1,05–1,5 m Spannweite; kurzer mattgelber Körper, zwei überkreuz wirkende Paare aus flachen grauvioletten breiten Segeln mit cremefarbenen Enden.
+- **Nahrung, ökologische Rolle und Grenze:** Legt ein Segelpaar kurz an und korrigiert so die Lage, wenn sich der Aufwind dreht.
+- [Einzelbild: Windsattel-Viersaumgleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA60_viersaumgleiter.webp)
+
+## BAB-FA61 · Dunststeg-Faltenstapler
+
+- **Gruppe:** Schwebendes Reusenweichtier
+- **Lebensraum:** Luft
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig in manchen dicht stehenden Dunststegen
+- **Größe und Nische:** Driftet in mittleren, regelmäßig kondensierenden Wolkenbändern.
+- **Körperbau und Fortbewegung:** 28–46 cm; flacher braunrosafarbener Körper mit drei vertikal gestaffelten weißen Klappen und türkisfarbenen kurzen Sammelfransen am hinteren Rand.
+- **Nahrung, ökologische Rolle und Grenze:** Nimmt feinere Partikel mit den Fransen auf; die Klappen schließen bei abrupter Strömung.
+- [Einzelbild: Dunststeg-Faltenstapler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA61_faltenstapler.webp)
+
+## BAB-FA62 · Sporenwelle-Knickfuss
+
+- **Gruppe:** Schwebekolonien begehendes Gliederfüßeranalog
+- **Lebensraum:** Luft
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** wenige Beobachtungen an dichten treibenden Sporenpolstern
+- **Größe und Nische:** Stützt sich ausschließlich am Rand größerer lebender Schwebepolster ab.
+- **Körperbau und Fortbewegung:** 8–15 cm; tiefblauer flacher Körper mit drei kupferfarbenen Umlenkplatten und hellen, seitlich nach hinten abgeknickten Greifbeinen.
+- **Nahrung, ökologische Rolle und Grenze:** Lässt sich kurz mit der Wolke treiben, bevor seine Greifbeine den nächsten Kolonierand fassen.
+- [Einzelbild: Sporenwelle-Knickfuss](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/babiew/Fauna/BAB-FA62_knickfuss.webp)

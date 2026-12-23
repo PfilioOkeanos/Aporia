@@ -213,3 +213,339 @@
 - **Körperbau und Wuchs:** Eine einzige flach am Boden verankerte Blattrolle wächst zu einer aufgerichteten, auf einer Seite offenen Halbschale. Ein kleiner rotbrauner Samenstempel hängt von der inneren Schalenkante und schlägt bei Böen sanft an.
 - **Ökologische Rolle und Grenze:** Bei Wind fallen einzelne Samen in Steinlücken. In feuchtem Lehm quillt die Halbschale auf und verteilt kaum noch Samen.
 - [Einzelbild: Khavyr-Trommelkeim](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL27_khavyr_trommelkeim.webp)
+
+
+## VEY-FL28 · Mirael-Karmesinorgel
+
+- **Gruppe:** blütenähnliche Küstenpflanze
+- **Lebensraum:** Küste; luftige Tuffnischen oberhalb der Brandung der Mirael-Bögen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gruppenweise an stabilen, sprühfeuchten Felswänden
+- **Größe und Nische:** 0,6–1,15 m
+- **Körperbau und Wuchs:** Ein flacher türkisfarbener Stiel am Fels verzweigt sich in fünf verschieden hohe karmesinrote Blütenröhren mit gelben Halsrändern. Zwei flache seitliche Blätter leiten Spritzwasser zum Fuß.
+- **Ökologische Rolle und Grenze:** Röhren biegen sich bei starkem Wind abwärts. Zerfallende Tuffwände reduzieren die Zahl alter Wuchsplätze.
+- [Einzelbild: Mirael-Karmesinorgel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL28_mirael_karmesinorgel.webp)
+
+## VEY-FL29 · Khavyr-Porzellanfeige
+
+- **Gruppe:** fruchttragender Trockenwuchs
+- **Lebensraum:** Gebirge; warme windgeschützte Steinrippen der Khavyr-Hochländer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig an warmen Rippen
+- **Größe und Nische:** 0,6–1,6 m
+- **Körperbau und Wuchs:** Cremefarbene gefaltete Blätter beschatten drei eckige violette Früchte an einzelnen langen gelben Stielen. Eine reife Frucht klafft an einer diagonalen Naht auf und zeigt längliche rote Samen.
+- **Ökologische Rolle und Grenze:** Die Blattfalze schützen die Ansatzstellen vor Austrocknung. Tiere sammeln die abfallenden Samen nach trockenen Böen.
+- [Einzelbild: Khavyr-Porzellanfeige](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL29_khavyr_porzellanfeige.webp)
+
+## VEY-FL30 · Talar-Schnappsaum
+
+- **Gruppe:** wasserlebende fleischfressende Pflanze
+- **Lebensraum:** Küste; seichte Brackmulden der Talarküste mit langem Wasserwechsel
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten, in geschützten Brackmulden lokal dicht
+- **Größe und Nische:** 18–42 cm
+- **Körperbau und Wuchs:** Ein wurzelnder gelbgrüner Kranz trägt seitlich zwei breite lachsfarbene Fangblätter. Blaue Sinneshaare am Innenrand reagieren auf unmittelbaren Kontakt; das Fanggut bleibt zwischen den verzahnten Rändern.
+- **Ökologische Rolle und Grenze:** Ergänzt die Nährstoffaufnahme in mageren Mulden. Dauerhaft starker Wasseraustausch verhindert die Fangbewegung.
+- [Einzelbild: Talar-Schnappsaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL30_talar_schnappsaum.webp)
+
+## VEY-FL31 · Ihsarek-Tropfharzmoos
+
+- **Gruppe:** moosähnlicher Polsterwuchs
+- **Lebensraum:** Boden; oberflächennahe lichte Risse der Ihsarek-Spalten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Wiederkehrende Matten dicht an Sickerfugen
+- **Größe und Nische:** 2–6 cm hoch
+- **Körperbau und Wuchs:** Blauschwarze kriechende Sprosse tragen kleine goldbraune Schalenstiele an den Mattenrändern. Zwischen den Blattpolstern bleibt das Kontaktgeflecht am Stein sichtbar.
+- **Ökologische Rolle und Grenze:** Hält kurze Feuchteimpulse fest und wirft Keimkörnchen nur aus den Randbechern aus.
+- [Einzelbild: Ihsarek-Tropfharzmoos](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL31_ihsarek_tropfharzmoos.webp)
+
+## VEY-FL32 · Norrat-Glitzerschleier
+
+- **Gruppe:** mariner Algen-Analog
+- **Lebensraum:** Meer; lichtdurchflutete harte Schelfkanten am Norrat-Becken
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Verteilung unklar; auffällig in klarem Wasser
+- **Größe und Nische:** 0,5–1,2 m
+- **Körperbau und Wuchs:** Vom violetten Haftfuß gehen zwei eingerollte breite Blattbänder aus. Helle Rhomben in den dünnen Rändern spiegeln Tageslicht, ohne eigenes Licht zu erzeugen.
+- **Ökologische Rolle und Grenze:** Die eingerollten Bänder entlasten den Haftfuß in Seitenstrom. Trübes Wasser erschwert die Bestandserfassung.
+- [Einzelbild: Norrat-Glitzerschleier](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL32_norrat_glitzerschleier.webp)
+
+
+## VEY-FL33 · Taublenden-Windblüte
+
+- **Gruppe:** Blütenpflanze
+- **Lebensraum:** Gebirge; windgeschützte Ostseiten der Khavyr-Hochländer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Wiederkehrend in Spalten mit morgendlichem Tau
+- **Größe und Nische:** 40–65 cm hoch
+- **Körperbau und Wuchs:** Mehrere breite, gesprenkelte jadegrüne Blätter tragen an der Basis eine liegende blaugraue Wurzelachse. Eine seitlich gerichtete Blüte mit drei breiten himbeerroten Blütenblättern bildet einen flachen Schirm vor zwei freiliegenden gelben Pollenkissen.
+- **Ökologische Rolle und Grenze:** Die breiten Blütenblätter halten Tau von der inneren Pollenfläche ab; die Art verträgt kein regelmäßiges Salzwasser.
+- [Einzelbild: Taublenden-Windblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL33_taublenden_windbluete.webp)
+
+## VEY-FL34 · Schalenmark-Harzknospe
+
+- **Gruppe:** verholzende Blütenpflanze; vorgeschlagene Nutzpflanze
+- **Lebensraum:** Küste; hinter den Sprühzonen geschützter Buchten der Mirael-Bögen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Regional in geschützten Basaltmulden
+- **Größe und Nische:** 1,0–1,6 m hoch
+- **Körperbau und Wuchs:** Zwei einander zugeneigte Stämme tragen graue faserige Rinde und lockere, blaue Blattbänder mit hellen Rändern. Breite flache orangefarbene Früchte hängen einzeln an kurzen kräftigen Stielen an der Außenseite. Die geöffnete Frucht hat eine dunkle Markschicht und helle eingelegte Samen.
+- **Ökologische Rolle und Grenze:** Das elastische Fruchtmark wäre als organische Dämpfungslage für Echonoiden denkbar. Keine etablierte Kultivierung festgelegt.
+- [Einzelbild: Schalenmark-Harzknospe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL34_schalenmark_harzknospe.webp)
+
+## VEY-FL35 · Talar-Salzkissenbeere
+
+- **Gruppe:** fruchttragende Salzpflanze; vorgeschlagene Nutzpflanze
+- **Lebensraum:** Küste; obere Gezeitenlinie der Talarküste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an zeitweise überrieselten flachen Felsrändern
+- **Größe und Nische:** 16–30 cm hoch und bis 75 cm breit
+- **Körperbau und Wuchs:** Ein flaches Netzwerk dunkelroter Wurzelsprosse verbindet ein Dutzend kurzer grüner Doppelkissenblätter. Einzelne feine Bögen führen nach außen und tragen an ihren Enden jeweils eine aufgeplatzte oder geschlossene dreilappige hellblaue Beere.
+- **Ökologische Rolle und Grenze:** Salz wird über ältere Speicherblätter abgegeben. Das als salzige Würze interessante Fruchtgewebe ist ein Nutzungsvorschlag, keine kanonische Anbauform.
+- [Einzelbild: Talar-Salzkissenbeere](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL35_talar_salzkissenbeere.webp)
+
+## VEY-FL36 · Sivem-Uferdachfarn
+
+- **Gruppe:** farnähnlicher Süßwasser-Uferrandwuchs
+- **Lebensraum:** Süßwasser; Rand ruhiger Binnenseen auf windgeschützten Inselabschnitten
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Fleckig an unverbauten Binnenufern
+- **Größe und Nische:** 0,7–1,2 m hoch
+- **Körperbau und Wuchs:** Vom sichtbar im Uferkies haftenden Wurzelstock streben zwei gegeneinander geneigte Blattdächer aus breiten, eng zusammenhängenden grünsilbernen Feldern nach oben. Unter den dachförmigen Blättern fallen rostbraune Sporenreihen auf.
+- **Ökologische Rolle und Grenze:** Überdacht Jungtriebe in wechselndem Wasserstand, braucht aber dauerhaft Süßwasser und ist keine marine Art.
+- [Einzelbild: Sivem-Uferdachfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL36_sivem_uferdachfarn.webp)
+
+## VEY-FL37 · Norrat-Stockwerkrippe
+
+- **Gruppe:** mariner Algen-Analog
+- **Lebensraum:** Meer; lichtdurchflutete harte Schelfkanten am Rand des Norrat-Beckens
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Dichte unklar; in klaren Wochen an felsigen Schelfkanten zu sehen
+- **Größe und Nische:** 60–100 cm über dem Grund
+- **Körperbau und Wuchs:** Ein mattes blaugrünes Krustengeflecht verankert einen aufrecht gebogenen, fleischigen schwarzen Stamm. Vier gestaffelte waagerechte blassviolette Lamellen verzweigen sich von seiner Außenseite; an den Randkerben sitzen helle Keimperlen.
+- **Ökologische Rolle und Grenze:** Die getrennten Lamellen lassen Wasser zwischen den Ebenen passieren, während der Stamm an der Kante nachgibt. Kein Eigenlicht.
+- [Einzelbild: Norrat-Stockwerkrippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL37_norrat_stockwerkrippe.webp)
+
+
+## VEY-FL38 · Mirael-Karmesinlaterne
+
+- **Gruppe:** Blütenpflanze
+- **Lebensraum:** Küste; humusgefüllte Nischen über der Sprühzone der Mirael-Bögen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Truppweise an geschützten Basaltbänken
+- **Größe und Nische:** 36–55 cm hoch; bestäubt von kleinen Fliegern bei Tageslicht
+- **Körperbau und Wuchs:** Zwei schwarze, aufrechte Blattklingen rahmen einen einzelnen rotmagenta Blütenkelch. Seine vier hängenden Blütenblätter lassen je einen schmalen Spalt um das orange Pollenkissen frei.
+- **Ökologische Rolle und Grenze:** Die Spalte leiten Schlagregen seitlich ab und lassen Bestäuber von unten an den Kelch.
+- [Einzelbild: Mirael-Karmesinlaterne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL38_mirael_karmesinlaterne.webp)
+
+## VEY-FL39 · Khavyr-Splittholz-Pflaume
+
+- **Gruppe:** verholzende Blütenpflanze; mögliche Nutzpflanze
+- **Lebensraum:** Gebirge; kiesige Leehänge der Khavyr-Hochländer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal in tieferen Schuttrinnen; Fruchtstand saisonal
+- **Größe und Nische:** 1,0–1,5 m hoch; Fruchtmark als denkbare Nutzpflanze, Nutzung nicht belegt
+- **Körperbau und Wuchs:** Ein einzelner hellgrüner, senkrecht gefurchter Stamm trägt drei seitliche Äste mit matten rosafarbenen Keilblättern. An dünnen dunklen Stielen hängen kugelige indigoblaue Früchte, eine mit aufgeplatzter grüner Trennnaht und orangefarbenem Mark.
+- **Ökologische Rolle und Grenze:** Offene Früchte locken lokale Samenfresser an; an ungeschützten Hängen brechen die Fruchttriebe im Wind.
+- [Einzelbild: Khavyr-Splittholz-Pflaume](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL39_khavyr_splittholz_pflaume.webp)
+
+## VEY-FL40 · Talarsaum-Dreifächer
+
+- **Gruppe:** wasserlebender fächerblättriger Analog
+- **Lebensraum:** Küste; durchströmte Flutrinnen der Talarküste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In niedrigen Bändern an steinigen Rinnenrändern
+- **Größe und Nische:** 25–40 cm breit; bodennahe Fächer dienen Kleinfauna als Deckung
+- **Körperbau und Wuchs:** Ein orangefarbener gegliederter Kriechtrieb sitzt mit drei Wurzelbüscheln auf dem Stein. Aus jedem Knoten wächst ein kurzer violetter Blattstiel mit einem limettengrünen Fächer. Indigoblaue Rippen stützen die drei flach nach außen gerichteten Blätter.
+- **Ökologische Rolle und Grenze:** Junge Blätter bleiben nach kurzer Trockenphase lebensfähig; die Pflanze fehlt in lange trockenfallenden Hochzonen.
+- [Einzelbild: Talarsaum-Dreifächer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL40_talarsaum_dreifaecher.webp)
+
+## VEY-FL41 · Ihsarek-Kupferhakenpilz
+
+- **Gruppe:** holzabbauender Pilzanalog
+- **Lebensraum:** Wald; feuchte bewaldete Hangfüße bei oberflächennahen Ihsarek-Brüchen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Gut sichtbar an feuchtem Totholz; Verbreitung außerhalb der Fundstellen offen
+- **Größe und Nische:** Fruchtkörper 7–12 cm hoch; Zersetzer morscher, bodennaher Äste
+- **Körperbau und Wuchs:** Drei schmale korallenrote Fruchtkörper steigen aus zusammenhängendem Holzmyzel und biegen eine verknöcherte Spitze nach unten. An jeder Innenseite sitzen klare gelbe Sporenzotten; keine Blätter oder klassischen Pilzhüte.
+- **Ökologische Rolle und Grenze:** In feuchten Phasen hängt der Sporenbelag frei unter den Bögen, außerhalb davon trocknet er ein.
+- [Einzelbild: Ihsarek-Kupferhakenpilz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL41_ihsarek_kupferhakenpilz.webp)
+
+## VEY-FL42 · Sivem-Stufenkamm
+
+- **Gruppe:** sporenbildender Süßwasser-Analog
+- **Lebensraum:** Süßwasser; saisonal feuchte Kiesbänke ruhiger Inselzuflüsse
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** An sonnenzugänglichen Kiesbänken in versetzten kleinen Horsten
+- **Größe und Nische:** 20–31 cm hoch; aufrechte, einzeln wurzelnde Sporenpflanze
+- **Körperbau und Wuchs:** Vom dünnen violetten Spross zweigen wechselständig sechs nach links und rechts gewölbte limettengrüne Kammblätter ab. Unter dem höchsten Blatt trägt ein kurzer heller Seitenstiel eine rötliche Sporenbürste.
+- **Ökologische Rolle und Grenze:** Hochwasser biegt die Kämme auf Bodenniveau. Die Sporenbürsten reifen erst nach dem Absinken des Pegels.
+- [Einzelbild: Sivem-Stufenkamm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL42_sivem_stufenkamm.webp)
+
+
+## VEY-FL43 · Ihsarek-Brandfarbstern
+
+- **Gruppe:** blütenpflanzenähnliche Felsspaltenstaude
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt auf offenen Bruchschultern
+- **Größe und Nische:** 40–65 cm, mineralischer Sickerhang
+- **Körperbau und Wuchs:** Korallenrote, gegabelte Stiele tragen kräftig violette Blüten mit goldener, flacher Staubkante. Breite Olivblätter stehen tief über der versenkten Wurzel; nach der Blüte liegt die Saat offen in einer schmalen, U-förmigen Spange.
+- **Ökologische Rolle und Grenze:** Die offene Spange schnellt bei Austrocknung zu und streut die kleine Saat hangabwärts; feuchte Felsspalten verhindern Keimverlust.
+- [Einzelbild: Ihsarek-Brandfarbstern](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL43_ihsarek_brandfarbstern.webp)
+
+## VEY-FL44 · Talarküsten-Schleifglasbirne
+
+- **Gruppe:** salztolerante fruchttragende Blütenpflanze; mögliche Nutzpflanze
+- **Lebensraum:** Küste, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig oberhalb der mittleren Flutlinie
+- **Größe und Nische:** 0,7–1,1 m, Salzwiesenrand
+- **Körperbau und Wuchs:** An kräftigen meergrünen Blattgabeln hängen kantige Bernsteinfrüchte an sichtbaren, dunkelroten Stielen. Drei Stege umspannen jede Frucht; in einer geöffneten Frucht liegt eine kompakte Reihe heller Samen.
+- **Ökologische Rolle und Grenze:** Bei kurzer Überflutung verhaken sich gelöste Früchte mit ihren Stegen zwischen Steinen. Keimlinge entwickeln sich am höher gelegenen Saum; eine Nutzung des faserigen Fruchtstegs wäre denkbar, ist nicht etabliert.
+- [Einzelbild: Talarküsten-Schleifglasbirne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL44_talarkuesten_schleifglasbirne.webp)
+
+## VEY-FL45 · Norrat-Obsidianfächer
+
+- **Gruppe:** großalgenähnlicher Schelfwuchs
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** flächig nur auf flach überströmten Schelfstufen
+- **Größe und Nische:** 70 cm bis 1,4 m unter klarem Meerwasser
+- **Körperbau und Wuchs:** Aus einem verankerten Haftfuß wachsen dunkelgrüne, netzartig durchbrochene Blätter mit kräftigen magentafarbenen Adern. Keine geschlossene Außenhaut oder festen Kapseln.
+- **Ökologische Rolle und Grenze:** Die Löcher nehmen Strömungsdruck aus dem Blatt; zähe Aderkreuzungen verhindern bei Rissen den Verlust der ganzen Fläche.
+- [Einzelbild: Norrat-Obsidianfächer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL45_norrat_obsidianfaecher.webp)
+
+## VEY-FL46 · Khavyr-Bleistiftkrone
+
+- **Gruppe:** nacktsamähnliches Hochlandgehölz
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** locker auf sonnigen Leeterrassen
+- **Größe und Nische:** 1,5–2,1 m an trockenen Hochlandhängen
+- **Körperbau und Wuchs:** Ein schräger silbergrauer Stamm teilt sich oben in kurze aufstrebende Zweige mit gebündelten, kantigen blaugrünen Nadeln. Exponierte blassrosa Samen sitzen einzeln am oberen Ende ockerfarbener Stäbchen.
+- **Ökologische Rolle und Grenze:** Sparsame Verdunstung schützt das Gehölz im Lee; die exponierten Samen fallen einzeln in Spalten statt große Zapfen zu bilden.
+- [Einzelbild: Khavyr-Bleistiftkrone](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL46_khavyr_bleistiftkrone.webp)
+
+## VEY-FL47 · Mirael-Glutnadelporling
+
+- **Gruppe:** porentragender Ständerpilz-Analog
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** punktuell auf alten umgestürzten Stämmen, nicht gezielt farmbar
+- **Größe und Nische:** 16–30 cm, feuchter Inselhangwald
+- **Körperbau und Wuchs:** Drei voneinander abgesetzte orange Halbmonde stehen hochkant auf kurzen schokoladenbraunen Stielen. Die ziegelroten Innenflächen tragen Poren in senkrechten Streifen, nicht auf einer waagerechten Hutunterseite.
+- **Ökologische Rolle und Grenze:** Der Pilz nutzt Totholz; nach Starkregen bleibt die senkrechte Innenfläche frei genug, um Sporen in den Luftstrom abzugeben.
+- [Einzelbild: Mirael-Glutnadelporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL47_mirael_glutnadelporling.webp)
+
+
+## VEY-FL48 · Mirael-Emaille-Zungenblüte
+
+- **Gruppe:** Blütenpflanzen
+- **Lebensraum:** Küste
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an sprühfeuchten Höhlenmündungen
+- **Größe und Nische:** 55–90 cm, vor direkter Brandung geschützt
+- **Körperbau und Wuchs:** Ein niedriger Büschel graublauer längsgefalteter Grundblätter trägt einen schrägen Stängel mit einer großen Blüte: zwei lange scharlachrote Deckblätter und eine weit herausragende weiße gespaltete Zunge mit gelber Pollennaht.
+- **Ökologische Rolle und Grenze:** Beim Wind stehen die steifen Deckblätter schützend in Richtung Meer. Ohne Sprühnebel vertrocknen die Jungtriebe.
+- [Einzelbild: Mirael-Emaille-Zungenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL48_emaille_zungenbluete.webp)
+
+## VEY-FL49 · Khavyr-Bronzenapfkorn
+
+- **Gruppe:** Blütenpflanzen (potenzielle Nutzpflanze)
+- **Lebensraum:** Gebirge, Kulturland (möglicher Anbau)
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in trockenen Felstaschen
+- **Größe und Nische:** 34–63 cm, grober Kies im Hochland
+- **Körperbau und Wuchs:** Dicht gefiederte silberne Blattbänder an drei aufrechten korkigen Stängeln. Bronzeorange, aufwärts offene, flache Fruchtnäpfe hängen an gut sichtbaren seitlichen Stielen, helle kantige Körner liegen am Näpfrand frei.
+- **Ökologische Rolle und Grenze:** Hält Samen bei kleinen Untergrundstößen im Fruchtnapf; erst stärkere Böen verteilen die reifen Körner. Eine mögliche Körnernutzung ist kein etablierter Anbau.
+- [Einzelbild: Khavyr-Bronzenapfkorn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL49_bronzenapfkorn.webp)
+
+## VEY-FL50 · Talarwatt-Kernnahtband
+
+- **Gruppe:** Wasserpflanzen
+- **Lebensraum:** Küste, Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig in dauerfeuchten Flutrinnen
+- **Größe und Nische:** 24–58 cm breit, flache Gezeitenkanäle
+- **Körperbau und Wuchs:** Flache sternförmige Basalwurzeln und ein flach dem Boden aufgelegtes violettbraunes Blattgeflecht. Vier dickere grüne Nähte laufen in einer senkrechten, zweilappigen Schwimmblattspitze zusammen.
+- **Ökologische Rolle und Grenze:** Die niedrigen Blätter bleiben bei starker Strömung unter der größten Scherzone; das obere Blatt öffnet sich erst nach der Flut vollständig. Meidet austrocknendes Watt.
+- [Einzelbild: Talarwatt-Kernnahtband](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL50_kernnahtband.webp)
+
+## VEY-FL51 · Ihsarek-Quaderohr
+
+- **Gruppe:** Pilzähnliche Gesteinsrand-Zersetzer
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** vereinzelt in zugänglichen Spalten beobachtet
+- **Größe und Nische:** 12–26 cm, natürliche Spalten mit Pflanzenresten
+- **Körperbau und Wuchs:** Schwarze haarfeine Basallappen umfassen eingeschwemmte Pflanzenreste an einer Felskante. Darauf stehen zwei seitlich offene, rechteckige, knitterige hellgelbe Fruchtkörper; innen ein rostbrauner welliger Sporenboden.
+- **Ökologische Rolle und Grenze:** Greift auf organische Reste zwischen den Steinen zu, nicht auf den Fels selbst. Überdauernde Fruchtkörper sind nur oberhalb der Wasserlinie bekannt.
+- [Einzelbild: Ihsarek-Quaderohr](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL51_quaderohr.webp)
+
+## VEY-FL52 · Norrat-Schuppenlineal
+
+- **Gruppe:** Algenähnliche Wasserflora
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an dauerhaft stabilen, hellen Beckenflanken
+- **Größe und Nische:** 0,85–1,35 m, obere lichtdurchflutete Beckenflanke
+- **Körperbau und Wuchs:** Ein senkrechtes flaches lindgrünes Band trägt beidseits abwechselnd stumpfe graublaue Schuppen mit orangefarbenem abgerundetem Rand. Alle Schuppen sind an einem durchgehenden sichtbaren Hauptträger befestigt.
+- **Ökologische Rolle und Grenze:** Die alternierenden Schuppen strudeln Feinsediment aus dem Blattfeld. Schlechtere Sicht durch dauerhafte Trübung drückt die Bestände in wenigen flachen Fenstern zusammen.
+- [Einzelbild: Norrat-Schuppenlineal](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL52_schuppenlineal.webp)
+
+
+## VEY-FL53 · Mirael-Salzradnelke
+
+- **Gruppe:** Blütenpflanzen-Analoga
+- **Lebensraum:** Küste, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt am oberen Rand von Spritzwasserbändern
+- **Größe und Nische:** 45–75 cm; helle Felsspalten über der Flutmarke
+- **Körperbau und Wuchs:** Ein offenes Rad aus vier versetzten karminroten Paddeln sitzt auf einer festen blauen Blütenachse. Gelbe Pollensäume stehen seitlich an den Paddeln.
+- **Ökologische Rolle und Grenze:** Salzgischt perlt von den Blüten ab; ihre Wurzeln bleiben in selten überfluteten Fugen.
+- [Einzelbild: Mirael-Salzradnelke](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL53_salzradnelke.webp)
+
+## VEY-FL54 · Khavyr-Zimtnahtkapsel
+
+- **Gruppe:** Blütenpflanzen-Analoga; potenzielle Nutzpflanze
+- **Lebensraum:** Gebirge, Grasland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig auf trockenen sonnigen Hochlandterrassen
+- **Größe und Nische:** 0,6–1,3 m; windgeschützte Steinstufen
+- **Körperbau und Wuchs:** Breite grüngraue Grundblätter liegen am Boden. Darüber tragen zwei gegabelte Blütenachsen je zwei einzeln gestielte zylindrische Früchte; jede Frucht besitzt eine spiralförmige zimtbraune Naht.
+- **Ökologische Rolle und Grenze:** Reife Kapseln sind ein möglicher Nutzungsentwurf. Feuchte Standorte lassen die Basalknospen verkümmern.
+- [Einzelbild: Khavyr-Zimtnahtkapsel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL54_zimtnahtkapsel.webp)
+
+## VEY-FL55 · Talar-Flutbandgras
+
+- **Gruppe:** Wasserpflanzen-Analoga
+- **Lebensraum:** Küste, Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In den windgeschützten Rinnen häufig
+- **Größe und Nische:** 0,6–1,0 m; seichte strömende Gezeitenrinne
+- **Körperbau und Wuchs:** Eine blaugrüne Wurzelleiste verankert schmale weinrote Bandblätter, die zu geschlossenen langen Schlaufen zurück zum Halm wachsen. Die Blattmitte bleibt offen.
+- **Ökologische Rolle und Grenze:** Die offenen Schlaufen geben in Strömung nach. In unbewegten Brackwassertümpeln lagert sich zu viel Schlamm ab.
+- [Einzelbild: Talar-Flutbandgras](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL55_flutbandgras.webp)
+
+## VEY-FL56 · Ihsarek-Wachskachel
+
+- **Gruppe:** Flechten-Analoga
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Wenige bekannte Kolonien am belichteten Spaltenrand
+- **Größe und Nische:** 20–60 cm flacher Belag; Spritzbereich der oberen Felsspalte
+- **Körperbau und Wuchs:** Dickliche cremegelbe Vielecke sind bündig an einen dunklen Spaltenrand angewachsen. Die Kanten bilden rote weiche Fugen statt frei stehender Sprosse.
+- **Ökologische Rolle und Grenze:** Braucht seitliches Restlicht und Tropfen, verträgt kein dauerhaftes Überströmen. Tiefere Spalten ohne Licht bleiben frei.
+- [Einzelbild: Ihsarek-Wachskachel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL56_wachskachel.webp)
+
+## VEY-FL57 · Norrat-Bürstenstaffel
+
+- **Gruppe:** Marine Algen-Analoga
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Vereinzelt an flacheren marinen Felswänden
+- **Größe und Nische:** 28–52 cm; lichtreiche Felsen oberhalb des Tiefensprungs
+- **Körperbau und Wuchs:** Eine einzelne angewachsene Haltescheibe trägt drei dunkelgrüne Staffeltriebe, die je mit einem runden borstigen, ockerfarbenen Polster enden.
+- **Ökologische Rolle und Grenze:** Wirbelt Filmpartikel an der Felswand aus und dient kleinen Weidern als Unterstand. An zu tiefen Wänden fehlt Licht.
+- [Einzelbild: Norrat-Bürstenstaffel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/veyruna/Flora/VEY-FL57_buerstenstaffel.webp)

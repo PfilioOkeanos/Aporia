@@ -244,3 +244,339 @@ Kleiner Mond Nalvyrs mit 0,14 g; Archiv etwa 6 °C, 0,8 bar N₂/O₂. Lange Ste
 - **Körperbau und Fortbewegung:** Ein matter dunkelvioletter Leib besitzt zwei auffällig ungleiche seitlich angewachsene Schwungmembranen und eine stumpfe aufrechte Vorderpartie. Die breite Sensorfront liegt oberhalb der kleinen runden Fanglippe.
 - **Nahrung, ökologische Rolle und Grenze:** Gleitet in der geringen Schwerkraft über kurze Spalten und landet hangaufwärts. Tiefe, heiße Schlotkammern bleiben unbesiedelt.
 - [Einzelbild: Bruchrand-Quertruder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA31_bruchrand_quertruder.webp)
+
+
+## ORI-FA32 · Wanderfeld-Bastschulter
+
+- **Gruppe:** großes landlebendes Weidetier
+- **Lebensraum:** Grasland, Boden; tragfähige Streifen der Ewigen Wanderfelder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regional regelmäßig auf freien Weidezügen
+- **Größe und Nische:** 6,4–9,2 m Körperlänge, 2,1–2,8 m Schulterhöhe; feste Weidekorridore
+- **Körperbau und Fortbewegung:** Vier breite Beine mit niedrigen abgeknickten Gelenken und flachen Sohlen tragen den langen Rumpf. Vorn sitzt unter rostfarbenen Schulterschindeln ein tief liegender Kopf mit zwei seitlich hochgesetzten Augen und einem horizontal beweglichen Doppelkamm.
+- **Nahrung, ökologische Rolle und Grenze:** Streift zähe Vegetationsmatten mit dem Kamm ab. Breite Sohlen vermeiden Ausgleiten; tiefer Schlamm bremst den schweren Körper.
+- [Einzelbild: Wanderfeld-Bastschulter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA32_wanderfeld_bastschulter.webp)
+
+## ORI-FA33 · Nebelstufen-Seidenschwinge
+
+- **Gruppe:** vogelähnlicher aktiver Flieger
+- **Lebensraum:** Luft, Gebirge; Höhenstaffeln der Nebelterrassen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig im Aufwindfenster; abseits von Brutstufen selten
+- **Größe und Nische:** 3,2–4,5 m Flügelspannweite; Nebelterrassen über festen Felsbändern
+- **Körperbau und Fortbewegung:** Zwei kräftige hellgraue Flügel tragen breite silbrige Federplatten mit abgesetzten schwarzen Außenfächern. Zwei kurze Greiffüße sind unter einen schmalen Rumpf gerückt. Vor zwei seitlichen Augen steht ein kurzer zweigeteilter schwarzer Schnabel.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt kleine Flugtiere mit aktivem Flügelschlag und brütet nur auf überhängenden geschützten Stufen. Nebel ist kein Tragemedium.
+- [Einzelbild: Nebelstufen-Seidenschwinge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA33_nebelstufen_seidenschwinge.webp)
+
+## ORI-FA34 · Knochenbogen-Muldenlauerer
+
+- **Gruppe:** großer landlebender Lauerjäger
+- **Lebensraum:** Boden, Gebirge; trockene Mulden zwischen den Alten Knochenfeldern
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten; Begleiter geeigneter Beuterouten zwischen Bögen
+- **Größe und Nische:** 3,9–5,4 m Körperlänge; feste Schattenmulden hinter Restbögen
+- **Körperbau und Fortbewegung:** Langer petroleumbrauner Rumpf mit vier niedrigen Greifbeinen; zwei vordere Druckgelenke setzen breit auf. Das rechteckig flache Gesicht trägt zwei kleine matte Augen über einer senkrechten blass-roten Fangfalte und einem kräftigen Unterkiefer.
+- **Nahrung, ökologische Rolle und Grenze:** Überrascht kleinere Mattenweider an Engstellen und zieht sie mit kurzen Seitenstößen auf festen Grund. Ohne Deckung ist der langsame Start ein Nachteil.
+- [Einzelbild: Knochenbogen-Muldenlauerer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA34_knochenbogen_muldenlauerer.webp)
+
+## ORI-FA35 · Frostsaum-Zupfpelzer
+
+- **Gruppe:** säugetierähnlicher Kleinnager
+- **Lebensraum:** Grasland, Boden; windgeschützte Steinkanten der Tragenden Ebenen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig in trockenen Deckungen des Frostsaums
+- **Größe und Nische:** 0,25–0,43 m Körperlänge; schneefreie trockene Trittfugen
+- **Körperbau und Fortbewegung:** Walzenförmiger kleiner Rumpf mit trockenem pflaumengrauem Rückenpelz und vier hellen belastbaren nackten Sohlen. Das flache kurze Gesicht hat zwei schmale Augen, seitliche elfenbeinfarbene Nageplatten und einen weichen geteilten Wimpernrand.
+- **Nahrung, ökologische Rolle und Grenze:** Zupft trockene Samenreste aus festen Fugen, zieht die Bissplatten seitlich gegeneinander und sammelt unter Steinplatten; verliert in offenem Schlick den Tritt.
+- [Einzelbild: Frostsaum-Zupfpelzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA35_frostsaum_zupfpelzer.webp)
+
+## ORI-FA36 · Spiegelbecken-Schimmerkehle
+
+- **Gruppe:** fischähnlicher Freiwasser-Filtrierer
+- **Lebensraum:** Süßwasser; trübe tiefere Rinnen im flachen Spiegelbecken
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; lokal an nächtlichen Strömungskanten sichtbar
+- **Größe und Nische:** 1,4–2,3 m Körperlänge; dunkle Zirkulationsrinnen mit Schwebstoffen
+- **Körperbau und Fortbewegung:** Zwei abgewinkelte Paddelflossen und ein breiter seitlich geschlitzter Schwanz tragen einen ovalen kupferfarbenen Rumpf. Über der unterständigen Filterleiste sitzen zwei paarige, segmentierte gelbgrüne Lichtfelder und zwei kleine pigmentierte Sichtfelder.
+- **Nahrung, ökologische Rolle und Grenze:** Drosselt das Licht bei Störungen. Die feste Filterleiste sammelt feine Schwebstoffe ohne Jagd; die Lichtfelder sind Körpergewebe, kein eigenständiges Energiewesen.
+- [Einzelbild: Spiegelbecken-Schimmerkehle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA36_spiegelbecken_schimmerkehle.webp)
+
+
+## ORI-FA37 · Tiefenbruch-Schergratjäger
+
+- **Gruppe:** Gliederfüßerähnlicher großer Kantenjäger
+- **Lebensraum:** Gebirge, Boden; tragfähige Randterrassen der Tiefenbrüche außerhalb der Quellen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger an schmalen Tierwechseln; kaum in den breiten Ebenen.
+- **Größe und Nische:** 5,5–7,6 m Gesamtlänge; Felsrampen mit kurzen Distanzen zwischen Deckungen.
+- **Körperbau und Fortbewegung:** Sechs hohe, einzeln geknickte Lastbeine tragen einen schmalen Graphitrumpf. Auf dem Rücken stehen drei kurze schuppenartige Rauten, dahinter bleibt die flexible Haut frei. Unter paarigen seitlichen gelben Augen fahren zwei senkrecht schließende Kieferbacken aus der Stirnplatte. Ein neutraler kleiner externer Markierclip am hintersten Rückenansatz ist als Forschungsvariante denkbar.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt mittelgroße Tiere an festen Übergängen und bremst auf sechs breiten Sohlen, bevor es die Kante erreicht. Drei versetzte lange Trittfurchen sind ein Warnsignal. Meidet glatte Eisplatten und verfolgungsarme weite Flächen.
+- [Einzelbild: Tiefenbruch-Schergratjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA37_tiefenbruch_schergratjaeger.webp)
+
+## ORI-FA38 · Wanderfeld-Seidenbacke
+
+- **Gruppe:** Pelzfaseriger gliederfüßerähnlicher Kleinräuber
+- **Lebensraum:** Boden, Grasland; trockene Mulden zwischen Matten der Ewigen Wanderfelder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Verstreut an festen Mattenlöchern, selten während hektischer Herdenbewegung.
+- **Größe und Nische:** 0,30–0,48 m Körperlänge; trockene Mulden mit kurzen Begleitgräsern.
+- **Körperbau und Fortbewegung:** Der kurze sandfarbene Rücken trägt dichtes weiches cremefarbenes Fell an den Backen und klare runde violette Augen. Auf vier geknickten flachen Füßen schiebt er sich seitwärts. Zum Fang setzt er sein hinteres Stützpolster auf und hebt die Vorderhälfte, sodass eine unter dem Hals verdeckte dunkle, feingeriffelte Fangrinne sichtbar wird.
+- **Nahrung, ökologische Rolle und Grenze:** Lockt kleine Faserkäfer mit einem weichen zitternden Backenbart an und schnappt mit der kurzen Rinne zu. Das beige Hinterpolster berührt unmittelbar davor den Boden; keine vollständige Verwandlung.
+- [Einzelbild: Wanderfeld-Seidenbacke](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA38_wanderfeld_seidenbacke.webp)
+
+## ORI-FA39 · Nebelterrassen-Bogenflieger
+
+- **Gruppe:** Vogelähnlicher aktiver Hochlandflieger
+- **Lebensraum:** Luft, Gebirge; breite freie Flugfenster an den Nebelterrassen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in ruhigen Phasen zwischen den Terrassen.
+- **Größe und Nische:** 2,0–3,1 m Spannweite, 0,74–1,09 m Gesamtlänge; Aufwind über mittleren Stufen.
+- **Körperbau und Fortbewegung:** Zwei sehr lange außen abgerundete Schwingen mit rotbraunen Hinterkanten tragen einen schmalen elfenbeinfarbenen Rumpf; je Flügel bleiben drei stumpfe Federlippen voneinander getrennt. Der dunkelblaue Kopf besitzt eine kurze vertikal gekerbte Fressscheibe. Zwei dunkle Zehenfüße und ein gegabelter jadenfarbener Steuerschwanz vollenden die Silhouette.
+- **Nahrung, ökologische Rolle und Grenze:** Schlägt aktiv durch kurze Nebellücken und nimmt Kleinsttiere in der Plattenluft auf; brütet nur an trockenen Felsstufen.
+- [Einzelbild: Nebelterrassen-Bogenflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA39_nebelterrassen_bogenflieger.webp)
+
+## ORI-FA40 · Tragplatten-Frostmantler
+
+- **Gruppe:** Felltragender mittelgroßer Steppenweider
+- **Lebensraum:** Grasland, Boden; trockene winterkalte Saumstufen der Tragenden Ebenen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt bis kleine Gruppen auf festen Plattenwegen.
+- **Größe und Nische:** 1,9–3,0 m Gesamtlänge; frostgefährdete trockene Trittplatten.
+- **Körperbau und Fortbewegung:** Ein hoher, leicht kantiger Rumpf trägt zottigen dunkelgrauen Fellfilz entlang der Mittellinie und zwei kürzere Schulterflecken. Vier nackte Stützbeine spreizen ihre breiten Sohlen. Der breite niedrige Kopf trägt zwei hellgrüne Seitenaugen und eine zweiteilige flache helle Schneidrille.
+- **Nahrung, ökologische Rolle und Grenze:** Schneidet zähe Mattenfasern auf trockenem Fels, wechselt bei Frost nicht auf glatte Eisfelder. Wärme wird im dichten Rückenfilz gehalten.
+- [Einzelbild: Tragplatten-Frostmantler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA40_tragplatten_frostmantler.webp)
+
+## ORI-FA41 · Spiegelbecken-Schlammspanner
+
+- **Gruppe:** Weichtierähnlicher Süßwasser-Sedimentfresser
+- **Lebensraum:** Süßwasser; trübe flache Randbuchten des Spiegelbeckens
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig auf feuchtem festem Schlamm außerhalb kräftiger Brandung.
+- **Größe und Nische:** 0,86–1,35 m Körperlänge; flaches lichtdurchlässiges Wasser über festem Schluff.
+- **Körperbau und Fortbewegung:** Ein länglicher weicher Rumpf zieht auf zwei getrennten parallel verlaufenden Körperleisten durch den Schlamm. Quer über das vordere Drittel spannt sich eine gekörnte violette Abdeckung. Darunter sind ein dunkles Sehfältchen und eine breite Faserlippe als abgesenkte Mundkante sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Zieht organische Partikel aus dem Schlamm und hinterlässt zwei parallele Rillen. Auf scharfem Blockgrund fransen die Leisten aus.
+- [Einzelbild: Spiegelbecken-Schlammspanner](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA41_spiegelbecken_schlammspanner.webp)
+
+
+## ORI-FA42 · Tiefenbruch-Säulenkiefer
+
+- **Gruppe:** Reptilienähnlicher Großräuber
+- **Lebensraum:** Gebirge, Boden · stabile Gehterrassen am Rand der Tiefenbrüche
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten; vor allem an Übergängen kleinerer Weidetiere
+- **Größe und Nische:** 5,5–7,5 m Körperlänge bei 1,9–2,3 m Höhe; vier gegliederte Stützbeine.
+- **Körperbau und Fortbewegung:** Dunkelgrüner schwerer Rücken mit rutschfester matter Haut; zwei senkrechte seitliche Kieferplatten rotbraun, dazu ein tiefes sehr kurzes Maul und schmale amberfarbene Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Drängt mittelgroße Weider seitlich gegen stabile Spaltterrassen. Tiefe doppelte Kerben in der Trittspur kündigen das Revier an; kein natürlicher Feind erwachsener gesunder Gravanten.
+- [Einzelbild: Tiefenbruch-Säulenkiefer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA42_tiefenbruch_saeulenkiefer.webp)
+
+## ORI-FA43 · Wanderfeld-Rotflor-Kernknipser
+
+- **Gruppe:** Nagerähnlicher Steppenbewohner
+- **Lebensraum:** Grasland, Savanne · lockere Böden am Rand der Ewigen Wanderfelder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig an grasreichen Randmulden
+- **Größe und Nische:** 35–53 cm Kopf-Rumpf-Länge, mit langem flachen Balanceschwanz.
+- **Körperbau und Fortbewegung:** Dunkelroter Flaum nur auf dem Rücken, breite pastellblaue Ohrwülste am flachen Gesicht und zwei seitliche knochenweiße Knipszähne. Vier gelbbraune Pfoten mit weit spreizbaren Zehen.
+- **Nahrung, ökologische Rolle und Grenze:** Knipst Grasähren ab und verschleppt Kerne; tiefer gelegene trockene Vorratstaschen überbrücken lange Nachtphasen.
+- [Einzelbild: Wanderfeld-Rotflor-Kernknipser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA43_wanderfeld_rotflor_kernknipser.webp)
+
+## ORI-FA44 · Nebelterrassen-Safranfahnenläufer
+
+- **Gruppe:** Vogelähnlicher Bodensucher
+- **Lebensraum:** Gebirge, Boden · stabile feuchte Gehterrassen oberhalb der Nebelgrenze
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten; bleibt an wenigen ungestörten Terrassen
+- **Größe und Nische:** 1,3–1,8 m Körperhöhe; zwei breite Standfüße, Flügel nur zum Balancieren.
+- **Körperbau und Fortbewegung:** Heller langgestreckter Körper auf zwei vollständig ausgebildeten blaugrauen Gelenkbeinen. Kurze seitliche Schwingfedern sind safranorange, Kopf hat drei kurze dreieckige Schnabellappen.
+- **Nahrung, ökologische Rolle und Grenze:** Hebelt größere Bodentiere aus dünnem Laub. Kleine Balanceflügel bremsen beim niedrigen Umsetzen zwischen Trittstellen, aber kein Dauerflug.
+- [Einzelbild: Nebelterrassen-Safranfahnenläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA44_nebelterrassen_safranfahnenlaeufer.webp)
+
+## ORI-FA45 · Spiegelbecken-Marmorlatz
+
+- **Gruppe:** Fischähnlicher Muschelfresser
+- **Lebensraum:** Süßwasser · tiefer liegende Kiesrücken des Spiegelbeckens
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an Kiesrücken mit Schalentieren
+- **Größe und Nische:** 0,85–1,2 m Körperlänge; breiter niedriger Körper und seitliches Rudern.
+- **Körperbau und Fortbewegung:** Rostbrauner Hochrücken, dunkelbasaltfarbenes Untermaul mit großen glatten Mahlflächen, zwei seitliche bernsteinfarbene Schwimmfächer und stumpfer violetter Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Löst Schalentiere aus dem Kies, schiebt sie zum Mahlspalt und drückt leere Schalen beim Ruhen unter den eigenen Leib.
+- [Einzelbild: Spiegelbecken-Marmorlatz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA45_spiegelbecken_marmorlatz.webp)
+
+## ORI-FA46 · Knochenbogen-Nachtmosaik
+
+- **Gruppe:** Insektenähnlicher Streukriecher
+- **Lebensraum:** Boden · feuchte Streu unter alten mineralisierten Skelettbögen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** punktuell bei langer Dämmerung; Verbreitung kaum erfasst
+- **Größe und Nische:** 16–23 cm Körperlänge, sechs kurze Haftbeine.
+- **Körperbau und Fortbewegung:** Segmentierter, eckiger ockerfarbener Rücken mit vier fest eingebetteten blassgrünen Lichtflecken. Vorn zwei flache kupferne Tastfächer, zwei kleine rubinrote Augen und enger Schabspalt.
+- **Nahrung, ökologische Rolle und Grenze:** Verzehrt Pilzfilz aus Pflanzenstreu, nicht lebendes Skelett. Dämpft sein biolumineszentes Muster bei Bewegung über hellerem Untergrund; keine körperlose Form.
+- [Einzelbild: Knochenbogen-Nachtmosaik](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA46_knochenbogen_nachtmosaik.webp)
+
+
+## ORI-FA47 · Wanderfeld-Keilrückenläufer
+
+- **Gruppe:** vierbeiniges Raubtier
+- **Lebensraum:** Grasland, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt in breiten Mulden außerhalb der Hauptwanderrouten
+- **Größe und Nische:** Der Läufer nutzt in der geringen Schwerkraft wenige weite Sprünge, um mittelgroße Weidetiere an den Muldenrändern zu verfolgen. Gesunde ausgewachsene Gravanten gehören nicht zu seiner Beute.
+- **Körperbau und Fortbewegung:** 5,5–7,0 m Körperlänge. Vier lange, seitlich angesetzte federnd angewinkelte Beine tragen einen langen flachen Rumpf; breite vierzehige Fersen fassen auch nach einem weiten Satz wieder Tritt. Ein tiefer Keilkopf mit zwei bernsteinfarbenen Augen trägt eine breite unterständige Kaulade.
+- **Nahrung, ökologische Rolle und Grenze:** Weit auseinanderliegende breite Trittsiegel verraten Anlauf und Landepunkte.
+- [Einzelbild: Wanderfeld-Keilrückenläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA47_wanderfeld_keilrueckenlaeufer.webp)
+
+## ORI-FA48 · Nebelstufen-Samtfaltennager
+
+- **Gruppe:** säugetierähnlicher Nager
+- **Lebensraum:** Boden, Grasland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** örtlich häufig an trockenen Nischen der Nebelterrassen
+- **Größe und Nische:** Er sammelt stärkehaltige Samen und trägt sie in flachen Hautfalten unter dem Hals, nicht im Maul. Bei feuchtem Nebel bleibt er im trockenen Überhang.
+- **Körperbau und Fortbewegung:** 21–34 cm Körperlänge. Der gedrungene Körper trägt dichtes schiefergraues Samtfell und einen blassen Halskragen. Zwei bernsteinfarbene Augen liegen oberhalb auseinanderweichender Kaulippen. Vier kleine breite Füße greifen Felskanten.
+- **Nahrung, ökologische Rolle und Grenze:** Kleine Samenlager unter den Terrassen lassen sich an verstreuten leeren Hülsen erkennen.
+- [Einzelbild: Nebelstufen-Samtfaltennager](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA48_nebelstufen_samtfaltennager.webp)
+
+## ORI-FA49 · Knochenbogen-Stimmsegel
+
+- **Gruppe:** vogelähnliches Flügeltier
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig zwischen den hohen Bögen der Alten Knochenfelder
+- **Größe und Nische:** Der Flieger sammelt Aasreste und kleine Zersetzer an schwer zugänglichen Bogenrändern. Der Kehlsack trägt kurze tiefe Rufe weit zwischen den Bögen.
+- **Körperbau und Fortbewegung:** 2,9–3,7 m Spannweite. Zwei lange schmale Flügel fächern am hinteren Drittel nach unten aus. Breite kupfergraue Federhauben umgeben zwei dunkle Augen; ein geteilter kurzer Schnabel lässt unter dem Kopf einen hellen Kehlsack sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Tiefe Rufe helfen, unübersichtliche Bogenabstände im Nebel einzuschätzen; sie kündigen keine Angriffe an.
+- [Einzelbild: Knochenbogen-Stimmsegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA49_knochenbogen_stimmsegel.webp)
+
+## ORI-FA50 · Spiegelbecken-Spurglasrechen
+
+- **Gruppe:** fischähnlicher Bodensucher
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an festen Flachwasserbänken des Spiegelbeckens
+- **Größe und Nische:** Der Bodensucher trennt Kleintiere vom feinen Sediment. Er stützt sich dabei mit den Brustflossen gegen langsame Strömung und zieht eine paarige Spur.
+- **Körperbau und Fortbewegung:** 43–61 cm Körperlänge. Zwei lange perlmuttbraune Brustflossen setzen tief an einem blaugrauen seitlich geplätteten Körper an. Am niedrigen Kopf sitzen zwei breit getrennte Augen und drei weiche stumpfe Tastzipfel vor einer flachen Saugöffnung.
+- **Nahrung, ökologische Rolle und Grenze:** Flache Doppelstriche im Sediment zeigen ruhige Fischgründe und werden erst bei starker Trübung verwischt.
+- [Einzelbild: Spiegelbecken-Spurglasrechen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA50_spiegelbecken_spurglasrechen.webp)
+
+## ORI-FA51 · Tragplatten-Kieselklöppler
+
+- **Gruppe:** krebstierähnlicher Bodensammler
+- **Lebensraum:** Boden, Grasland
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** nur in zusammenhängenden Fugen abseits aufgebrochener Plattenflächen
+- **Größe und Nische:** Der Sammler holt organische Fasern aus Gesteinsfugen und klopft kleine mitgeführte Kiesel gegeneinander, wenn zwei Tiere denselben Unterschlupf belegen.
+- **Körperbau und Fortbewegung:** 17–26 cm Körperlänge. Ein länglicher schwarzer Rumpf besitzt drei matte mineralgraue Segmente und sechs rotbraune gegliederte Laufbeine. Zwei vordere Tastleisten und weit seitlich sitzende Augen bleiben frei sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Einzelne kurze Klopfgruppen lassen sich als Hinweis auf intakte Spaltenhabitate hören.
+- [Einzelbild: Tragplatten-Kieselklöppler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA51_tragplatten_kieselkloeppler.webp)
+
+
+## ORI-FA52 · Wanderfeld-Flachbug-Plattenwacht
+
+- **Gruppe:** Große bodenlebende Pflanzenfresser
+- **Lebensraum:** Grasland, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Kleine wandernde Trupps zwischen ausgedehnten Steppenweiden.
+- **Größe und Nische:** 7–9 m Gesamtlänge | ebene, feste Ränder der Ewigen Wanderfelder.
+- **Körperbau und Fortbewegung:** Flacher salbeigrauer Vorderkörper an vier tragenden, seitlich ausgestellten Gelenkbeinen. Muskulöser Hinterkörper trägt zwei getrennte ockerfarbene schmale Rippenkämme; der Kopf hat eine breite matte Knickleiste vor dem Maul.
+- **Nahrung, ökologische Rolle und Grenze:** Zupft vegetative Matten seitlich unter dem Kopf ab. Tiefe Schlammflächen bleiben selbst bei geringer Schwerkraft nicht tragfähig.
+- [Einzelbild: Wanderfeld-Flachbug-Plattenwacht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA52_wanderfeld_flachbug_plattenwacht.webp)
+
+## ORI-FA53 · Nebelterrassen-Perlkehl-Flusenwühler
+
+- **Gruppe:** Felltragende Kleintiere · Nageranalog
+- **Lebensraum:** Grasland, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig auf feuchten, aber nicht überschwemmten Stufen.
+- **Größe und Nische:** 23–37 cm Körperlänge | kleine windstille Auflagen der Nebelterrassen.
+- **Körperbau und Fortbewegung:** Dichtes blaugraues Fell mit perlmuttfarbenem Kehlbüschel. Zwei dunkle seitliche Augen stehen über einem kurzen orangefarbenen Zupfrand. Vier kurze, seitlich spreizbare Pfoten.
+- **Nahrung, ökologische Rolle und Grenze:** Zieht weiche Samen aus Spalten, trägt sie in ein trockenes Nest. Die Greifpfoten erlauben Landungen aus kurzen Sprüngen auf nassem Fels.
+- [Einzelbild: Nebelterrassen-Perlkehl-Flusenwühler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA53_nebelterrassen_perlkehl_flusenwuehler.webp)
+
+## ORI-FA54 · Knochenfeld-Bogenstoß-Fächerflieger
+
+- **Gruppe:** Vogelartige Fauna
+- **Lebensraum:** Luft, Grasland
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Zerstreut über Knochenbögen bei milden Aufwinden.
+- **Größe und Nische:** 3,3–4,5 m Spannweite | breite Windschatten der Alten Knochenfelder.
+- **Körperbau und Fortbewegung:** Langer schieferfarbener Rumpf; zwei Flügel laufen je in einen steilen breiten Strahlenfächer aus elfenbeinfarbenen Endfedern aus. Kurzer kopfständiger rostroter Kieferwulst, kleiner spaltförmiger Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Verwendet die Endfächer zum Bremsen vor Landungen auf stabilen Bögen. Nutzt keine frei liegenden instabilen Spitzen.
+- [Einzelbild: Knochenfeld-Bogenstoß-Fächerflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA54_knochenfeld_bogenstoss_faecherflieger.webp)
+
+## ORI-FA55 · Spiegelbecken-Goldbügel-Bodenpirscher
+
+- **Gruppe:** Fischähnliche Süßwasserräuber
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** In ruhigen, klares Wasser führenden flachen Mulden vereinzelt.
+- **Größe und Nische:** 1,35–1,9 m Körperlänge | steinige Übergänge im Spiegelbecken.
+- **Körperbau und Fortbewegung:** Breiter, blassvioletter Rumpf. Zwei matte goldfarbene Bügel ziehen seitlich über die schwarzen Augen bis zu zwei kurzen türkisgrünen Brustflossen.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt sich mit kleinen Flossenschlägen kurz vom Boden, um Beute entlang von Steinkanten zu verfolgen. Trübe Flutmulden bieten kaum Orientierung.
+- [Einzelbild: Spiegelbecken-Goldbügel-Bodenpirscher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA55_spiegelbecken_goldbuegel_bodenpirscher.webp)
+
+## ORI-FA56 · Tragplatten-Schieferzunge-Quellkneifer
+
+- **Gruppe:** Krebstierähnliche Bachfauna
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal häufig unter festem Quellgeröll.
+- **Größe und Nische:** 11–17 cm Länge | kühle Flachrinnen im Randbereich der Tragenden Ebenen.
+- **Körperbau und Fortbewegung:** Schnell einziehbarer flacher grauer Kopf unter elfenbeinfarbenem eckigem Panzer. Vier braunrote breitansetzende Haftbeine und zwei flache seitliche Griffe am Vorderende.
+- **Nahrung, ökologische Rolle und Grenze:** Klemmt sich zwischen Steine und schabt Aufwuchs ab. Lose Kiesbänke sind nur während ruhiger Wasserphasen nutzbar.
+- [Einzelbild: Tragplatten-Schieferzunge-Quellkneifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA56_tragplatten_schieferzunge_quellkneifer.webp)
+
+
+## ORI-FA57 · Wanderfelder-Breitkrallen-Sichelwacht
+
+- **Gruppe:** Reptilienähnliches Großraubtier
+- **Lebensraum:** Grasland, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten
+- **Größe und Nische:** 9–12 m Körperlänge, 2,8–3,8 m Schulterhöhe; Tragende Ebenen und Ränder der Ewigen Wanderfelder
+- **Körperbau und Fortbewegung:** Tief liegender länglicher schiefergrauer Rumpf; vier massige tragende Beine mit breiten faserig gepolsterten Sichelkrallen und zwei kürzere, paarig angelegte greifende Vordergliedmaßen; breiter horizontaler, dreieckiger Kopf mit seitlichen schmalen Augen und zwei auseinandergleitenden kräftigen Kinnbacken; langer flacher gerippter Schwanz stabilisiert auf niedriggravitativer Ebene.
+- **Nahrung, ökologische Rolle und Grenze:** Lauert auf kleinere und junge nicht intelligente Großweider, nicht auf gesunde ausgewachsene Gravanten. Breite Greifsohlen verhindern Wegrutschen bei niedriger Schwerkraft. Warnzeichen aufgewühlte Steppe und sichtbare seitliche Kinnplatten.
+- [Einzelbild: Wanderfelder-Breitkrallen-Sichelwacht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA57_wanderfelder-breitkrallen-sichelwacht.webp)
+
+## ORI-FA58 · Nebelterrassen-Mandelpelz-Samtspürer
+
+- **Gruppe:** Säugetierähnlicher Kleinsammler
+- **Lebensraum:** Boden, Grasland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regional häufig
+- **Größe und Nische:** 25–38 cm Körperlänge, etwa 18–23 cm hoch; geschützte feuchte Nebelterrassen und Felsspalten
+- **Körperbau und Fortbewegung:** Kompakter flacher mandelförmiger Rumpf mit dichter dunkelvioletter Unterwolle und gelblich hellen langen Rückenhaarspitzen; flaches rundliches weißes Gesichtsband mit einem breiten rosa gefalteten Rüsselpolster, zwei kleine schräg seitliche Augen, vier weiche kurze tragfähige Dreizehenfüße und flacher dunkelvioletter buschiger Fächerschwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Sucht kleine Samen, abgestorbene Wurzelfasern und Pilzreste. Kurze breite Beine und Haftzehen geben sicheren Halt bei Sprüngen und seitlichen Winden.
+- [Einzelbild: Nebelterrassen-Mandelpelz-Samtspürer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA58_nebelterrassen-mandelpelz-samtspuerer.webp)
+
+## ORI-FA59 · Knochenfelder-Elfenrot-Segelstoß
+
+- **Gruppe:** Vogelähnliches Flugtier
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten
+- **Größe und Nische:** 1,8–2,4 m Rumpflänge; Flügelspannweite 6,5–8,5 m; Aufwinde an großen Skelettbögen
+- **Körperbau und Fortbewegung:** Langer stabförmiger rotbrauner Rumpf, zwei sehr lange breite an abgerundeten Enden abgespreizte weißgelbe Federflügel mit deutlich rostroten Innenfeldern, langer gegabelter stabilisierender Schwanz aus flexiblen dunklen Federrudern; zwei robuste breite Klammerfüße, Kopf mit kurzem nach oben gewölbtem orangefarbenem Schnabel und schmalen seitlichen Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Sucht kleine Aaswirbellose an mineralisierten Bögen, nutzt geringe Schwerkraft und lokale Aufwinde für weite Gleitphasen. Brutplätze abhängig von stabilen alten Bögen.
+- [Einzelbild: Knochenfelder-Elfenrot-Segelstoß](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA59_knochenfelder-elfenrot-segelstoss.webp)
+
+## ORI-FA60 · Spiegelbecken-Lichtsaum-Querlappen
+
+- **Gruppe:** Weichtierähnliches Wassertier
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regional häufig
+- **Größe und Nische:** 0,8–1,2 m Körperbreite; flache ruhige Bereiche des Spiegelbeckens, vollständig untergetaucht
+- **Körperbau und Fortbewegung:** Flacher fast quadratischer weicher blaugrüner Rumpf mit vier breiten gerundeten, deutlich getrennten muskelfleischigen Lappen als Fortbewegungsorgane, feine goldene Faserkerben am Mantel, kurze hellblaue quer verlaufende Mundrinne und kleine seitliche Sehpunkte; mäßig blasscyan leuchtendes schmales Mantelband nur bei Dunkelheit.
+- **Nahrung, ökologische Rolle und Grenze:** Grast mikrobiellen Aufwuchs ab, bewegt sich wellenförmig mit vier Lappen knapp über Sediment. Schwaches Leuchtband als Nahbereichssignal, keine Energieform.
+- [Einzelbild: Spiegelbecken-Lichtsaum-Querlappen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA60_spiegelbecken-lichtsaum-querlappen.webp)
+
+## ORI-FA61 · Tragende-Ebenen-Goldbast-Fächerstapfer
+
+- **Gruppe:** Säugetierähnliches Großtier
+- **Lebensraum:** Grasland, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** regional selten
+- **Größe und Nische:** 12–16 m Körperlänge, 4,0–5,5 m Schulterhöhe; Tragende Ebenen und vegetationsreiche Senken
+- **Körperbau und Fortbewegung:** Langgestreckter goldbrauner Körper mit vier weit auseinander liegenden schweren tragenden Beinen, breiten zweiteiligen Haftsohlen und rauer bastähnlicher Haut; am Vorderkörper zwei kurze muskulöse seitliche Fächerlappen mit feineren greifenden Fortsätzen zum Heranziehen von Vegetationsmatten, breiter tiefer Kopf mit zweilappigen fleischigen Greiflippen und kleinen seitlichen Augen. Kurzer abgeflachter Gegenschwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet großflächige Bodenflora, zieht Matten vorsichtig mit Fächerlappen heran; weicht den Wanderrouten der Gravanten aus. Kein intelligenter Gravantenvertreter. Abhängigkeit von stabilen Nahrungsebenen. Der Bestand hängt von ausreichend zusammenhängenden stabilen Nahrungsflächen ab.
+- [Einzelbild: Tragende-Ebenen-Goldbast-Fächerstapfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Fauna/ORI-FA61_tragenden-ebenen-goldbast-faecherstapfer.webp)

@@ -245,3 +245,339 @@ Etwa 12 °C, 1,15 bar N₂/O₂, lange Nächte und geschützte Terrassensenken. 
 - **Körperbau und Fortbewegung:** Ein flacher kupfergrauer Rumpf ruht vorn auf zwei deutlich ungleichen flachen Greifern. Hinter dem Rumpf steht ein einziger dicker, geschlossen ringförmiger Muskelfuß, der am unteren Rand auf dem Untergrund abrollt. Zwei blasse Sehfelder und eine breite Lippe bilden den flachen Kopf.
 - **Nahrung, ökologische Rolle und Grenze:** Hält sich mit den vorderen Greifern an wechselnden Auflagerpunkten fest und rollt den einzelnen hinteren Fuß nach. Weidet Sediment auf festem Kies. Im freien Wasser ist das langsame Tier ungeschickt.
 - [Einzelbild: Terrassen-Schlickkranz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA31_terrassen_schlickkranz.webp)
+
+
+## IRA-FA32 · Sorel-Terrassenwalter
+
+- **Gruppe:** großer Weidegänger
+- **Lebensraum:** Grasland; Sorel-Schwemmwiesen zwischen zwei Terrassenstufen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an weiten, unverbauten Schwemmwiesen
+- **Größe und Nische:** 4,8–6,5 m lang
+- **Körperbau und Fortbewegung:** Ein hochragender keilförmiger Brustkorb lagert auf vier schlanken, aber massiven Säulenbeinen. Vorn trägt das Tier einen kurzen gegabelten Rupfschnabel unter zwei schrägen dunkelbraunen Augen, oben eine graue Wolldecke am Widerrist.
+- **Nahrung, ökologische Rolle und Grenze:** Zieht am frühen Morgen über niedrige Böschungen und rupft Saatstände. Tiefe Wasserläufe trennen die Weidegebiete.
+- [Einzelbild: Sorel-Terrassenwalter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA32_sorel_terrassenwalter.webp)
+
+## IRA-FA33 · Avareth-Sichelrufer
+
+- **Gruppe:** vogelartiger Küstenjäger
+- **Lebensraum:** Luft; Windkanten über den Avareth-Buchten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig bei auflandigem Wind über flachen Buchten
+- **Größe und Nische:** 2,1–3,2 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei sichelförmige Flügel tragen breite cremefarbene Fluglappen mit breitem Zwischenraum an der Spitze. Die schmale Kopfkehle hält ein kurzes, nach unten gekrümmtes Greifmaul; das Augenpaar weist nach unten.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt Kleintiere knapp über dem Wasser und wendet mit einem breiten queren Heckfächer.
+- [Einzelbild: Avareth-Sichelrufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA33_avareth_sichelrufer.webp)
+
+## IRA-FA34 · Stillbecken-Nachtspalter
+
+- **Gruppe:** monsterartiger Waldräuber
+- **Lebensraum:** Wald; dichter Senkenwald an den Stillbecken
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten, besonders in zusammenhängenden Senkenwäldern
+- **Größe und Nische:** 2,7–3,9 m lang
+- **Körperbau und Fortbewegung:** Ein schmaler Körper läuft auf zwei langen gebeugten Hinterbeinen. Zwei kürzere Vordergliedmaßen mit breiten Greifzangen stabilisieren den Fang. Unter einem breiten gekerbten Brauenschild steht ein senkrechter Spaltkiefer.
+- **Nahrung, ökologische Rolle und Grenze:** Lauert Kleintieren und Jungtieren nahe der trockenen Hangspur auf. Rodungen nehmen ihm die akustisch abgeschirmten Ansitzplätze.
+- [Einzelbild: Stillbecken-Nachtspalter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA34_stillbecken_nachtspalter.webp)
+
+## IRA-FA35 · Veyran-Schneefellpolster
+
+- **Gruppe:** säugetierähnlicher Hochlandgräber
+- **Lebensraum:** Gebirge; trockene kühle Hochlandmulden mit lockerer Bodenauflage
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** An geeigneten Geröllsäumen häufig
+- **Größe und Nische:** 35–55 cm lang
+- **Körperbau und Fortbewegung:** Ein kompakter blauweißer Pelzrumpf sitzt auf vier kleinen nackten Füßen. Die knopfartigen Augen liegen tief in einer beschuppten Maske über einer schmalen, seitlich geteilten Grablippe.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt Knollen und abgestorbene Wurzelfasern in flachen Mulden. Die beschuppte Gesichtsmaske schützt beim Graben vor Geröll.
+- [Einzelbild: Veyran-Schneefellpolster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA35_veyran_schneefellpolster.webp)
+
+## IRA-FA36 · Avareth-Flutsaumkufe
+
+- **Gruppe:** fischähnlicher Brackwasserjäger
+- **Lebensraum:** Süßwasser; langsam auslaufende Nebenarme der Avareth-Mündungen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Verteilung unklar; am besten bei klarem Niedrigwasser zu sehen
+- **Größe und Nische:** 60–95 cm lang
+- **Körperbau und Fortbewegung:** Zwei gegenüberliegende fleischige Kufen laufen unter einem länglichen rubinbraunen Rücken entlang. Ein tief sitzendes Augenpaar flankiert eine trichterförmige schief angesetzte Schnute.
+- **Nahrung, ökologische Rolle und Grenze:** Filtert winzige Krebstier-Analoga aus der Strömung und zieht sich in eingespültes Treibholz zurück.
+- [Einzelbild: Avareth-Flutsaumkufe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA36_avareth_flutsaumkufe.webp)
+
+
+## IRA-FA37 · Veyran-Kehlpelzjäger
+
+- **Gruppe:** großer felltragender Landräuber
+- **Lebensraum:** Gebirge; kühle offene Geröllhänge unterhalb der Veyran-Hochplateaus
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an Geröllkanten mit regelmäßigen Beutewechseln
+- **Größe und Nische:** 3,7–5,0 m lang; 1,3–1,7 m Schulterhöhe
+- **Körperbau und Fortbewegung:** Ein langer schieferfarbener Rumpf ruht auf vier kräftigen Läufen; die Vorderläufe haben massive abgewinkelte Handgelenke und stumpfe Krallen. Grobes ockerfarbenes Fell sitzt als tiefes Kehlpolster. Die flache Stirn trägt zwei kleine hellbraune Augen über zwei horizontal spreizbaren Greiflippen.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt mittelgroße Weidetiere über kurze Sprints auf rutschigem Hang und ist auf zusammenhängende Hochlandreviere angewiesen.
+- [Einzelbild: Veyran-Kehlpelzjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA37_veyran_kehlpelzjaeger.webp)
+
+## IRA-FA38 · Sorel-Kammkehlflieger
+
+- **Gruppe:** vogelartiger Binnenjäger
+- **Lebensraum:** Luft; über offenen Süßwasserbecken und Terrassenwiesen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig im niedrigen aktiven Jagdflug über Flutwiesen
+- **Größe und Nische:** 1,45–1,95 m Flügelspannweite
+- **Körperbau und Fortbewegung:** Zwei kurze breite kupferbraune Flügel schlagen über der blassen Kehle. Ein dicker mittiger Doppelkiel verlängert den Rumpf nach hinten, ohne einen Schwanzfächer zu bilden. Zwei dunkelgrüne Augen sitzen vor einem schmalen sich seitlich öffnenden Schnabel.
+- **Nahrung, ökologische Rolle und Grenze:** Liest bewegliche Kleintiere von den Spitzen der Flutwiesen; lange Landungen erfolgen auf trockenem Schlick.
+- [Einzelbild: Sorel-Kammkehlflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA38_sorel_kammkehlflieger.webp)
+
+## IRA-FA39 · Stillbecken-Borstenschrauber
+
+- **Gruppe:** felltragender Totholz-Kleinsäuger-Analog
+- **Lebensraum:** Wald; kühle Stillbecken mit älteren liegenden Stämmen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Oft an feuchten Totholzrändern bei Dämmerung
+- **Größe und Nische:** 30–48 cm Körperlänge
+- **Körperbau und Fortbewegung:** Ein tiefrotes Langtier trägt rauen hellen Backenpelz und vier kurze deutlich getrennte nackte Kletterfüße. Zwei kleine dunkle Augen liegen über einer plumpen Querplatte. An der Bauchseite läuft ein flacher Schwanz nach hinten aus und stützt beim Graben.
+- **Nahrung, ökologische Rolle und Grenze:** Hebelt weiche Rinde mit der Querplatte an und frisst die darunter lebenden Gliedertiere. Hält sich nur in feuchten Holzlagen.
+- [Einzelbild: Stillbecken-Borstenschrauber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA39_stillbecken_borstenschrauber.webp)
+
+## IRA-FA40 · Avareth-Scherenrücken
+
+- **Gruppe:** großer flachmariner Krebstier-Analog; Räuber
+- **Lebensraum:** Meer; untergetauchte Kanten der Inselbuchten von Avareth
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten bei Deckung unter überhängenden Felsbänken
+- **Größe und Nische:** 2,1–3,2 m Rumpflänge ohne Fangarme
+- **Körperbau und Fortbewegung:** Der flach gepanzerte Körper stützt sich auf sechs kurze Gelenkbeine. Zwei vorn seitlich angesetzte, ungleiche hakenartige Fangarme bleiben vor der dunkelblauen Stirn getrennt. Das vordere Auge sitzt je Seite geschützt unter der Panzerkante.
+- **Nahrung, ökologische Rolle und Grenze:** Ansitzjäger auf mittelgroße riffnahe Schwimmer. Ohne Felsspalten und sauberen Schelfboden fehlen Deckung und Brutplätze.
+- [Einzelbild: Avareth-Scherenrücken](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA40_avareth_scherenruecken.webp)
+
+## IRA-FA41 · Sorel-Bauchlaternen-Stelzer
+
+- **Gruppe:** amphibienähnlicher Uferläufer
+- **Lebensraum:** Süßwasser; schlammige Altarme der Sorel-Terrassen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unklar; abgegrenzte Lichtpunkte am Boden nach Regen zu erkennen
+- **Größe und Nische:** 22–36 cm hoch in normaler Haltung
+- **Körperbau und Fortbewegung:** Unter dem graublauen Bauch liegen getrennte schwach grünliche Leuchtzellen in lebendem Gewebe. Vier dünne geknickte Beine setzen einzeln auf dem Boden auf. Unter einer breiten Stirn mit zwei Augen trägt das Gesicht eine ausrollbare Sammellippe.
+- **Nahrung, ökologische Rolle und Grenze:** Lichtpunkte dienen der Naherkennung am Ufer nach Regen. Die Art leuchtet nicht außerhalb ihres Körpers und kann nicht schweben.
+- [Einzelbild: Sorel-Bauchlaternen-Stelzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA41_sorel_bauchlaternen_stelzer.webp)
+
+
+## IRA-FA42 · Avareth-Schwellensaum-Gleitjäger
+
+- **Gruppe:** großer mariner Flossenräuber
+- **Lebensraum:** Meer; Rückströmungen an Eingängen geschützter Avareth-Buchten
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt in tieferen Buchtkehlen, nicht zwischen Badetiefen
+- **Größe und Nische:** 3,2–4,6 m lang
+- **Körperbau und Fortbewegung:** Ein abgeplatteter, querovaler Rumpf hat zwei lange schlanke Seitensäume, die vom Kopf bis vor den kahlen Schwanzansatz verlaufen. Zwei kupferfarbene Augen liegen vorn auf getrennten gepanzerten Höckern, zwischen ihnen ein kurzer, nach unten öffnender Fangspalt.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich schräg im Rückstrom und hebt bodennahe Schwimmer aus der Bahn; meidet freies Oberflächenwasser.
+- [Einzelbild: Avareth-Schwellensaum-Gleitjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA42_avareth_schwellensaum_gleitjaeger.webp)
+
+## IRA-FA43 · Stillbecken-Federback
+
+- **Gruppe:** kleiner felltragender Rindenpicker
+- **Lebensraum:** Wald; alte aufgehellte Baumränder oberhalb feuchter Senken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig an losem Borkenhorn
+- **Größe und Nische:** 24–34 cm lang
+- **Körperbau und Fortbewegung:** Kurzer graubrauner Körper mit dichter hellgrauer Rückenmähne und roten unbehaarten Tastfältchen an der schmalen Stirn. Vier nackte Kletterfüße mit Spreizzehen unterstützen einen hölzern wirkenden, schmalen Schnappkeil vor zwei kräftigen Augen. Der kurze Schwanz sitzt tief.
+- **Nahrung, ökologische Rolle und Grenze:** Pickt kleine Gliedertiere aus Rindenrissen und bleibt tagsüber unter abgestorbenen Borkenlaschen.
+- [Einzelbild: Stillbecken-Federback](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA43_stillbecken_federback.webp)
+
+## IRA-FA44 · Veyran-Rippensegler
+
+- **Gruppe:** federtragender Hochlandgleiter
+- **Lebensraum:** Luft; steile Leekessel im Veyran-Hochland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Bei morgendlichem Hangaufwind gruppenweise
+- **Größe und Nische:** 1,5–2,05 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei lange helle Flügel tragen schwarze Federstufen, deren massivster Abschnitt an den Schulterwurzeln sitzt. Der blaugraue Bauch trägt einen einzelnen tiefen Kiel; am schmalen Kopf stehen zwei Augen und eine dünne grüne schräg angesetzte Pickleiste. Kurze getrennte Greiffüße, schmaler stark gespaltener Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Liest erwärmte Insekten beim Streichen vom Hang, statt über Flutwiesen zu schlagen.
+- [Einzelbild: Veyran-Rippensegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA44_veyran_rippensegler.webp)
+
+## IRA-FA45 · Sorel-Dornsohlen-Hüpfer
+
+- **Gruppe:** amphibienähnlicher Tümpelgänger
+- **Lebensraum:** Süßwasser; regenzeitliche Stautümpel der Sorel-Terrassen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In vorübergehend gefüllten Lachen gruppenweise
+- **Größe und Nische:** 19–31 cm lang
+- **Körperbau und Fortbewegung:** Ein tief sitzender grünockerner Leib trägt zwei kurze Vorderbeine und zwei winklig gefaltete Hinterbeine, deren Unterseiten stumpfe schwarze Haftnoppen tragen. Zwei dunkle Augen sitzen in einem quer verlaufenden roten Hautsaum; das weiche Maul öffnet nach links und rechts als zwei Mundtaschen.
+- **Nahrung, ökologische Rolle und Grenze:** Hüpft auf überrieselten flachen Tritten und nimmt kleine Wassergliederer am Beckenrand auf.
+- [Einzelbild: Sorel-Dornsohlen-Hüpfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA45_sorel_dornsohlen_huepfer.webp)
+
+## IRA-FA46 · Bruchsaum-Kreidewalze
+
+- **Gruppe:** segmentierter bodenlebender Detritusfresser
+- **Lebensraum:** Boden; feuchtes Geröll in bewachsenen nördlichen Bruchfeldern
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Fundstellen klein und unregelmäßig; nachts offen auf feuchtem Geröll
+- **Größe und Nische:** 32–46 cm lang
+- **Körperbau und Fortbewegung:** Drei unterschiedlich hohe porzellanblaue Ringpolster sitzen übereinander an einem einzigen gedrungenen Rumpf und bewegen sich unabhängig. An der Unterseite laufen zwei breite Haftkiele nacheinander an. Der dunkle vordere Tastschlitz sitzt unter zwei flachen weißen Lichtflecken.
+- **Nahrung, ökologische Rolle und Grenze:** Raspelt belüfteten Zersatz an frischen Bruchkanten; trocknet auf offenem sonnigen Schutt rasch aus.
+- [Einzelbild: Bruchsaum-Kreidewalze](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA46_bruchsaum_kreidewalze.webp)
+
+
+## IRA-FA47 · Veyran-Kragenstufenjäger
+
+- **Gruppe:** sechsbeiniger felltragender Großräuber; Dämmerjäger
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an Übergängen zwischen Geröll und Thermalgras
+- **Größe und Nische:** 3,8–4,7 m Gesamtlänge, 1,4–1,8 m Schulterhöhe, Schwellen am Rand der Thermalzonen
+- **Körperbau und Fortbewegung:** Zwei lange Vorderbeine greifen nach seitlichen Kanten; das kürzere mittlere Beinpaar stemmt den Körper vom Fels weg. Tiefer liegende kräftige Hinterbeine liefern den Schub. Ein heller Wollkragen beschattet das Gesicht mit mehreren bernsteinfarbenen Augen entlang der Stirnleiste; an den Greiffüßen fehlt der lange Pelz.
+- **Nahrung, ökologische Rolle und Grenze:** Wechselt bei Dämmerung auf Gerölltreppen und warme Querterrassen. Schneidet Beutetieren den Rückweg zur flachen Mulde ab, statt sie weit zu hetzen; auf weichem Boden sinken die schmalen Greiffüße ein.
+- [Einzelbild: Veyran-Kragenstufenjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA47_veyran_kragenstufenjaeger.webp)
+
+## IRA-FA48 · Sorel-Kornfederläufer
+
+- **Gruppe:** bodenlebendes Vogelanalog; Terrassenläufer
+- **Lebensraum:** Grasland, Kulturland, Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in lockeren Gruppen am Flutrand
+- **Größe und Nische:** 0,85–1,15 m Höhe, Rumpflänge 0,7–0,9 m
+- **Körperbau und Fortbewegung:** Zwei kräftige Laufbeine, dichtes ockerfarbenes Federkleid und kurze, nach unten gefaltete schwarze Flügel. Der flache kurze Kopf trägt einen seitlich öffnenden dreiteiligen Körnerschnabel.
+- **Nahrung, ökologische Rolle und Grenze:** Liest abgefallene Saat aus trockenfallenden Rinnen; die Füße verteilen das Gewicht auf brüchigem Schlamm. Beim Warnlauf streckt er die schwarzen Flügel kurz nach unten.
+- [Einzelbild: Sorel-Kornfederläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA48_sorel_kornfederlaeufer.webp)
+
+## IRA-FA49 · Stillbecken-Ohrenwollkriecher
+
+- **Gruppe:** kleiner felltragender Nachtkauer
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig an Wurzeln und trockenen Uferbänken, tagsüber verborgen
+- **Größe und Nische:** 22–31 cm Rumpf, 9–13 cm flexibler Tastschwanz
+- **Körperbau und Fortbewegung:** Ein bodennahes Tier mit dichtem moosgrauem Unterfell und langen cremefarbenen Grannen an Seiten und Rücken. Über dem breiten Gesicht sitzen zwei fächerförmige Ohraufsätze und seitlich gewinkelte Augen; sechs kurze Beine stützen den Körper zwischen Wurzeln.
+- **Nahrung, ökologische Rolle und Grenze:** Wendet Laub mit seitlichem Schnauzendruck und frisst Körner und Kleintiere. Der tiefe Körper passt unter Wurzelbögen, die langen Flankengrannen registrieren Berührung.
+- [Einzelbild: Stillbecken-Ohrenwollkriecher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA49_stillbecken_ohrenwollkriecher.webp)
+
+## IRA-FA50 · Avareth-Sogschere
+
+- **Gruppe:** kopffüßerähnlicher Mündungsräuber
+- **Lebensraum:** Küste, Meer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelte Lauerplätze an Spülkolken und unter Felsüberhängen
+- **Größe und Nische:** 1,4–2,1 m Gesamtlänge mit seitlichen Fangarmen
+- **Körperbau und Fortbewegung:** Ein dunkler flacher Mantel mit schwarzer Rillenstruktur endet in zwei langen, seitlich gelenkig geknickten Fangarmen. Kurzstrahlen halten den Körper an der Felsunterseite. Zwei helle querliegende Augen bleiben über den Armen frei sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Lässt Rückströmung kleine Schwimmer zur Felskante drücken und zieht sie seitlich an den verdeckten Fressspalt. Kurze Haftorgane geben bei Druckwechsel nach.
+- [Einzelbild: Avareth-Sogschere](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA50_avareth_sogschere.webp)
+
+## IRA-FA51 · Bruchfeld-Schlammharfenwurm
+
+- **Gruppe:** ringelwurmähnlicher Sedimentfilterer
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** punktuell am abgekühlten Auslauf einzelner Quellrinnen
+- **Größe und Nische:** 40–62 cm einschließlich gestaffelter Filterkämme
+- **Körperbau und Fortbewegung:** Ein roter, segmentierter Körper bewegt sich dicht über festem Schluff. Aus drei aufeinanderfolgenden Rückenabschnitten ragen dunkellila bewegliche Filterborsten; der Kopf bleibt flach mit zwei Tastlappen.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt Schwebstoffe in abgekühltem Quellwasser und wirft mineralische Körner seitlich ab. Bei starkem Eintrag zieht sich der Kopf in den Schluff zurück.
+- [Einzelbild: Bruchfeld-Schlammharfenwurm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA51_bruchfeld_schlammharfenwurm.webp)
+
+
+## IRA-FA52 · Veyran-Schienenwand-Räuber
+
+- **Gruppe:** Reptilienähnliche Hochlandjäger
+- **Lebensraum:** Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an breiten trockenen Felsstufen
+- **Größe und Nische:** 4,6–5,8 m lang, geschützte Felsterrassen
+- **Körperbau und Fortbewegung:** Sechs elfenbeingraue Beine mit vier verbreiterten Zehen je Fuß. Auf den eckigen Schultern stehen zwei dunkle senkrechte Rückenplatten. Der flache türkisfarbene Kopf besitzt zwei hoch sitzende und zwei seitliche Lichtaugen; die untere breite Maulplatte hebt sich seitlich an.
+- **Nahrung, ökologische Rolle und Grenze:** Bleibt zwischen großen Blöcken reglos, bis sich Nahrung auf einem Absatz bewegt. Seichte Schlammbecken mit geringem Halt meidet er.
+- [Einzelbild: Veyran-Schienenwand-Räuber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA52_schienenwand_raeuber.webp)
+
+## IRA-FA53 · Stillbecken-Seidenflaum-Tapper
+
+- **Gruppe:** Säugetierähnliche Bodenweider
+- **Lebensraum:** Wald, Moor
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig auf trockeneren Inseln im Nebelwald
+- **Größe und Nische:** 19–30 cm, feuchte Bodenstreu ohne dauernde Überflutung
+- **Körperbau und Fortbewegung:** Kompakter Rücken mit erhöhten Hinterläufen mit langen elfenbeinfarbenen Seidenhaaren am Rücken, flacheren taubengrauen Schläfen, vier weit getrennten flachen schwarzen Sohlen und auffälligen orangefarbenen Augen. Unter der Stirn sitzt ein kleiner gelber quergeteilter Schaber.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich von der dichtesten Nebelschicht fern und sammelt frische Bodenpilzränder. Aus völlig nassem Filz kann es keinen Schlamm abstreifen.
+- [Einzelbild: Stillbecken-Seidenflaum-Tapper](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA53_seidenflaum_tapper.webp)
+
+## IRA-FA54 · Sorel-Keilwimpel-Segler
+
+- **Gruppe:** Vogelähnliche Flusssegler
+- **Lebensraum:** Luft, Süßwasser, Grasland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig über warmen Terrassenkanten
+- **Größe und Nische:** 2,2–2,85 m Spannweite, Aufwind über gestuftem Schwemmland
+- **Körperbau und Fortbewegung:** Schmaler dunkelroter Rumpf; breite gestufte schwarze Flügel mit je einem hellgelben äußeren Federwimpel. Der Kopf hat zwei seitliche Augen und ein schmales gabeliges senkrechtes Pickmaul. Zwei belastbare Greiffüße und drei kurze weiße Schwanzfedern.
+- **Nahrung, ökologische Rolle und Grenze:** Wechselt von einer Thermikstufe zur nächsten und sammelt Schwärme kleiner Flieger an Flussbiegungen. Tiefen Nebel meidet er.
+- [Einzelbild: Sorel-Keilwimpel-Segler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA54_keilwimpel_segler.webp)
+
+## IRA-FA55 · Avareth-Schildkiemer
+
+- **Gruppe:** Fischähnliche Mündungsweider
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** lokal regelmäßig in klaren Mündungsbuchten
+- **Größe und Nische:** 0,85–1,35 m, geschützte Brackwasserbuchten
+- **Körperbau und Fortbewegung:** Ein breiter senkrechter bernsteinfarbener Kopfschild hinter zwei weit außen gesetzten blauen Augen. Drei dunkle bewegliche Schlitzklappen auf jeder Flanke; unterseitig hellgraue Bürstenplatte. Keramisch robuste Bauchkante und eine schmale seitlich wippende Schwanzflosse.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet im Strömungsschatten über dem Grund und lässt sich mit dem Kopfschild im Wasser seitlich drehen. Zu viel Feinsediment setzt die Schlitzklappen zu.
+- [Einzelbild: Avareth-Schildkiemer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA55_schildkiemer.webp)
+
+## IRA-FA56 · Bruchfeld-Ringfersen-Krabber
+
+- **Gruppe:** Krebstierähnliche Streuräumer
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** vereinzelt auf vormittags warmen Schuttstrichen beobachtet
+- **Größe und Nische:** 9–17 cm, temperierte Spaltränder
+- **Körperbau und Fortbewegung:** Pflaumenfarbener Körper mit sechs orangefarbenen dünnen Gelenkbeinen. Das hintere Beinpaar steht in zwei deutlich erkennbaren hohlen runden Fersenpolstern. Zwei perlmuttfarbene Nahaugen über schmaler geteilter Scharrlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Bewegt beim Gehen kleine organische Reste aus Mineralspalten. Zieht vor dem heißen Mittagsboden auf beschattete Kanten zurück.
+- [Einzelbild: Bruchfeld-Ringfersen-Krabber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA56_ringfersen_krabber.webp)
+
+
+## IRA-FA57 · Veyran-Maskensprung
+
+- **Gruppe:** Reptilien-Analoga; Raubtier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger auf der windabgewandten Seite der Hochländer
+- **Größe und Nische:** 2,9–3,7 m; trockene Feldterrassen zwischen Felsstufen
+- **Körperbau und Fortbewegung:** Die dunkle Stirnmaske ist glatt und endet in einem leicht hängenden Unterkiefer. Vier lange, tragfähige Läufe mit kurzen Zehen und glatter dunkler Haut am Körper tragen einen kurzen, seitlich flachen Schwanz; kleine Schuppenreihen zeichnen die Flanken.
+- **Nahrung, ökologische Rolle und Grenze:** Setzt bei der Jagd über einzelne Felsschwellen. Bei nassem Boden lässt es längere Sprünge aus und läuft entlang ebener Stufen.
+- [Einzelbild: Veyran-Maskensprung](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA57_maskensprung.webp)
+
+## IRA-FA58 · Stillbecken-Korkpfote
+
+- **Gruppe:** Säugetier-Analoga; Kleintier
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig unter Wurzelschürzen feuchter Senken
+- **Größe und Nische:** 18–26 cm; untere Bereiche dick belaubter Sträucher
+- **Körperbau und Fortbewegung:** Ein runder graubeiger Fellkörper sitzt auf vier kurzen korkbraunen Füßen, die vorn auseinander geöffnete Zehen tragen. Ein fast haarloser pfirsichfarbener Stirnschild reicht bis zum stumpfen Mund.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt abgefallene Knospen hinter Stammwurzeln. Springt nicht über freie Flächen, sondern sucht zusammenhängende Deckung.
+- [Einzelbild: Stillbecken-Korkpfote](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA58_korkpfote.webp)
+
+## IRA-FA59 · Sorel-Hochsaumvogel
+
+- **Gruppe:** Vogel-Analoga
+- **Lebensraum:** Luft, Grasland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an weiträumigen Terrassenkanten
+- **Größe und Nische:** 1,0–1,4 m Spannweite; offene Sorel-Terrassen
+- **Körperbau und Fortbewegung:** Zwei breite rußgraue Flügel tragen vorn schmale, hellblaue Schillerfedern. Ein hoch gestellter, dreieckiger Schwanz und ein stumpfer Ockerschnabel kennzeichnen den Flug.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt im tiefen Flug auffliegende Kleinfauna über niedriger Vegetation. Hohe Hecken begrenzen den Abflugweg.
+- [Einzelbild: Sorel-Hochsaumvogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA59_hochsaumvogel.webp)
+
+## IRA-FA60 · Avareth-Muldenruderer
+
+- **Gruppe:** Weichtier-Analoga
+- **Lebensraum:** Küste, Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In mäßig durchströmten Buchten regelmäßig
+- **Größe und Nische:** 32–49 cm; seichte marine Rinnen zwischen flachen Steinen
+- **Körperbau und Fortbewegung:** Abgeflachter rauchblauer Körper mit drei kräftigen Ruderplatten je Seite. Eine gelbe, flache Nase und zwei weit vorn liegende schwarze Augen bleiben selbst beim Eingraben sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Fächelt beim Graben Lücken zwischen Kieseln frei. In schlammigen Mulden verschließen sich die Nahrungstaschen rasch.
+- [Einzelbild: Avareth-Muldenruderer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA60_muldenruderer.webp)
+
+## IRA-FA61 · Bruchfeld-Kiesellocher
+
+- **Gruppe:** Insekten-Analoga
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Einzelne Tiere nach Regen auf sandigem Fels
+- **Größe und Nische:** 6–10 cm; sandgefüllte Spalten auf kühlen Felsrücken
+- **Körperbau und Fortbewegung:** Das schwarze Hinterteil trägt eine einzelne korallrote schildartige Rückenspitze. Drei kurze Beinpaare greifen getrennt an; der Kopf hat zwei weit außen sitzende Augen und einen stumpfen gelben Mundrand.
+- **Nahrung, ökologische Rolle und Grenze:** Zieht lose Pflanzenstücke in vorhandene kleine Hohlräume. Der Name bezieht sich auf diese Gänge, nicht auf das Bohren durch Stein.
+- [Einzelbild: Bruchfeld-Kiesellocher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/iravelle/Fauna/IRA-FA61_kiesellocher.webp)

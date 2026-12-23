@@ -265,3 +265,339 @@ Stoffnahtgreifer
 - **Körperbau und Fortbewegung:** Ein schmaler Körper verlängert sich an der Stirn zu einem hochgestellten rauen, seitlich offenen Gewebering; die Öffnung liegt nicht im Körper. Ein weiches ovales Greifmaul arbeitet tief am unteren Innenrand. Zwei breite längliche Fußpolster hintereinander tragen und ziehen den abgeflachten Rumpf.
 - **Nahrung, ökologische Rolle und Grenze:** Der Ring stabilisiert das vorsichtige Zupfen an feuchten Wandbelägen und schützt das Greifmaul vor scharfen Poren; trockene Wände werden gemieden.
 - [Einzelbild: Kammerwand-Ringkauer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA32_kammerwand_ringkauer.webp)
+
+
+## TAL-FA33 · Solegrund-Gabelweider
+
+- **Gruppe:** Große wassertaugliche Kammerweider
+- **Lebensraum:** Höhle, weitläufige durchströmte Tiefensalzbecken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Selten in großen verbundenen Becken, einzeln an ergiebigen Weideflächen.
+- **Größe und Nische:** Ein 2–3 m langer Bodenweider folgt Aufwuchsbänken und braucht Becken mit stabiler chemischer Nahrungsbasis.
+- **Körperbau und Fortbewegung:** Sechs lasttragende gewinkelte Gelenkbeine mit flachen Sohlen tragen einen hochgezogenen breiten Rücken. Ein langer cremefarbener, Y-förmiger abgeflachter Schabfortsatz hängt vorne zur Seite und zieht Aufwuchs ab. Zwei kleine kupferne Druckknöpfe stehen hoch an den Kopfrändern.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet wechselnde Steinflächen und verteilt abgeweidete Faserstücke im Becken; lebt nicht auf einem Lithonetzwerk.
+- [Einzelbild: Solegrund-Gabelweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA33_solegrund_gabelweider.webp)
+
+## TAL-FA34 · Kammerkehlen-Scherjäger
+
+- **Gruppe:** Solebewohnende Lauerjäger
+- **Lebensraum:** Höhle, untergetauchte Engstellen zwischen tiefen Salzreservoiren
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an tiefen Beutewegen, in abgeschnittenen Becken nicht anzutreffen.
+- **Größe und Nische:** Ein 1,1–1,8 m langer Lauerjäger ringt kleinere Solefederlinge an seitlichen Felskanten nieder.
+- **Körperbau und Fortbewegung:** Ein hochkant geknickter schwarzvioletter Vorderleib besitzt nur eine tiefhängende orange Dreieckslippe, die an zwei schmalen schrägen Knorpelkanten schließt. Drei helle, dunkleindrucksensitive Kopflinsen sitzen schräg untereinander. Drei kurze gestaffelte Seitenflossen schlagen abwechselnd; das Heck bleibt stumpf.
+- **Nahrung, ökologische Rolle und Grenze:** Stößt aus dem Stillstand aus einer Spalte und kann mit Druckwahrnehmung auch in getrübter Sole jagen.
+- [Einzelbild: Kammerkehlen-Scherjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA34_kammerkehlen_scherjaeger.webp)
+
+## TAL-FA35 · Kieslücke-Taktkletterer
+
+- **Gruppe:** Krustenbewohnende Mehrfüßer
+- **Lebensraum:** Höhle, feuchte Gesteinsrippen oberhalb stabiler Solestände
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an feuchten, schmalen Zwischenrippen intakter Nischen.
+- **Größe und Nische:** Wechselt zwischen vom Sickerfilm bedeckten Kalkschultern und weidet mikrobielle Beläge ab.
+- **Körperbau und Fortbewegung:** Vier zur Oberseite angewinkelte Gliedmaßen enden in direkt aufliegende Haftsegmente. Der querovale Körper hängt darunter. Zwei seitliche Hakenfinger greifen abwechselnd an die nächste Kante. Das vordere Sinnesfeld besteht aus einer einzigen dunkelgrünen schrägen Furche über zwei rosafarbenen weichen Kehrlippen.
+- **Nahrung, ökologische Rolle und Grenze:** Löst beim Klettern immer nur einen Tragfuß und schiebt feine Mineralkörner aus überwachsenen Rillen.
+- [Einzelbild: Kieslücke-Taktkletterer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA35_kiesluecke_taktkletterer.webp)
+
+## TAL-FA36 · Aderwinkel-Lichtstaucher
+
+- **Gruppe:** Biolumineszente Soleschweber
+- **Lebensraum:** Höhle, ruhige seitliche Tiefensolekammern
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur in wenigen stabilen Seitenkammern bestätigt; übriger Bestand unklar.
+- **Größe und Nische:** Treibt langsam über Partikelansammlungen und nutzt diffuse schwache Signale zur Nahorientierung.
+- **Körperbau und Fortbewegung:** Ein durchscheinender blaugrauer, abgeknickter Rumpf endet unten in einem einzelnen schwarzen schmalen Sammelband. An der Innenseite des Knicks liegt ein kleiner bernsteinfarbener Lichtstreifen unter einer geschlossenen Haut. Eine lange abgeflachte Schubzunge wächst direkt am Rücken an.
+- **Nahrung, ökologische Rolle und Grenze:** Befördert Schwebfracht zu Schattenseiten. Die Lichtzone ist körpereigen und verrät den Standort in der Dunkelheit.
+- [Einzelbild: Aderwinkel-Lichtstaucher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA36_aderwinkel_lichtstaucher.webp)
+
+## TAL-FA37 · Porenschalen-Schieber
+
+- **Gruppe:** Mineralisch gepanzerte Sedimentfresser
+- **Lebensraum:** Höhle, abgelagerte Solegründe in porösem Gestein
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In kalkigem Sediment regelmäßig, auf glatten Überhängen selten.
+- **Größe und Nische:** Nimmt abgestorbenen Biofilm an Schwemmkanten zwischen Kies und festem Kalk auf.
+- **Körperbau und Fortbewegung:** Eine einzige schräge weiße Rückenplatte schützt einen weichen dunkelblauen Leib. Auf der Unterseite stehen zwei Reihen mit je vier breiten, runden Kriechpolstern auf kurzen sichtbaren Gelenken. Am Kopf liegt eine senkrechte bernsteinfarbene Schlundlade zwischen zwei großen schwarzen Tastborsten.
+- **Nahrung, ökologische Rolle und Grenze:** Arbeitet Schluff in Rinnen ein und legt sauberes Mineral für neue Aufwüchse frei.
+- [Einzelbild: Porenschalen-Schieber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA37_porenschalen_schieber.webp)
+
+
+## TAL-FA38 · Kammergrund-Spaltwürger
+
+- **Gruppe:** Solebewohnende Bodenräuber
+- **Lebensraum:** Höhle, untergetauchte mineralreiche Tiefenbecken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an tiefen Beckenrinnen mit anhaltendem Zufluss.
+- **Größe und Nische:** Körperlänge 1,3–1,8 m; breite Rinnen und genügend Beute aus bodenlebenden Weichkörpern.
+- **Körperbau und Fortbewegung:** Ein flacher sandgrauer Rumpf ruht auf vier kräftigen Schreitgliedern. Zwei stumpfe Querleisten bilden einen waagerechten Fangschlitz, der kleine Beute dicht über der Sohle einklemmt. Ein feiner Tastsaum über der Oberlippe registriert Druckwellen.
+- **Nahrung, ökologische Rolle und Grenze:** Bodenjäger, kein Freiwasserschwimmer; keine lichtabhängigen Augen.
+- [Einzelbild: Kammergrund-Spaltwürger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA38_kammergrund_spaltwuerger.webp)
+
+## TAL-FA39 · Kluftwoll-Nahtleser
+
+- **Gruppe:** Krustenweider mit Tastflor
+- **Lebensraum:** Höhle, feuchte gasgefüllte Nischen über Solebecken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig auf feuchtem Fels über dem Soletiefstand.
+- **Größe und Nische:** Körperlänge 19–28 cm; weidet lokale Biofilme ab. Kein Säugetierfell.
+- **Körperbau und Fortbewegung:** Dichter elfenbeinfarbener Tastflor sitzt ausschließlich in zwei Rückenmulden. Fünf kurze Glieder mit stumpfen Sohlen tragen den flachen kupferroten Rumpf. Vorn sitzt eine raue, einseitig ausfahrbare Rasplippe.
+- **Nahrung, ökologische Rolle und Grenze:** Die biegsamen Fasern melden Berührung in engen Passagen; sie sind kein Schutz vor der Oberflächenkälte.
+- [Einzelbild: Kluftwoll-Nahtleser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA39_kluftwoll_nahtleser.webp)
+
+## TAL-FA40 · Schlotrand-Zangenwatte
+
+- **Gruppe:** Kluftjäger mit Tastsaum
+- **Lebensraum:** Höhle, feuchte Bruchnischen außerhalb heißer Schlotmündungen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an eng begrenzten, mäßig temperierten Schloträndern.
+- **Größe und Nische:** Körperlänge 34–49 cm; jagt Kleinstfauna, die sich in Wärmerandspalten verbirgt.
+- **Körperbau und Fortbewegung:** Vier lange gegliederte Stützbeine spreizen sich nach hinten und seitlich. Unter der Vorderkante schnappen zwei schmale burgunderrote Finger seitlich zusammen. Das Tier ertastet Beute mit einem feinen schwarzen Tastkragen am Unterkopf.
+- **Nahrung, ökologische Rolle und Grenze:** Bei versiegendem Zufluss kühlt die feuchte Nische aus und verliert Beute.
+- [Einzelbild: Schlotrand-Zangenwatte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA40_schlotrand_zangenwatte.webp)
+
+## TAL-FA41 · Solefenster-Flachruderer
+
+- **Gruppe:** Solebewohnende Filtrierschwimmer
+- **Lebensraum:** Höhle, ruhige Seitenbecken hydrothermaler Klüfte
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Mit offenen Filterkammern lokal regelmäßig im sanften Strom.
+- **Größe und Nische:** Körperlänge 31–48 cm; komplett untergetaucht.
+- **Körperbau und Fortbewegung:** Ein querovaler lavendelfarbener Leib trägt zwei breite, starre Spangen mit weichen Randflossen. Ein flaches durchscheinendes Filterfenster sitzt in einem tiefen vorderen Querschlitz; das stumpfe Heck bleibt ohne Schwanzflosse.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich mit langsamen Schlägen der beiden Randflossen im Solezufluss.
+- [Einzelbild: Solefenster-Flachruderer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA41_solefenster_flachruderer.webp)
+
+## TAL-FA42 · Bleisinter-Topfträger
+
+- **Gruppe:** Bruttragende Kammerkriecher
+- **Lebensraum:** Höhle, schuttgefüllte Ränder tiefer Gesteinsbecken
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Fundchance an saftreichen Krusten; Verbreitung unklar.
+- **Größe und Nische:** Körperlänge 14–21 cm; bewegt sich zwischen Steinen am Beckenrand.
+- **Körperbau und Fortbewegung:** Ein tiefer bleigrauer Rumpf ruht auf zwei großen Gelenkstützen und drei kleinen Bauchpolstern. Zwei helle Brutkapseln sitzen geschützt in getrennten senkrechten Rückenmulden. Vorn hängt eine stumpfe weiche Schöpflippe.
+- **Nahrung, ökologische Rolle und Grenze:** Transportiert Brut zwischen feuchten Mineralnischen und grast weiche Beläge ab.
+- [Einzelbild: Bleisinter-Topfträger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA42_bleisinter_topftraeger.webp)
+
+
+## TAL-FA43 · Bruchkammer-Spreizkiefer
+
+- **Gruppe:** Großer mineralbiologischer Höhlenräuber
+- **Lebensraum:** Höhle · Tragfähige breite Bruchgänge oberhalb mineralreicher Sole
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich in geeigneten großen Kammern; kleine Spalten bleiben ihm versperrt.
+- **Größe und Nische:** 3,2–4,5 m Körperlänge; erbeutet mittelgroße Bodenfauna an Querfugen stabiler Brüche.
+- **Körperbau und Fortbewegung:** Hoher, senkrecht gekielter kupferbrauner Rumpf; vorne zwei auseinander spreizbare graue Kieferplatten unter einem kurzen abgeflachten Gesicht mit seitlichen blassblauen Augen. Vier kräftige, breite Haftfüße auf klar abgesetzten Gelenken; kurzer abgeknickter Schwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Vor einem kurzen Zugriff gehen die Platten sichtbar auseinander. Das Tier braucht einen breiten tragfähigen Boden; kein Lithonetzwerk-Körper.
+- [Einzelbild: Bruchkammer-Spreizkiefer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA43_bruchkammer_spreizkiefer.webp)
+
+## TAL-FA44 · Eisenriss-Filzknopf
+
+- **Gruppe:** Kleinfauna · fasertragender Spaltenweider
+- **Lebensraum:** Höhle · Kühle feuchte Eisenrisse mit natürlichem Mikrofilm
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an niedrigen kühlen Ufern, einzeln auch an höheren Felsnähten.
+- **Größe und Nische:** 20–31 cm Körperlänge; raspelt weiche Reaktionsbeläge an rauen Kanten ab.
+- **Körperbau und Fortbewegung:** Rundlich-ovaler Körper mit eng anliegendem weichem hellgelblichem Mineralfaserfilz bis an den Rücken. Ein dunkles geripptes Gesichtsfeld besitzt zwei hellblaue kleine Augen und eine hellere schräg sichtbare Doppelraspel. Vier getrennte Gelenkfüße greifen seitlich an den steilen Fels.
+- **Nahrung, ökologische Rolle und Grenze:** Der Faserfilz sammelt einen dünnen Wasserfilm, er ist kein Luftpelz. Die Füße greifen aktiv statt flächig festzuwachsen.
+- [Einzelbild: Eisenriss-Filzknopf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA44_eisenriss_filzknopf_kluftform.webp)
+
+## TAL-FA45 · Solehaken-Sternschlitten
+
+- **Gruppe:** Weichkörperiger Solegrund-Sammler
+- **Lebensraum:** Höhle · Kühle weiche Solekammerböden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an ungestörten Sedimentinseln unter gleichmäßigem Pegel.
+- **Größe und Nische:** 65–95 cm Rumpfbreite; hebt abgestorbenes Filamentgewebe zwischen kleinen Steinen auf.
+- **Körperbau und Fortbewegung:** Drei breite Kufenlappen schließen seitlich an einen niedrigen schwarzen, weichen Schichtkörper an. Zwei kleine gelbe Sensorwarzen liegen auf der stumpfen Stirn neben einem weiß gerandeten Spalt, die breite Rückenseite bleibt frei von Platten. Am hinteren Ende sitzt ein kurzer doppelt gezinkter Haltelappen.
+- **Nahrung, ökologische Rolle und Grenze:** Die Kufenlappen kontrahieren abwechselnd auf weichem Bodengrund; weder Freiwassergleiter noch schnelle Laufart.
+- [Einzelbild: Solehaken-Sternschlitten](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA45_solehaken_sternschlitten.webp)
+
+## TAL-FA46 · Quellkamin-Faltlot
+
+- **Gruppe:** Aufsteigender Solefiltrierer
+- **Lebensraum:** Höhle · Mineralführender Aufstrom in gefluteten Bruchkammern
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal dicht in ruhigem Aufstrom, abseits aktiver heißer Austrittsstellen.
+- **Größe und Nische:** 0,9–1,3 m Gesamtlänge; sammelt geochemisch gebundene Schwebstoffe und Organismen.
+- **Körperbau und Fortbewegung:** Ein breiter violetter, senkrechter Doppelrumpf trägt zwei ausladende weiße Flossen auf unterschiedlichen Höhen. Unter der flachen Kopfhaube liegen mehrere hellblaue Sammellamellen. Das untere Körperende läuft in dünne freie Tastfäden aus.
+- **Nahrung, ökologische Rolle und Grenze:** Die Flossen schlagen versetzt und bremsen das Steigen. Das Tier bleibt im Wasser und setzt nicht auf dem Salzgrund auf.
+- [Einzelbild: Quellkamin-Faltlot](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA46_quellkamin_faltlot.webp)
+
+## TAL-FA47 · Erzader-Kammhafter
+
+- **Gruppe:** Krebstierähnlicher Kluftkletterer
+- **Lebensraum:** Höhle · Sickerfeuchte Außenkante einer stabilen Erzader
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unklar; einzeln in engen, dauerhaft feuchten Seitenkammern.
+- **Größe und Nische:** 28–44 cm Gesamtlänge; fängt kleine Salzorganismen vom anhaftenden Wasserfilm.
+- **Körperbau und Fortbewegung:** Ein walzenförmiger dunkelgrüner Körper trägt unten sechs schmale gegliederte Haftbeine. Die Stirn ist stumpf und besitzt zwei seitliche violette Augenplatten. Ein zuvor eingerollter kupferfarbener Greifkamm wird unter dem Kopf aufgefaltet.
+- **Nahrung, ökologische Rolle und Grenze:** Die vordere Beinpaarung hält den Körper fest, wenn der Fangfächer öffnet. Kein Greifwerkzeug oder fremdes Bauteil.
+- [Einzelbild: Erzader-Kammhafter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA47_erzader_kammhafter.webp)
+
+
+## TAL-FA48 · Kammerknick-Stemmbeißer
+
+- **Gruppe:** Gepanzerter höhlenbewohnender Lauerjäger
+- **Lebensraum:** Höhle, breite hydrothermale Kammern
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Seltene Einzeltiere an stark gegliederten Bodenkanten.
+- **Größe und Nische:** 1,9–2,8 m Rumpflänge | stabile, feuchte Schlotterrassen außerhalb heißer Austritte.
+- **Körperbau und Fortbewegung:** Keilförmiger hoher Brustpanzer mit zwei breiten Vorderfüßen und zwei Paaren schmalerer Hinterfüße. Unter zwei dunklen Sinnesgruben schiebt sich ein einzelner plattenartiger Unterkiefer nach vorne; am Rücken liegen matte Schiefersegmente.
+- **Nahrung, ökologische Rolle und Grenze:** Stützt sich mit gespreizten Vorderfüßen beim ersten Schub ab und packt größere Weidetiere an Engstellen. Kein Lauf über trockene Oberflächen.
+- [Einzelbild: Kammerknick-Stemmbeißer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA48_kammerknick_stemmbeisser.webp)
+
+## TAL-FA49 · Bleikluft-Wollschieber
+
+- **Gruppe:** Pelziger Spaltenweider
+- **Lebensraum:** Höhle, kühle luftgefüllte Kluftnischen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich verbreitet an schmalen Kondensrinnen.
+- **Größe und Nische:** 25–39 cm Länge | kühlfeuchte luftgefüllte Kammern über Sole.
+- **Körperbau und Fortbewegung:** Länglicher kalkblauer Körper mit dunkel rostrotem Wollsaum nur an den Flanken; vier kurze breit bepolsterte Füße. Der flache Kopf hat zwei helle seitliche Tastfältchen und rau abgerundete Schablippen.
+- **Nahrung, ökologische Rolle und Grenze:** Drückt sich seitlich in schmale Spalten und weidet dort feuchte Filze. Der Wollsaum federt den Kontakt mit scharfkantigen Mineralen ab; er ist kein Tauchpelz.
+- [Einzelbild: Bleikluft-Wollschieber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA49_bleikluft_wollschieber.webp)
+
+## TAL-FA50 · Solekammer-Bogenkiemer
+
+- **Gruppe:** Fischähnlicher Solebewohner
+- **Lebensraum:** Höhle, tiefe Salzreservoire
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten in klaren Solebecken mit verlässlichem Zustrom.
+- **Größe und Nische:** 48–72 cm Länge | strömungsarme mittlere Wasserschicht.
+- **Körperbau und Fortbewegung:** Dunkelroter Leib mit hohem sichelförmigem Rückensaum, breiten Brustflossen und kleiner gegabelter Schwanzflosse. Über den Brustflossen verlaufen schmale cyanfarbene Kiemenschleifen. Neben dem Saugmund liegen ein dunkles Seitenauge und kleine Tastgruben.
+- **Nahrung, ökologische Rolle und Grenze:** Rührt mit den Brustflossen feine Nahrung auf und saugt einzelne Flocken. Bei verändertem Salzgehalt zieht er sich in tiefere Wasserschichten zurück.
+- [Einzelbild: Solekammer-Bogenkiemer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA50_solekammer_bogenkiemer.webp)
+
+## TAL-FA51 · Sinterflöz-Eckkneifer
+
+- **Gruppe:** Gliederfüßerähnlicher Gesteinsweider
+- **Lebensraum:** Höhle, nasse Gesteinsdächer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Verbreitet unter mineralreichen kleinen Überhängen.
+- **Größe und Nische:** 11–17 cm Länge | festes Sintergestein über einem Feuchtfilm.
+- **Körperbau und Fortbewegung:** Kompakter senkrecht abgeflachter Körper aus eckigen violetten Schalenplatten. Zwei kurze vordere Beine halten an Kanten, weitere vier Beine bewegen sich seitwärts. Zwei kleine Taststifte stehen über einer quer klappenden Schabkante.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst den Belag an feinen Gesteinsecken. Setzt die Schabkante nach jedem Zug neu an. Fällt leicht von sehr glatten Mineralkrusten.
+- [Einzelbild: Sinterflöz-Eckkneifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA51_sinterfloez_eckkneifer.webp)
+
+## TAL-FA52 · Quellbruch-Silberstricker
+
+- **Gruppe:** Ringelwurmähnlicher Grenzflächenfilter
+- **Lebensraum:** Höhle, Sohlen am Rand tiefer Sole
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Selten gesehen; Filterschlingen halten nur kurz.
+- **Größe und Nische:** 16–29 cm Länge | in feinen Übergangssedimenten.
+- **Körperbau und Fortbewegung:** Eine senkrecht aus dem Sediment ragende silbergraue Segmentfalte teilt sich oben in zwei fein gestaffelte halbkreisförmige Borstenlappen. Das hintere Ende bleibt breit im Schlamm befestigt.
+- **Nahrung, ökologische Rolle und Grenze:** Fischt kleine Partikel aus einer schwachen Querströmung; klappt die Borstenlappen bei starken Stößen an. Der sichtbare Filter ist ein Körperteil, kein Fangnetz.
+- [Einzelbild: Quellbruch-Silberstricker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA52_quellbruch_silberstricker.webp)
+
+
+## TAL-FA53 · Aderhang-Schildkneifer
+
+- **Gruppe:** Mineralbiologischer Höhlenräuber
+- **Lebensraum:** Höhle, Boden; feuchte mineralreiche Kammerhänge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzeln an Solequerungen
+- **Größe und Nische:** 1,5–2,1 m Gesamtlänge
+- **Körperbau und Fortbewegung:** Schildbuckel aus zwei überlappenden rostroten Schuppen und sechs dicke Kniebeine mit stumpfen Kletterballen. Vorne seitlich aufklappende schwarze Schalenlippen; zwei schmale Sinnesfenster im Spalt darunter.
+- **Nahrung, ökologische Rolle und Grenze:** Klemmt sich zwischen Gesteinsbänken fest und greift vorbeikriechende Tiere. Trockene Korridore mit wenig Beute bleiben unbesetzt.
+- [Einzelbild: Aderhang-Schildkneifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA53_aderhang_schildkneifer.webp)
+
+## TAL-FA54 · Salzbank-Watteblech
+
+- **Gruppe:** Tastfasertragender Spaltenweider
+- **Lebensraum:** Höhle; feuchte Salzbankhöhlen oberhalb der Sole
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig an beschatteten Quellrändern
+- **Größe und Nische:** 12–20 cm Länge
+- **Körperbau und Fortbewegung:** Kompakter flacher tropfenförmiger Körper mit weißem weichem Tastfaserpelz, vier kurzen blauvioletten Haftpfoten und einem breiten rosa Schnauzenpolster. Zwei dunkle Sensorlinsen schützen eingezogene Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet Glitschfilme und kann mit den Pfoten kopfüber an kurz überhängenden Solebänken halten. Kein Luftpolster im Faserpelz.
+- [Einzelbild: Salzbank-Watteblech](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA54_salzbank_watteblech.webp)
+
+## TAL-FA55 · Soleader-Prismenflosser
+
+- **Gruppe:** Salzlösungsbewohnender Freischwimmer
+- **Lebensraum:** Höhle; freie Wassersäule tiefer Solekammern
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Wiederkehrend in langen verbundenen Kammern
+- **Größe und Nische:** 0,42–0,68 m Gesamtlänge
+- **Körperbau und Fortbewegung:** Ein dreieckiger, im Querschnitt hoher Körper nutzt eine einzelne seitlich schlagende hintere Dreiecksfahne. Zwei kurze ockerfarbene Brustflossen setzen tief an; an der Vorderseite sitzen drei schmale Sinnesfenster.
+- **Nahrung, ökologische Rolle und Grenze:** Wechselt zwischen wasserverbundenen Kammern und sammelt treibende Organismen. Oberhalb der Sole ist er unbeweglich.
+- [Einzelbild: Soleader-Prismenflosser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA55_soleader_prismenflosser.webp)
+
+## TAL-FA56 · Kammergrund-Spachtelkrabbler
+
+- **Gruppe:** Krebstierähnlicher Höhlenbodenbewohner
+- **Lebensraum:** Höhle, Boden; dauerhaft benetzte Quellschwellen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Nur in wenigen stabilen Sinterkorridoren
+- **Größe und Nische:** 0,17–0,28 m Länge
+- **Körperbau und Fortbewegung:** Ein tiefgrüner flacher Rückenpanzer, vier Paar bogenförmige Beinchen, ein einziges asymmetrisches spatelförmiges Vorsatzbein und eine gegenüberliegende kurze Bürste am Maul.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt dünne, lose Biofilmpartien an und bürstet sie ab. Verträgt kein Abreißen des Quellfilms.
+- [Einzelbild: Kammergrund-Spachtelkrabbler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA56_kammergrund_spachtelkrabbler.webp)
+
+## TAL-FA57 · Tropfsaum-Halbknoten
+
+- **Gruppe:** Weichtierähnlicher Sohlenschieber
+- **Lebensraum:** Höhle; Tropfzonen unter salzhaltigen Vorsprüngen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an wenigen ständig feuchten Bögen
+- **Größe und Nische:** 7–12 cm Länge
+- **Körperbau und Fortbewegung:** Ein zigarrenförmiger cremefarbener Körper hat ein dunkelrotes, seitlich tief eingeschnittenes Rückpolster und eine breite glatte Kriechsohle. Zwei flache seitliche Riechschleifen führen knapp vor den Mund.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich in Tropfzonen und weidet Blasenfilme knapp neben der Wasserlinie. Die Sohle verliert Haftung auf losem Salzkies.
+- [Einzelbild: Tropfsaum-Halbknoten](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA57_tropfsaum_halbknoten.webp)
+
+
+## TAL-FA58 · Tiefenbank-Faltgreifer
+
+- **Gruppe:** Mineralbiologischer Höhlenräuber
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an trockeneren Steinkanten zwischen Solenkammern
+- **Größe und Nische:** Pirscht an steinigen Wegen zwischen mineralischen Kammern.
+- **Körperbau und Fortbewegung:** 1,9–2,6 m; flacher zweigliedriger Panzer über seitlich abgewinkelten Stützbeinen, zwei kupferfarbene Schaufelarme und ein vorspringender, tief liegender Kopf.
+- **Nahrung, ökologische Rolle und Grenze:** Stellt sich quer über Engstellen und zieht kleinere Höhlenbewohner aus Spalten. Parallele tiefe Rillen deuten auf ein genutztes Revier.
+- [Einzelbild: Tiefenbank-Faltgreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA58_faltgreifer.webp)
+
+## TAL-FA59 · Tropfkiesel-Lotkiefer
+
+- **Gruppe:** Mineralbiologischer Kleinstweider
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an geschützten kalten Sickerstellen
+- **Größe und Nische:** Weidet weiche Filmbeläge auf feuchten Steinflächen.
+- **Körperbau und Fortbewegung:** 12–20 cm; hochovale abgeflachte Stirn in Form eines seitwärts geneigten Kiesels. Ein einziger bernsteinfarbener halboval eingefasster Lichtfleck sitzt schräg an der Seite; tief am Vorderende stehen zwei senkrechte, einzeln bewegliche helle Schabplatten.
+- **Nahrung, ökologische Rolle und Grenze:** Wiegt den Körper über zwei paarige, breite Haftpolster seitlich hin und her und schabt mit dem Plattenpaar lockere Ablagerungen ab.
+- [Einzelbild: Tropfkiesel-Lotkiefer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA59_lotkiefer.webp)
+
+## TAL-FA60 · Kristallsole-Flachpresse
+
+- **Gruppe:** Mineralbiologischer Solenschwimmer
+- **Lebensraum:** Höhle
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** stellenweise häufig an strömungsarmen Solesohlen
+- **Größe und Nische:** Hält sich vollständig unter Wasser in klaren Solebecken auf.
+- **Körperbau und Fortbewegung:** 0,6–0,9 m; verblasst türkisfarbener bandförmiger Leib, breite schräg stehende Bauchpaddel und gezacktes rostgraues Rückenschild.
+- **Nahrung, ökologische Rolle und Grenze:** Schwenkt die Bauchpaddel um kurze Wege über der Sohle zu überbrücken und drückt sich bei Strömungswechsel flach an die Wand.
+- [Einzelbild: Kristallsole-Flachpresse](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA60_flachpresse.webp)
+
+## TAL-FA61 · Salzbruch-Kammnieter
+
+- **Gruppe:** Mineralbiologischer Gliederfüßeranalog
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an feuchten, aber nicht überspülten Rändern
+- **Größe und Nische:** Lebt an schmalen mineralischen Uferkanten zwischen Solenischen.
+- **Körperbau und Fortbewegung:** 18–27 cm; flacher dreikantiger olivgrauer Schild, sechs kurze segmentierte Beine und ein vorne aufgefächerter weißer Tastkamm.
+- **Nahrung, ökologische Rolle und Grenze:** Hält mit zwei Frontfüßen Halt und tastet mit den Kammlappen mineralischen Abrieb ab.
+- [Einzelbild: Salzbruch-Kammnieter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA61_kammnieter.webp)
+
+## TAL-FA62 · Aderporen-Stegschleicher
+
+- **Gruppe:** Mineralbiologischer Spaltenkriecher
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nur an wenigen tiefen Erzspalten dokumentiert
+- **Größe und Nische:** Nutzt feuchte Randgänge in porösem Erz.
+- **Körperbau und Fortbewegung:** 9–16 cm; lilagrauer länglicher Körper ohne Außenbeine, zwei ungleiche rostrote, abwechselnd einziehbare Bauchleisten.
+- **Nahrung, ökologische Rolle und Grenze:** Wechselt die Haftung der Bauchleisten, um Spalten auch gegen die Schwerkraft zu passieren.
+- [Einzelbild: Aderporen-Stegschleicher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/talvek/Fauna/TAL-FA62_stegschleicher.webp)

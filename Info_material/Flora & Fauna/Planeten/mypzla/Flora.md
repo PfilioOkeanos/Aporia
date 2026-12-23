@@ -209,3 +209,339 @@ Archiv etwa 26 °C und 1,6 bar, warme feuchte Oberfläche, Myzelteppiche, Pilzpl
 - **Körperbau und Wuchs:** Ein bauchiger gelblich grauer Haltekörper sitzt einseitig in der Risswand. Drei flach gerippte rötlichgrüne Blätter ragen in abnehmender Breite schräg aus der Flanke, lassen Boden und Oberseite der Wiege aber frei.
 - **Ökologische Rolle und Grenze:** Der Haltekörper lässt Humus und Bodentiere unter den Blättern durch. Wächst der alte Teppich über die Rinne, fehlt den Blättern Licht für den Neuaustrieb.
 - [Einzelbild: Teppich-Lamellenwiege](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL27_teppich_lamellenwiege.webp)
+
+
+## MYP-FL28 · Plateau-Purpurwippe
+
+- **Gruppe:** Blütenpflanze (Wippkelchzweig)
+- **Lebensraum:** Boden; lichte humusgefüllte Fugen der Pilzplateaus
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Bei Streulicht regelmäßig an offenen Bruchkanten
+- **Größe und Nische:** 55–90 cm; auf Standorten mit Licht und tiefem Humus.
+- **Körperbau und Wuchs:** Ein fester Knickstängel hebt eine breite purpurrote Blütenwippe mit gelber Pollenkante über einen tiefblauen grundständigen Blattkamm.
+- **Ökologische Rolle und Grenze:** Der schmale Blütensteg kippt unter größeren Bestäubern und streift Pollen an ihnen ab. Geschlossene Pilzdecken verhindern die Keimung.
+- [Einzelbild: Plateau-Purpurwippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL28_plateau_purpurwippe.webp)
+
+## MYP-FL29 · Binnenufer-Gitterfrucht
+
+- **Gruppe:** Blütenpflanze (Gitterfrüchtler)
+- **Lebensraum:** Süßwasser, Boden; feuchter mineralischer Rand flacher Binnengewässer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig auf dauerhaft offen bleibenden Uferleisten
+- **Größe und Nische:** 0,7–1,3 m; über der Wasserlinie.
+- **Körperbau und Wuchs:** Verzweigte olivbraune Stiele tragen zwei scharlachrote offene Gitterschoten. Die hellen Samen sind an Stegen in den Schoten angewachsen.
+- **Ökologische Rolle und Grenze:** Pegelspitzen nehmen reife Samen mit. Dauerhaft überstauter Grund trägt keine ausgewachsenen Pflanzen.
+- [Einzelbild: Binnenufer-Gitterfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL29_binnenufer_gitterfrucht.webp)
+
+## MYP-FL30 · Teppichspalt-Scherenkrone
+
+- **Gruppe:** Blütenpflanze (Fangpflanzenzweig)
+- **Lebensraum:** Boden; noch nicht geschlossene lichte Gassen im Myzelteppich
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Kleine getrennte Vorkommen an feuchten, aber nicht überstauten Spalten
+- **Größe und Nische:** 35–65 cm; zwischen festen Myzelkanten.
+- **Körperbau und Wuchs:** Auf einem hellgrünen gegabelten Stängel sitzen zwei gelbe Kronblätter, die einen violetten Pollenkopf zeigen. Eine tiefer liegende türkisfarbene Fangschere ist ein eigenes Blattpaar.
+- **Ökologische Rolle und Grenze:** Zieht kleine bodennahe Kriecher in die Fangschere, nicht Bestäuber. Das wuchernde Nachbarmyzel kann die Pflanze überwachsen.
+- [Einzelbild: Teppichspalt-Scherenkrone](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL30_teppichspalt_scherenkrone.webp)
+
+## MYP-FL31 · Filzgrund-Narbennetz
+
+- **Gruppe:** moosähnlicher Sporenrasen
+- **Lebensraum:** Boden; kühle, helle Randnischen unter Pilzüberhängen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** An mineralischen, regelmäßig besprühten Rändern häufig
+- **Größe und Nische:** 3–8 cm hoch; an schrägen feuchten Kiesplatten.
+- **Körperbau und Wuchs:** Ein orangener mineralfester Wurzelfilz bindet sternförmige kobaltblaue Schuppen. Hochstehende rote Punktkapseln sitzen an einzelnen klaren kurzen Setae.
+- **Ökologische Rolle und Grenze:** Hält feinen Abrieb fest und bildet kleine Pionierinseln. Überwächst tragende lebende Pilzgewebe nicht.
+- [Einzelbild: Filzgrund-Narbennetz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL31_filzgrund_narbennetz.webp)
+
+## MYP-FL32 · Faserbrücke-Kelchsporer
+
+- **Gruppe:** schlauchpilzähnlicher Zersetzer
+- **Lebensraum:** Boden; abgestorbene Seitenäste alter Pilzplateaus
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nach Wechsel von Nässe zu Trockenheit sichtbar; Verbreitung unklar
+- **Größe und Nische:** 12–24 cm; an toten Fasern über flachen Regenmulden.
+- **Körperbau und Wuchs:** Ein geflochtener grauer Strang wächst senkrecht aus morschen Fasern und bildet einen tief gerieften dreieckigen Fruchtkörper mit hellrosa Sporenschläuchen an der Innenseite.
+- **Ökologische Rolle und Grenze:** Setzt bei trockenem Luftzug Sporen frei, kann aber nasse Mulden nur oberhalb der Wasserlinie besiedeln.
+- [Einzelbild: Faserbrücke-Kelchsporer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL32_faserbruecke_kelchsporer.webp)
+
+
+## MYP-FL33 · Taukelch-Querkrone
+
+- **Gruppe:** Blütenpflanze (Querkronenzweig)
+- **Lebensraum:** Moor, Boden; offene feuchte Mulden am Fuß der Pilzplateaus
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** in nassen Lichtmulden häufig, verschwindet unter dichter Beschattung
+- **Größe und Nische:** 38–58 cm Wuchshöhe; Blüten stehen deutlich über dem Myzelfilz
+- **Körperbau und Wuchs:** Zwei breite ledrige lanzettförmige Grundblätter liegen am faserigen Wurzelhals. Ein niedriger violetter Stiel teilt sich oben in einen langen blattlosen Querast: An den beiden gegenüberliegenden Enden sitzen je drei weiße radiale Blütenblätter um einen zinnoberroten Pollenkegel.
+- **Ökologische Rolle und Grenze:** Bestäuber finden die zwei Endblüten, ohne auf den wassersammelnden Blättern zu landen.
+- [Einzelbild: Taukelch-Querkrone](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL33_taukelch_querkrone.webp)
+
+## MYP-FL34 · Spindelring-Faserkork
+
+- **Gruppe:** fruchttragender Plateaugehölz-Zweig; potenzielle Nutzpflanze
+- **Lebensraum:** Boden, Gebirge; bewachsene, trockener ablaufende Kanten der Pilzplateaus
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** abschnittsweise oberhalb feuchter Senken, fehlt im Dauernass
+- **Größe und Nische:** 0,9–1,4 m Wuchshöhe; anhaltend feuchte Früchte verderben am Strauch
+- **Körperbau und Wuchs:** Der rau gefaserte Stamm verzweigt sich tief und trägt fächerartige blaugrüne Blätter. Dicht unterm Blatt sitzt je ein dickwandiger ockerfarbener Fruchtring, der selbst über einen kurzen roten Stiel am Zweig hängt. Ein aufgeplatzter Ring zeigt hellbraune Samen in einzelnen Kammern.
+- **Ökologische Rolle und Grenze:** Die korkig-federnden trockenen Fruchtringe könnten für leichte Abstandshalter geprüft werden. Keine Kultivierung vorausgesetzt.
+- [Einzelbild: Spindelring-Faserkork](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL34_spindelring_faserkork.webp)
+
+## MYP-FL35 · Binnengrund-Smaragdtreppe
+
+- **Gruppe:** Wasserpflanze (untergetauchter Staffelblattzweig)
+- **Lebensraum:** Süßwasser; flache Lichtzonen der ruhigen Binnenseen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** oft an festen schlammigen Sohlkanten, nicht im tiefen Wasser
+- **Größe und Nische:** 20–36 cm Wuchshöhe unter Wasser; schwimmt nicht frei
+- **Körperbau und Wuchs:** Ein zäher violetter Grundstock sitzt im Schlamm. Ein fester, schräg aufsteigender Spross trägt vier Paar smaragdgrüne Blattflächen in deutlich gestaffelten waagerechten Ebenen. An den Blattansätzen sitzen kurze zitronengelbe Brutknospen.
+- **Ökologische Rolle und Grenze:** Neue Triebe lösen sich aus den gelben Knospen an den Blattbasen; große ebene Blattflächen fangen Licht oberhalb des Schlamms ab.
+- [Einzelbild: Binnengrund-Smaragdtreppe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL35_binnengrund_smaragdtreppe.webp)
+
+## MYP-FL36 · Rinden-Kreidefächer
+
+- **Gruppe:** schlauchpilzähnlicher Holzzersetzer
+- **Lebensraum:** Wald, Boden; dauerfeuchte abgestorbene Faserträger an bewachsenen Plateaurändern
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** auf geeignetem Totholz fleckenweise; Gesamtausbreitung unerfasst
+- **Größe und Nische:** 9–18 cm Breite pro Fächer; voneinander getrennte Ansätze
+- **Körperbau und Wuchs:** Ein olivbrauner flacher Haftsteg trägt zwei gezackte, abstehende Fächer aus festem kreideweißem Fruchtgewebe. Ihre Oberseite ist trocken-körnig, unterseits stehen kurze schwarze Sporenzapfen in ockerfarbenen Mulden. Breite anliegende Fäden durchziehen morsches Faserholz.
+- **Ökologische Rolle und Grenze:** Recycelt abgestorbenes Holz und ist weder Teil noch Entwicklungsform eines Mykonoiden.
+- [Einzelbild: Rinden-Kreidefächer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL36_rinden_kreidefaecher.webp)
+
+## MYP-FL37 · Filzgrund-Nachtsaftdolde
+
+- **Gruppe:** Blütenpflanze (abendblühender Nektarzweig)
+- **Lebensraum:** Moor, Wald; lichte, hohe Randstufen zwischen feuchtem Filzgrund und Pilzplateau
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** in windarmen Dämmermulden regelmäßig; Blüten tagsüber geschlossen
+- **Größe und Nische:** 28–42 cm Wuchshöhe; öffnet die Blüten zur Dämmerung
+- **Körperbau und Wuchs:** Am breiten faserigen Fuß wachsen flache kontrastreiche grünrote Blätter. Drei kurze gestaffelte kupferfarbene Stiele tragen je einen nach unten offenen korallenrosa Kranz mit schmalen langen Blattfahnen und einem deutlich abstehenden blassgelben Nektarrohr.
+- **Ökologische Rolle und Grenze:** Nachts fliegende Kleintiere erreichen den Nektar von unten. Saft und Farbe sind nicht selbstleuchtend.
+- [Einzelbild: Filzgrund-Nachtsaftdolde](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL37_filzgrund_nachtsaftdolde.webp)
+
+
+## MYP-FL38 · Riedufer-Feuerstegblüte
+
+- **Gruppe:** Blütenpflanze
+- **Lebensraum:** Moor, Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig oberhalb der Wasserlinie
+- **Größe und Nische:** 35–53 cm hoch; Wurzeln bleiben bei steigendem Pegel im Uferschlick.
+- **Körperbau und Wuchs:** Ein bogenförmiger dicker blaugrüner Spross trägt drei rote Querstäbe aus Blütengewebe mit jeweils sichtbarer Safranpollenreihe. Zwei blaugraue fleischige Grundblätter liegen am Boden.
+- **Ökologische Rolle und Grenze:** Die trockene Unterseite der Querblüten bleibt für pollensammelnde Uferflieger bei Regen erreichbar.
+- [Einzelbild: Riedufer-Feuerstegblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL38_riedufer_feuerstegbluete.webp)
+
+## MYP-FL39 · Plateau-Porphyrkernbeere
+
+- **Gruppe:** Fruchttragendes Gehölz
+- **Lebensraum:** Gebirge, Kulturland
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt auf gut drainierten Plateaurändern; Anbau nur als Vorschlag
+- **Größe und Nische:** 0,85–1,35 m hoch; steht auf fester Erde neben den Myzelteppichen.
+- **Körperbau und Wuchs:** Ein ockergrauer Gabelstamm trägt kurze breite Blätter und einzelne keilförmige lavendelfarbene Früchte an kräftigen roten Stielen. Eine reife Frucht klappt entlang einer natürlichen Naht auf und gibt ihren tiefroten gerippten Kern frei.
+- **Ökologische Rolle und Grenze:** Die Früchte locken kleine Tiere an, die die Kerne verteilen. Nutzung als Färbepflanze denkbar; keine belegte Kultur.
+- [Einzelbild: Plateau-Porphyrkernbeere](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL39_plateau_porphyrkernbeere.webp)
+
+## MYP-FL40 · Vaelnebel-Doppelschuhfalle
+
+- **Gruppe:** Fleischfressende Pflanze
+- **Lebensraum:** Moor, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt im nassen Boden zwischen dichten Matten
+- **Größe und Nische:** 22–38 cm hoch; wächst an bodensauren Regenmulden.
+- **Körperbau und Wuchs:** Zwei getrennte kurze Stängel enden in ovalen moosgrünen Fangschalen mit perlmuttfarbenen Innenwänden. Eine rote Borstenlippe lenkt kleine Bodenwirbellose zur Rutschbahn. Flache seitliche Laubblätter sitzen unterhalb der Schalen.
+- **Ökologische Rolle und Grenze:** Die glatten inneren Flächen halten kleine Beute fest; auf nährstoffreichem Boden wird sie von schnell wachsenden Teppicharten verdrängt.
+- [Einzelbild: Vaelnebel-Doppelschuhfalle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL40_vaelnebel_doppelschuhfalle.webp)
+
+## MYP-FL41 · Filzgrund-Nadelkissen
+
+- **Gruppe:** Polsterbildendes Sporenkraut
+- **Lebensraum:** Boden, Wald
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig in lichten Randflecken zwischen Myzelteppichen
+- **Größe und Nische:** 12–24 cm Durchmesser; bildet tiefe Faserwurzeln statt eines leitenden Myzels.
+- **Körperbau und Wuchs:** Das flache graublaue Polster trägt lokale Büschel honigbrauner beinahe senkrechter Sporenstiele. In jedem Büschel krümmen sich einzelne Stiele, sodass die rauen bernsteinfarbenen Sporenkapseln in unterschiedlicher Höhe hängen.
+- **Ökologische Rolle und Grenze:** Hält feines Substrat an feuchten Stellen fest; windgetriebene Sporen erreichen kleine Lücken im benachbarten Teppich.
+- [Einzelbild: Filzgrund-Nadelkissen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL41_filzgrund_nadelkissen.webp)
+
+## MYP-FL42 · Binnenwasser-Lilaporenbalken
+
+- **Gruppe:** Porlingähnliches Pilzgewächs
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** lokal am Wechsel von Nassholz und offener Wasserlinie
+- **Größe und Nische:** 26–52 cm lang; sitzt auf verrottendem Treibholz.
+- **Körperbau und Wuchs:** Ein einzelner keilförmiger Pilzkörper wächst flach vom Stamm weg. Zwischen zwei matten rubinroten Deckflächen hängen seitlich kurze violette Röhren in einer ungleichmäßigen Reihe.
+- **Ökologische Rolle und Grenze:** Der Pilz baut totes Holz ab und bleibt bei längerer Überflutung nur bis zur Wasserlinie sichtbar.
+- [Einzelbild: Binnenwasser-Lilaporenbalken](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL42_binnenwasser_lilaporenbalken.webp)
+
+
+## MYP-FL43 · Plateaulicht-Regenleuchter
+
+- **Gruppe:** Blütenpflanze
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an hellen Wetterschultern feuchter Pilzplateaus
+- **Größe und Nische:** 50–88 cm hoch
+- **Körperbau und Wuchs:** Aus schiefergrünen Bodenblättern steht ein ungleich gegabelter roter Stängel auf. An der längeren Gabel öffnen sich drei gefaltete grüngelbe Einzelblüten mit violettem Innenrand nach verschiedenen Seiten. Eine tief sitzende blaue Frucht bleibt am kürzeren Ast.
+- **Ökologische Rolle und Grenze:** Die hoch stehenden Blüten bleiben über dem bodennahen Nebel. Die Art braucht weiterhin feuchten Boden und verträgt kein stehendes Wasser.
+- [Einzelbild: Plateaulicht-Regenleuchter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL43_plateaulicht_regenleuchter.webp)
+
+## MYP-FL44 · Binnensaum-Dreikernliane
+
+- **Gruppe:** fruchttragende Kletterpflanze
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** lokal am Wechsel trockenerer Uferstämme und regelmäßig benetzter Stämme
+- **Größe und Nische:** 1,4–2,6 m lange Klettertriebe; Frucht 8–12 cm
+- **Körperbau und Wuchs:** Ein ziegelroter eckiger Klettertrieb umgreift einen Uferstamm. Die kurz gestielten blaugrünen Früchte sitzen außen; in einer geöffneten bernsteinfarbenen Fruchtwand hängen genau drei glänzende dunkle Samen sichtbar an kurzen Fasern.
+- **Ökologische Rolle und Grenze:** Bei gewöhnlichem Wasserstand bleiben Früchte in der Luft. Reife Samen können mit abgelösten Fasern abtreiben; keine etablierte Nutzung.
+- [Einzelbild: Binnensaum-Dreikernliane](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL44_binnensaum_dreikernliane.webp)
+
+## MYP-FL45 · Feuchtgrund-Kragenmoos
+
+- **Gruppe:** moosähnlicher Aufsitzer
+- **Lebensraum:** Boden, Wald
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig in hellerem Regenwaldsaum auf sichtbaren Steinen
+- **Größe und Nische:** 7–14 cm breit
+- **Körperbau und Wuchs:** Ein kurzer faseriger Wuchs haftet auf einem feuchten, rauen Stein. Mehrere ungleich hohe Rosetten tragen gelbgrüne überlappende Blättchen in Form niedriger gekerbter Manschetten; daraus steigen dünne rubinrote Stiele mit flachen grauen Sporenkapseln.
+- **Ökologische Rolle und Grenze:** Bindet feinen Staub auf feuchtem Fels. Von Moor- und Pilzgewächsen getrennt; wächst nicht auf lebendem Mykonoidengewebe.
+- [Einzelbild: Feuchtgrund-Kragenmoos](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL45_feuchtgrund_kragenmoos.webp)
+
+## MYP-FL46 · Riedgrund-Umkehrwedel
+
+- **Gruppe:** untergetauchter Wasserfarn-Analog
+- **Lebensraum:** Süßwasser, Moor
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** vereinzelt in langsam durchströmten und nicht verschlammten Riedrinnen
+- **Größe und Nische:** 28–44 cm hohe Wedel
+- **Körperbau und Wuchs:** Ein fester schwarzer Haftstock trägt plumpe goldfarbene Wedel mit paarigen ölgrünen Seitensegmenten, die sich nach unten einklappen. Fast schwarze Sporenstreifen sind an einigen Unterseiten sichtbar.
+- **Ökologische Rolle und Grenze:** Die Art braucht klare, strömungsarme Flachrinnen. Bei starken Trübungen reichen die niedrigen Wedel nicht aus dem aufgewirbelten Schlick.
+- [Einzelbild: Riedgrund-Umkehrwedel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL46_riedgrund_umkehrwedel_sporenkiele.webp)
+
+## MYP-FL47 · Teppichrand-Karmesinblase
+
+- **Gruppe:** schichtbildendes Pilzgewächs
+- **Lebensraum:** Boden, Moor
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** fleckenweise an abgestorbenem Schilfreisig entlang feuchter Teppichränder
+- **Größe und Nische:** 15–31 cm breit
+- **Körperbau und Wuchs:** Ein seitlich abgestützter Fruchtkörper bildet dicht am Totholz rote, eiförmig aufgespannte Sporenhäute. Auf den dicht verwachsenen Fruchtflächen öffnen sich einzelne schmale, hellorange Längsrisse.
+- **Ökologische Rolle und Grenze:** Baut abgestorbene verholzte Pflanzenreste ab. Die reifen Häute spannen sich auf, ohne aktiv bewegliche Organe oder tierische Anatomie.
+- [Einzelbild: Teppichrand-Karmesinblase](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL47_teppichrand_karmesinblase.webp)
+
+
+## MYP-FL48 · Plateau-Kobaltnestblüte
+
+- **Gruppe:** Blütenpflanzenartige
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an belichteten, erhöhten Plateaurändern
+- **Größe und Nische:** 25–44 cm hoch an humusreichen Plateaurändern.
+- **Körperbau und Wuchs:** Drei kräftige matte Blätter bilden unter einem niedrigen Stiel ein Nest. Die Blüte besteht aus steil aufgerichteten kobaltblauen Blütenblättern um einen zinnoberroten Pollenkamm.
+- **Ökologische Rolle und Grenze:** Nutzt Lichtlücken zwischen Pilzplateaus; Jungtriebe verkümmern im geschlossenen Schatten.
+- [Einzelbild: Plateau-Kobaltnestblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL48_kobaltnestbluete.webp)
+
+## MYP-FL49 · Riedufer-Rosenkornschote
+
+- **Gruppe:** Blütenpflanzenartige (Nutzpflanzenkandidat)
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** zerstreut entlang lebender Riedränder
+- **Größe und Nische:** 40–73 cm hoch oberhalb der flachen Binnenwässer.
+- **Körperbau und Wuchs:** Ein roter knickfester Stängel mit paddelartigen matten Blättern trägt hängende transparente Schoten. Rosafarbene Samen bleiben nach dem Öffnen sichtbar an der hellen mittigen Fruchtleiste befestigt.
+- **Ökologische Rolle und Grenze:** Die Samen rollen nach dem Austrocknen in flache Rinnen; die leeren Hüllen wären als Kurzfaserquelle denkbar, Anbau nicht belegt.
+- [Einzelbild: Riedufer-Rosenkornschote](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL49_rosenkornschote.webp)
+
+## MYP-FL50 · Binnensee-Faltseggenleiter
+
+- **Gruppe:** Wasserpflanzenartige
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** stellenweise in lichtdurchfluteten Flachwasserstreifen
+- **Größe und Nische:** 18–31 cm hoch auf lehmigen Seeböden.
+- **Körperbau und Wuchs:** Rote Grundachse im Schlamm, darüber gelbgrüne, quer gestaffelte Blattpaare. Jede Spreite hat eine durchgehende Zickzackfalte und dunkle Blattrippen.
+- **Ökologische Rolle und Grenze:** Dämpft die Strömung über dem Lehm und lässt Feinsediment absinken; im tiefen Schatten verliert sie ihre Blätter.
+- [Einzelbild: Binnensee-Faltseggenleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL50_faltseggenleiter.webp)
+
+## MYP-FL51 · Teppichrand-Glockenzahn
+
+- **Gruppe:** Ständerpilzartige
+- **Lebensraum:** Boden, Wald
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** selten und kurzzeitig an einzelnen Myzelteppichrändern
+- **Größe und Nische:** 12–20 cm hoch auf absterbendem Teppichfilz.
+- **Körperbau und Wuchs:** Ein karamellfarbener Fruchtstiel trägt zwei lange violettbraune Glocken mit kreidigen, nach innen geknickten Saumzähnen; matte Lamellen sind durch breite Schlitze sichtbar.
+- **Ökologische Rolle und Grenze:** Zersetzt alte Teppichfasern und bildet nur im feuchten, sauerstoffreichen Oberfilz Fruchtkörper; kein Mykonoid.
+- [Einzelbild: Teppichrand-Glockenzahn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL51_glockenzahn.webp)
+
+## MYP-FL52 · Totholz-Türkisfilzfarn
+
+- **Gruppe:** Farnartige
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** lokal auf wenigen nicht ganz überwachsenen Stämmen
+- **Größe und Nische:** 36–55 cm breit auf trockenstehenden, aber feuchten Totholzinseln.
+- **Körperbau und Wuchs:** Ein kurzer rotbrauner Wurzelstock trägt strahlenförmig fünf grob eingeschnittene Wedel mit dichtem türkisgrauem Oberfilz. Sporenpolster sitzen nur am Ansatz.
+- **Ökologische Rolle und Grenze:** Nutzt lockeres Holz, bevor dicke Pilzdecken es schließen; keine Ausbreitung auf dauernd überstautem Boden.
+- [Einzelbild: Totholz-Türkisfilzfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL52_tuerkisfilzfarn.webp)
+
+
+## MYP-FL53 · Plateaukante-Fächerglocke
+
+- **Gruppe:** Blütenpflanzenanalog
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an windoffenen Plateaukanten
+- **Größe und Nische:** Wurzelt in feuchtem Substrat über Plateaustufen.
+- **Körperbau und Wuchs:** 0,7–1,1 m; ein grüner Trieb trägt drei breite kobaltblaue Glockenflächen, die wie herunterhängende, seitlich geteilte Papierfächer aussehen; dicker korallroter Rand.
+- **Ökologische Rolle und Grenze:** Windbewegte Blüten bieten schmalen Bestäubern einen trockenen Unterschlupf.
+- [Einzelbild: Plateaukante-Fächerglocke](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL53_faecherglocke.webp)
+
+## MYP-FL54 · Vaelsenke-Sternmarkfrucht
+
+- **Gruppe:** Fruchttragendes Blütenpflanzenanalog; mögliche Nutzpflanze
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** örtlich häufig in schattigen Senken
+- **Größe und Nische:** Wächst in humusreichen Schattenmulden unter Pilzdächern.
+- **Körperbau und Wuchs:** Niedriger 55–85 cm hoher Strauch; drei kantige cremegrüne Früchte mit sternförmiger violetter Naht, gesundes Laub, jede Frucht hängt außen an einem eigenen sichtbaren Stiel.
+- **Ökologische Rolle und Grenze:** Reife Früchte fallen zwischen Baumwurzeln; kleine Bodenbewohner tragen die Kerne weiter. Nutzung bislang offen.
+- [Einzelbild: Vaelsenke-Sternmarkfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL54_sternmarkfrucht.webp)
+
+## MYP-FL55 · Binnensee-Raspelband
+
+- **Gruppe:** Wasserpflanzenanalog
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig auf flachen Seesteinen
+- **Größe und Nische:** Wächst vollständig unter Wasser auf lichtdurchlässigen Kiesbänken.
+- **Körperbau und Wuchs:** 40–65 cm; mehrere bogenförmige rubinrote Blattrippen mit kurzen gelbgrünen Zahnleisten an einem sichtbaren Rhizom.
+- **Ökologische Rolle und Grenze:** Fängt Schwebstoffe ab und bietet kleinen Weidegängern Futter.
+- [Einzelbild: Binnensee-Raspelband](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL55_raspelband.webp)
+
+## MYP-FL56 · Teppichrand-Hohlnietenporling
+
+- **Gruppe:** Ständerpilzanalog
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an dauerhaft feuchten morschen Stämmen
+- **Größe und Nische:** Besiedelt liegende Stämme, wo der Myzelteppich nicht deckend wächst.
+- **Körperbau und Wuchs:** Handbreite Ansammlung kupferoranger Röhrenpolster mit eingezogenem elfenbeinfarbenem Porenrand, fest mit dem Holz verwachsen.
+- **Ökologische Rolle und Grenze:** Baut feuchtes Totholz ab; empfindlich gegenüber dem Austrocknen freiliegender Holzstücke.
+- [Einzelbild: Teppichrand-Hohlnietenporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL56_hohlnietenporling.webp)
+
+## MYP-FL57 · Nebelschulter-Schälfarn
+
+- **Gruppe:** Farnanalog
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Verbreitung auf Nebelschultern noch ungeklärt
+- **Größe und Nische:** Wächst in ständig betauten Spalten an oberen Plateaustufen.
+- **Körperbau und Wuchs:** 30–55 cm; niedrige schwefelgelbe Wedel mit längsgespaltenen, nach außen eingerollten blauen Blattstreifen.
+- **Ökologische Rolle und Grenze:** Kondenswasser läuft an den Rinnen zum Rhizom; Sporenträger sitzen an den Wedelenden.
+- [Einzelbild: Nebelschulter-Schälfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/mypzla/Flora/MYP-FL57_schaelfarn.webp)

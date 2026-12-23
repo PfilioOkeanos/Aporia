@@ -208,3 +208,339 @@ APORIA-Modell: ca. 8 °C, regional −70 bis +45 °C, etwa 3 bar N₂/O₂ mit 2
 - **Körperbau und Wuchs:** Ein Bündel klar sichtbarer rostfarbener Bodenwurzeln trägt einen niedrigen gegliederten grünen Stamm mit zwei ungleichen Blattarmen. Am Ende des längeren Arms sitzen zwei scharf abgewinkelte magentafarbene Fruchtkapseln mit sichtbarer Mittelrippe.
 - **Ökologische Rolle und Grenze:** Die reife Kapsel öffnet sich an der Mittelnaht; Samen bleiben zunächst an kurzen Ansatzpunkten an der Innenwand. Keine Bestände in dauerhaftem Schatten.
 - [Einzelbild: Warmhang-Narbenfalter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL26_warmhang_narbenfalter.webp)
+
+
+## T1E-FL27 · Zinnober-Blütenzange
+
+- **Gruppe:** fleischfressende Blütenstaude
+- **Lebensraum:** Wald, Moor; lichte windgeschützte Quellmulden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an ungestörten Quellaustritten
+- **Größe und Nische:** 0,46–0,82 m Wuchshöhe; saurer feuchter Lehmsaum
+- **Körperbau und Wuchs:** Ein kräftiger sichtbarer Wurzelstock trägt unten zwei purpurne Fangblätter. Getrennt davon erhebt sich ein blanker Seitentrieb mit einer einzelnen zinnoberroten Doppelblüte; in der weißen Rinne liegen goldene Staubfäden.
+- **Ökologische Rolle und Grenze:** Die unteren Fangblätter binden kleine Bodenflieger mit einer klebrigen Innenfläche. Bestäuber erreichen die obere Blüte getrennt; trockene Quellränder unterbrechen den Fang.
+- [Einzelbild: Zinnober-Blütenzange](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL27_zinnober_bluetenzange.webp)
+
+## T1E-FL28 · Schieferfaden-Nesselholz
+
+- **Gruppe:** baumartige Samenpflanze
+- **Lebensraum:** Wald, Gebirge; geschützte kühle Talwälder
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzeln bis lockere Haine an windgeschützten Hängen
+- **Größe und Nische:** 3,2–5,0 m Wuchshöhe; kräftige Wurzeln im felsigen Waldboden
+- **Körperbau und Wuchs:** Der graubraune Stamm gabelt sich bodennah in drei drehbare, abgeflachte Holzachsen. Jede trägt kantige tiefgrüne Blattfahnen und gebündelte bernsteinfarbene Borsten am Gelenk, keine Früchte am Stamm.
+- **Ökologische Rolle und Grenze:** Die biegsamen Achsen geben in Böen einzeln nach. Borsten halten Fraß an jungen Gelenken fern, schützen aber nicht vor heftigem Splitterregen.
+- [Einzelbild: Schieferfaden-Nesselholz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL28_schieferfaden_nesselholz.webp)
+
+## T1E-FL29 · Schlucksaum-Sporentuch
+
+- **Gruppe:** wasserpflanzenähnlicher Sporenbildner
+- **Lebensraum:** Süßwasser; flache ruhige lichtdurchlässige Binnenseebuchten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an kiesigen Buchträndern; nicht im tiefen Wasser
+- **Größe und Nische:** 0,38–0,72 m Blattbreite; vollständig unter Wasser am Kiesgrund
+- **Körperbau und Wuchs:** Ein rotbraunes, breit gefaltetes Blatt hängt zwischen zwei getrennten haftenden Wurzelnocken. An der freien unteren Kante stehen kleine blassblaue Sporenleisten; die offene Längsfalte lenkt Wasser unter das Tuch.
+- **Ökologische Rolle und Grenze:** Abgestorbene Blätter werden Futter für Uferweider. An Schluffufern verstopfen die Sporenleisten wiederholt.
+- [Einzelbild: Schlucksaum-Sporentuch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL29_schlucksaum_sporentuch.webp)
+
+## T1E-FL30 · Bastnetz-Flechtapfel
+
+- **Gruppe:** fruchttragende Nutzpflanze, Kulturvorschlag
+- **Lebensraum:** Kulturland; geschützte feuchte Anbauzeilen im gemäßigten Tal
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** In Versuchskultur plausibel verbreitet; Wildhäufigkeit unbekannt
+- **Größe und Nische:** 0,75–1,15 m Wuchshöhe; gedeckter, feuchter Boden
+- **Körperbau und Wuchs:** Aus einem sichtbaren kräftigen Wurzelstamm wachsen mehrere kräftige grüne Bänder. Auf deren Außenseiten sitzt jeweils an kurzem biegbarem Stiel eine dunkelviolette Frucht mit honiggelber Netzrippe. In einem geöffneten Segment sind helle Samen sichtbar mit der Rippe verbunden.
+- **Ökologische Rolle und Grenze:** Die Netzrippen schützen weiches Fruchtfleisch vor kleinem Abrieb. Als Nutzpflanze für geschützte Beete denkbar, keine gesicherte Anbaugeschichte.
+- [Einzelbild: Bastnetz-Flechtapfel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL30_bastnetz_flechtapfel.webp)
+
+## T1E-FL31 · Splittergrau-Fäulnisfaden
+
+- **Gruppe:** pilzähnlicher Holzzersetzer
+- **Lebensraum:** Wald, Boden; alte nasse Holzreste an windgeschützten Sturmgrenzen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig auf älterem Totholz; fehlt an lebender Rinde
+- **Größe und Nische:** 0,24–0,55 m Koloniebreite; feuchtes abgestorbenes Holz
+- **Körperbau und Wuchs:** Auf gerissenem schwarzem Totholz liegt ein gesprenkeltes violettgraues Fasernetz. Mehrere geschlossene Fruchtleisten wachsen flach quer zur Holzmaserung; nur ihre Enden entlassen cremefarbene Sporen.
+- **Ökologische Rolle und Grenze:** Zerlegt sturmbeschädigtes totes Holz, damit Faserreste wieder in den Waldboden gelangen. Greift lebende Schutzhaut nicht an.
+- [Einzelbild: Splittergrau-Fäulnisfaden](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL31_splittergrau_faeulnisfaden.webp)
+
+
+## T1E-FL32 · Schuttkanten-Karmesinfahne
+
+- **Gruppe:** Blütenpflanzenähnlicher Schuttwurzelstock
+- **Lebensraum:** Gebirge, Boden; geschützte Schuttsäume am Fuß tiefer Rinnen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In lockeren Gruppen am Rand älterer Ablagerungen.
+- **Größe und Nische:** 0,48–0,75 m Höhe; feste Schuttterrassen hinter Windschutz.
+- **Körperbau und Wuchs:** Ein einziger schwarzer Wurzelstock trägt eine steife seitwärts gebogene Klinge mit dunkelgrünen Blattbuchten. Am abgewandten Ende stehen vier karminrote, senkrechte Blütenfahnen paarweise Rücken an Rücken, einzeln am schwarzen Tragholm befestigt.
+- **Ökologische Rolle und Grenze:** Die Fahnen schützen die Pollenleisten vor leichtem Abrieb. Frische, bewegte Splitterfelder lassen den Wurzelstock nicht anwachsen.
+- [Einzelbild: Schuttkanten-Karmesinfahne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL32_schuttkanten_karmesinfahne.webp)
+
+## T1E-FL33 · Regenkeil-Saumpflaume
+
+- **Gruppe:** Fruchttragender Pflanzenanalog; möglicher Nutzstrauch
+- **Lebensraum:** Wald, Boden; feuchte Täler unter beständigen Felsrändern
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Verbreitet an hellen Waldlücken, nicht am aktiven Sturmrand.
+- **Größe und Nische:** 0,65–1,10 m Höhe; geschützte niederschlagsreiche Waldlücken.
+- **Körperbau und Wuchs:** Drei dicke korkige Stiele aus einem gemeinsamen Wurzelstock enden in quer stehenden schmalen Blattdächern. Unter jedem Dach reifen an sichtbaren, kurzen Fruchtstielen seitlich zusammengedrückte korallenorange Früchte. In einem gerissenen Exemplar sitzen blassblaue Samen fest an einer Rippe.
+- **Ökologische Rolle und Grenze:** Das Dach hält Schlagregen vom Ansatz fern. Die festen Fruchtschalen sind als getrocknete Verpackungsfasern denkbar; eine Anbaugeschichte ist nicht belegt.
+- [Einzelbild: Regenkeil-Saumpflaume](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL33_regenkeil_saumpflaume.webp)
+
+## T1E-FL34 · Binnenlicht-Seidenleiter
+
+- **Gruppe:** Wasserpflanzenähnlicher Sporenbildner
+- **Lebensraum:** Süßwasser; belichtete ruhige Hänge am Binnensee
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig auf steinigem Grund im klaren Flachwasser.
+- **Größe und Nische:** 0,32–0,61 m senkrechte Höhe; auf festen Steinen am belichteten Buchtrand.
+- **Körperbau und Wuchs:** Ein einzelner aufrechter, in Kies verankerter schwarzer Halm trägt senkrecht versetzt dünne limettengrüne Stege mit seitlich offenen Fenstern. Unter den Stegen hängen einzelne seidenartige Sporenfäden in Violett, keine Leuchtorgane.
+- **Ökologische Rolle und Grenze:** Bei leichter Strömung lösen sich die Sporen aus den Fäden. Dauertrübung und weicher Schlamm verdrängen die Art.
+- [Einzelbild: Binnenlicht-Seidenleiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL34_binnenlicht_seidenleiter.webp)
+
+## T1E-FL35 · Talfels-Mosaikrinde
+
+- **Gruppe:** Flechtenähnlicher mineralischer Krustenbildner
+- **Lebensraum:** Gebirge, Boden; geschützte und belichtete Sickerwände
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Zerstreut an wenigen nicht von Geröll verschütteten Wänden.
+- **Größe und Nische:** 0,35–0,70 m Koloniedurchmesser; feuchter Stein im Streulicht.
+- **Körperbau und Wuchs:** An zusammenhängender dunkler Haftschicht sitzt ein spiralförmiges Feld aus taubenblauen unregelmäßigen Krustenplättchen. Lachsfarbene Poren erscheinen nur an den abgerundeten Wachstumsrändern; Plättchenränder sind teiltransparent.
+- **Ökologische Rolle und Grenze:** Langsamer Aufbau von Bodenkruste. Ohne regelmäßige Sickerfeuchte bricht der poröse Wachstumsrand ab.
+- [Einzelbild: Talfels-Mosaikrinde](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL35_talfels_mosaikrinde.webp)
+
+## T1E-FL36 · Bastmulden-Kerzenpilz
+
+- **Gruppe:** Ständerpilzähnlicher Streuzersetzer
+- **Lebensraum:** Wald, Boden; feuchte Streumulden unter Felsüberhängen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Einzeln bis dichte Gruppen nach feuchten Wetterperioden.
+- **Größe und Nische:** 0,20–0,38 m Höhe; nasse Bodenstreu, nicht auf lebender Rinde.
+- **Körperbau und Wuchs:** Ein dunkler Fadenfilz durchzieht das Laub und trägt einen tiefvioletten, länglichen unverzweigten Fruchtkörper. Um eine helle seitliche Öffnung liegen drei nach unten gerollte ockerfarbene Häute; innen nur matte Sporenleisten.
+- **Ökologische Rolle und Grenze:** Zersetzt tiefe nasse Streu, aus der am Boden Staunässe abfließt. Trockenes Laub bleibt unbesiedelt.
+- [Einzelbild: Bastmulden-Kerzenpilz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL36_bastmulden_kerzenpilz.webp)
+
+
+## T1E-FL37 · Splitterschatten-Orgelstern
+
+- **Gruppe:** Blütenpflanze
+- **Lebensraum:** Gebirge · Leeseite tiefer Felsnischen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** lokal regelmäßig in geschützten Nischen
+- **Größe und Nische:** 50–85 cm hoch; wurzelt in feinem Schutt hinter Überhängen.
+- **Körperbau und Wuchs:** Ein kurzer elastischer Stamm trägt einen waagerechten goldenen Blütenring mit fünf breiten, gefalteten Blütenlappen; darunter vier schmale, dunkelrote Blätter.
+- **Ökologische Rolle und Grenze:** Blütenlappen klappen bei starkem Wind über den Pollenraum; durch Splitterstürme gehen offene Standorte verloren.
+- [Einzelbild: Splitterschatten-Orgelstern](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL37_splitterschatten_orgelstern.webp)
+
+## T1E-FL38 · Schluchten-Reißnahtfrucht
+
+- **Gruppe:** Fruchttragendes Laubgehölz
+- **Lebensraum:** Wald, Gebirge · windstille Waldschluchten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig in geschützten Rinnen
+- **Größe und Nische:** 1,4–2,1 m hoch, niedriger Strauch mit robustem Doppelstamm.
+- **Körperbau und Wuchs:** Zwei dunkelblaue Stämme halten eine kupfergrüne Blattkrone; am unteren Querast sitzen drei gefurchte, grellrosa Spaltfrüchte, jede an einem kurzen Stiel.
+- **Ökologische Rolle und Grenze:** Bei Reife öffnet sich die seitliche Naht und gibt klebrige Samenschuppen ab; säuerliches Fruchtmark als Nutzpflanzenvorschlag, kein bestätigter Anbau.
+- [Einzelbild: Schluchten-Reißnahtfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL38_schluchten_reissnahtfrucht.webp)
+
+## T1E-FL39 · Binnenstrom-Blindglocke
+
+- **Gruppe:** Untergetauchte Blütenpflanze
+- **Lebensraum:** Süßwasser · klare, geschützte Rinnen in Binnengewässern
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten in klaren Rinnen; fehlt bei dauerhaftem Schluffeintrag
+- **Größe und Nische:** 32–55 cm Wuchshöhe unter Wasser; haftet an einzelnen runden Steinen.
+- **Körperbau und Wuchs:** Zwei weiße, walzenförmige Blüten stehen mit gewellten roten Rändern seitlich aus einem gemeinsamen grasgrünen Stängel; flache Bandblätter zeigen stromab.
+- **Ökologische Rolle und Grenze:** Pollen haftet in einer Schleimschicht an vorbeischwimmenden Kleinorganismen; Schluff verschließt den engen Blütenspalt.
+- [Einzelbild: Binnenstrom-Blindglocke](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL39_binnenstrom_blindglocke.webp)
+
+## T1E-FL40 · Wetterbruch-Faltborke
+
+- **Gruppe:** Farnähnliche Sporenpflanze
+- **Lebensraum:** Boden, Gebirge · Schuttbänder mit kurzen Windpausen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an standfesten Blockrändern
+- **Größe und Nische:** 65–100 cm Durchmesser, niedrig auf einem steifen Wurzelstock.
+- **Körperbau und Wuchs:** Tiefblauer, bodennaher Rosettenfarn; dicke, wiederholt gelenkig geknickte fächerartige Blätter mit offen sichtbaren weißen Sporenstrichen.
+- **Ökologische Rolle und Grenze:** Im Böenfeld pressen sich die gegenläufigen Blätter auf steinige Unterlage; abgetrennte Teile sind nicht eigenständig lebensfähig.
+- [Einzelbild: Wetterbruch-Faltborke](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL40_wetterbruch_faltborke.webp)
+
+## T1E-FL41 · Talfeuchte-Schneidblatt-Becherling
+
+- **Gruppe:** Schlauchpilzähnlicher Totholzzersetzer
+- **Lebensraum:** Wald, Höhle · feuchte tote Wurzeln an windgeschützten Felsspalten
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** punktuell an feuchtem Totholz; Verbreitung unklar
+- **Größe und Nische:** 18–32 cm breiter Verbund, drei Fruchtkörper pro dargestellter Teilgruppe.
+- **Körperbau und Wuchs:** Drei schlanke lavendelfarbene Becher sind seitlich zu gefalteten Flügeln zusammengedrückt; außen trocken filzig, innen smaragdgrüne glatte Sporenfläche.
+- **Ökologische Rolle und Grenze:** Baut abgestorbene Holzzellen ab. Der Stiel löst sich nach der Fruchtreife vom sichtbaren Myzelfilz; keine Lichtnutzung.
+- [Einzelbild: Talfeuchte-Schneidblatt-Becherling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL41_talfeuchte_schneidblatt_becherling.webp)
+
+
+## T1E-FL42 · Splitterschutz-Purpurpackblüte
+
+- **Gruppe:** Blütenpflanze
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** vereinzelt in geschützten Spalten zwischen Sturmfeldern
+- **Größe und Nische:** Feuchte windabgewandte Felsfugen, außerhalb regelmäßigen direkten Splitterflugs
+- **Körperbau und Wuchs:** 48–72 cm hoch. Dunkelrote Zweigstiele am faserigen Rhizom, kantige tiefviolette zurückgerollte Blütenblätter, honigfarbene Staubkeulen und dicke dunkelgrüne Schutzblätter.
+- **Ökologische Rolle und Grenze:** Schutzblätter legen sich bei Böen über junge Knospen. Auf offenem Schutt werden die Blüten zu stark abgerieben.
+- [Einzelbild: Splitterschutz-Purpurpackblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL42_purpurpackbluete.webp)
+
+## T1E-FL43 · Schluchten-Kupferkissenfrucht
+
+- **Gruppe:** fruchttragende Blütenpflanze, mögliche Nutzpflanze
+- **Lebensraum:** Gebirge, Wald
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** stellenweise in windarmen Felstaschen
+- **Größe und Nische:** Feuchte Böden unter größeren Schluchtenüberhängen
+- **Körperbau und Wuchs:** 0,7–1,15 m hoch. Weißgrauer niederer Holzstamm mit gefächerten smaragdgrünen Kammblättern. Flache kantige orange Früchte sitzen außen in sichtbar holzigen Gabeln; zwei hellblaue Kerne haften am geöffneten Grund.
+- **Ökologische Rolle und Grenze:** Ein korkiges Fruchtpolster mildert Stöße beim Abwurf. Samenkeimung setzt feuchte Spalten voraus; mögliche Nutzung des Marks ist nicht als Anbau belegt.
+- [Einzelbild: Schluchten-Kupferkissenfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL43_kupferkissenfrucht.webp)
+
+## T1E-FL44 · Binnenbach-Rippenseide
+
+- **Gruppe:** farnähnliche Wasserpflanze
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** lokal häufig in klaren Rinnen nach Sturmabfluss
+- **Größe und Nische:** Geschützte Binnenbäche mit kiesigem Grund
+- **Körperbau und Wuchs:** 26–45 cm hoch. Flacher ockerfarbener Wurzelstock und ungleich lange olivgrüne Wedel. Feine Seitenblättchen sind über blasse Längsrippen verbunden; matte rotbraune Sporensäume sitzen an der Unterseite.
+- **Ökologische Rolle und Grenze:** Wurzeln fassen zwischen Kieseln. Flache Wedel legen sich bei starker Strömung über den Bachgrund, statt abzubrechen.
+- [Einzelbild: Binnenbach-Rippenseide](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL44_rippenseide.webp)
+
+## T1E-FL45 · Lee-Kieselkarminpolster
+
+- **Gruppe:** moosähnliche Felspflanze
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt in regelmäßig feuchten Felsrinnen
+- **Größe und Nische:** Windgeschützte rückseitige Felsflächen mit abgeschwächtem Splittereintrag
+- **Körperbau und Wuchs:** 12–24 cm breit. Kurze kräftig karminrote Blattstifte bilden getrennte keilförmige Polster auf grauen Kieseln, aus deren Rand helle Kapselstiele mit stumpfen sehr dunklen Sporenköpfen ragen.
+- **Ökologische Rolle und Grenze:** Das Polster fängt feines Gesteinsmehl, verliert auf exponiertem Stein jedoch zu viel Wasser. Sporen werden erst in ruhigeren Feuchtphasen frei.
+- [Einzelbild: Lee-Kieselkarminpolster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL45_kieselkarminpolster.webp)
+
+## T1E-FL46 · Sturmschutt-Türkisfilz
+
+- **Gruppe:** pilzähnlicher Holzzersetzer
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nur an wenigen alten Stämmen im Windschatten beobachtet
+- **Größe und Nische:** Leewald, feuchtes begrabenes Totholz am Rand von Schuttfächern
+- **Körperbau und Wuchs:** 17–30 cm breit. Flache unregelmäßige türkise Filzfelder unter abgeschälter Rinde, dazu aufragende cremefarbene, längs gefurchte Sporenzapfen mit brauner Spitze.
+- **Ökologische Rolle und Grenze:** Lebt in feuchten Holzschichten und baut eingeschwemmte tote Fasern ab. Die Sporenzapfen erscheinen hauptsächlich in niederschlagsreichen Abschnitten nach dem Sturm.
+- [Einzelbild: Sturmschutt-Türkisfilz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL46_tuerkisfilz.webp)
+
+
+## T1E-FL47 · Schluchtwind-Amethyst-Scharnierblüte
+
+- **Gruppe:** Blütenpflanzen
+- **Lebensraum:** Gebirge, Wald
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Zerstreut an hellen, windgeschützten Felsfüßen.
+- **Größe und Nische:** 60–95 cm hoch | gemäßigte Schluchtsohlen.
+- **Körperbau und Wuchs:** Drei dunkelviolette Klappkronen sitzen versetzt auf einem gedrungenen blaugrauen Stiel. Ihre hellblauen Lippen sind am Ansatz von einer orangenen Leiste verbunden.
+- **Ökologische Rolle und Grenze:** Kronen legen sich bei Druck als Ganzes an den Stiel. Dauernder Splitterbeschuss lässt keinen Austrieb zu.
+- [Einzelbild: Schluchtwind-Amethyst-Scharnierblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL47_schluchtwind_amethyst_scharnierbluete.webp)
+
+## T1E-FL48 · Leetal-Kesselschale-Saatfrucht
+
+- **Gruppe:** Blütenpflanzen · potenzielle Nutzpflanzen
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal größere Flecken auf luftigen Leetalstufen.
+- **Größe und Nische:** 48–80 cm hoch | windgeschützte Waldränder.
+- **Körperbau und Wuchs:** Tief geteilter brauner Stiel mit drei kastaniengroßen, mattsafrangelben Schalenfrüchten an kurzen seitlichen Stielen. Die innen blauen Schalen öffnen sich ungleich und tragen je einen dunklen Samenkeil.
+- **Ökologische Rolle und Grenze:** Die Samen bleiben bei Wind durch faserige Stege gesichert und fallen nach dem Abtrocknen aus. Nutzpflanzen-Vorschlag, kein etablierter Anbau.
+- [Einzelbild: Leetal-Kesselschale-Saatfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL48_leetal_kesselschale_saatfrucht.webp)
+
+## T1E-FL49 · Binnenriff-Schwarzfahnen-Gleitblatt
+
+- **Gruppe:** Wasserpflanzenähnliche Makroflora
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In flachen lichtreichen Binnenbuchten größere Flecken.
+- **Größe und Nische:** 45–70 cm breit | kühle ruhige Uferzonen von Binnengewässern.
+- **Körperbau und Wuchs:** Tiefschwarzer liegender Haftfaden. Darauf stehen kurze cremefarbene Blattkiele, jeder mit einem einzigen breiten scharf gebogenen blauschwarzen Lappen.
+- **Ökologische Rolle und Grenze:** Flexible Kiele biegen sich bei Wasserbewegung um. Unter dichtem Feinsediment wird der Haftfaden erstickt.
+- [Einzelbild: Binnenriff-Schwarzfahnen-Gleitblatt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL49_binnenriff_schwarzfahnen_gleitblatt.webp)
+
+## T1E-FL50 · Splitterlee-Grauader-Wollflechte
+
+- **Gruppe:** Flechtenähnliche Lebensgemeinschaften
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Nur auf größeren Steinen mit geschützter Leeseite.
+- **Größe und Nische:** 16–29 cm Koloniedurchmesser | mäßig feuchte Blockhalden.
+- **Körperbau und Wuchs:** Kompakte hellgraue Wülste aus kurzen Haarbüscheln mit flachen purpurnen Kanälen zwischen den Wülsten. Die rostbraune Haftschicht sitzt direkt auf dem Stein.
+- **Ökologische Rolle und Grenze:** Sammelt feine Einträge in den flachen Kanälen. Heftige Kristallstürme reißen ungeschützte Büschel ab.
+- [Einzelbild: Splitterlee-Grauader-Wollflechte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL50_splitterlee_grauader_wollflechte.webp)
+
+## T1E-FL51 · Wurzelhang-Mondkerbe-Hohlporling
+
+- **Gruppe:** Ständerpilzähnliche Zersetzer
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich unter morschen Baumfüßen im Windschatten.
+- **Größe und Nische:** 15–30 cm breit | geschützte feuchte Hangwälder.
+- **Körperbau und Wuchs:** Querovaler cremefarbener Fruchtkörper mit tiefem einseitigem Einschnitt. Die samtschwarze Unterseite zeigt kleine eckige goldbraune Röhrenöffnungen.
+- **Ökologische Rolle und Grenze:** Zersetzt morsches Holz; fruchtet erst bei genügend gleichmäßiger Feuchte in belüfteten Wurzelnischen.
+- [Einzelbild: Wurzelhang-Mondkerbe-Hohlporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL51_wurzelhang_mondkerbe_hohlporling.webp)
+
+
+## T1E-FL52 · Splitterlee-Safranperlenblüte
+
+- **Gruppe:** Blütenpflanzen (analog)
+- **Lebensraum:** Gebirge, Wald
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten in geschützten feuchten Felsspalten
+- **Größe und Nische:** 0,55–0,95 m Höhe; feuchte, windgeschützte Rinnen einer gemäßigten Bergregion
+- **Körperbau und Wuchs:** Kurzer dunkelvioletter, verzweigter, biegsamer Stamm mit sichtbaren seitlichen Blattknospen. Auf einzelnen dünnen roten Blütenstielen stehen jeweils mehrere elfenbeinfarbene, längs geschlitzte Kelche; aus den Öffnungen treten ungleich große safrangelbe und korallenrote gekräuselte Blütenzungen hervor. Dunkelgrüne, lederige Blattsegmente schützen die Verzweigung.
+- **Ökologische Rolle und Grenze:** Lockt Bestäuber über kontrastreiche Blüten und Duft an; die Kelche ziehen sich bei Partikelfracht zusammen. Gedeiht nur im Schutz natürlicher Barrieren.
+- [Einzelbild: Splitterlee-Safranperlenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL52_splitterlee-safranperlenbluete.webp)
+
+## T1E-FL53 · Leetal-Glasnaht-Honigspindel
+
+- **Gruppe:** Nutzpflanzen (potenziell; Blütenpflanzen analog)
+- **Lebensraum:** Kulturland, Wald, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** gelegentlich in geschützten Tälern und Versuchsflächen
+- **Größe und Nische:** 1,0–1,6 m hoch; humusreiche windgeschützte Talböden
+- **Körperbau und Wuchs:** Dichtes Bündel aus blauschwarzen, faserigen Stielen mit kurzen abgespreizten Zweigen. An jedem sichtbaren gebogenen Ansatzstiel hängt eine einzelne langgezogene, bernsteinfarbene Frucht mit versetzt gewellten violetten Nahtleisten und einer matten hellen Außenhaut. Kleine dreilappige Blätter stehen getrennt von den Früchten.
+- **Ökologische Rolle und Grenze:** Wildfrüchte werden durch spezialisierte Tiere verbreitet; die zähen Fruchtfasern sind ein möglicher nachwachsender Rohstoff, Verzehr und Nutzung nur nach Prüfung. Bei heftiger Partikelfracht nur in natürlicher Deckung.
+- [Einzelbild: Leetal-Glasnaht-Honigspindel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL53_leetal-glasnaht-honigspindel.webp)
+
+## T1E-FL54 · Windbruch-Kammholz-Laubsäule
+
+- **Gruppe:** Laubbäume (analog)
+- **Lebensraum:** Wald, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regional häufig in geschützten Bergwäldern
+- **Größe und Nische:** 4–7 m Höhe; abgegrenzte, sturmarme Schluchtwälder
+- **Körperbau und Wuchs:** Mehrere schmale dunkelgraue faserige Stämme aus einem zusammenhängenden Wurzelstock, jeder mit gedrungenen abgeflachten seitlichen Zweigen, dicht besetzt mit kleinen matt-petrolfarbenen kammartig eingeschnittenen Lederblättern. Äste biegen sich zur Leeseite; bernsteinrote junge Blatttriebe, keine großen freien Segelflächen.
+- **Ökologische Rolle und Grenze:** Dämpft Wind innerhalb natürlicher Schluchten, bindet Boden und gibt kleinen Tieren Deckung. Die kleinen geschützten Blätter sind gegenüber gelegentlichem Splitterabrieb widerstandsfähig; überlebt keine dauerhaften schweren Stürme.
+- [Einzelbild: Windbruch-Kammholz-Laubsäule](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL54_windbruch-kammholz-laubsaeule.webp)
+
+## T1E-FL55 · Binnenquell-Schwebekamm-Lappenblatt
+
+- **Gruppe:** Wasserpflanzen (analog)
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regional häufig am Grund klarer Stillwasserquellen
+- **Größe und Nische:** 45–85 cm hoch; vollständig unter Wasser in ruhigen klaren Binnenquellen
+- **Körperbau und Wuchs:** Flacher rötlichbrauner Wurzelstock mit vier bis sechs getrennten, senkrecht aufragenden dünnen cremefarbenen Sprossen. Je Spross tragen zwei schmale Gelenkstiele eine breite, durchbrochene dunkelgrüne Blattfläche mit rundlichen langgezogenen Lappen und fein erkennbaren lindgrünen Adern. Blattränder können sich in Strömung nach hinten falten.
+- **Ökologische Rolle und Grenze:** Nutzen diffuses Unterwasserlicht, schaffen Schutzraum für kleine Tiere und halten Sediment zurück; keine Meerespflanze, toleriert keine starken Ströme.
+- [Einzelbild: Binnenquell-Schwebekamm-Lappenblatt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL55_binnenquell-schwebekamm-lappenblatt.webp)
+
+## T1E-FL56 · Splitterfuge-Rotgold-Sporenrad
+
+- **Gruppe:** Ständerpilze (pilzähnlich)
+- **Lebensraum:** Wald, Boden, Höhle
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** selten an geschützten feuchten Totholzstellen
+- **Größe und Nische:** 12–24 cm Durchmesser; feuchtes abgestorbenes Holz unter Windschutz
+- **Körperbau und Wuchs:** Eine flache, asymmetrisch gebogene, dunkle rostrote Gewebescheibe kriecht aus einer Fuge im Holz. Ihr Rand bildet unregelmäßig versetzte, goldockerfarbene perforierte Sporenlappen mit abwärts gerichteten mikroskopisch feinen Borsten; der Mittelkörper bleibt kompakt, dunkelblau und samtig. Keine aufrechten Pilzstiele oder gewöhnlichen Schirme.
+- **Ökologische Rolle und Grenze:** Zersetzt abgestorbene organische Substanz in geschützten Nischen und gibt Nährstoffe frei; empfindlich gegen Austrocknung und starke Splitterfracht.
+- [Einzelbild: Splitterfuge-Rotgold-Sporenrad](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/trappist-1e/Flora/T1E-FL56_splitterfuge-rotgold-sporenrad.webp)

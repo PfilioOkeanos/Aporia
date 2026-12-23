@@ -259,3 +259,339 @@ Kehlschattenruder
 - **Körperbau und Fortbewegung:** Ein runder, an der Stirn gestauchter Leib trägt seitlich zwei breite, aber deutlich verschieden lange Klammerlappen. Eine einzelne kleine Lichttasche liegt unter dem sichtbaren Auge neben einer eingezogenen, gezähnten Fresslippe.
 - **Nahrung, ökologische Rolle und Grenze:** Wildform. Nutzt kurze grünliche Signale im Nahkontakt zur Partnererkennung. Starker Schwebstoff verdeckt die Signale; dann hält sich die Art am Rand fester Steine.
 - [Einzelbild: Dunkelfluss-Lichttaster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA31_dunkelfluss_lichttaster.webp)
+
+
+## NLS-FA32 · Varkuun-Hangschulterweider
+
+- **Gruppe:** großer Hochland-Weidegänger
+- **Lebensraum:** Gebirge, Grasland; trockene Stufen am Glasplateau
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** vereinzelt auf festen mageren Hangrasen
+- **Größe und Nische:** Körperlänge 3,8–5,4 m, Schulterhöhe 1,55–1,95 m
+- **Körperbau und Fortbewegung:** Vier kräftige Kniebeine haben ungleich belastete Seitenballen für schrägen Stand. Zwei breite Schulterwülste steifen den kurzen Rücken aus. Über der glatten Schleiflippe sitzen seitlich zwei geschützte Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Schabt kurzfaserige Beläge und zupft Halme zwischen Felsstufen. Glatter blanker Glasfels ist zu rutschig.
+- [Einzelbild: Varkuun-Hangschulterweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA32_varkuun_hangschulterweider.webp)
+
+## NLS-FA33 · Soryn-Bogenkehlflieger
+
+- **Gruppe:** vogelartiger, aktiv fliegender Spaltenjäger
+- **Lebensraum:** Luft, Wald; lichte mittlere Terrassen der Soryn-Spalte
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig zwischen breiten Terrassen
+- **Größe und Nische:** Spannweite 1,8–2,45 m, Körperlänge 0,65–0,95 m
+- **Körperbau und Fortbewegung:** Zwei bogenförmig angesetzte grauviolette Federflügel haben helle durchscheinende Innenleisten. Die fast schwarze Kehle sitzt unter einem gedrungenen Kopf mit zweigeteilter Greiflippe. Ein kurzer breiter Schwanz trägt seitliche Steuerlamellen.
+- **Nahrung, ökologische Rolle und Grenze:** Wechselt im schnellen Schlagflug zwischen Terrassen und fängt fliegende Kleintiere. Startet selten aus tiefem, windstillem Spaltengrund.
+- [Einzelbild: Soryn-Bogenkehlflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA33_soryn_bogenkehlflieger.webp)
+
+## NLS-FA34 · Ildeth-Spaltgabeljäger
+
+- **Gruppe:** großer karstgebundener Ansitzräuber
+- **Lebensraum:** Höhle, Boden; breite feuchte Seitenröhren im Ildeth-Karst
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an dauerhaft nahrungsreichen Wasserwechselzonen
+- **Größe und Nische:** Körperlänge 2,5–3,6 m, Höhe am Rückenschild 0,65–0,95 m
+- **Körperbau und Fortbewegung:** Vier tiefe, auswärts gewinkelte Gelenkbeine tragen einen langen flachen Schieferkörper. Unter dem keilförmigen Kopf hängen zwei kurze seitliche, mondsichelartige Fangleisten und dazwischen ein schmales Maul. Drei kleine Tastfelder liegen vor den beiden tiefen Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Wartet an überflutungsnahen Engstellen auf Beute. An trockenen Wänden fehlt ihm der Feuchtfilm für die Tastfelder.
+- [Einzelbild: Ildeth-Spaltgabeljäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA34_ildeth_spaltgabeljaeger.webp)
+
+## NLS-FA35 · Varkuun-Muldenflausch
+
+- **Gruppe:** felltragender, säugetierartiger Hochlandsammler
+- **Lebensraum:** Gebirge; kühle Felsnischen an windstillen Mulden Varkuuns
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig dort, wo Spaltdeckung vorhanden ist
+- **Größe und Nische:** Körperlänge 32–47 cm, Standhöhe 14–23 cm
+- **Körperbau und Fortbewegung:** Dichter perlgrauer Kurzpelz bedeckt den Rücken und bildet eine deutlich dunklere Flankenbinde. Das flache breite Gesicht hat zwei kleine dunkle Knopfaugen und eine mittige muskulöse Drucklippe. Vier kurze Greifbeine sind unterhalb des Fells nackt.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt harte Keime, die der Wind in die Mulden trägt, und öffnet sie zwischen Drucklippe und Stein. Meidet blankes windoffenes Hochland.
+- [Einzelbild: Varkuun-Muldenflausch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA35_varkuun_muldenflausch.webp)
+
+## NLS-FA36 · Dunkelfluss-Streifensieber
+
+- **Gruppe:** höhlenlebender filtrierender Weichkörper
+- **Lebensraum:** Höhle, Süßwasser; schmale ruhigere Abzweige des Dunkelfluss-Beckens
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** lokal sichtbar bei beständigem Schwebstoffstrom; Gesamtvorkommen unbekannt
+- **Größe und Nische:** Körperlänge 18–30 cm
+- **Körperbau und Fortbewegung:** Zwei getrennte flache Haftlappen tragen einen gedrungenen hellbraunen Muskelleib. Auf dessen Oberkante stehen drei versetzte Faserleisten, an einer Stelle seitlich liegt ein schwacher, schmaler Lichtsaum im Gewebe.
+- **Nahrung, ökologische Rolle und Grenze:** Filtert unter Wasser über seine Faserleisten. Der kurze Lichtsaum markiert im Nahbereich besetzte Haftplätze; Blendlicht oder aufgewühlter Schluff unterbrechen das Signal.
+- [Einzelbild: Dunkelfluss-Streifensieber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA36_dunkelfluss_streifensieber.webp)
+
+
+## NLS-FA37 · Soryn-Seilkammjäger
+
+- **Gruppe:** große kletternde Räuber
+- **Lebensraum:** Gebirge, Wald, Randzonen der Soryn-Spalte
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an schmalen Felsstegen unter hängenden Wurzeln
+- **Größe und Nische:** 4,1–5,5 m Körperlänge; 1,4–1,9 m hoch im gestreckten Stand
+- **Körperbau und Fortbewegung:** Vier lange gelenkige Läufe tragen einen hohen, schmalen, rau lederartigen dunkelvioletten Rumpf; breite Vorderballen haken seitlich am Fels ein. Ein matter rötlicher Längskamm liegt nur am Hals. Unter kleinen geschützten Stirnaugen laufen zwei schmale quer schließende Greifkanten gegeneinander.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt an Felsstegen seitlich an Wänden, nicht im freien Fall. Die verbreiterten Fußsohlen halten den Körper an schrägen Flächen am Spaltenrand und machen enge Abschnitte gefährlich.
+- [Einzelbild: Soryn-Seilkammjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA37_soryn_seilkammjaeger.webp)
+
+## NLS-FA38 · Varkuun-Ohrenfilznager
+
+- **Gruppe:** nagetierähnliche Bodenfauna
+- **Lebensraum:** Gebirge, Grasland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig auf trockenen windabgewandten Felsterrassen
+- **Größe und Nische:** 18–27 cm lang; kalte und trockene Spalten hinter Schiefer
+- **Körperbau und Fortbewegung:** Ein kräftiger kurzer Körper trägt samtiges ockerbraunes Fell nur auf dem Bauch. Eine waagerechte niedrige Kopfhaube hat zwei bewegliche bleiche gefaltete Hörflächen und eine mittige kurze schwarze Nageschneide. Beim Stemmen sind die zwei langen nackten Vorder- und zwei kurzen Hinterfüße sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Hält ausgetrocknete Samen mit den Vorderzehen und raspelt sie an der Unterseite der Haube. Klappt die Hautfalten bei Wind in den Schutz des Halses.
+- [Einzelbild: Varkuun-Ohrenfilznager](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA38_varkuun_ohrenfilznager.webp)
+
+## NLS-FA39 · Nereth-Rotkeil-Schlagvogel
+
+- **Gruppe:** vogelähnliche Flugtiere
+- **Lebensraum:** Luft, Süßwasser, Flussufer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an breiten Flussläufen im Nereth-Becken
+- **Größe und Nische:** 2,2–2,8 m Spannweite, 76–94 cm Körperlänge
+- **Körperbau und Fortbewegung:** Die Flügel besitzen je zwei breite miteinander verwachsene rote Federfelder mit goldbraunen kurzen Spitzen. Unter dem flachen blaugrünen Kopf sitzt ein einziger dreieckiger, stumpf geschlossener Schnabel. Ein langer schmaler Steuerfederkiel und zwei zurückgelegte Greiffüße bleiben sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Schlägt aktiv und fängt Insekten über strömungsberuhigten Seitenarmen. Der Steuerkiel reagiert auf Böen über offenen Flutflächen.
+- [Einzelbild: Nereth-Rotkeil-Schlagvogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA39_nereth_rotkeil_schlagvogel.webp)
+
+## NLS-FA40 · Dunkelfluss-Fensterpirscher
+
+- **Gruppe:** fischähnliche Höhlenräuber
+- **Lebensraum:** Höhle, Süßwasser
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten in langsameren Ästen des Dunkelfluss-Beckens
+- **Größe und Nische:** 1,5–2,3 m lang; lichtarmer unterirdischer Seitenarm
+- **Körperbau und Fortbewegung:** Ein länglicher weicher Leib ist am Bauch flach. Aus der schmalen Kopfseite ragt eine milchigweiße fest ans Gewebe gebundene Hautlinse hervor; sie deckt zwei matte kurze Leuchtzellen ab. Der braune Schwanz trägt eine einzelne breite, gerundet dreieckige seitliche Schubfahne.
+- **Nahrung, ökologische Rolle und Grenze:** Zwei winzige Lichtzellen können weiter unten im Becken für kurze Zeit kleine Flussfauna anlocken; auf Distanz erscheint das Tier weitgehend dunkel. Es kommt in versandeten Ästen kaum vor.
+- [Einzelbild: Dunkelfluss-Fensterpirscher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA40_dunkelfluss_fensterpirscher.webp)
+
+## NLS-FA41 · Eshmeer-Torfbauchwender
+
+- **Gruppe:** amphibienähnliche Kleinräuber
+- **Lebensraum:** Moor, Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an feuchten Kanten der Spiegelmoore
+- **Größe und Nische:** 30–48 cm lang; über und unter Wasser am Rand flacher Torftümpel
+- **Körperbau und Fortbewegung:** Ein gewölbter cremefarbener Rumpf mit großen dunkelbraunen Augen und kurzen seitlichen Schreitfüßen kann sich flach gegen Torf pressen. Im Fangmodus rollt ausschließlich der weiche Unterbauch nach vorn, wobei sich ein einzelner weinroter Haftstreifen knapp oberhalb des Bodens zeigt.
+- **Nahrung, ökologische Rolle und Grenze:** Im Stillstand wirkt es mit seinem hellen Rundkörper wie ein harmloser Tümpelbewohner. Der ausgerollte Streifen hält kleine Beutetiere bis zum Einziehen fest; kein neues Organ entsteht.
+- [Einzelbild: Eshmeer-Torfbauchwender](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA41_eshmeer_torfbauchwender.webp)
+
+
+## NLS-FA42 · Soryn-Zwillingsmaul-Böschungsjäger
+
+- **Gruppe:** großer grabenbewohnender Lauerjäger
+- **Lebensraum:** Wald, Gebirge; bewachsene Seitenbänke der Soryn-Spalte
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten; Kerben paarweise an den bevorzugten Lehmrändern
+- **Größe und Nische:** Körperlänge 3,1–4,5 m.
+- **Körperbau und Fortbewegung:** Ein bulliger hellgrauer Rumpf ruht auf vier breiten dunkelbraunen Schreitbeinen. Das breite niedrige Gesicht besitzt zwei nebeneinander greifende Kieferhälften und kleine Oberaugen. Ein stumpfes Heck ohne Schwanz hält das Gewicht nahe am Boden.
+- **Nahrung, ökologische Rolle und Grenze:** Lauert Ufer- und Hangweidern auf breiten Grabenbänken auf. Frei stehende Felskanten meidet er.
+- [Einzelbild: Soryn-Zwillingsmaul-Böschungsjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA42_soryn_zwillingsmaul_boeschungsjaeger.webp)
+
+## NLS-FA43 · Varkuun-Samtleisten-Felskornleser
+
+- **Gruppe:** felltragender Hochland-Kleinsammler
+- **Lebensraum:** Gebirge, Grasland; trockene Hangtaschen am Arveth-Hochland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig unter niedrigen Steinbänken
+- **Größe und Nische:** Körperlänge 24–37 cm; Höhe 12–18 cm.
+- **Körperbau und Fortbewegung:** Ein flach dreieckiger kupfergrauer Körper besitzt zwei staubblaue Samtleisten ausschließlich an den Flanken. Vier helle Greiffüße tragen das Gewicht. Zwei schwarze Linsen sitzen im rosafarbenen Gesicht über der kurzen Samenschiebelippe.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt Samen unter felsigen Kanten. Die Flankenhaare schützen bei Wind; offenes Hochland bleibt unbewohnt.
+- [Einzelbild: Varkuun-Samtleisten-Felskornleser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA43_varkuun_samtleisten_felskornleser.webp)
+
+## NLS-FA44 · Eshmeer-Stumpfflügel-Riedfischer
+
+- **Gruppe:** vogelähnlicher Feuchtgebietsflieger
+- **Lebensraum:** Moor, Luft; offene Wasserläufe zwischen Eshmeers Spiegelmooren
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt entlang ruhiger Ufer während der Nahrungssuche
+- **Größe und Nische:** Körperlänge 46–61 cm, Spannweite 1,0–1,35 m.
+- **Körperbau und Fortbewegung:** Zwei kurze breite schwarzgraue Federflügel haben abgerundete Enden und helltürkise Punkte nur an der Schulter. Ein orangefarbener Hals endet in einem quer verbreiterten Fangblatt; breite zwei Füße ziehen nach hinten.
+- **Nahrung, ökologische Rolle und Grenze:** Stößt kurz aus flachem Schlagflug an die Wasserlinie, nicht im hohen Sturzflug. Benötigt breite unbewachsene Flugkorridore.
+- [Einzelbild: Eshmeer-Stumpfflügel-Riedfischer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA44_eshmeer_stumpffluegel_riedfischer.webp)
+
+## NLS-FA45 · Velreth-Kieselauge-Seitengreifer
+
+- **Gruppe:** krebstierähnlicher Höhlen-Schlicksammler
+- **Lebensraum:** Höhle, Süßwasser; flache Einlaufkanten im Velreth-Karst
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** selten gezielt beobachtet
+- **Größe und Nische:** Körperlänge 26–42 cm.
+- **Körperbau und Fortbewegung:** Auf dem dunkelblauen kantigen Rumpf liegen überlappende Panzerplatten. Drei Paare grauer Laufbeine reagieren einzeln auf Unebenheiten. Zwei ungleich große helle Seitenschaufeln sortieren Sediment; vorn liegen kleine milchige Augen ohne Leuchtfelder.
+- **Nahrung, ökologische Rolle und Grenze:** Sortiert kleine Detritusstücke aus gröberem Ufersand. Im tiefen Wasser fehlen tragfähige Standflächen.
+- [Einzelbild: Velreth-Kieselauge-Seitengreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA45_velreth_kieselauge_seitengreifer.webp)
+
+## NLS-FA46 · Selenmeer-Schlitzmantel
+
+- **Gruppe:** weichkörperiger Unterwasser-Filtrierer
+- **Lebensraum:** Küste; ruhigere Unterwasserrinnen im Selenmeer-Delta
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an dunklen Schlickkanten
+- **Größe und Nische:** Körperlänge 30–55 cm.
+- **Körperbau und Fortbewegung:** Ein dunkelvioletter flacher keilförmiger Mantel sitzt mit einem breiten Unterfuß auf Schlick. Vier getrennte, abwärts sichtbare grüne Kipplappen am Frontschlitz führen Wasser an feinen Filtern vorbei. Kleine Oberporen reagieren auf Druck.
+- **Nahrung, ökologische Rolle und Grenze:** Filtert kleine Schwebteilchen und verschließt den Mantel bei raschen Druckwechseln.
+- [Einzelbild: Selenmeer-Schlitzmantel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA46_selenmeer_schlitzmantel.webp)
+
+
+## NLS-FA47 · Ildeth-Schieferkamm-Schreiter
+
+- **Gruppe:** sechsbeiniges terrestrisches Raubtier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an trockenen Übergängen zwischen Karstplateaus
+- **Größe und Nische:** Ildeth-Kamm
+- **Körperbau und Fortbewegung:** 3,2–4,4 m Rumpflänge; sechs hohe artikulierte Beine und kurzer gepanzerter Rumpf; flacher zweigeteilter Schädel mit zwei tiefen Bernsteinaugen. Raue schieferfarbene Schulterplatten sind vom flexiblen olivfarbenen Bauch abgesetzt.
+- **Nahrung, ökologische Rolle und Grenze:** Stakst mit getrennten Stützpaaren über Spalten und lauert an Felskorridoren; tiefe weiche Moore meidet er.
+- [Einzelbild: Ildeth-Schieferkamm-Schreiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA47_schieferkamm_schreiter.webp)
+
+## NLS-FA48 · Varkuun-Quastfaltennager
+
+- **Gruppe:** säugetierähnlicher Nager
+- **Lebensraum:** Gebirge, Grasland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in kalten Geröllnischen
+- **Größe und Nische:** Varkuun, frostige Talhänge
+- **Körperbau und Fortbewegung:** 22–31 cm Rumpflänge; rotbrauner Längsscheitel aus grobem Fell, breiter hellgrauer Seitenschal aus weicher Wolle, zwei schräg sitzende dunkle Augen, kurzes segelartiges bewegliches Nasenblatt und vier spreizende Zehenfüße.
+- **Nahrung, ökologische Rolle und Grenze:** Hebelt trockene Samenhüllen aus Fugen. Der weiche Seitenschal schützt zwischen Steinen vor Luftzug.
+- [Einzelbild: Varkuun-Quastfaltennager](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA48_quastfaltennager.webp)
+
+## NLS-FA49 · Nereth-Spindelsaumvogel
+
+- **Gruppe:** vogelähnliches Flügeltier
+- **Lebensraum:** Luft, Wald
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt über Waldbrüchen nach Überschwemmung
+- **Größe und Nische:** Nereth, offene Korridore im Auenwald
+- **Körperbau und Fortbewegung:** 1,0–1,35 m Spannweite; langer mauvefarbener Schwanzkeil, schmaler Rumpf, breite stumpfe Flügel mit weißen Federfeldern im Kontrast zu violetten Randborsten. Zwei Augen in einem querstehenden Kopf, schmaler seitlich leicht offener Schnabel.
+- **Nahrung, ökologische Rolle und Grenze:** Liest Früchte und kleinere Wirbellose im Kronenrand. Breite kurze Außenfedern erlauben enge Drehungen in schmalen Korridoren.
+- [Einzelbild: Nereth-Spindelsaumvogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA49_spindelsaumvogel.webp)
+
+## NLS-FA50 · Selenmeer-Kieselbandroller
+
+- **Gruppe:** weichtierähnlicher Weidegänger
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig am Rand ruhiger Felsbecken
+- **Größe und Nische:** Selenmeer, geschützte Flachgewässer
+- **Körperbau und Fortbewegung:** 37–58 cm lang; flacher muskulöser rosa Körper mit fünf getrennten glatten schwarzen Querplatten. Zwei schmale abgeflachte Fühler, winzige Augen an der Basis, breite wellenförmig arbeitende Bauchsohle.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet dünne Algenfilme ab; rollt den gepanzerten Rücken bei Brandung nicht ein, sondern drückt die breite Sohle an Fels.
+- [Einzelbild: Selenmeer-Kieselbandroller](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA50_kieselbandroller.webp)
+
+## NLS-FA51 · Dunkelfluss-Fadenuhr
+
+- **Gruppe:** nesseltierähnlicher Süßwasserfiltrierer
+- **Lebensraum:** Höhle, Süßwasser
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nur in langsam durchströmten Nebenkammern kartiert
+- **Größe und Nische:** Dunkelfluss, Süßwasser-Karstbecken
+- **Körperbau und Fortbewegung:** 12–21 cm breit; durchscheinender kupferbrauner, kurz gestielter Polyp, der kopfüber an überhängendem Kalk haftet. Unter dem seitlich geneigten Schirm hängen feine Fangfäden paarweise; schwache Saumleuchten sind nur im Dunkeln erkennbar.
+- **Nahrung, ökologische Rolle und Grenze:** Filtert Schwebstoffe in ruhigen Rinnen; bei starkem Durchfluss ziehen sich die Fäden unter den Saum zurück.
+- [Einzelbild: Dunkelfluss-Fadenuhr](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA51_fadenuhr.webp)
+
+
+## NLS-FA52 · Soryn-Klammerbug-Räuber
+
+- **Gruppe:** Kletternde Großräuber
+- **Lebensraum:** Wald, Gebirge
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten, besonders an natürlichen Wurzelstegen.
+- **Größe und Nische:** 2,8–3,6 m Rumpf mit Schwanz | bewaldete mittlere Stufen der Soryn-Spalte.
+- **Körperbau und Fortbewegung:** Tiefer kupferbrauner Rumpf an vier weit spreizbaren Greifbeinen; zwei getrennte ockerfarbene Stirnplatten rahmen eine flache Schnauze mit seitlichen Tastborsten.
+- **Nahrung, ökologische Rolle und Grenze:** Wechselt zwischen Fels und kräftigen Wurzelbrücken. Jagdwege brechen weg, wenn dünne Verbindungen nach Starkregen reißen.
+- [Einzelbild: Soryn-Klammerbug-Räuber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA52_soryn_klammerbug_raeuber.webp)
+
+## NLS-FA53 · Varkuun-Silberohr-Kissenwühler
+
+- **Gruppe:** Felltragende Kleintiere · Nageranalog
+- **Lebensraum:** Grasland, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Oft an windgeschützten Schraffen und warmen Felsrändern.
+- **Größe und Nische:** 25–38 cm Körperlänge | kalte Hochlandränder.
+- **Körperbau und Fortbewegung:** Kompakter schwarzgrauer Fellkörper mit zwei breiten flachen Silberohren, hellgrünen Augen und weichen, nach vorn gerichteten seitlichen Tastpinseln. Vier breite Moospfoten.
+- **Nahrung, ökologische Rolle und Grenze:** Hebelt lockere Krusten an, sucht darunter Samen und kleine Wirbellose. Meidet offene Kämme mit Dauerwind.
+- [Einzelbild: Varkuun-Silberohr-Kissenwühler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA53_varkuun_silberohr_kissenwuehler.webp)
+
+## NLS-FA54 · Kronenhöhen-Messingsaum-Wipfelflieger
+
+- **Gruppe:** Vogelartige Waldtiere
+- **Lebensraum:** Luft, Wald
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Zerstreut über feuchten Kronen und schmalen Felsterrassen.
+- **Größe und Nische:** 1,1–1,4 m Spannweite | Walddächer der Kronenhöhen.
+- **Körperbau und Fortbewegung:** Große Flügel mit je einem tiefen Einschnitt zwischen zwei klaren Federlappen; Körper pflaumenfarben, Flügelsaum matt messingfarben, Kehlprofil aus zwei ungleichen Schuppenkanten.
+- **Nahrung, ökologische Rolle und Grenze:** Segelt kurze Strecken zwischen Baumkronen. Bei Starkwind bleibt er im Walddach; stark entwaldete Schluchten überquert er kaum.
+- [Einzelbild: Kronenhöhen-Messingsaum-Wipfelflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA54_kronenhoehen_messingsaum_wipfelflieger.webp)
+
+## NLS-FA55 · Selenmeer-Lichtfenster-Drehruderer
+
+- **Gruppe:** Fischähnliche Meerestiere
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig im Dämmerwasser über Riffkanten.
+- **Größe und Nische:** 1,25–1,9 m Körperlänge | schattige Außenkanten des Selenmeer-Schelfs.
+- **Körperbau und Fortbewegung:** Dunkles, seitlich flaches Schiffchenprofil mit zwei orangefarbenen Gelenkflossen wie Paddel und einem einzelnen schmalen blassgrünen Lichtfenster unter dem Kinn.
+- **Nahrung, ökologische Rolle und Grenze:** Lockt kleine Beute mit kurzen Lichtimpulsen; bei Störung schließt sich eine dunkle Hautfalte über dem Fenster.
+- [Einzelbild: Selenmeer-Lichtfenster-Drehruderer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA55_selenmeer_lichtfenster_drehruderer.webp)
+
+## NLS-FA56 · Dunkelfluss-Steinglas-Rinnenputzer
+
+- **Gruppe:** Krebstierähnliche Höhlenfauna
+- **Lebensraum:** Höhle, Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal an kühlen, schnell durchströmten Gesteinsrinnen.
+- **Größe und Nische:** 10–17 cm lang | unterirdische Fließrinnen im Dunkelfluss-Becken.
+- **Körperbau und Fortbewegung:** Flacher bernsteinfarbener Rücken aus zwei wie überlappende Scheiben geformten Segmenten; sechs kurze Beine klemmen seitlich in den Stein. Zwei schwarze, schmale Schabpalpen sitzen unter der Stirn.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet dünne organische Beläge ab. Bei Ablagerung von Schlamm fehlen Futterflächen und Halt.
+- [Einzelbild: Dunkelfluss-Steinglas-Rinnenputzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA56_dunkelfluss_steinglas_rinnenputzer.webp)
+
+
+## NLS-FA57 · Ildeth-Klingenkehlstapfer
+
+- **Gruppe:** Reptilienähnlicher zweibeiniger Großräuber
+- **Lebensraum:** Gebirge, Wald
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt auf festen Karstterrassen; gefährliche Begegnung außerhalb steiler Abgründe.
+- **Größe und Nische:** 3,3–4,4 m Körperlänge, etwa 1,8–2,1 m Hüfthöhe; breite feste Felsabsätze, nicht senkrechte Wände.
+- **Körperbau und Fortbewegung:** Ein gedrungener, ausbalancierter Zweibeinräuber mit zwei kräftigen, angewinkelten Hinterläufen, zwei kurzen Vordergliedmaßen mit drei griffigen Fingern und einem langen muskulösen Gegengewichtsschwanz. Am Ende des breiten, tief sitzenden Kopfes befindet sich ein keilförmiges, in drei scharf begrenzte Hornleisten geteiltes Maul mit schmalen seitlichen Augenpaaren; der rostrote Körper trägt matte cremefarbene flexible Schuppenbänder am Hals. Kein Dauerleuchten.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt größere Weidetiere an festen Spaltenrändern, braucht Platz für Wendungen und vermeidet instabile Vorsprünge. Große Beutevorkommen begrenzen Revierdichte.
+- [Einzelbild: Ildeth-Klingenkehlstapfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA57_ildeth-klingenkehlstapfer.webp)
+
+## NLS-FA58 · Varkuun-Basthörchenflaumer
+
+- **Gruppe:** Säugetierähnlicher kleinwüchsiger Pflanzenfresser
+- **Lebensraum:** Gebirge, Grasland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in windgeschützten Spalten am kalten Hochland.
+- **Größe und Nische:** 22–34 cm Körperlänge; trockene kühle Hochlandmulden, niedrige Vegetation.
+- **Körperbau und Fortbewegung:** Ein kleines flachgedrücktes weich behaartes Tier auf vier kurzen, breiten Greiffüßen, mit dichtem sandgoldenem Wollpelz und einer unregelmäßigen dunkleren Rückensträhne. Der flache keilförmige Kopf besitzt zwei kleine schräg liegende schlitzartige Augen unter schweren Lidern, zwei seitliche lappige cremebraune Ohrschalen und eine sichtbare geteilte Oberlippe aus dunkelrotem Horn über einem kurzen stumpfen Knabbermaul. Kein Katzen-, Mäuse- oder Knopfaugengesicht.
+- **Nahrung, ökologische Rolle und Grenze:** Frisst Knospen, Samen und junge Pflanzenteile; isolierender Pelz schützt vor kalten Hochlandnächten. Flache Greiffüße halten auf lockeren Felsplatten.
+- [Einzelbild: Varkuun-Basthörchenflaumer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA58_varkuun-basthoerchenflaumer.webp)
+
+## NLS-FA59 · Eshmeer-Stelzenfederkranzer
+
+- **Gruppe:** Vogelähnlicher flugunfähiger Laufvogel
+- **Lebensraum:** Moor, Grasland
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten in offenen Randwiesen der Spiegelmoore; meidet tiefe Wasserflächen.
+- **Größe und Nische:** 1,0–1,5 m Gesamthöhe; flache Uferwiesen und feste Moorinseln.
+- **Körperbau und Fortbewegung:** Ein hochbeiniges Tier mit zwei langen stabilen Laufbeinen und breiten spreizbaren Zehen, schlankem senkrechten Körper, zwei eng angelegten kurzen Federflügeln und einem nach hinten abfallenden kurzen Schwanz. Der dunkelblaue Kopf trägt zwei breite, seitlich geteilte federartige Nackenkragen, eine lange abgeflachte korallrote Schnabelspitze und helle seitliche Augen. Gefieder aus matt pflaumenfarbenen und cremefarbenen gestaffelten Federfeldern.
+- **Nahrung, ökologische Rolle und Grenze:** Sucht Kleintiere und Samen in Uferwiesen; breite Zehen verteilen Gewicht auf feuchtem Boden, kann nicht längere Strecken fliegen. Entwässerte Moorinseln gefährden Brutplätze.
+- [Einzelbild: Eshmeer-Stelzenfederkranzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA59_eshmeer-stelzenfederkranzer.webp)
+
+## NLS-FA60 · Selenmeer-Faltkiel-Zahnsieber
+
+- **Gruppe:** Fischähnlicher Schelf-Filtrierer
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig an strömungsreichen Schelfkanten.
+- **Größe und Nische:** 0,85–1,35 m Körperlänge; vollständig unter Wasser im mittleren Selenmeer-Schelf.
+- **Körperbau und Fortbewegung:** Ein seitlich stark abgeflachtes, hoch rautenförmiges Tier mit einem stumpfen Kopf, kurzem gegliedert wirkendem Schwanzstiel und breiter abgerundeter Schwanzflosse. Zwei Paare kurzer beweglicher fächerartiger Brust- und Bauchflossen stehen an klaren Gelenkansätzen. Das Maul ist ein breiter nach vorn gerichteter feiner elfenbeinfarbener Lamellenrechen, darüber zwei seitliche bernsteinfarbene Augen. Der Körper trägt matte olivgrüne und burgunderrote Schuppenfelder.
+- **Nahrung, ökologische Rolle und Grenze:** Filtert Schwebstoffe und kleine Organismen aus mäßiger Strömung; Lamellen können geschlossen werden. Keine Jagd auf große Tiere, benötigt belüftetes Wasser.
+- [Einzelbild: Selenmeer-Faltkiel-Zahnsieber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA60_selenmeer-faltkiel-zahnsieber.webp)
+
+## NLS-FA61 · Velreth-Kalksaum-Deckelkäfer
+
+- **Gruppe:** Insektenähnlicher Totholzzersetzer
+- **Lebensraum:** Höhle, Wald
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; vereinzelte Funde an feuchtem Wurzelholz in Karsteingängen.
+- **Größe und Nische:** 9–16 cm Körperlänge; feuchtes, organisches Material in der Hohlraumeingangszone.
+- **Körperbau und Fortbewegung:** Ein flacher, länglicher Körper mit sechs gegliederten bernsteinbraunen Laufbeinen und zwei überlappenden opak perlweißen Flügeldeckeln mit dunklen violetten Längskerben. Der lang nach vorn ragende dunkelrote Kopf trägt zwei kurze seitlich eingerollte Taster, kleine seitliche Komplexaugen und flache raspelnde Mundplatten. Zwei kleine cyanfarbene Leuchtpunkte seitlich des Kopfes dienen Kommunikation im Nahbereich; keine Dauerbeleuchtung.
+- **Nahrung, ökologische Rolle und Grenze:** Zerkleinert weiches Totholz und trägt zur organischen Stoffkette der Hohlräume bei. Schwache Lichtpunkte können bei Kontakt mit Artgenossen kurz aktiviert werden. Dunkle Höhlenbereiche ohne organische Einträge bieten keine Nahrung.
+- [Einzelbild: Velreth-Kalksaum-Deckelkäfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhalyss/Fauna/NLS-FA61_velreth-kalksaum-deckelkaefer.webp)

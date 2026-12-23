@@ -259,3 +259,339 @@ Schlammfahnenschlucker
 - **Körperbau und Fortbewegung:** Ein kompaktes, fast quadratisches Tier besitzt vier kurze, seitlich sichtbare Kletterfüße und einen hochkant gefalteten Brutdeckel am hinteren Rand. Zwei nach außen geneigte Augen stehen neben einem kleinen Reibmaul.
 - **Nahrung, ökologische Rolle und Grenze:** Wildform. Reibt trocknende Biofilme ab und schützt Brut in feuchter Tiefe unter dem beweglichen Deckel. Die Art lebt nahe der Eingänge, nicht in überfluteten tieferen Gängen.
 - [Einzelbild: Kharuve-Deckfalzer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA31_kharuve_deckfalzer.webp)
+
+
+## TAV-FA32 · Delta-Hochstelzenweider
+
+- **Gruppe:** großer amphibischer Weidegänger
+- **Lebensraum:** Süßwasser, Grasland; seichte Nebenarme und Bänke im Vielstromdelta
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig, meist einzeln oder zu zweit
+- **Größe und Nische:** Körperlänge 4,5–6 m, Schulterhöhe 1,8–2,4 m
+- **Körperbau und Fortbewegung:** Ein tiefer Rumpf ruht auf vier kräftigen langen Gelenkbeinen mit breiten dreifächrigen Schlickfüßen. Der tief gehaltene breite Kopf trägt zwei dunkle Seitenaugen und einen stumpfen seitlichen Raspelwulst.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet überspülte Vegetation auf flachen Schluffbänken; quert tiefe schnelle Rinnen nicht.
+- [Einzelbild: Delta-Hochstelzenweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA32_delta_hochstelzenweider.webp)
+
+## TAV-FA33 · Elyssar-Scherentaucher
+
+- **Gruppe:** vogelartiger, aktiv fliegender Küstentaucher
+- **Lebensraum:** Luft, Küste, Meer; vor den Sturmtreppen von Elyssar
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig über ruhigeren Brandungsrinnen
+- **Größe und Nische:** Spannweite 1,7–2,3 m, Körperlänge 0,7–1 m
+- **Körperbau und Fortbewegung:** Muskulöse gebogene Schlagflügel mit dicht überlappenden dunkelroten Federleisten, tief geteilter Steuerschwanz und zwei zurückgelegte Schwimmfüße. Der helle Kopf sitzt dicht am Rumpf mit zwei tiefen Schlitzaugen und flachen Schnabelhälften zum Zupacken.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt kleine Schwimmer im kurzen Sturztauchgang; sucht bei Sturm windarme Buchten auf.
+- [Einzelbild: Elyssar-Scherentaucher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA33_elyssar_scherentaucher.webp)
+
+## TAV-FA34 · Wurzelbogen-Klammerjäger
+
+- **Gruppe:** großer Gezeitenwald-Räuber
+- **Lebensraum:** Küste, Wald; größere Wurzelgänge im Gezeitenwald
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten, vor allem an regelmäßig überfluteten Wurzelbögen
+- **Größe und Nische:** Körperlänge 3–4,3 m, Rücken im Stand 0,8–1,15 m über Grund
+- **Körperbau und Fortbewegung:** Sechs Beine: vier breite niedrige Stützen und ein vorderes Paar kurzer nach innen greifender Fangglieder. Der flache Kopf hat drei seitlich versetzte Augen und eine seitlich aufschwenkende doppelte Maulspange.
+- **Nahrung, ökologische Rolle und Grenze:** Ergreift hartschalige Beute beim Ablaufen der Flut. Braucht große, unterspülte Wurzelgänge und folgt der Beute nicht ins freie Meer.
+- [Einzelbild: Wurzelbogen-Klammerjäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA34_wurzelbogen_klammerjaeger.webp)
+
+## TAV-FA35 · Theskar-Doppelfellhüpfer
+
+- **Gruppe:** säugetierartiger Felsspringer
+- **Lebensraum:** Gebirge; kühle Felsnischen im Theskar-Hochland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an trockenen Felsspalten
+- **Größe und Nische:** Körperlänge 30–48 cm ohne Schwanz
+- **Körperbau und Fortbewegung:** Hell gesprenkeltes kurzes Deckfell über dichtem blauem Rückenflaum; vier Beine mit langen hinteren Sprunggelenken und nackten Zehen. Das breite Gesicht trägt zwei räumlich getrennte kleine Augen und zwei zueinander schiebende Kauplatten.
+- **Nahrung, ökologische Rolle und Grenze:** Knackt trockene Fruchtschalen und lässt Samenreste in Felsspalten zurück; meidet nasse, glatte Klippen.
+- [Einzelbild: Theskar-Doppelfellhüpfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA35_theskar_doppelfellhuepfer.webp)
+
+## TAV-FA36 · Kharuve-Bogenfilterer
+
+- **Gruppe:** höhlenlebender filtrierender Weichkörper
+- **Lebensraum:** Höhle, Süßwasser; dauerhaft feuchte Kalknischen an unterirdischen Fließrinnen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** lokal sichtbar bei dauerhaftem Rinnsal; Gesamtvorkommen unbekannt
+- **Größe und Nische:** Körperlänge 16–28 cm
+- **Körperbau und Fortbewegung:** Ein hufeisenförmiger Leib haftet über zwei weiche Endsohlen. An der Innenseite sitzen bewegliche feine Filterborsten; nur zwei kleine türkisfarbene Lichtflecken sind im Gewebe eingeschlossen.
+- **Nahrung, ökologische Rolle und Grenze:** Siebt beim Ansaugen feiner Schwebstoffe die kurze Rinne; trocknet sie aus, kann er nur bis zur nächsten feuchten Fuge kriechen.
+- [Einzelbild: Kharuve-Bogenfilterer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA36_kharuve_bogenfilterer.webp)
+
+
+## TAV-FA37 · Sturmtreppen-Querschlund
+
+- **Gruppe:** große Küstenräuber
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt in engen Flutkorridoren; besonders bei auflaufendem Wasser
+- **Größe und Nische:** 5,5–7,5 m Körperlänge; an Außenkanten tiefer Flutrinnen der Sturmtreppen
+- **Körperbau und Fortbewegung:** Gedrungene schwarze Vorderpartie und ein schmalerer, schieferfarbener Steuerschwanz. Zwei kräftige Vorderpaddel stützen das Tier kurz an der Stufenkante. Tief liegende bernsteinfarbene Augen stehen über einem kurzen waagerecht breiten Greifmaul mit stumpfen zusammenlaufenden Kanten.
+- **Nahrung, ökologische Rolle und Grenze:** Das Tier liegt längs zur Unterwasserstufe und schnellt aus der Deckung, wenn größere Schwimmer vorbeiziehen. Felsüberhänge mit nur einem Ausstieg machen solche Rinnen zu besonders gefährlichen Spielabschnitten. Ein abnehmbarer neutraler Flankenlogger ist als Variante für markierte Forschungstiere vorgesehen.
+- [Einzelbild: Sturmtreppen-Querschlund](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA37_sturmtreppen_querschlund.webp)
+
+## TAV-FA38 · Vaelorin-Kieseltröster
+
+- **Gruppe:** bodenlebende Kleinräuber
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in feuchten Gehölzsäumen, Tarnhaltung erschwert Sichtung
+- **Größe und Nische:** 28–39 cm lang; in Laub und Schwemmholz am Gehölzrand
+- **Körperbau und Fortbewegung:** Dichter pfirsichgrauer Flaum, runder Kopf mit zwei großen dunklen Augen und zwei Paar kurzen nackten Füßen. Die breite helle Unterlippe wirkt geschlossen wie ein Lächeln; im Fangmodus öffnet sich die Lippe nach unten und legt einen einzelnen langen Zungenmuskel mit rauer Haltefläche frei.
+- **Nahrung, ökologische Rolle und Grenze:** Täuscht durch reglose, harmlose Haltung. Nur die Fanglippe klappt in Sekundenbruchteilen aus, um kleine harte Bodentiere an die raue Zunge zu drücken; kein zweites Maul und keine neuen Gliedmaßen.
+- [Einzelbild: Vaelorin-Kieseltröster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA38_vaelorin_kieseltroester.webp)
+
+## TAV-FA39 · Orethal-Windruderer
+
+- **Gruppe:** vogelähnliche Flugtiere
+- **Lebensraum:** Luft, Regenwald, Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig entlang langsam fließender Seitenarme
+- **Größe und Nische:** 1,9–2,5 m Spannweite, 65–85 cm Körperlänge
+- **Körperbau und Fortbewegung:** Ein messinggrüner Rumpf trägt je Seite eine schmale vorwärts gebogene Schwinge mit weißer Vorderkante, dunkelblauen eng anliegenden Federn und wenigen langen nach hinten gezogenen Endfedern. Ein einzelner löffelförmiger dunkler Schnabel und zwei nackte Hakenfüße bleiben im Schlagflug lesbar.
+- **Nahrung, ökologische Rolle und Grenze:** Holt fliegende Kleintiere über dem Wasser ein; die schmalen Flügel eignen sich auch für lange Strecken über den gewundenen Seitenarmen.
+- [Einzelbild: Orethal-Windruderer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA39_orethal_windruderer.webp)
+
+## TAV-FA40 · Theskar-Rillenrüssler
+
+- **Gruppe:** nagetierähnliche Kletterer
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig auf kalten Steinsimsen unterhalb der Grate
+- **Größe und Nische:** 19–26 cm Körperlänge; standorttreu an trockenen Hochlandsimsen
+- **Körperbau und Fortbewegung:** Kleiner länglicher Rumpf mit cremeweißem langem Flankenfell. Vier gleich lange, nackte Kletterarme mit hakenförmigen Haftzehen. Ein matt rostrotes gerilltes Taststück ragt unter zwei seitlich angeordneten dunklen Augen bis zur Kante eines flachen, keilförmigen Nagewerks vor.
+- **Nahrung, ökologische Rolle und Grenze:** Nagt Splitt und harte Samenhüllen aus Fugen. Greift beim Klettern mit getrennten Vorder- und Hinterzehen in unterschiedliche Rillen.
+- [Einzelbild: Theskar-Rillenrüssler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA40_theskar_rillenruessler.webp)
+
+## TAV-FA41 · Silberbecken-Schlauchfeder
+
+- **Gruppe:** ringelwurmartige Sedimentfresser
+- **Lebensraum:** Boden, hypersaliner Beckenrand
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an dauerhaft leicht durchsickerten Salzsäumen
+- **Größe und Nische:** 40–60 cm Körperlänge; fast dauerfeuchter Bodensaum am Silberbecken
+- **Körperbau und Fortbewegung:** Flacher fast transparenter Körper mit klar quer geringeltem Bauch; deutlich dunkle Körperachse und zwei feine Taststifte am kurzen kupferroten Kopf. Am Heck steht eine fächerartige niedrige Borstenflosse, deren Spitzen getrennt bleiben.
+- **Nahrung, ökologische Rolle und Grenze:** Durchwühlt dünne Sedimentschichten statt aus Wasser zu filtern. Nur kontinuierlich feuchte Randflecken eignen sich, bei längerem Trockenfallen gehen Habitate verloren.
+- [Einzelbild: Silberbecken-Schlauchfeder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA41_silberbecken_schlauchfeder.webp)
+
+
+## TAV-FA42 · Treppenwanne-Klammerschlund
+
+- **Gruppe:** Amphibisch lebender Gezeitenräuber
+- **Lebensraum:** Küste · halb überflutete tiefe Randwannen an Elyssars Sturmtreppen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Selten, an einzelnen Rückstromwannen ortstreu und gefährlich
+- **Größe und Nische:** 2,9–4,0 m lang. Bleibt mit vier breiten Stützfüßen in der Rückströmung. Hebt mit dem Kopfbelag flache Schaler von der Felskante; frisst sie mit gegeneinander schiebenden inneren Kauplatten.
+- **Körperbau und Fortbewegung:** Massiger senfgrauer birnenförmiger Leib mit vier niedrigen Gelenkfüßen und zwei dunklen längs gerippten Rückenleisten. Mittig am bläulich grauen Kopf ragt ein abgeflachtes, seitlich tief eingeschnittenes Maulblatt nach unten; darunter sitzen zwei kleine helle harte Innenplatten. Vorn sehen vier kleine gelbgrüne Augen quer zur Strömung.
+- **Nahrung, ökologische Rolle und Grenze:** Kleine Schleifspuren und vier breite Fußabdrücke am Rand verraten die belegte Wanne. Kein langes Zuschnappen aus offenem Wasser.
+- [Einzelbild: Treppenwanne-Klammerschlund](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA42_treppenwanne_klammerschlund.webp)
+
+## TAV-FA43 · Theskar-Ohrfilzknopf
+
+- **Gruppe:** Säugetierähnlicher Flechtenweider
+- **Lebensraum:** Gebirge · kalte feuchte Felsmulden unter den reflektierenden Klippen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regional, einzeln an windgeschützten Felsnasen
+- **Größe und Nische:** 24–35 cm breit. Kurze Schritte mit vier Haftfüßen; verschiebbare Ohrenfalten schirmen schrägen Wind ab. Nutzt Flechten und weiche Pflanzenkrusten.
+- **Körperbau und Fortbewegung:** Der niedrige rundrechteckige sandfarbene Rücken wirkt trocken und körnig. Zwei lange weiche tannengrüne Filzpolster wachsen nur an den breiten hochkolbigen Ohren, je ein Stück fast bis auf den Fels. Unter zwei seitlichen kupferfarbenen Augen arbeitet seitlich eine blassrosa wippenartige raspelnde Lippe. Vier flache schwarzbraune Klettersohlen mit stumpfer Zweiteilung.
+- **Nahrung, ökologische Rolle und Grenze:** Weicher Ausdruck über klar abgegrenzte Filzohren, nicht über ein übliches Fellknäuel oder eine menschliche Mimik.
+- [Einzelbild: Theskar-Ohrfilzknopf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA43_theskar_ohrfilzknopf.webp)
+
+## TAV-FA44 · Elyssar-Prallbogenflieger
+
+- **Gruppe:** Vogelähnlicher aktiver Küstenflieger
+- **Lebensraum:** Luft · Küste · Böen über geschützten Buchten Elyssars
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in kleinen Trupps an verlässlichen Aufwindlinien
+- **Größe und Nische:** 1,5–1,9 m Spannweite. Zwei kräftige kurze Schwingen schlagen auch bei Seitenwind; jagt Kleintiere an der Oberfläche, ohne tief zu tauchen.
+- **Körperbau und Fortbewegung:** Dicker stahlblauer Brustkeil, zwei breite hellbeige Schwingen mit dicht geschichteten breiten türkisen Endspateln; kein langer Schwanz. Ein kurzer bauchiger goldener Kopf mit dunklem Querauge je Seite und rundem, zweigeteiltem Leistenpinsel als Maul. Zwei violette Nacktfüße mit eingeklappten Greifzehen.
+- **Nahrung, ökologische Rolle und Grenze:** Breite zweistufige Schwingen, klar sichtbarer Brustkeil und Finger an den Füßen, auch für Modellierung.
+- [Einzelbild: Elyssar-Prallbogenflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA44_elyssar_prallbogenflieger.webp)
+
+## TAV-FA45 · Silberbecken-Drucklippe
+
+- **Gruppe:** Fischähnlicher Haldenweider
+- **Lebensraum:** Kharuve · stark mineralhaltige flache Silberbecken mit dauerhaftem Restwasser
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten; hängt von ausreichend tiefen Restbecken ab
+- **Größe und Nische:** 45–63 cm. Schabt organische Beläge von wasserbedeckten Steinen; kann trockene Salzschwellen nicht überqueren.
+- **Körperbau und Fortbewegung:** Ein keilförmig hoher mahagonifarbener Rumpf steht senkrecht im Wasser, direkt gefolgt von einem kurzen horizontalen pechschwarzen Steuerschweif. Zwei hellorange runde Rippenlappen dämpfen seitlich Drehungen. Kleine seitliche violette Augen über einer langgezogenen versenkbaren stumpfen blaugrünen Schaberlippe.
+- **Nahrung, ökologische Rolle und Grenze:** Das aufrechte Profil hebt sich von flachen Filterern ab; helles Salz- und dunkles Sohlensediment kennzeichnen den Lebensraum.
+- [Einzelbild: Silberbecken-Drucklippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA45_silberbecken_drucklippe.webp)
+
+## TAV-FA46 · Delta-Knickwickler
+
+- **Gruppe:** Ringelwurmähnlicher Detritusfresser
+- **Lebensraum:** Boden · dunkler organischer Schluff unter Treibwurzeln im Vielstromdelta
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; bei Rückgang der Überflutung gelegentlich sichtbar
+- **Größe und Nische:** 19–31 cm gestreckt. Findet zersetztes Material unter Rinde und trägt Abbaupartikel in den Schluff ein.
+- **Körperbau und Fortbewegung:** Vier flache lilafarbene Muskelabschnitte sind über drei schmale goldene Gelenkfalten verbunden. Der Körper legt sich zu einem bodennahen Z; zwei breite kastanienfarbene Unterseiten drücken nacheinander in den Schluff. Am hellen stumpfen Vorderende sitzen zwei stumpfe Fühlhöcker und ein grünes Scheibenmaul; keine Beine oder Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Die wechselnden breiten Auflageflächen drücken lange geknickte Spuren in freiliegenden Deltaschlick.
+- [Einzelbild: Delta-Knickwickler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA46_delta_knickwickler.webp)
+
+
+## TAV-FA47 · Elyssar-Wellenkehljäger
+
+- **Gruppe:** Fischähnliches Meeresraubtier
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Selten an Strömungskanten vor Buchteingängen.
+- **Größe und Nische:** 4,6–5,8 m Körperlänge | küstennahe Strömungsgrenzen.
+- **Körperbau und Fortbewegung:** Seitlich abgeflachter dunkelgrauer Körper mit hohem unregelmäßig gezacktem Rückensaum, zwei schräg nach vorn ragenden Seitenflossen und langem quer geteiltem Schwanz. Unter den beiden tief sitzenden Augen verläuft seitlich ein fast körperbreiter Kieferspalt.
+- **Nahrung, ökologische Rolle und Grenze:** Jagt knapp unter der Gischt. Sein hoher Rückensaum zeichnet bei ruhiger See eine markante Linie; zu flache breite Lagunen meidet er.
+- [Einzelbild: Elyssar-Wellenkehljäger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA47_elyssar_wellenkehljaeger.webp)
+
+## TAV-FA48 · Theskar-Faserbackenwühler
+
+- **Gruppe:** Säugetierähnlicher Wühler
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig in trockenen Schuttnischen im Hochland.
+- **Größe und Nische:** 32–48 cm Körperlänge | lockerer Frostschutt fern der Brandung.
+- **Körperbau und Fortbewegung:** Länglicher flacher Körper mit seidigem perlgrauem Rückenfell; rostrote kurze Backenpolster schirmen zwei kleine schwarze Augen ab. Vier kurze Knickbeine stützen ihn; vorn liegen zwei breite hornige Grabklauen. Die Nase ist ein niedriger glatter Querkeil.
+- **Nahrung, ökologische Rolle und Grenze:** Wühlt nach Samen und weichen Wurzeln. Glatte feste Glaswände bieten keinen Halt; harte Nahrung wird mit breiten Unterkieferplatten geknackt.
+- [Einzelbild: Theskar-Faserbackenwühler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA48_theskar_faserbackenwuehler.webp)
+
+## TAV-FA49 · Vaelorin-Spiegelspann
+
+- **Gruppe:** Vogelähnliches Flügeltier
+- **Lebensraum:** Luft, Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an strömungsarmen Flussinseln.
+- **Größe und Nische:** 1,35–1,7 m Spannweite | offene Schilf- und Uferkanten.
+- **Körperbau und Fortbewegung:** Ein heller schmaler Rumpf verbindet zwei schwarzbraune Flügel, deren tief gefingerte breite Enden wie abgerundete Löffel aussehen. Kurze rote Schulterfedern liegen nur am Ansatz. Ein betont senkrechter dunkler Scherenschnabel bleibt im Flug meist geschlossen.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt größere Insekten über dem Fluss. Braucht freie Anflugkorridore; Kahlschläge und dichter Uferverbau verdrängen Ruheplätze.
+- [Einzelbild: Vaelorin-Spiegelspann](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA49_vaelorin_spiegelspann.webp)
+
+## TAV-FA50 · Orethal-Wurzelpendler
+
+- **Gruppe:** Krebstierähnlicher Deltabewohner
+- **Lebensraum:** Süßwasser, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig unter überhängenden Wurzelbrücken in ruhigen Deltaarmen.
+- **Größe und Nische:** 21–34 cm Körperlänge | Deckung im flachen Brackwasser.
+- **Körperbau und Fortbewegung:** Schieferblauer flach gewinkelter Panzer mit zwei langen unabhängigen Griffarmen oben und vier kurzen Seitenfüßen. Zwei winzige orange Augen sitzen vorn in getrennten Vertiefungen. Unter der Bauchrinne stehen weiche kupferbraune Fächerborsten.
+- **Nahrung, ökologische Rolle und Grenze:** Hängt bei Flut an Wurzeln und sammelt treibende Pflanzenreste mit den Bauchborsten. Auf weichem Schlick fällt es auf die kurzen Laufbeine zurück.
+- [Einzelbild: Orethal-Wurzelpendler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA50_orethal_wurzelpendler.webp)
+
+## TAV-FA51 · Kharuve-Solenadel
+
+- **Gruppe:** Ringelwurmähnlicher Solebewohner
+- **Lebensraum:** Boden, Salzbeckenränder
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur an Rändern weniger stark salzhaltiger Binnenbecken nachgewiesen.
+- **Größe und Nische:** 18–29 cm Länge | kühle Schlammränder von Salzbecken.
+- **Körperbau und Fortbewegung:** Der flache perlmuttbraune Leib besteht aus breiten, in der Mitte dunkel abgesetzten Quersegmenten. An beiden Seiten laufen schmale kurze zinnoberrote Borstenreihen. Ein spitzes vorderes Tastpaar und ein stumpfes Hinterende zeigen die Richtung.
+- **Nahrung, ökologische Rolle und Grenze:** Gräbt seichte schmale Furchen und frisst Partikel aus den oberen Sedimentschichten. Die freien Beckenmitten sind zu salzreich.
+- [Einzelbild: Kharuve-Solenadel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA51_kharuve_solenadel.webp)
+
+
+## TAV-FA52 · Elyssar-Felsstufen-Lotrachen
+
+- **Gruppe:** Küstennaher Amphibien-Analogon; Großräuber
+- **Lebensraum:** Küste, Meer; überflutete Sturmtreppen Elyssars
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger bei auflaufendem Wasser
+- **Größe und Nische:** 2,7–3,7 m Rumpflänge; Schwanz 0,7–1,0 m
+- **Körperbau und Fortbewegung:** Vier flach angelenkte Sandpolsterbeine und ein breit auslaufender kurzer Schwanz. Der vordere Rumpf ist von zwei hellen Querbügeln verstärkt; der dämmerungsaktive Kopf hat kleine Seitenaugen und einen ventralen Maulspalt mit absenkbarem Wulst.
+- **Nahrung, ökologische Rolle und Grenze:** Lauert zwischen zwei überströmten Stufen und saugt kleinere Beute in Reichweite an. Kann bei Ebbe nur kurze Wege abseits der Wasserlinie zurücklegen.
+- [Einzelbild: Elyssar-Felsstufen-Lotrachen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA52_elyssar_felsstufen_lotrachen.webp)
+
+## TAV-FA53 · Orethal-Schlicksamt-Tapper
+
+- **Gruppe:** Fasertragender Uferweider
+- **Lebensraum:** Wald, Küste; erhöhte Wurzeln im Gezeitenwald
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig auf trockeneren, geschützten Wurzelrücken
+- **Größe und Nische:** 20–31 cm Rumpflänge
+- **Körperbau und Fortbewegung:** Dichtes mattschwarzes bis blaugraues Fell mit zartgelben Striemen an den Hinterflanken. Flach gerundetes Gesicht mit blassrosa Querlippe, zwei großen schwarzen Augen und vier breiten haftenden Pfoten.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet trockengefallene Wurzelbeläge und klettert bei Flut vor der Wasserlinie nach oben. Der Nachwuchs bleibt auf demselben Wurzelbogen.
+- [Einzelbild: Orethal-Schlicksamt-Tapper](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA53_orethal_schlicksamt_tapper.webp)
+
+## TAV-FA54 · Vaelorin-Gegenwind-Gittervogel
+
+- **Gruppe:** Vogelähnlicher Flussuferflieger
+- **Lebensraum:** Luft, Süßwasser; Randböen über gemäßigten Flussebenen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig einzeln oder in lockeren Paaren
+- **Größe und Nische:** 1,45–1,9 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei breite perlgraue Flügel haben je zwei Reihen ineinandergreifender rautenförmiger Deckfedern. Unter einem flachen Augenbogen liegen zwei kurze kupferfarbene Schnabelplatten; hinten eine breite schräg gespaltene Steuerfläche.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt treibende Insektenähnliche im Gegenwind, taucht nicht. Bei höherem Wind bleibt er an tieferen leeseitigen Übergängen.
+- [Einzelbild: Vaelorin-Gegenwind-Gittervogel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA54_vaelorin_gegenwind_gittervogel.webp)
+
+## TAV-FA55 · Kharuve-Silbergrund-Faltkiemer
+
+- **Gruppe:** Fischähnlicher Salzbecken-Schwimmer
+- **Lebensraum:** Boden; Gewässer der salzhaltigen Binnenbecken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Randnah bei beständig durchmischtem Wasser
+- **Größe und Nische:** 0,38–0,66 m Gesamtlänge
+- **Körperbau und Fortbewegung:** Senkrecht abgeplatteter, dunkelblauer Rumpf mit weißem geschlitztem Kiemenschild und einer klaren orangefarbenen niedrigen Buglippe. Zwei seitlich faltende tiefe Brustflossen setzen vorn an; der breite Hecklappen ist tief eingekerbt.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt Partikel am Rand der Salzflachbecken. Meidet über längere Zeit stehende konzentrierte Sole trotz örtlicher Salztoleranz.
+- [Einzelbild: Kharuve-Silbergrund-Faltkiemer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA55_kharuve_silbergrund_faltkiemer.webp)
+
+## TAV-FA56 · Elyssar-Brandungs-Kammroller
+
+- **Gruppe:** Krebstierähnlicher Gezeitenbewohner
+- **Lebensraum:** Küste, Meer; zeitweise geflutete Brandungsspalten
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Unter geeigneten Klippen kleinräumig auffindbar
+- **Größe und Nische:** 11–20 cm Länge
+- **Körperbau und Fortbewegung:** Ein rostbrauner länglicher Panzer besteht aus drei klar getrennten gewölbten Segmenten. Unten sitzen sechs gelbliche Beinchen; vorn zwei kleine schwarze Augen und zwei violette, stumpfe Schabkämme statt großer Zangen.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet kurz geflutete Steinflächen ab und rollt sich bei kräftigen Wellen gegen einen Spaltenrand. Wird auf flachem Sand zu leicht verdriftet.
+- [Einzelbild: Elyssar-Brandungs-Kammroller](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA56_elyssar_brandungs_kammroller.webp)
+
+
+## TAV-FA57 · Elyssar-Wellenanker
+
+- **Gruppe:** Krebstieranalog, räuberisch
+- **Lebensraum:** Küste, Meer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten an steilen Schwellen der Gezeitenbuchten
+- **Größe und Nische:** Lauert bei einströmendem Wasser an tiefen Spalten zwischen Felsplatten.
+- **Körperbau und Fortbewegung:** 2,0–2,8 m Körperlänge; sechs kräftige Haftbeine, zwei ungleiche Fangarme unter breitem Querrücken, flache dunkelgrüne Panzerplatten und orange Basisgelenke.
+- **Nahrung, ökologische Rolle und Grenze:** Hält sich mit sechs Beinen fest und fängt mit den vorderen Armen vorbeigetriebene Tiere.
+- [Einzelbild: Elyssar-Wellenanker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA57_wellenanker.webp)
+
+## TAV-FA58 · Theskar-Regenwangenkneter
+
+- **Gruppe:** Säugetieranalog, nagerähnlich
+- **Lebensraum:** Gebirge, Wald
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** in kleinen Gruppen an geschützten Kanten
+- **Größe und Nische:** Sucht feuchte Felsnähte mit nachgiebigen Fruchtkörpern und Keimlingen ab.
+- **Körperbau und Fortbewegung:** 19–27 cm; wolliger grauweißer Körper, Kopf mit zwei vertikalen umklappbaren braunen Wangenpolstern. Zwei sehr flache Sinnesleisten liegen oberhalb der einwärts gerichteten Polster; die Mundöffnung ist eine kleine tiefe Raute, keine breite Lippenrolle.
+- **Nahrung, ökologische Rolle und Grenze:** Hält weiche Nahrung mit den Wangenpolstern fest und drückt sie an die kleine Mundöffnung.
+- [Einzelbild: Theskar-Regenwangenkneter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA58_regenwangenkneter.webp)
+
+## TAV-FA59 · Vaelorin-Sturmsaumschnabel
+
+- **Gruppe:** Vogelanalog
+- **Lebensraum:** Luft, Süßwasser
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten über offenen Flusskurven
+- **Größe und Nische:** Sucht im Aufwind der offenen Flussebenen nach kleinen Flugtieren.
+- **Körperbau und Fortbewegung:** 1,5–1,9 m Spannweite; schmaler gestreckter Körper, je ein langer breiter Flügel pro Seite mit auffallend langen gespaltenen äußeren Federpaaren. Zwei kurze hornfarbene Schnabelkanten greifen seitwärts wie Zangenbacken.
+- **Nahrung, ökologische Rolle und Grenze:** Korrigiert Böen über gespreizte Randfedern und fängt Beute im Querflug.
+- [Einzelbild: Vaelorin-Sturmsaumschnabel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA59_sturmsaumschnabel.webp)
+
+## TAV-FA60 · Kharuve-Salzfalzruderer
+
+- **Gruppe:** Fischanalog
+- **Lebensraum:** Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nur vereinzelt in salzhaltigen Binnenbecken
+- **Größe und Nische:** Lebt vollständig unter Wasser in den sauerstoffreicheren Rinnen salzhaltiger Binnenbecken; kein Süßwasser- oder Meeresvorkommen.
+- **Körperbau und Fortbewegung:** 35–55 cm; hochgebaute bernsteinfarbene Raute mit dunkler senkrechter Naht; ein Paar kurze lilafarbene Ruderflossen sitzt tief. Der Körper endet in einer kleinen gestaffelten Schwanzkante.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet schwebende Partikel entlang der Salzschichtgrenze ab und zieht sich bei Austrocknung in tiefere wasserführende Rinnen zurück.
+- [Einzelbild: Kharuve-Salzfalzruderer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA60_salzfalzruderer.webp)
+
+## TAV-FA61 · Orethal-Wurzelklammer
+
+- **Gruppe:** Amphibienanalog
+- **Lebensraum:** Wald, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an überfluteten Wurzeln
+- **Größe und Nische:** Klettert am unteren Wurzelgeflecht periodisch überfluteter Gezeitenwälder. Bei Flut kann es sich flach an den Stamm pressen.
+- **Körperbau und Fortbewegung:** 27–41 cm; moosgrüner flacher Rumpf mit weißem punktiertem Rückenstreifen, vier voneinander getrennte Klammerfüße in zwei Paaren und kurzer blassvioletter Kopf.
+- **Nahrung, ökologische Rolle und Grenze:** Wechselt zwischen Stamm und Wasser und liest kleine Tiere von der Rinde.
+- [Einzelbild: Orethal-Wurzelklammer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/tavoryn/Fauna/TAV-FA61_wurzelklammer.webp)

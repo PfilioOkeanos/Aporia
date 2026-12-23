@@ -214,3 +214,339 @@ Kleiner Mond Nalvyrs mit 0,14 g; Archiv etwa 6 °C, 0,8 bar N₂/O₂. Lange Ste
 - **Körperbau und Wuchs:** Ein kurzes violettes Stämmchen trägt ein seitlich abstehendes grünes Speicherblatt. Ein davon getrennter, waagerechter Blütentrieb besitzt knallgelbe, geschlitzte seitliche Blütenschalen; alle Ansätze stehen außerhalb der nassen Fuge.
 - **Ökologische Rolle und Grenze:** Die Blüten benutzen die warme Randluft. Dauernder Kontakt mit mineralreichem Quellwasser schädigt das Wurzelgewebe.
 - [Einzelbild: Tiefenbruch-Wärmekrone](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL26_tiefenbruch_waermekrone.webp)
+
+
+## ORI-FL27 · Tragplatten-Funkenkelch
+
+- **Gruppe:** blütenpflanzenähnliche Felsspaltenstaude
+- **Lebensraum:** Gebirge, Boden; Sonnenspalten der Tragenden Ebenen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an hellen Bruchkanten
+- **Größe und Nische:** 0,46–0,78 m Wuchshöhe; rissige tragfähige Silikatplatten
+- **Körperbau und Wuchs:** Vier flach gefächerte Wurzeln tragen zwei unterschiedliche Blattreihen. Die rosa-orange Blüte steht seitlich an einem festen Gelenk, ihre violette untere Lippe trägt eine Reihe goldener Pollensäcke.
+- **Ökologische Rolle und Grenze:** Neigt die Blüte bei anhaltender Auskühlung in die Spalte. Verdichteter Staub verstopft die flachen Wurzelfächer.
+- [Einzelbild: Tragplatten-Funkenkelch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL27_tragplatten_funkenkelch.webp)
+
+## ORI-FL28 · Spiegelufer-Kronenfrucht
+
+- **Gruppe:** fruchttragende Uferstaude
+- **Lebensraum:** Süßwasser, Küste; erhöhte Kiesinseln im Spiegelbecken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In lockeren Gruppen auf trockengefallenen Kiesinseln
+- **Größe und Nische:** 0,85–1,35 m Wuchshöhe; über dem üblichen Wasserstand
+- **Körperbau und Wuchs:** Drei flexible Stängel gehen über einem zusammenhängenden Wurzelstock auseinander. Jeder trägt außen an einem kurzen Stiel eine magentafarbene in vier Stege aufgerissene Frucht um einen bernsteinfarbenen Samenkern.
+- **Ökologische Rolle und Grenze:** Hält die Samen über der Uferwelle und gibt sie beim Austrocknen frei; dauerhafte Überflutung lässt den Wurzelstock faulen.
+- [Einzelbild: Spiegelufer-Kronenfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL28_spiegelufer_kronenfrucht.webp)
+
+## ORI-FL29 · Knochenfeld-Ringporling
+
+- **Gruppe:** ständerpilzähnlicher Zersetzer
+- **Lebensraum:** Boden; feuchte mineralisierte Altbögen der Alten Knochenfelder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an beschatteten Unterkanten alter Bögen
+- **Größe und Nische:** 0,36–0,74 m Breite; Ansiedlung auf porösem Altmaterial
+- **Körperbau und Wuchs:** Samtig zimtfarbene Halbkreise wachsen flach an einer gemeinsamen cremefarbenen Basiskante. Darunter hängen regelmäßig gerillte kurze Porenleisten; gelbliche Fäden dringen in feine Altporen.
+- **Ökologische Rolle und Grenze:** Verwertet organische Reste im Altmaterial, nicht lebendes Skelett. Trockene Oberseiten ertragen nur inaktive Stadien.
+- [Einzelbild: Knochenfeld-Ringporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL29_knochenfeld_ringporling.webp)
+
+## ORI-FL30 · Frostsaum-Faltenfalle
+
+- **Gruppe:** fleischfressende Blütenstaude
+- **Lebensraum:** Moor, Gebirge; durchfeuchtete Frostränder der Nebelterrassen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an quellwarmen, frostgefährdeten Stufenkanten
+- **Größe und Nische:** 0,32–0,60 m Wuchshöhe; nasser mineralischer Schluff
+- **Körperbau und Wuchs:** An einem kräftigen erkennbaren Wurzelbüschel stehen unterhalb der hellvioletten Hochblüte drei flache purpurrote Fangblätter. Eingesenkte Tastleisten trennen zwei schwach klebrige Faltränder. Blüte und Fangfläche sind getrennt.
+- **Ökologische Rolle und Grenze:** Die Falten schließen über kleinen Tritttieren. Frost ohne schützenden Wasserfilm schädigt die Tastleisten.
+- [Einzelbild: Frostsaum-Faltenfalle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL30_frostsaum_faltenfalle.webp)
+
+## ORI-FL31 · Bruchquellen-Kupferzunge
+
+- **Gruppe:** wasserpflanzenähnlicher Quellpolsterbildner
+- **Lebensraum:** Süßwasser, Höhle; lichtnahe Quelleinfassungen an den Tiefenbrüchen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; nur an wenigen belichteten Quellmulden bestätigt
+- **Größe und Nische:** 0,22–0,45 m Wuchsbreite; flaches mineralisches Quellwasser im Streulicht
+- **Körperbau und Wuchs:** Ein blaugrünes kurzes Basispolster bildet getrennte aufrecht gekräuselte Kupferzungen mit hellen Rändern. Wurzelbüschel ziehen in flache Kiesrisse; geschützte Sporen sitzen als matte Pünktchen nahe der Zungenbasis.
+- **Ökologische Rolle und Grenze:** Bremst feine Sedimente in strömungsarmen Ecken. Dunkle Tiefenabschnitte tragen keine aktiven Polster.
+- [Einzelbild: Bruchquellen-Kupferzunge](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL31_bruchquellen_kupferzunge.webp)
+
+
+## ORI-FL32 · Wanderfeld-Quastenkrone
+
+- **Gruppe:** Blütenpflanzenähnliche Steppenstaude
+- **Lebensraum:** Grasland, Boden; feste Ränder der Ewigen Wanderfelder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an unbetretenen Rändern, selten in der Mitte der Wanderrouten.
+- **Größe und Nische:** 0,65–1,10 m Höhe; mineralisch feste Trittstufen neben ausgedehnten Matten.
+- **Körperbau und Wuchs:** Ein breit verwurzelter, niedriger Doppelstamm trägt einen waagerechten mageren Blütenschaft. Von seiner Unterseite hängen drei getrennte dichte Blütenquasten in Türkis und Korallenrot. Kurze limegrüne Pollenzungen sind sichtbar an jeder Quastenbasis befestigt.
+- **Ökologische Rolle und Grenze:** Die Quasten bleiben bei Wind auslenkbar und blühen oberhalb der niedrigen Weidematten. Direkte Tritte großer Tiere beschädigen den Schaft.
+- [Einzelbild: Wanderfeld-Quastenkrone](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL32_wanderfeld_quastenkrone.webp)
+
+## ORI-FL33 · Spiegelufer-Sichelmarkschote
+
+- **Gruppe:** Fruchttragende Uferstaude; möglicher Kulturvorschlag
+- **Lebensraum:** Süßwasser, Boden; feste Uferstufen des Spiegelbeckens
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal auf unverfestigtem feuchten Boden oberhalb regelmäßiger Überstauung.
+- **Größe und Nische:** 0,52–0,82 m Höhe; mineralisch feuchter Rand des Binnenmeers.
+- **Körperbau und Wuchs:** Vier dicke blaugraue Blattstiele aus einem gemeinsamen Wurzelstock strecken sich senkrecht. Ein davon freier weinroter Fruchtstängel trägt drei schmale seitlich abstehende bernsteinfarbene Sichelkapseln; bei einer offenen Kapsel sitzen violette Samen an einer kontrastreichen dunklen Innenrille.
+- **Ökologische Rolle und Grenze:** Die Kapseln geben Samen bei sinkendem Wasserstand frei. Getrocknetes Fruchtmark wäre als faseriger Trägerstoff denkbar; kein Anbau und keine Verzehrbarkeit bestätigt.
+- [Einzelbild: Spiegelufer-Sichelmarkschote](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL33_spiegelufer_sichelmarkschote.webp)
+
+## ORI-FL34 · Nebelstufen-Weißrippenfarn
+
+- **Gruppe:** Farnähnlicher Sporenträger
+- **Lebensraum:** Gebirge, Boden; Sickerstufen der Nebelterrassen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an leicht beschatteten Stufenkanten mit stetigem Sickerfilm.
+- **Größe und Nische:** 0,40–0,72 m hängende Ausladung; diffuse Lichtperioden am feuchten Stufenrand.
+- **Körperbau und Wuchs:** Ein roströtliches Rhizom bildet eine durchgehende Haftlinie im Felsen. Zwei übereinander liegende breite grüne Faltwedel hängen von kurzen Stielen ab; dicke elfenbeinfarbene Äderungen trennen schmale dunkle Reihen von Sporenkammern.
+- **Ökologische Rolle und Grenze:** Die weiße Mittelrippe leitet Wasser von den Sporenkammern weg. Ohne Licht während der langen Tagesphase hält sich kein aktiver Bestand.
+- [Einzelbild: Nebelstufen-Weißrippenfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL34_nebelstufen_weissrippenfarn.webp)
+
+## ORI-FL35 · Bruchquellen-Kieselhörnchen
+
+- **Gruppe:** Wasserpflanzenähnlicher mineralbindender Haftwuchs
+- **Lebensraum:** Süßwasser, Gebirge; streulichtreiche flache Ausläufe der Tiefenbrüche
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; nur in belichteten, abgekühlten Randrinnen gefunden.
+- **Größe und Nische:** 0,25–0,49 m Wuchshöhe; abgekühlte flache Quellrinnen mit stabilen Fugen.
+- **Körperbau und Wuchs:** Drei dunkelgoldene im Querschnitt dreieckige Blatttrichter wachsen mit schmalen steifen Stielen getrennt aus demselben kurzfaserigen blaugrünen Grundpolster. Die blasse Mündung des jeweils kürzesten Trichters ist quer eingeschnitten. Bei flachem Pegel ragen die beiden größten Trichter aus dem Wasser.
+- **Ökologische Rolle und Grenze:** Leitet Kiesabrieb aus dem Trichter zur tiefen Mündung ab, ohne einen heißen Quellaustritt zu besiedeln. Stark getrübtes Wasser verhindert den Lichtgewinn.
+- [Einzelbild: Bruchquellen-Kieselhörnchen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL35_bruchquellen_kieselhoernchen.webp)
+
+## ORI-FL36 · Knochenbogen-Lilafadenkruste
+
+- **Gruppe:** Flechtenähnlicher Krustenbildner
+- **Lebensraum:** Boden; feine Poren verwitterter Altbögen der Alten Knochenfelder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig im diffusen Licht feuchter Porenflächen, nicht auf lebendem Gewebe.
+- **Größe und Nische:** 0,27–0,62 m Kolonielänge; leicht benetzte Seitenflächen alter mineralisierter Bögen.
+- **Körperbau und Wuchs:** Ein flacher, hellbrauner Faserteppich liegt bündig in den Poren. Hochstehende dünne lila Grate stehen an seinen Rändern wie zwei ineinandergreifende Kämme. Die hellen runden Sporenzellen sitzen einzeln am Ansatz der Grate.
+- **Ökologische Rolle und Grenze:** Beginnt den Aufbau organischen Bodens in porösem Altmaterial. Dauerhafte Trockenheit macht den flechtenartigen Belag inaktiv.
+- [Einzelbild: Knochenbogen-Lilafadenkruste](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL36_knochenbogen_lilafadenkruste.webp)
+
+
+## ORI-FL37 · Wanderfeld-Kobaltschopf
+
+- **Gruppe:** Blütenpflanze
+- **Lebensraum:** Savanne, Grasland · Rand der Ewigen Wanderfelder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig auf trockeneren, ungetretenen Randstreifen
+- **Größe und Nische:** 1,0–1,65 m Wuchshöhe; lange elastische Stiele und niedriger Wurzelstock.
+- **Körperbau und Wuchs:** Drei kobaltblaue, aufeinanderfolgende Blütenbüschel sitzen einseitig an einem cremefarbenen federnden Stiel. Jedes Büschel trägt schmale offene Röhren mit korallenroten Pollenspitzen.
+- **Ökologische Rolle und Grenze:** Biegt sich bei Wind und in der Nähe vorbeiziehender Großtiere flach, treibt nach Blattverlust erneut aus. Keine Blüte in den stark begangenen Kernrinnen.
+- [Einzelbild: Wanderfeld-Kobaltschopf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL37_wanderfeld_kobaltschopf.webp)
+
+## ORI-FL38 · Spiegelufer-Porzellanradfrucht
+
+- **Gruppe:** Fruchttragendes Laubgehölz
+- **Lebensraum:** Küste, Süßwasser · hoch liegende Kiesbänke am Spiegelbecken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** lokal regelmäßig auf befestigten Kiesrücken
+- **Größe und Nische:** 1,3–2,0 m Wuchshöhe; zwei gestützte Holzachsen stehen auf kurzer breiter Wurzel.
+- **Körperbau und Wuchs:** Breite bronzefarbene Seitenblätter rahmen zwei befestigte radförmige karmesinrote Früchte ein. An der aufgesprungenen reifen Frucht bleiben helle radiale Geweberippen mit dunklen Kernen sichtbar.
+- **Ökologische Rolle und Grenze:** Leichte Kernschuppen werden im Uferwind verstreut. Reifes Mark kommt als säuerlicher Vorrat in Betracht; Anbau nicht belegt.
+- [Einzelbild: Spiegelufer-Porzellanradfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL38_spiegelufer_porzellanradfrucht.webp)
+
+## ORI-FL39 · Nebelterrassen-Staffelmembran
+
+- **Gruppe:** Membranbaum
+- **Lebensraum:** Gebirge, Wald · feuchte und stabile Nebelterrassenschultern
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an dauerhaft stabilen Terrassenschultern
+- **Größe und Nische:** 3,2–5,0 m Wuchshöhe; flache Wurzelfächer klemmen in drei Fugen.
+- **Körperbau und Wuchs:** Drei getrennte matte aprikosenfarbene Membranscheiben stehen hochkant an einer doppelt gegabelten flexiblen dunklen Holzachse. Die Flächen werden jeweils von einer breiten blaugrünen Mittelader getragen.
+- **Ökologische Rolle und Grenze:** Fängt diffuses Nebellicht ein. Bei nachlassender Bodenstabilität kippen Altbäume, weil die flache Verankerung keine tiefe Hangrutschung ausgleicht.
+- [Einzelbild: Nebelterrassen-Staffelmembran](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL39_nebelterrassen_staffelmembran.webp)
+
+## ORI-FL40 · Bruchquellen-Kupfernadelbusch
+
+- **Gruppe:** Nacktsamerähnliches Nadelgehölz
+- **Lebensraum:** Gebirge, Süßwasser · trockene kleine Leeterrassen neben warmen Abflüssen der Tiefenbrüche
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an standfesten warmen Randterrassen
+- **Größe und Nische:** 55–90 cm Wuchshöhe; kurzer gestreifter Stamm und tiefe Pfahlwurzel.
+- **Körperbau und Wuchs:** Kurze schwere grünschwarze Zweige tragen breite kupferorange Nadeln in getrennten Quirlen. Einzeln angesetzte graue Zapfen liegen in zugänglichen Winkeln unter den Nadelgruppen.
+- **Ökologische Rolle und Grenze:** Die Nadeln bleiben bei starkem Wasserverlust am Zweig; Zapfen trocknen in der langen Hellphase und öffnen sich bei günstiger Feuchte. Kein Wuchs im heißen Quellaustritt.
+- [Einzelbild: Bruchquellen-Kupfernadelbusch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL40_bruchquellen_kupfernadelbusch.webp)
+
+## ORI-FL41 · Knochenfeld-Graublasenpolster
+
+- **Gruppe:** Schlauchpilzähnlicher Streuzersetzer
+- **Lebensraum:** Boden · feuchte Pflanzenstreu im Windschatten mineralisierter Bögen der Alten Knochenfelder
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** an wenigen Streupolstern nachgewiesen; Verbreitung offen
+- **Größe und Nische:** 20–36 cm Gesamtbreite; steckt in alten Pflanzenfasern, nicht im mineralischen Skelett.
+- **Körperbau und Wuchs:** Ein niedriger schiefergrauer Pilzrasen trägt kompakte weiße seitlich offene Sporennäpfe in einem einzigen durchgehenden Kamm. Mattschwarze Haftfasern verbinden ihn mit der Streu.
+- **Ökologische Rolle und Grenze:** Zerlegt tote Pflanzenfasern unter den Bögen, nutzt das mineralisierte Skelett lediglich indirekt als Windschutz; kein Befall lebender Gravanten.
+- [Einzelbild: Knochenfeld-Graublasenpolster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL41_knochenfeld_graublasenpolster.webp)
+
+
+## ORI-FL42 · Wanderfeld-Scharlachstaffel
+
+- **Gruppe:** Blütenpflanze
+- **Lebensraum:** Grasland, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt am Rand bestehender Wanderkorridore
+- **Größe und Nische:** Die Stufen stehen nebeneinander im Windschatten des Triebs, ohne sich zu überdecken. In den breiten Wurzelverzweigungen überdauert die Pflanze niedergetretene Triebe.
+- **Körperbau und Wuchs:** 0,8–1,2 m hoch. Ein schräger gegliederter Trieb trägt drei gegeneinander versetzte rote Blütenfelder mit hellen Stützrippen und grüngelben Pollenpolstern. Schmale kupferfarbene Grundblätter liegen am ausladenden Wurzelfuß.
+- **Ökologische Rolle und Grenze:** Die rote Staffel markiert den Rand und nicht die Mitte häufig genutzter Wanderwege.
+- [Einzelbild: Wanderfeld-Scharlachstaffel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL42_wanderfeld_scharlachstaffel.webp)
+
+## ORI-FL43 · Spiegelufer-Treppenmarkbirne
+
+- **Gruppe:** fruchttragende Blütenpflanze
+- **Lebensraum:** Küste, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an mineralreichen Uferwällen des Spiegelbeckens
+- **Größe und Nische:** Die Samen bleiben bei kurzem Anstieg des Wassers zunächst im Mark hängen. Abgelöste vollreife Kammersegmente können an die Uferkante treiben.
+- **Körperbau und Wuchs:** 0,9–1,6 m hoch. Ein kantiger cremefarbener Astgabeltrieb trägt flache smaragdgrüne Blätter in zwei versetzten Reihen. Orangefarbene, birnenähnliche Früchte hängen an jeweils einem festen Außenstiel. Geöffnete Früchte zeigen violette Samen in gestaffelten weißen Trennwänden.
+- **Ökologische Rolle und Grenze:** Das Fruchtmark wäre als Wildrohstoff untersuchbar; Kultur und Verzehr sind nicht belegt.
+- [Einzelbild: Spiegelufer-Treppenmarkbirne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL43_spiegelufer_treppenmarkbirne.webp)
+
+## ORI-FL44 · Tragplatten-Zugdaube
+
+- **Gruppe:** tragwurzelähnliches Flächengewächs
+- **Lebensraum:** Boden, Grasland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig in schmalen Fugen tragfähiger Ebenen
+- **Größe und Nische:** Die Wurzelrippe verbindet kahle Fugen durch einen elastischen Zugstrang. Nach einem Tritt können die Dauben aus unverletzten unteren Knospen nachwachsen.
+- **Körperbau und Wuchs:** 19–36 cm hoch, oberirdisch 60–95 cm breit. Eine breite, flache Wurzelrippe zieht sich quer über den Stein. Darüber stehen versetzte türkisgraue Blattdauben in einer niedrigen Klammerschleife, die am Boden offen bleibt.
+- **Ökologische Rolle und Grenze:** Längliche steife Grünstreifen zeigen besonders schmale Spalten auf den Tragenden Ebenen.
+- [Einzelbild: Tragplatten-Zugdaube](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL44_tragplatten_zugdaube.webp)
+
+## ORI-FL45 · Tiefenbruch-Silberfalzband
+
+- **Gruppe:** wasserpflanzenähnliche Fugenflora
+- **Lebensraum:** Süßwasser, Höhle
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** auf wenige mäßig warme Abflüsse in den Tiefenbrüchen beschränkt
+- **Größe und Nische:** Die gefalzten Blätter entfalten sich in glattem, fließendem Wasser; bei starkem Eintrag von Sediment setzt sich die Falz zu. Erträgt keine ständig heißen Quellöffnungen.
+- **Körperbau und Wuchs:** 32–64 cm lang. Ein Bündel goldbrauner Haftwurzeln hält drei lange durchscheinende grüne Blätter in der Rinne. Jedes Blatt besitzt längs eine silberhelle Falz und weit voneinander entfernte runde Nebenlappen.
+- **Ökologische Rolle und Grenze:** Zeigt eine mäßig warme Zone unterhalb eines Quellaustritts an, nicht dessen heißeste Stelle.
+- [Einzelbild: Tiefenbruch-Silberfalzband](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL45_tiefenbruch_silberfalzband.webp)
+
+## ORI-FL46 · Knochenfeld-Porphyrwaage
+
+- **Gruppe:** pilzähnlicher Zersetzer
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nur an wenigen verwitterten Bögen der Alten Knochenfelder dokumentiert
+- **Größe und Nische:** Das Geflecht wächst in organischen Resten auf bereits mineralisierten Knochenbögen. Die breite Aufhängung trägt die Sporenträger auch nach Frost.
+- **Körperbau und Wuchs:** 17–30 cm breit. Zwei horizontale, ungleich lange mattviolette Sporenträger bilden über einem dunklen Trieb eine asymmetrische Waage. An einem Träger sitzt eine doppelte rostbraune Lamellenkante; der andere endet rund und geschlossen.
+- **Ökologische Rolle und Grenze:** Die markante Doppelkante hebt sich im Streiflicht vom heller verwitternden Knochen ab.
+- [Einzelbild: Knochenfeld-Porphyrwaage](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL46_knochenfeld_porphyrwaage.webp)
+
+
+## ORI-FL47 · Wanderfeld-Magentakrone-Drehsaum
+
+- **Gruppe:** Blütenpflanzen
+- **Lebensraum:** Grasland, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** In lockeren Gruppen am Rand intakter Wanderkorridore.
+- **Größe und Nische:** 65–105 cm hoch | trockene, helle Ränder der Ewigen Wanderfelder.
+- **Körperbau und Wuchs:** Drei magentarote Blütenbänder schrauben sich räumlich seitlich um eine cremefarbene gelappte Mitte. Dunkelgrüne niedrige Blattbügel folgen dem Stiel nur am Grund.
+- **Ökologische Rolle und Grenze:** Eine nachgiebige Verankerung übersteht schwächere Bodenbewegung; direkt in stark verdichteten Trittspuren setzt die Blüte aus.
+- [Einzelbild: Wanderfeld-Magentakrone-Drehsaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL47_wanderfeld_magentakrone_drehsaum.webp)
+
+## ORI-FL48 · Spiegelbecken-Smaragdmaul-Markenfrucht
+
+- **Gruppe:** Blütenpflanzen · potenzielle Nutzpflanzen
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Oft auf flachen, hoch genug gelegenen Uferleisten.
+- **Größe und Nische:** 38–57 cm hoch | mineralreiche windgeschützte Ufer des Spiegelbeckens.
+- **Körperbau und Wuchs:** Breit geschichtete smaragdgrüne Blätter bilden ein langes V; unter ihnen sitzen kastaniengroße gelbliche Keilfrüchte an sichtbaren roten Stielen. Die Fruchtrandwülste werden bei Reife braun.
+- **Ökologische Rolle und Grenze:** Fasrige Samen werden durch kurze Überflutung freigesetzt; die potenzielle Nutzung ist nicht als Anbau belegt.
+- [Einzelbild: Spiegelbecken-Smaragdmaul-Markenfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL48_spiegelbecken_smaragdmaul_markenfrucht.webp)
+
+## ORI-FL49 · Tragplatten-Sperrrippe-Flächengras
+
+- **Gruppe:** Grasähnliche Pflanzen
+- **Lebensraum:** Grasland, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Große, aber unterbrochene Flächen auf geeigneten Tragplatten.
+- **Größe und Nische:** 15–30 cm hoch und bis zu 0,7 m pro Polster | flache Gesteinsfugen.
+- **Körperbau und Wuchs:** Blauschwarze abgeflachte Halme kreuzen sich paarweise über einem sitzenden Wurzelgeflecht; an manchen verlassenen Schenkeln sitzen weiße geknickte Blattscheiden.
+- **Ökologische Rolle und Grenze:** Die Halme federn unter Tritt zurück. Ist die Verankerung herausgelöst, bildet das abgerissene Polster keinen neuen Halt.
+- [Einzelbild: Tragplatten-Sperrrippe-Flächengras](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL49_tragplatten_sperrrippe_flaechengras.webp)
+
+## ORI-FL50 · Tiefenbruch-Pfirsichkiel-Lotwedel
+
+- **Gruppe:** Wasserpflanzenähnliche Makroflora
+- **Lebensraum:** Süßwasser, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal auf besonnten Stufen im kühleren Ablauf.
+- **Größe und Nische:** 32–56 cm lang | flache Lichtfenster an mineralreichen Quellabläufen.
+- **Körperbau und Wuchs:** Auf einer dunklen liegenden Hauptachse stehen pfirsichfarbene, längs gefaltete Blattpaare mit je einer blaugrauen Spitze. Dünne Haltesprosse reichen bis tief in den Kies.
+- **Ökologische Rolle und Grenze:** Gibt in schwankender Strömung nach. In unbeleuchteten Tiefenspalten und heißen Schloten wächst die Art nicht.
+- [Einzelbild: Tiefenbruch-Pfirsichkiel-Lotwedel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL50_tiefenbruch_pfirsichkiel_lotwedel.webp)
+
+## ORI-FL51 · Knochenfeld-Grausamt-Nahttrichter
+
+- **Gruppe:** Pilzähnliche Zersetzer
+- **Lebensraum:** Boden, Gebirge
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur an wenigen bereits verwitterten Knochenbögen beobachtet.
+- **Größe und Nische:** 18–38 cm Breite | Spalten alter mineralisierter Skelette.
+- **Körperbau und Wuchs:** Ein einzelner waagerechter grauer Trichter wächst schräg aus der Unterseite eines Knochenrests. Der gefaltete Rand ist schmal himbeerrot, der Innenbelag samtig dunkel.
+- **Ökologische Rolle und Grenze:** Besiedelt verwitterte Ablagerungen mit organischen Resten; greift keine lebenden Gravanten an.
+- [Einzelbild: Knochenfeld-Grausamt-Nahttrichter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL51_knochenfeld_grausamt_nahttrichter.webp)
+
+
+## ORI-FL52 · Wanderfelder-Kobaltsamt-Kronenring
+
+- **Gruppe:** Blütenpflanzenähnliche Fremdflora
+- **Lebensraum:** Grasland, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** regional selten
+- **Größe und Nische:** 0,85–1,3 m Wuchshöhe; geschützte Senken zwischen natürlichen Wanderkorridoren
+- **Körperbau und Wuchs:** Breite tiefe rotbraune Verankerungswurzeln, zwei flexible gebogene Stiele tragen je einen großen kobaltblauen Kranz aus dicken einzeln schraubig angeordneten kelchförmigen Blütenblättern. Zentrum aus frei sichtbaren leuchtend orangefarbenen Nektarleisten, schmale goldgrüne Blattfahnen direkt aus Wurzelstock.
+- **Ökologische Rolle und Grenze:** Bestäubung durch kleine tagaktive Flieger, flexible Kelche geben bei Wind nach; empfindlich gegenüber dauerhaft verdichtetem Boden. Geeignete geschützte Senken sind begrenzt.
+- [Einzelbild: Wanderfelder-Kobaltsamt-Kronenring](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL52_wanderfelder-kobaltsamt-kronenring.webp)
+
+## ORI-FL53 · Spiegelufer-Weinrot-Markknolle
+
+- **Gruppe:** Fruchttragende Blütenpflanzenähnliche Fremdflora
+- **Lebensraum:** Küste, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regional häufig
+- **Größe und Nische:** 0,8–1,4 m hoher Strauch; mineralreiche feuchte Ufer des Spiegelbeckens
+- **Körperbau und Wuchs:** Dickes geflochtenes silbergrünes Wurzelgeflecht, mehrere kurze halb liegende Stängel, rotviolette wachsig-faserige Blätter mit rundlichen Durchbrüchen. Vier bis sechs abgestufte cremegelbe, weinrot gestreifte kantige Fruchtkörper an sichtbaren kräftigen Seitenstielen direkt über dem Boden, eine geöffnete Frucht zeigt gelbliches Mark.
+- **Ökologische Rolle und Grenze:** Speichert mineralreiches Mark für Dunkelphase. Früchte werden von kleineren Pflanzenfressern genutzt; mögliche Nutzung in gravantischen Versorgungskorridoren als Designoption, nicht kanonisch festgelegt.
+- [Einzelbild: Spiegelufer-Weinrot-Markknolle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL53_spiegelufer-weinrot-markknolle.webp)
+
+## ORI-FL54 · Nebelterrassen-Nachtperlen-Schirmfarn
+
+- **Gruppe:** Farnähnliche Fremdflora
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten
+- **Größe und Nische:** 1,5–2,5 m hoch; feuchte Terrassen in der langen Dunkelphase
+- **Körperbau und Wuchs:** Schlanker gebogener dunkelblauer Stamm aus verzahnten Faserplatten, mehrere übereinander stehende halb offene asymmetrische Schirmwedel aus gefiederten violettgrünen Fiederblättern, kleine blasscyan schwach leuchtende Sporenpunkte ausschließlich entlang der unteren Ränder, breite Wurzelfächer sichtbar.
+- **Ökologische Rolle und Grenze:** Speichert Tagesenergie in verdicktem Stamm, Sporenpunkte locken kleine Sporenverbreiter in nebliger Dunkelphase. Verlust dauerhaft feuchter Senken ist Risiko.
+- [Einzelbild: Nebelterrassen-Nachtperlen-Schirmfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL54_nebelterrassen-nachtperlen-schirmfarn.webp)
+
+## ORI-FL55 · Spiegelbecken-Safranloch-Rohrwurzel
+
+- **Gruppe:** Wasserpflanzenähnliche Fremdflora
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regional häufig
+- **Größe und Nische:** 30–55 cm Wuchshöhe, vollständig untergetaucht in mineralreichen Flachzonen des Spiegelbeckens
+- **Körperbau und Wuchs:** Dicker dunkeltürkiser verzweigter Bodenrhizomstrang mit kurzen goldgelben hohlen Röhrenblättern, jede Röhre senkrecht abgeflacht und mit drei ungleich großen seitlichen Öffnungen; oben kleine rötliche flexible Schaufelblattspitzen.
+- **Ökologische Rolle und Grenze:** Rhizom stabilisiert Sedimente, röhrenartige Blätter bieten Strömungsschatten für kleine Wirbellose. Braucht Licht in flachen Wasserschichten.
+- [Einzelbild: Spiegelbecken-Safranloch-Rohrwurzel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL55_spiegelbecken-safranloch-rohrwurzel.webp)
+
+## ORI-FL56 · Knochenfelder-Rubinwachs-Stufenporling
+
+- **Gruppe:** Ständerpilzähnlicher Pilz
+- **Lebensraum:** Boden, Höhle
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** unbekannt; nur in feuchten mineralisierten Nischen
+- **Größe und Nische:** 18–40 cm Koloniebreite; verwitterte mineralisierte Skelette und feuchte Hohlräume in den Alten Knochenfeldern
+- **Körperbau und Wuchs:** Breites weißes seidig-faseriges Myzel an verwitterter knochenartiger mineralisierter Struktur, mehrere kleine dicke rubinrote hohle pilzartige Zylinderkappen mit unregelmäßiger wachsartiger Kruste; einzeln aus Myzelschicht herausragend, cremefarbene Poren auf der Innenseite.
+- **Ökologische Rolle und Grenze:** Verwertet organische Reste zwischen mineralisierten Schichten, trägt zum lokalen Nährstoffkreislauf bei; keine Essbarkeit behauptet.
+- [Einzelbild: Knochenfelder-Rubinwachs-Stufenporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/oris/Flora/ORI-FL56_knochenfelder-rubinwachs-stufenporling.webp)

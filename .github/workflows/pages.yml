@@ -21,6 +21,20 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # Fehlt ein Schlüssel, sofort abbrechen – sonst würden die Bilder unbemerkt auf der Hauptseite landen (1-GB-Grenze).
+      - name: Schlüssel prüfen
+        env:
+          MEDIEN_TOKEN: ${{ secrets.MEDIEN_TOKEN }}
+          SOUNDS_TOKEN: ${{ secrets.SOUNDS_TOKEN }}
+          APORIA_FLORA_FAUNA_TOKEN: ${{ secrets.APORIA_FLORA_FAUNA_TOKEN }}
+          APORIA_PLANETEN_TOKEN: ${{ secrets.APORIA_PLANETEN_TOKEN }}
+        run: |
+          fehler=0
+          for name in MEDIEN_TOKEN SOUNDS_TOKEN APORIA_FLORA_FAUNA_TOKEN APORIA_PLANETEN_TOKEN; do
+            if [ -z "${!name}" ]; then echo "::error::Schlüssel $name fehlt (Settings → Secrets and variables → Actions)"; fehler=1; fi
+          done
+          exit $fehler
+
       # Das Repo ist ca. 6 GB groß – vorinstallierte, ungenutzte Software entfernen, damit Platz ist
       - name: Speicherplatz freigeben
         run: |
@@ -59,12 +73,8 @@ jobs:
           npm install --no-audit --no-fund
           npm install --no-save --no-audit --no-fund sharp
 
-      # Flora & Fauna und Himmelskörper werden bei jedem Lauf ausgelagert, sobald das jeweilige Secret eingetragen ist.
-      # Ohne Secret bleiben die Bilder auf der Hauptseite (dort gilt die 1-GB-Grenze).
+      # Flora & Fauna und Himmelskörper werden bei jedem Lauf in ihre eigenen Repos ausgelagert.
       - name: Webfassung bauen
-        env:
-          FLORA_AUFTEILEN: ${{ secrets.APORIA_FLORA_FAUNA_TOKEN != '' && 'ja' || 'nein' }}
-          HIMMEL_AUFTEILEN: ${{ secrets.APORIA_PLANETEN_TOKEN != '' && 'ja' || 'nein' }}
         run: node scripts/web/webseite-bauen.mjs
 
       # Medienseiten der Spezies samt Bildern/Audio/Video (_medien) → Repo Aporia-Medien (eigene Pages-Seite, eigenes 1-GB-Kontingent)

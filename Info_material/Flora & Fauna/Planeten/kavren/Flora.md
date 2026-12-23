@@ -214,3 +214,339 @@ Etwa −65 °C global; 1,25 bar N₂/O₂, 0,6 % CO₂ im Archiv. Natürliche Bi
 - **Körperbau und Wuchs:** Ein gestielter ausgehöhlter Blattkörper läuft schräg nach oben spitz zu. Von der schmalen Öffnung ziehen mehrere gelbgrüne Grate zur sichtbaren Haftwurzel hinab.
 - **Ökologische Rolle und Grenze:** Leitet Kondenswasser in den Hohlraum, wenn an der Terrassenkante kalte Luft einströmt. Die Blattwand wächst nur mit regelmäßigem Licht.
 - [Einzelbild: Namar-Porenstachel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL26_namar_porenstachel.webp)
+
+
+## KAV-FL27 · Rhekal-Kupferkragen
+
+- **Gruppe:** blütenähnlicher Talwuchs
+- **Lebensraum:** Gebirge; belichtete warme Rhekal-Talstufe
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Zerstreut an besonnten Quellrändern
+- **Größe und Nische:** 30–66 cm
+- **Körperbau und Wuchs:** Ein geknickter dunkelblauer Stiel trägt zwei seitwärts gestaffelte kupferrote Blütenkragen und einen kleinen gelben Pollenkamm. Zwei dicke Grundblätter liegen am Warmfels.
+- **Ökologische Rolle und Grenze:** Öffnet nur im Licht und schließt bei kaltem Fallwind; abreißende Quellzuflüsse entziehen den Wurzeln die Wärme.
+- [Einzelbild: Rhekal-Kupferkragen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL27_rhekal_kupferkragen.webp)
+
+## KAV-FL28 · Serrix-Staffelkapsel
+
+- **Gruppe:** fruchttragender Kälterandwuchs
+- **Lebensraum:** Boden; frostfreie Mineralmulden der Serrix-Talränder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in kleinen Wärmenischen
+- **Größe und Nische:** 24–56 cm
+- **Körperbau und Wuchs:** Aus einem kriechenden roten Stämmchen wachsen kurze Türkisstiele, an deren Enden viereckige tealfarbene Fruchtkapseln sitzen. Eine offene Kapsel zeigt violette Samen, die am weißen Innensteg befestigt bleiben.
+- **Ökologische Rolle und Grenze:** Die geschützten Kapseln lassen Samen nur bei Tau und leichter Erschütterung frei.
+- [Einzelbild: Serrix-Staffelkapsel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL28_serrix_staffelkapsel.webp)
+
+## KAV-FL29 · Kelvras-Quellteller
+
+- **Gruppe:** aquatischer Primärproduzent
+- **Lebensraum:** Süßwasser; flache, von Tageslicht erreichte Thermalrinnen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig unter klarem, flach laufendem Wasser
+- **Größe und Nische:** 12–40 cm
+- **Körperbau und Wuchs:** Ein heller Haftfuß am schwarzen Stein hält drei abwechselnd seitlich geneigte ockerfarbene Schalenblätter. Blaue Sporenleisten an den Schalenrändern bleiben durch schmale Zwischenräume umspült.
+- **Ökologische Rolle und Grenze:** Flache Blattstellung mindert den Druck der Strömung; bei Trübung wächst die Art langsamer.
+- [Einzelbild: Kelvras-Quellteller](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL29_kelvras_quellteller.webp)
+
+## KAV-FL30 · Orelth-Tintenporling
+
+- **Gruppe:** pilzähnlicher Tiefenzersetzer
+- **Lebensraum:** Höhle; feuchte geschützte Kammern mit abgestorbenem Ufermaterial
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; Fruchtkörper nur nach Materialeintrag auffällig
+- **Größe und Nische:** 6–18 cm
+- **Körperbau und Wuchs:** Ein tintenschwarzes Geflecht trägt helllila gestufte Fruchtlappen. Ihre glänzenden schwarzen Poren öffnen sich zur Unterseite. Das Geflecht bleibt an Sinter und angeschwemmten Fasern sichtbar.
+- **Ökologische Rolle und Grenze:** Zersetzt eingetragenes organisches Material ohne Licht. Die Fruchtkörper erlauben keine Aussage über die Größe des unterirdischen Geflechts.
+- [Einzelbild: Orelth-Tintenporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL30_orelth_tintenporling.webp)
+
+## KAV-FL31 · Namar-Doppelschere
+
+- **Gruppe:** fleischfressender Warmrandwuchs
+- **Lebensraum:** Boden; belichtete, nasse Namar-Warmfugen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten, an intakten Warmfugen lokal konzentriert
+- **Größe und Nische:** 18–43 cm
+- **Körperbau und Wuchs:** Zwei rote scherenförmige Blattpaare sitzen an einzelnen fleischigen Armen über einem dichten grünen Wurzelsaum. Kalkfarbene Dichtleisten überlappen beim Schließen.
+- **Ökologische Rolle und Grenze:** Hält winzige Lauf- und Ufertiere an warmen Sickergrenzen fest. Rasches Abkühlen stoppt die Reaktion.
+- [Einzelbild: Namar-Doppelschere](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL31_namar_doppelschere.webp)
+
+
+## KAV-FL32 · Kelvras-Glutblattkrone
+
+- **Gruppe:** blütenähnlicher Quellrandwuchs
+- **Lebensraum:** Gebirge; belichtete warme Quellbruchbänke
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Fleckig in windabgewandten Nischen am Quellbruch
+- **Größe und Nische:** 55–90 cm Wuchshöhe
+- **Körperbau und Wuchs:** Ein brauner Grundspross mit drei steifen indigogrünen Grundblättern trägt eine einzelne breite, oben offene karminrote Blüte. Die Blütenblätter teilen sich in abgerundete Lappen; eine senkrechte gelbe Pollenleiste bleibt vor dunklem Grund frei.
+- **Ökologische Rolle und Grenze:** Entfaltet sich im geschützten Tal nach mehreren warmen Tagen. Außerhalb des dauerhaft erwärmten Bodens friert der Wurzelstock durch.
+- [Einzelbild: Kelvras-Glutblattkrone](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL32_kelvras_glutblattkrone.webp)
+
+## KAV-FL33 · Namar-Korkschotenfächer
+
+- **Gruppe:** fruchttragende Wärmeinsel-Pflanze; vorgeschlagene Nutzpflanze
+- **Lebensraum:** Gebirge; lichtoffene geothermische Taschen an den Namar-Basaltterrassen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an warmen Taschen ohne Abbauaktivität
+- **Größe und Nische:** 1,0–1,65 m hoch
+- **Körperbau und Wuchs:** Zwei kurze dunkelbraune Stämme tragen breit gerippte grüne Blattflächen. Nach außen geneigte Stiele halten goldockerfarbene, längs geriefte Schoten; eine offene Schote zeigt mehrere blauviolette Samen in warmbraunem korkigem Fruchtgewebe.
+- **Ökologische Rolle und Grenze:** Korkiges Fruchtgewebe könnte als isolierendes Füllmaterial dienen. Nutzungsvorschlag, kein etablierter Anbau.
+- [Einzelbild: Namar-Korkschotenfächer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL33_namar_korkschotenfaecher.webp)
+
+## KAV-FL34 · Serrix-Pelzspatelfarn
+
+- **Gruppe:** farnähnlicher Kälterandwuchs
+- **Lebensraum:** Gebirge; geothermisch erwärmte Mulden und windgeschützte Hochlandkanten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig an langfristig warmen Quellbodenkanten
+- **Größe und Nische:** 30–48 cm hoch
+- **Körperbau und Wuchs:** Aus einem sichtbaren rötlichen Wurzelfuß steigen vier ungleiche, löffelförmige dunkelgrüne Blattwedel. Die Unterseite ist cremefarben befilzt; Rostsporen liegen in je einer Linie quer über dem freien Löffelende.
+- **Ökologische Rolle und Grenze:** Der Blattfilz hält trockene Strömung vom lebenden Gewebe ab. Dauerhaft gefrorenen und ungewärmten Boden besiedelt die Art nicht.
+- [Einzelbild: Serrix-Pelzspatelfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL34_serrix_pelzspatelfarn.webp)
+
+## KAV-FL35 · Orelth-Kuppelmark
+
+- **Gruppe:** pilzähnlicher Tiefenzersetzer
+- **Lebensraum:** Höhle; dunkle Uferplatten am unterirdischen Orelth-Becken
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unklar; kleine Koloniefelder auf faserreichem Spülsaum
+- **Größe und Nische:** 9–18 cm Höhe; bis 27 cm Breite
+- **Körperbau und Wuchs:** Ein breites bernsteinbraunes Myzel haftet an altem Faserdriftgut. Mehrere niedrige, türkisgraue Fruchtkuppeln sitzen auf kurzen violetten Sprossstielen und zeigen schmale helle Sporenrisse an der Oberseite.
+- **Ökologische Rolle und Grenze:** Zersetzt angespültes organisches Material in Dunkelheit. Das in Fasern verborgene Geflecht wird bei Sichtungen leicht unterschätzt.
+- [Einzelbild: Orelth-Kuppelmark](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL35_orelth_kuppelmark.webp)
+
+## KAV-FL36 · Rhekal-Kettensaum
+
+- **Gruppe:** bakterienassoziierte Lebensmatte; vorgeschlagene Nutzflora
+- **Lebensraum:** Höhle; dunkler, schwach durchströmter Quellsaum im Rhekal-Tiefenbogen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt entlang ruhiger mineralreicher Quellläufe
+- **Größe und Nische:** 3–8 cm dick, einzelne Matten 25–70 cm breit
+- **Körperbau und Wuchs:** Ein karminbrauner flacher Haftsaum trägt verbundene polygonale Wülste aus weichem Gewebe. Deren offene Innenflächen sammeln helle mineralische Körner; die unverdeckte Hafthaut ist zwischen Feldern sichtbar.
+- **Ökologische Rolle und Grenze:** Nutzt Energie aus örtlicher Mineralchemie gemeinsam mit Mikroorganismen. Mineralbindung als möglicher Nutzen, kein bestehender Betriebsprozess.
+- [Einzelbild: Rhekal-Kettensaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL36_rhekal_kettensaum.webp)
+
+
+## KAV-FL37 · Kelvras-Perlenfadenblüte
+
+- **Gruppe:** blütenähnliche Quellpflanze
+- **Lebensraum:** Gebirge; belichtete Warmquellschultern im Kelvras-Quellbruch
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gruppenweise dort, wo warme Sickerfugen offen bleiben
+- **Größe und Nische:** 38–58 cm hoch
+- **Körperbau und Wuchs:** Sechs enge, weiße Grundblätter fassen einen langen violetten Spross ein. Fünf einzeln gestielte zinnoberrote Blüten sitzen seitlich in einer Linie; aus ihren ungeteilten Röhren ragt je ein kugeliger blassgelber Pollenträger.
+- **Ökologische Rolle und Grenze:** Die schrägen Blütenröhren trocknen nach Kondenswasser ab. Meidet die heißesten Quellränder und voll gefrorene Oberflächen.
+- [Einzelbild: Kelvras-Perlenfadenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL37_kelvras_perlenfadenbluete.webp)
+
+## KAV-FL38 · Namar-Schwarzglanzbeere
+
+- **Gruppe:** fruchttragende Wärmefugenpflanze; mögliche Nutzpflanze
+- **Lebensraum:** Gebirge; natürliche warme Außenspalten an Namar-Basaltterrassen
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten; die Fruchttriebe stehen dicht an wenigen warmen Fugen
+- **Größe und Nische:** 35–53 cm hoch
+- **Körperbau und Wuchs:** Zwei dünne orangefarbene Zweige wachsen aus einem graublauen Haftfuß. An kurzen Seitenstielen hängen ovale, tiefpflaumene Früchte einzeln unter hellgrünen, gelappten Blättern. Eine aufgeklappte Frucht zeigt schneeweißes Mark und flache orange Samen.
+- **Ökologische Rolle und Grenze:** Fruchtmark ist als Binder für Fasern denkbar. Natürliche Fundorte und mögliche Nutzbarkeit sind kein Beleg für Anbau.
+- [Einzelbild: Namar-Schwarzglanzbeere](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL38_namar_schwarzglanzbeere.webp)
+
+## KAV-FL39 · Rhekal-Kupferflor
+
+- **Gruppe:** höhlenlebender Chemotrophen-Analog
+- **Lebensraum:** Höhle; feuchte mineralreiche Wandfugen im Rhekal-Tiefenbogen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Punktuell, wenn mineralhaltiges Sickerwasser an die Wand gelangt
+- **Größe und Nische:** 7–18 cm breit; wächst ohne Tageslicht
+- **Körperbau und Wuchs:** Ein niedriger hellblauer Haftfilm trägt kupferrote feine aufrechte Härchen. Sie stehen in drei getrennten Bogenreihen, die von einer einzelnen dunklen Sickernaht ausgehen.
+- **Ökologische Rolle und Grenze:** Verwertet mineralreiche Sickerwässer über symbiotische Mikroorganismen, ohne Eigenlicht. An trockenen Kammerwänden fehlt die Matte.
+- [Einzelbild: Rhekal-Kupferflor](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL39_rhekal_kupferflor.webp)
+
+## KAV-FL40 · Orelth-Eisfenster-Weidenfaden
+
+- **Gruppe:** untereislicher Phototrophen-Analog
+- **Lebensraum:** Süßwasser; flache Becken unter dünnen lichtdurchlässigen Eisrändern in Orelth
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig unter klaren Eisfenstern; fehlt unter trübem Dickeis
+- **Größe und Nische:** 20–46 cm lang; vollständig unter Wasser am Grund verwurzelt
+- **Körperbau und Wuchs:** Eine dunkelrote liegende Wurzelstange haftet mit mehreren festen Kontaktstellen auf einem Kiesblock. Sehr dünne blassgrüne Stiele führen zu einer Reihe hellvioletter gefiederter Wedel, die schräg nach oben reichen.
+- **Ökologische Rolle und Grenze:** Die feinen Wedel fangen Streulicht; sie wachsen nur unter lichtdurchlässigem Rand- und dünnem Klareis.
+- [Einzelbild: Orelth-Eisfenster-Weidenfaden](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL40_orelth_eisfenster_weidenfaden.webp)
+
+## KAV-FL41 · Serrix-Frostzahn-Bodenflechte
+
+- **Gruppe:** krustenbildender Kälteflechten-Analog
+- **Lebensraum:** Gebirge; geschützte sonnenzugewandte Seiten von Serrix-Geröll
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Kleine Flecken in windstillen Nischen, nicht auf freien windgepeitschten Flächen
+- **Größe und Nische:** 13–25 cm breite Kolonien, kaum 2 cm hoch
+- **Körperbau und Wuchs:** Flache gelbgrüne Schuppen stehen im Fischgrätenmuster aus einem flach gelbockerfarbenen Grundbelag. Die steifen dunkler getönten Schuppenspitzen werfen schmale Schatten auf die Matte.
+- **Ökologische Rolle und Grenze:** Wächst langsam in wärmeren Tagesfenstern; eine dünne Schuppenschicht schützt die feuchten Bereiche zwischen den Kämmen.
+- [Einzelbild: Serrix-Frostzahn-Bodenflechte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL41_serrix_frostzahn_bodenflechte.webp)
+
+
+## KAV-FL42 · Kelvras-Glutfaden-Sternfahne
+
+- **Gruppe:** blütenpflanzenähnliche Quellstaude
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an hellen Quellaustritten; nie im Frostplateau
+- **Größe und Nische:** 45–75 cm, warmer feuchter Rand des Kelvras-Quellbruchs
+- **Körperbau und Wuchs:** Mehrere schmale bleichgrüne Blätter liegen bodennah. Ein gegabelter roter Stiel trägt an seiner Spitze eine sternförmige Blüte mit langen, seitlich offenen roten Strahlen. Gelbe Staubfäden sitzen sichtbar innerhalb der freien Rinnen.
+- **Ökologische Rolle und Grenze:** Der warme Quellrand hält den Wurzelballen offen. Seitlich bewegliche Strahlen lassen Böen durch die Schlitze, wo Staubfäden geschützt liegen.
+- [Einzelbild: Kelvras-Glutfaden-Sternfahne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL42_kelvras_glutfaden_sternfahne.webp)
+
+## KAV-FL43 · Namar-Kalzitwickel
+
+- **Gruppe:** fruchttragende bodennahe Faserpflanze; mögliche Nutzpflanze
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** punktuell an warmen Bruchrändern abseits aktiver Abbaubereiche
+- **Größe und Nische:** 50–95 cm, von Abwärme des Bodens geschützter Basaltabsatz
+- **Körperbau und Wuchs:** Kurze schuppige Stängel liegen über dem Gestein. Zwischen breit graublauen Blättern winden sich flache weiße Wickelfrüchte, deren äußere Spange violette Samenknoten an durchgehenden Fasern trägt.
+- **Ökologische Rolle und Grenze:** Die Früchte entrollen sich bei steigender Feuchte und geben einzelne Knoten frei. Die langen Fruchtfasern wären als Rohstoff denkbar; eine etablierte Ernte ist nicht vorausgesetzt.
+- [Einzelbild: Namar-Kalzitwickel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL43_namar_kalzitwickel.webp)
+
+## KAV-FL44 · Serrix-Luvpfeilfarn
+
+- **Gruppe:** farnähnliche Sporenpflanze
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** in geschützten Spalten sporadisch, offene Plateaus bleiben vegetationsarm
+- **Größe und Nische:** 25–45 cm, windgeschützte und feuchte Spalte im Serrix-Hochland
+- **Körperbau und Wuchs:** Mehrere kurze jadegrüne Wedel streichen vom violetten Wurzelstock waagerecht nach Lee. Jeder besteht aus keilförmigen, meist geschlossenen Flächen mit farbig hervortretenden Rippen. Türkise Sporenpolster liegen auf der dem Gestein zugewandten Unterseite.
+- **Ökologische Rolle und Grenze:** In der schmalen Spalte bleibt der Wurzelstock feucht. Erst bei gewendetem Wind schlagen einzelne Wedel hoch und geben Sporen aus dem Windschatten ab.
+- [Einzelbild: Serrix-Luvpfeilfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL44_serrix_luvpfeilfarn_klappwedel.webp)
+
+## KAV-FL45 · Orelth-Kaltquellknauf
+
+- **Gruppe:** aquatische Polsteralge
+- **Lebensraum:** Süßwasser, Höhle
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** lokal dicht in sanfter Quellströmung unter dem Eis
+- **Größe und Nische:** 25–50 cm breites Polster in geothermisch beeinflusstem Wasser, beleuchteter Beckenrand
+- **Körperbau und Wuchs:** Fast waagerecht über Kies laufende dunkle Haltefasern tragen einzelne rotviolette, sternförmig abgeflachte Lappen. Rundliche blaue Flecken sind pigmentierte Bereiche; keine Frucht oder Leuchtdiode.
+- **Ökologische Rolle und Grenze:** Wächst nur an ausreichend hellen Randlöchern. Die niedrigen Lappen bleiben beim winterlichen Rückgang des Wassers länger benetzt als hoch aufragende Formen.
+- [Einzelbild: Orelth-Kaltquellknauf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL45_orelth_kaltquellknauf.webp)
+
+## KAV-FL46 · Rhekal-Kreidekeilpilz
+
+- **Gruppe:** schichtbildender Höhlenpilz
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** selten an feuchten Wänden mit natürlichem organischem Eintrag
+- **Größe und Nische:** 13–27 cm auf morschen Faserresten am Rand einer Höhlenrinne
+- **Körperbau und Wuchs:** Nebeneinander stehende keilförmige Platten wachsen aus einem faserigen Holzrest. Die fruchtbaren Flanken tragen safrangelbe Sporenfelder; kurze Faserstränge verbinden die Fruchtkörper dicht am Höhlenfels.
+- **Ökologische Rolle und Grenze:** Verwertet eingetragene Faserreste. Senkrechte Fruchtflächen lassen Tropfwasser ablaufen und bleiben auch an einer feuchten Wand sporenfähig. An offenen Frosthängen ohne organischen Eintrag ist das Wachstum ausgeschlossen.
+- [Einzelbild: Rhekal-Kreidekeilpilz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL46_rhekal_kreidekeilpilz.webp)
+
+
+## KAV-FL47 · Kelvras-Dreiflammenkrone
+
+- **Gruppe:** Blütenpflanzen
+- **Lebensraum:** Gebirge, Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt am Rand warmer Quellrinnen
+- **Größe und Nische:** 40–84 cm, dauerhaft temperierte Quellstufen
+- **Körperbau und Wuchs:** Rostbrauner kurzer Faserstamm mit flachen blaugrünen Grundblättern. Drei klare scharlachrote nach oben gebogene Blütenzipfel enden in gerundeten, gelben Pollentaschen; der Ansatz jedes Zipfels ist am zentralen Fruchtboden sichtbar.
+- **Ökologische Rolle und Grenze:** Nutzt Restwärme am Rinnenrand. Wenn eine Rinne versiegt, übersteht nur der ruhende Wurzelstock kurze Frostphasen.
+- [Einzelbild: Kelvras-Dreiflammenkrone](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL47_dreiflammenkrone.webp)
+
+## KAV-FL48 · Namar-Schieferkorbfrucht
+
+- **Gruppe:** Blütenpflanzen (potenzielle Nutzpflanze)
+- **Lebensraum:** Gebirge, Kulturland (möglicher Anbau)
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in geothermisch erwärmten Stufentaschen
+- **Größe und Nische:** 55–90 cm, vor kaltem Wind geschützte Basalttaschen
+- **Körperbau und Wuchs:** Zwei schwarze verholzte Gabeläste, an denen jeweils ein kobaltblauer Netzkelch aus breiten Streifen und seine außen daran über kurze Einzelstiele befestigten orangenen Früchte sitzen. Trockene Vorjahresblätter liegen am Boden.
+- **Ökologische Rolle und Grenze:** Früchte nutzen kurze warme Phasen. Die Faserhülle ist eine mögliche Nutzressource; es ist kein regelmäßiger Anbau festgelegt.
+- [Einzelbild: Namar-Schieferkorbfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL48_schieferkorbfrucht.webp)
+
+## KAV-FL49 · Orelth-Nadelvorhang
+
+- **Gruppe:** Algenähnliche Wasserflora
+- **Lebensraum:** Süßwasser, Höhle
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an schwach belichteten, warmen Eisfenstern
+- **Größe und Nische:** 42–86 cm, Quellwasser direkt unter lichtdurchlässigem Eis
+- **Körperbau und Wuchs:** Flacher schmaler Wurzelträger an einer von Wasser gespülten Wand unter dem Eis. Drei matte jadegrüne Querbänder spreizen jeweils dicht stehende lange blaue Blattnadeln nach unten.
+- **Ökologische Rolle und Grenze:** Wächst nur dort, wo warmes Quellwasser und Restlicht gleichzeitig verfügbar sind. Tiefe lichtlose Röhren sind ungeeignet.
+- [Einzelbild: Orelth-Nadelvorhang](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL49_nadelvorhang.webp)
+
+## KAV-FL50 · Rhekal-Kupferscheibenhaut
+
+- **Gruppe:** Höhlenpilzähnliche Zersetzer
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** vereinzelt auf organischen Resten im Tiefenbogen
+- **Größe und Nische:** 17–34 cm, feuchte Hohlräume ohne Dauerüberstauung
+- **Körperbau und Wuchs:** Ein dunkler lederartiger Stiel trägt seitlich zwei verschieden große kupferrote Scheiben, je mit zweimal eingerolltem Rand. Zwischen Scheibe und eingerollter Kante sitzen niedrige weiße Sporenschuppen.
+- **Ökologische Rolle und Grenze:** Verwertet angesammelte Pflanzenreste auf dem Boden. Vollständige Überflutung löst die Fruchtscheiben ab, der Basalteil bleibt bestehen.
+- [Einzelbild: Rhekal-Kupferscheibenhaut](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL50_kupferscheibenhaut.webp)
+
+## KAV-FL51 · Serrix-Windspalt-Falzflechte
+
+- **Gruppe:** Flechtenähnliche Bodenflora
+- **Lebensraum:** Gebirge, Polargebiet
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** punktuell an warmen Felsrücken im Windschatten
+- **Größe und Nische:** 15–36 cm breit, wärmebestrahlte mineralische Spalten
+- **Körperbau und Wuchs:** Graue matte Haftplatte dicht am Fels. Ihre gelbgrünen Seitenränder schieben sich als zwei parallele, gekrümmte Falze übereinander. Die dunkelrote Vermehrungsfläche bleibt dazwischen sichtbar.
+- **Ökologische Rolle und Grenze:** Die Falze bremsen austrocknende Winde. Wachstum erfolgt nur in geschützten warmen Spalten, nicht frei auf der gefrorenen Hochebene.
+- [Einzelbild: Serrix-Windspalt-Falzflechte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL51_windspalt_falzflechte.webp)
+
+
+## KAV-FL52 · Kelvras-Sonnennahtblüte
+
+- **Gruppe:** Blütenpflanzen-Analoga
+- **Lebensraum:** Gebirge, Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an warmen Sickerquellen mit Tageslicht
+- **Größe und Nische:** 25–48 cm; geschützte geothermische Quellbruchtasche
+- **Körperbau und Wuchs:** Ein breites kupfergelbes Blütenblatt steht fast waagerecht auf einem einzelnen violetten Blattstiel. Drei karminrote Nähte laufen bis zu einer tiefen mittigen Blütenfalte.
+- **Ökologische Rolle und Grenze:** Dampftropfen fallen vom Blatt in die Wurzelfuge. Außerhalb der warmen Quelltaschen reift keine Saat.
+- [Einzelbild: Kelvras-Sonnennahtblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL52_sonnennahtbluete.webp)
+
+## KAV-FL53 · Namar-Granatwalzenfrucht
+
+- **Gruppe:** Blütenpflanzen-Analoga; potenzielle Nutzpflanze
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in windstillen, vom Untergrund gewärmten Basaltmulden
+- **Größe und Nische:** 38–65 cm; geothermisch erwärmte schmale Geröllterrassen
+- **Körperbau und Wuchs:** Aus einem gedrungenen blaugrauen Blattsockel ragen drei kurze Zweige. Jeder trägt außen an einem sichtbaren Seitenstiel eine dunkelrote dicke Walzenfrucht mit einer schmalen weißen Kappe.
+- **Ökologische Rolle und Grenze:** Erhält in den Früchten ein dichtes Speichermark. Dessen mögliche Nutzung ist ein Entwurf; Anbau ist nicht belegt.
+- [Einzelbild: Namar-Granatwalzenfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL53_granatwalzenfrucht.webp)
+
+## KAV-FL54 · Serrix-Kantenblattpolster
+
+- **Gruppe:** Moos-Analoga
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Seltene dichte Tupfen in geschützten Dampfleefugen
+- **Größe und Nische:** 12–28 cm Durchmesser; sonniger Leeausgang über geothermischem Spalt
+- **Körperbau und Wuchs:** Ein fest verwachsener Polsterteppich aus senfgelben kurzen Blattelementen. Jedes Element hat eine breite dunkelgrüne Falzkante und einen sichtbaren feinen Mittelnerv.
+- **Ökologische Rolle und Grenze:** Staut Kondenswasser am Rand seines Polsters. Kalter Dauerwind trocknet die offenen Blattkanten aus.
+- [Einzelbild: Serrix-Kantenblattpolster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL54_kantenblattpolster.webp)
+
+## KAV-FL55 · Orelth-Seidenpaddel
+
+- **Gruppe:** Wasserpflanzen-Analoga
+- **Lebensraum:** Süßwasser
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in ruhigen Quellbeckenabschnitten
+- **Größe und Nische:** 30–67 cm; dauerhaft flüssiges Süßwasser in beleuchteter Quellrinne
+- **Körperbau und Wuchs:** Aus einer kurzen weinroten Wurzelleiste wachsen mehrere breite, elliptische Schleifenblätter aus rauchgrünem Gewebe. In jedem Blatt bleibt eine glatte Mittelplatte zwischen feinen Seitengittern geschlossen.
+- **Ökologische Rolle und Grenze:** Fängt in der Strömung kleine Mineralflocken aus dem Wasser; Schatten und starke Eisbildung begrenzen den Wuchs.
+- [Einzelbild: Orelth-Seidenpaddel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL55_seidenpaddel.webp)
+
+## KAV-FL56 · Rhekal-Ringkolbenpilz
+
+- **Gruppe:** Ständerpilz-Analoga
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Selten an warmen Wasserläufen im Tiefenbogen
+- **Größe und Nische:** 16–33 cm; feuchter mineralischer Boden mit organischem Eintrag
+- **Körperbau und Wuchs:** Eine kahle violette Doppelachse trägt zwei gegeneinander versetzte bernsteinbraune, hochgezogene Fruchtkörper. An ihrer Rückseite liegen helle ringförmige Porenzonen.
+- **Ökologische Rolle und Grenze:** Verarbeitet eingespülte organische Reste. Trockene Steine abseits des Wasserlaufs bieten keinen geeigneten Boden.
+- [Einzelbild: Rhekal-Ringkolbenpilz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/kavren/Flora/KAV-FL56_ringkolbenpilz.webp)

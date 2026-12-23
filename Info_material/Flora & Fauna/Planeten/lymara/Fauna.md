@@ -250,3 +250,339 @@ Etwa 19 °C, 1,1 bar N₂/O₂, rund 62 % Wasser. Dossier-Lebensräume sind Lagu
 - **Körperbau und Fortbewegung:** Ein kompakter aufgerichteter grauer Leib trägt zwei Pfeilerfüße und einen hoch angesetzten, kurzen abstehenden Ausgleichsfortsatz. Vorn liegen unter flachen, blass gerandeten Augen zwei breite weiche gelbe Backen mit je einem kurzen, geschlitzten Fühler.
 - **Nahrung, ökologische Rolle und Grenze:** Wildform. Drückt mit den Backen vorsichtig flache Pflanzentaschen auseinander, um benetzte Ablagerungen daraus zu lecken. Trockene spröde Ränder geben nicht nach.
 - [Einzelbild: Rinnenspritz-Backenläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA31_rinnenspritz_backenlaeufer.webp)
+
+
+## LYM-FA32 · Kieselkanten-Schleierflosser
+
+- **Gruppe:** fischähnlicher Rinnenschwimmer
+- **Lebensraum:** Süßwasser; transparente freie Wasserschicht hinter Kieselstufen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Verbreitet an ruhigen Rinnenrändern, fehlt in trübem Tiefenwasser
+- **Größe und Nische:** 22–38 cm
+- **Körperbau und Fortbewegung:** Der silbrige Leib verbreitert sich vorn in zwei hohle Wangenbögen. Unter jedem Bogen sitzt ein Schlitzauge; ein seitlicher, dicht gerippter Flossenschleier reicht genau bis zur kurzen Schwanzwurzel.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt treibende Jungtiere in der Grenzschicht zum Rückstrom. Die weiche Flosse kann tiefe scharfkantige Spalten nicht passieren.
+- [Einzelbild: Kieselkanten-Schleierflosser](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA32_kieselkanten_schleierflosser.webp)
+
+## LYM-FA33 · Nebelsturz-Krallensamt
+
+- **Gruppe:** felltragender Hochlandkletterer
+- **Lebensraum:** Gebirge, Boden; kühle, feste Blockränder im Nebelhochland
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt unter trockenen Überhängen nach Nebelnächten
+- **Größe und Nische:** 39–55 cm
+- **Körperbau und Fortbewegung:** Ein langer schmaler Leib hängt zwischen vier gegliederten Beinen; die vorderen Greifklauen sind verlängert. Ziegelroter Flaum sitzt in zwei getrennten Streifen an den trockenen Flanken. Ein keilförmiges Gesicht trägt drei kleine dunkelblaue Augen und eine seitlich einklappende Hornplatte.
+- **Nahrung, ökologische Rolle und Grenze:** Bricht schuppige Krusten aus trockenen Felsvorsprüngen. Bei längerem Regen bleibt er unter Deckung; glatter Ton bietet keinen Halt für die verlängerten Klauen.
+- [Einzelbild: Nebelsturz-Krallensamt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA33_nebelsturz_krallensamt.webp)
+
+## LYM-FA34 · Höhlenzug-Doppelsog
+
+- **Gruppe:** weichtierähnlicher Höhlenfilterer
+- **Lebensraum:** Höhle, Süßwasser; dauernd überströmter Felsabsatz im Dunkelraum
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; nur in zwei zusammenhängenden Höhlennischen erfasst
+- **Größe und Nische:** 17–30 cm
+- **Körperbau und Fortbewegung:** Ein niedriger flacher grünlichweißer Körper liegt mit einer breiten weichen Sohle direkt auf dem Stein. Aus einer rauen, braunen Haube treten zwei deutlich getrennte kurze trichterförmige Siphons aus. Keine Augen, nur glatte Tastsaumleisten.
+- **Nahrung, ökologische Rolle und Grenze:** Zieht organische Partikel aus dem Höhlenwasser. Die bekannten Funde zeigen eine geeignete Strömung, nicht die gesamte Verbreitung.
+- [Einzelbild: Höhlenzug-Doppelsog](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA34_hoehlenzug_doppelsog.webp)
+
+## LYM-FA35 · Tonfugen-Sechsgreifer
+
+- **Gruppe:** gliederfüßerähnlicher Schluffweider
+- **Lebensraum:** Süßwasser, Boden; wasserführende Tonfugen im Lagunenrücklauf
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten; nur in gleichmäßig gespülten Fugen gut erreichbar
+- **Größe und Nische:** 14–22 cm
+- **Körperbau und Fortbewegung:** Drei schmale seitliche Beinpaare halten quer zur Tonfuge. Ein roter hoher Vorderpanzer trägt ein geteiltes Maul mit stumpfen Bürstenschneiden; der Hinterleib bleibt flach und sandfarben.
+- **Nahrung, ökologische Rolle und Grenze:** Bürstet weiches Futter aus benetzten Rissen. Rutschungen in quellendem Ton zerstören die Spalten, an denen er Halt findet.
+- [Einzelbild: Tonfugen-Sechsgreifer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA35_tonfugen_sechsgreifer.webp)
+
+## LYM-FA36 · Auenfalz-Wasserwechsler
+
+- **Gruppe:** amphibienähnlicher Wechselatmer
+- **Lebensraum:** Süßwasser, Boden; flache temporäre Lehmbecken mit Wasser und feuchtem Ausstieg
+- **Gefährdungsstufe:** vom Aussterben bedroht
+- **Häufigkeit im Spiel:** Sehr selten in wenigen Mulden; nach Regen am Ausstieg auffindbar
+- **Größe und Nische:** 35–57 cm
+- **Körperbau und Fortbewegung:** Ein schräger hoher Rücken spannt sich über einen langen violetten Unterleib. Zwei fleischige Vorderläufe spreizen beim Ausstieg; zwei tiefer sitzende Schwimmstützen halten hinten am Tonsaum. Kleine helle Augen sitzen in einem querliegenden Kopfspalt über dem Stampfmaul.
+- **Nahrung, ökologische Rolle und Grenze:** Larven bleiben im Becken; Erwachsene gehen auch an feuchtes Land. Häufiges Austrocknen unterbricht die Fortpflanzung in den letzten geeigneten Becken.
+- [Einzelbild: Auenfalz-Wasserwechsler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA36_auenfalz_wasserwechsler.webp)
+
+
+## LYM-FA37 · Tonstufen-Breitenweider
+
+- **Gruppe:** großer amphibisch lebender Uferweider
+- **Lebensraum:** Süßwasser, Boden; breite flache Tonbänke nahe den Flussdeltas
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig auf breiten Flachwasserbänken; fehlt in engen und steilen Rinnen
+- **Größe und Nische:** 5,2–7,1 m Körperlänge; 1,4–1,8 m Schulterhöhe
+- **Körperbau und Fortbewegung:** Ein breiter sattelförmiger Rumpf ruht auf vier kräftigen Läufen mit zwei nachgiebigen Spreizzehen je Fuß. Die dicke matte Rückenlederhaut wechselt an den Flanken zu faltiger Haut. Zwei dunkle seitliche Augen liegen über vier stumpfen querliegenden Kauplatten.
+- **Nahrung, ökologische Rolle und Grenze:** Knabbert Uferpflanzen und öffnet niedrige Lücken am Rand der Tonbänke. Auf tiefem, quellendem Ton sinken die Spreizfüße ein.
+- [Einzelbild: Tonstufen-Breitenweider](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA37_tonstufen_breitenweider.webp)
+
+## LYM-FA38 · Deltakronen-Taktsegler
+
+- **Gruppe:** vogelartiger aktiver Flieger
+- **Lebensraum:** Luft, Süßwasser; breite Deltarinnen und trockene hohe Uferböschungen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Beim niedrigen Fangflug über breiten offenen Rinnen regelmäßig zu sehen
+- **Größe und Nische:** 2,1–2,8 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei kräftige Schlagflügel mit gegabelten cremefarbenen Schwungfedern treffen in einem schwarzen flachen Brustschild zusammen. Ein Paar Füße ist unter dem Körper angelegt. Der stumpfe blaue Kopfschutz umrahmt zwei dunkle Augen und einen kurzen gespaltenen Fanghaken.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt kurz auffliegende Insekten über dem offenen Delta. Enge Höhlen oder dichtes Astwerk lassen keinen vollen Flügelschlag zu.
+- [Einzelbild: Deltakronen-Taktsegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA38_deltakronen_taktsegler.webp)
+
+## LYM-FA39 · Lagunen-Hohlkiefer
+
+- **Gruppe:** fischähnlicher großer Lauerjäger
+- **Lebensraum:** Küste, Lagune; tiefe, windgeschützte Wasserzüge zwischen Sandriegeln
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an strömungsarmen Rinnenkanten; nach Salzwechseln selten
+- **Größe und Nische:** 3,2–4,6 m Körperlänge
+- **Körperbau und Fortbewegung:** Ein flacher, rautenförmiger Rumpf mit überlappender Tarnhaut trägt zwei breite Brustflossen und einen senkrechten, trapezförmigen Schwanz. Die stumpfe Stirn verdeckt seitlich stehende Bernsteinaugen teilweise. Unter dem Kopf arbeitet ein nach unten aufklappbares Schaufelmaul mit waagerechten Hornleisten.
+- **Nahrung, ökologische Rolle und Grenze:** Wartet an abfallenden Sandbänken auf Beutetiere aus dem Flachwasser. Plötzliche Salzschwankungen zwingen ihn aus den geschützten Rinnen.
+- [Einzelbild: Lagunen-Hohlkiefer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA39_lagunen_hohlkiefer.webp)
+
+## LYM-FA40 · Lehmnest-Wollpicker
+
+- **Gruppe:** nagerähnlicher, felltragender Nestbauer
+- **Lebensraum:** Gebirge, Boden; trockene Lehmtaschen unter Nebelhochland-Vorsprüngen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig unter regengeschützten Vorsprüngen, selten im offenen Nebelregen
+- **Größe und Nische:** 19–27 cm Körperlänge ohne kurzen Schwanz
+- **Körperbau und Fortbewegung:** Ein kompakter, fast birnenförmiger Leib trägt dichte rotgraue Rückenwolle und vier kurze nackte Greiffüße. Zwei tiefblaue Augen sitzen oberhalb einer breiten flachen Nase. Vor dem Maul schließen zwei senkrechte helle Nageleisten.
+- **Nahrung, ökologische Rolle und Grenze:** Öffnet harte Samenhüllen und legt trockene Fasern in Spalten ab. Bei Nässe verlässt er die geschützten Nischen selten.
+- [Einzelbild: Lehmnest-Wollpicker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA40_lehmnest_wollpicker.webp)
+
+## LYM-FA41 · Sohlentakt-Ringläufer
+
+- **Gruppe:** ringelwurmartiger Bodenumsetzer
+- **Lebensraum:** Moor, Boden; wassergesättigte Unterseite flacher Schwemmholzstücke
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; bisher bei der Kontrolle wassergesättigter Holzunterseiten gefunden
+- **Größe und Nische:** 31–46 cm Körperlänge
+- **Körperbau und Fortbewegung:** Ein blassblauer, flacher Körper besteht aus zahlreichen klar abgegrenzten weichen Ringen. Unter jedem Ring sitzen zwei kurze weiche Haftpolster. Vorn trägt eine ovale dunkelrote Scheibe zwei helle Tastgruben; der kleine Saugspalt liegt unter der Scheibe.
+- **Nahrung, ökologische Rolle und Grenze:** Löst weiche organische Ablagerungen vom Holz und durchmischt Sediment. Scharfkantiger Silikatschutt beschädigt seine weichen Haftpolster.
+- [Einzelbild: Sohlentakt-Ringläufer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA41_sohlentakt_ringlaeufer.webp)
+
+
+## LYM-FA42 · Tonkehle-Doppelschlinger
+
+- **Gruppe:** großer amphibischer Hinterhaltjäger
+- **Lebensraum:** Küste, Süßwasser; ausgehöhlte Lagunen-Lehmufer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzeln an unterhöhlten Uferkanälen, nicht im offenen Hochland
+- **Größe und Nische:** 4,8–6,3 m Rumpf einschließlich Schwanz; greift in flache Seitenarme
+- **Körperbau und Fortbewegung:** Ein gedrungener grob gegerbter Körper gleitet auf zwei breiten muskulösen Brustflossen und einem kurzen, verdickten Ruderschwanz. Am breiten Kopf öffnen zwei weiche, übereinander liegende seitliche Greifzungen; zwei kleine dunkle Augen sehen über die Tonkante.
+- **Nahrung, ökologische Rolle und Grenze:** Ruht in Uferhöhlen und streicht kurze Strecken durch die schmalen Beuterinnen. Zwei matte Tonstreifen im Wasser zeigen die Durchgänge, an denen die Flossen das Ufer streifen.
+- [Einzelbild: Tonkehle-Doppelschlinger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA42_tonkehle_doppelschlinger.webp)
+
+## LYM-FA43 · Bastkragen-Funkelpirscher
+
+- **Gruppe:** kleiner felltragender Dämmerjäger
+- **Lebensraum:** Gebirge, Wald; trockene Scharten unter feuchtem Nebelrand
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich in windgeschützten Tonfelsnischen
+- **Größe und Nische:** 25–33 cm lang
+- **Körperbau und Fortbewegung:** Kurzer rauchgrüner Rückenflaum geht in zwei cremefarbene Wangenpolster über. Vier schmale gegliederte Füße greifen Fels. Beim Anpirschen richtet das Tier eine niedrige flexible Unterkinnplatte auf und legt zwei schmale seitliche Fangzahnrippen frei.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt langsame Kleinfauna in Tonspalten. Vor dem Hochstellen der Platte spiegeln die hinteren beiden Augen auffällig weiß, wenn sie sich nach vorn drehen.
+- [Einzelbild: Bastkragen-Funkelpirscher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA43_bastkragen_funkelpirscher.webp)
+
+## LYM-FA44 · Nebelgrat-Bügelreiher
+
+- **Gruppe:** vogelähnlicher aktiver Höhenflieger
+- **Lebensraum:** Luft, Gebirge; feuchte windarme Einschnitte des Hochlands
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an einzelnen Schluchten zur Nahrungssuche
+- **Größe und Nische:** 1,4–1,8 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei hinten stark abgestutzte Federflügel sind hellgrau mit wenigen zinnoberfarbenen Kanten. Der Körper trägt einen kurzen grünlichen Gesichtsbügel mit zwei nach unten blickenden Augen; leichte zweiteilige Füße können an feuchten Felsvorsprüngen greifen.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt Fluginsekten zwischen Felsstufen. Kurze aktive Schläge dienen zum Start, Ausweichen und Steigen; offene Trockenfelder werden gemieden.
+- [Einzelbild: Nebelgrat-Bügelreiher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA44_nebelgrat_buegelreiher.webp)
+
+## LYM-FA45 · Quellschlick-Sandlamelle
+
+- **Gruppe:** weichtierähnlicher Bodenfiltrierer
+- **Lebensraum:** Höhle, Süßwasser; tiefe strömungsberuhigte Taschen am Fels
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Punktuell dicht in wenigen nicht verschlammten Taschen
+- **Größe und Nische:** 30–48 cm breit
+- **Körperbau und Fortbewegung:** Eine kräftige fleischige Seitenfalte rahmt vier flache orangefarbene Filterflächen, die wie Längslamellen übereinander an getrennten Faltenwurzeln sitzen. Die Basis haftet fest am nassen Fels.
+- **Nahrung, ökologische Rolle und Grenze:** Filtert unter unterirdischen Überläufen feine Schwebstoffe. Bei starkem Toneintrag verkleben die Längslamellen und schließen sich.
+- [Einzelbild: Quellschlick-Sandlamelle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA45_quellschlick_sandlamelle.webp)
+
+## LYM-FA46 · Tonrücken-Sohlenbecher
+
+- **Gruppe:** krebstierähnlicher Flussuferweider
+- **Lebensraum:** Süßwasser, Boden; lehmige Übergänge in schwach strömenden Flussarmen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig bei niedrigem Pegel an festen Ufern
+- **Größe und Nische:** 20–31 cm lang
+- **Körperbau und Fortbewegung:** Sechs kurze braune Laufbeine sind paarweise um eine einzige dehnfähige Beckenform angesetzt. Ein durchscheinender dunkelgrüner Rückenbecher liegt tief über den Hintergliedern; vorn folgen zwei waagerechte kleine Schabplatten unter den seitlichen Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Erntet Oberflächenfilme und flieht vor starker Strömung unter feste Lehmschollen. Der Becher leitet Sediment an den Hintergliedern vorbei.
+- [Einzelbild: Tonrücken-Sohlenbecher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA46_tonruecken_sohlenbecher.webp)
+
+
+## LYM-FA47 · Lagunenrand-Schlittenzangenjaeger
+
+- **Gruppe:** großer amphibisch jagender Schalenläufer
+- **Lebensraum:** Küste, Boden; tiefe Schlickbuchten mit flachen Ausgangsbänken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Selten, besonders nach Hochwasser an klar lesbaren Schleifspuren.
+- **Größe und Nische:** 2,4–3,3 m lang, rund 0,85 m hoch.
+- **Körperbau und Fortbewegung:** Breiter dunkelpetrolfarbener Sattelrumpf mit vier niedrigen gegliederten Schreitbeinen und einem flachen Paar übereinander liegender Kieferschienen. Bernsteinfarbene Augenkapseln sitzen seitlich über der Kieferbasis.
+- **Nahrung, ökologische Rolle und Grenze:** Presst Beute im Flachwasser zwischen zwei Greifflächen und vergräbt sich danach teilweise im Schlick. Außerhalb weicher Sedimente schwerfällig.
+- [Einzelbild: Lagunenrand-Schlittenzangenjaeger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA47_lagunenrand_schlittenzangenjaeger.webp)
+
+## LYM-FA48 · Nebelmulden-Taupelzschuerfer
+
+- **Gruppe:** kleiner nagerähnlicher Fellträger
+- **Lebensraum:** Gebirge, Boden; kühle dauerhaft neblige Hochlandmulden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Im geschützten Hang während der Tauzeit regelmäßig.
+- **Größe und Nische:** 26–39 cm Kopf-Rumpf-Länge.
+- **Körperbau und Fortbewegung:** Vier feingliedrige Spreizpfoten, geduckter graubeiger Körper, zwei getrennte taglichtempfindliche dunkle Augen und ein kurzer blassrosa fächerförmiger Nasenschaber. Das Fell ist dicht gewölbt, mit kahlen nassen Pfoten.
+- **Nahrung, ökologische Rolle und Grenze:** Bürstet Nahrungspartikel von feuchten Steinen; sucht abseits vom Nebel für mehrere Stunden Deckung.
+- [Einzelbild: Nebelmulden-Taupelzschuerfer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA48_nebelmulden_taupelzschuerfer.webp)
+
+## LYM-FA49 · Delta-Kammkielflieger
+
+- **Gruppe:** vogelähnlicher Deltagleiter
+- **Lebensraum:** Luft, Süßwasser; breite offene Flussarme mit hohen ungestörten Lehmkanten
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an erhaltenen hohen Brutbänken.
+- **Größe und Nische:** 2,0–2,8 m Spannweite, etwa 0,78–0,98 m Rumpflänge.
+- **Körperbau und Fortbewegung:** Zwei zimtbraune nach hinten abgewinkelte Federflügel, ein langer weiß gestrichelter Heckkiel und ein kurzer safrangelber federloser Kopf. Zwei getrennte Augen und ein paar nach unten gerichtete greifende Hornschienen.
+- **Nahrung, ökologische Rolle und Grenze:** Greift Kleintiere vom Wasser und kehrt gegen den Wind zur Steilbank zurück; braucht überflutungssichere, ruhige Nistplätze.
+- [Einzelbild: Delta-Kammkielflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA49_delta_kammkielflieger.webp)
+
+## LYM-FA50 · Quellwand-Kieselreiter
+
+- **Gruppe:** weichtierähnlicher Höhlenwandweider
+- **Lebensraum:** Höhle, Süßwasser; nasse Steinwände an geschützten Höhlenausläufen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Truppweise an dünnem Wasserfilm, fehlt im Trockenen.
+- **Größe und Nische:** 13–24 cm lang, auf glatten Steinen haftend.
+- **Körperbau und Fortbewegung:** Breiter cremiger Haftkörper mit einem vorn leicht geöffneten malvenfarbenen Raspelring und zwei kurzen elfenbeinfarbenen Tastkeilen. Dunkelgraue Rückenplatten stehen schräg und zeigen darunter violette Lamellen.
+- **Nahrung, ökologische Rolle und Grenze:** Kriecht mit einer Haftsohle und raspelt Biofilm vom Stein. Die Rückenlamellen erhalten stetigen Nachschub aus dünnen Wasserfilmen.
+- [Einzelbild: Quellwand-Kieselreiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA50_quellwand_kieselreiter.webp)
+
+## LYM-FA51 · Uferstamm-Polsterklauenklicker
+
+- **Gruppe:** insektenähnlicher Uferastjäger
+- **Lebensraum:** Wald, Küste; umgestürzte Äste oberhalb der Wasserlinie
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich in humiden Waldufern, im Tageslicht gut zu erkennen.
+- **Größe und Nische:** 9–14 cm Körperlänge.
+- **Körperbau und Fortbewegung:** Hellblaues glattes Rückenpolster mit zwei schwarzen Augenbändern am vorderen Rand; vier kurze Stützfüße und zwei lange vordere Fangbeine, die seitlich am Körper zusammenklappen.
+- **Nahrung, ökologische Rolle und Grenze:** Die schmalen Fangbeine schnappen nach Astkleinsttieren. Kurz vor dem Schlag spreizt sich die Thoraxfalte mit hörbarem Klicken.
+- [Einzelbild: Uferstamm-Polsterklauenklicker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA51_uferstamm_polsterklauenklicker.webp)
+
+
+## LYM-FA52 · Tonrinne-Quermaul
+
+- **Gruppe:** Fischähnliche Lauerjäger
+- **Lebensraum:** Süßwasser; tiefe, beständige Flussarme
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger in tiefen, trüben Rinnen
+- **Größe und Nische:** 3,6–4,8 m lang.
+- **Körperbau und Fortbewegung:** Hochkant spindelförmiges Tier mit flachem Quermaul, zwei weit auseinanderliegenden Tiefenaugen und kurzen Flossen seitlich am Vorderrumpf; gegabelte senkrechte Schwanzflosse.
+- **Nahrung, ökologische Rolle und Grenze:** Setzt bei Hochwasser auf kurze Jagdsprints gegen die Strömung; begradigte und flache Rinnen bieten keine Deckung.
+- [Einzelbild: Tonrinne-Quermaul](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA52_quermaul.webp)
+
+## LYM-FA53 · Nebelhang-Saumdorn
+
+- **Gruppe:** Felltragende, insektenjagende Kletterer
+- **Lebensraum:** Gebirge, Wald; feuchte Wurzelsäume unter Felsüberhängen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig unter Wurzelüberhängen, vor allem nach Regen
+- **Größe und Nische:** 22–31 cm Körperlänge.
+- **Körperbau und Fortbewegung:** Vier Kletterfüße, breiter kurzer Rumpf und schütterer ockerfarbener Rückenpelz mit glatter dunkler Gesichtsmaske. Zwei violette bewegliche Lippen greifen Larven aus Spalten.
+- **Nahrung, ökologische Rolle und Grenze:** Sucht am feuchten Wurzelholz nach Larven; das Haar leitet Regen ab, schützt aber nicht beim Schwimmen.
+- [Einzelbild: Nebelhang-Saumdorn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA53_saumdorn.webp)
+
+## LYM-FA54 · Deltadunst-Wendefahne
+
+- **Gruppe:** Insektenartige Schwebeflieger
+- **Lebensraum:** Luft, Moor; offene Nebelflächen über Flussschlick
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig über flachen Sümpfen bei schwachem Wind
+- **Größe und Nische:** 48–67 cm Spannweite; Körper 16–22 cm.
+- **Körperbau und Fortbewegung:** Vier schmale Flügel arbeiten paarweise; die hinteren tragen zwei weiße Klappen am Ansatz. Der schwarze Körper endet in einer gegabelten gelben Steuerfahne.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt kleine Flieger über offenem Schlick; bei starken Böen fehlen stabile Schwebepositionen.
+- [Einzelbild: Deltadunst-Wendefahne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA54_wendefahne.webp)
+
+## LYM-FA55 · Höhlenquell-Sichelwippe
+
+- **Gruppe:** Flohkrebsähnliche Querweider
+- **Lebensraum:** Höhle, Süßwasser; andauernd durchströmte Spalten
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Punktuell an wenigen sauberen Quellaustritten
+- **Größe und Nische:** 12–20 cm lang.
+- **Körperbau und Fortbewegung:** Seitlich abgeflachter heller Panzer, vier kleine Kriechbeinpaare und zwei lange gekrümmte hintere Stützbeine. Auf einer Seite liegen drei duftempfindliche kurze Ruten statt sichtbarer Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet im Quellstrom mit seitlichen Bewegungen; bricht bei zunehmendem Schwebstoffeintrag die Nahrungssuche ab.
+- [Einzelbild: Höhlenquell-Sichelwippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA55_sichelwippe.webp)
+
+## LYM-FA56 · Regenbecken-Teppichschlupf
+
+- **Gruppe:** Nesseltierähnliche Kolonien
+- **Lebensraum:** Süßwasser, Boden; trockengefallene und wieder geflutete Lehmbecken
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nach Fluten lokal flächig, unter trockener Deckschicht schwer nachzuweisen
+- **Größe und Nische:** 25–60 cm über einen zusammenhängenden Stock.
+- **Körperbau und Fortbewegung:** Viele kleine Gallertelemente stehen als flache, ovale Taschen mit muskulären Öffnungslippen auf einer zusammenhängenden hellen Bodenplatte. In der Mitte bleiben einige gelbe Stümpfe geschlossen.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt winzige Driftbeute, sobald Wasser die Öffnungen erreicht; ruhende Taschen überstehen kurze Trockenperioden unter Lehm.
+- [Einzelbild: Regenbecken-Teppichschlupf](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA56_teppichschlupf.webp)
+
+
+## LYM-FA57 · Lagunenrand-Schulterschlund
+
+- **Gruppe:** Amphibienähnlicher Uferjäger
+- **Lebensraum:** Boden, Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Selten an Wechselstellen zwischen festem Lehm und ruhiger Lagune.
+- **Größe und Nische:** 2,8–3,7 m lang einschließlich kurzem Schwimmschwanz; etwa 1 m Schulterhöhe.
+- **Körperbau und Fortbewegung:** Ein hoher geteilter Schultermantel ruht auf zwei vertikalen Vorderstützen mit flachen Zehen und zwei kräftigen zurückgesetzten Hinterläufen. Der kurze dunkelviolette Kopf sitzt tief darunter; seitliche schwarze Augen und ein doppelt geriffelter Lippenspalt bleiben gut sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Ergreift vorbeischwimmende Tiere von tragfähigen Tonvorsprüngen. Offenen Wellengang und tief einsinkenden Schlamm meidet er.
+- [Einzelbild: Lagunenrand-Schulterschlund](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA57_lagunenrand_schulterschlund.webp)
+
+## LYM-FA58 · Regenschiefer-Flaumkralle
+
+- **Gruppe:** Felltragender Uferkletterer
+- **Lebensraum:** Wald, Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Kleine Familien an buschgesäumten Schieferkanten.
+- **Größe und Nische:** 24–34 cm Rumpf; 10–16 cm stumpfer balancierender Schwanz.
+- **Körperbau und Fortbewegung:** Pflockartig kurze Steigbeine mit grauen Greiffingern, flaumiges cremeweißes Fell und dunkle, feucht glänzende Seitenschulter. Am flachen, dreieckigen pfirsichrosa Kopf sitzen zwei deutlich geöffnete schmale violette Augen und zwei helle zungenartige Oberlippen.
+- **Nahrung, ökologische Rolle und Grenze:** Liest weiche Kerne aus nassen Felsfugen. Glatte überflutete Tafeln blockieren die kurzen Greiffinger.
+- [Einzelbild: Regenschiefer-Flaumkralle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA58_regenschiefer_flaumkralle.webp)
+
+## LYM-FA59 · Tonhang-Randsegler
+
+- **Gruppe:** Vogelähnlicher Kurzstreckengleiter
+- **Lebensraum:** Luft, Gebirge
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Seltene Paare entlang schmaler Hangkanten mit freier Sicht.
+- **Größe und Nische:** 0,8–1,18 m Spannweite, 25–36 cm Rumpf ohne Schwanz.
+- **Körperbau und Fortbewegung:** Hellgraue aufgebogene Flugsicheln tragen marineblaue Deckfedern und ein gekerbtes weißes Außenende. Unter dem flachen violetten Kopf hängen zwei gelbliche, weiche Nahrungslippen statt eines Schnabels. Die beiden Landefüße spreizen jeweils zwei breite Zehen.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt über Tonabbrüchen aufsteigende Flugtiere. Nasse, schwere Flächen zwingen ihn zur Bodenrast.
+- [Einzelbild: Tonhang-Randsegler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA59_tonhang_randsegler.webp)
+
+## LYM-FA60 · Quellfuge-Flachschild
+
+- **Gruppe:** Schalenbildender Süßwasserweider
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig auf wenigen ruhigen Quellkiesflächen mit festem Substrat.
+- **Größe und Nische:** 28–44 cm breit, vollständig im flachen Quellbecken.
+- **Körperbau und Fortbewegung:** Ein bläuliches Gehäuse aus ineinandergeschobenen Trapezplatten schützt den gepunkteten Hals. Zwei plastisch abgeflachte mehrgelenkige Seitenstützen richten den Körper aus; der weiche hintere Fuß schiebt ihn über Steine. Messingfarbene Stirnaugen bleiben frei.
+- **Nahrung, ökologische Rolle und Grenze:** Weidet frischen Aufwuchs ab und weicht bei starkem Einlauf in tiefere Taschen zurück. Dünner Tonfilm behindert Haftung.
+- [Einzelbild: Quellfuge-Flachschild](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA60_quellfuge_flachschild.webp)
+
+## LYM-FA61 · Lehmkeller-Borstenfalte
+
+- **Gruppe:** Ringelartig gegliederter Bodenrührer
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur an offen geschnittenen nassen Lehmkanten sporadisch zu sehen.
+- **Größe und Nische:** 11–22 cm lang zwischen feuchtem Lehm und kleinen Hohlräumen.
+- **Körperbau und Fortbewegung:** Eine flache, in drei breiter werdende Zonen gefaltete Haut legt sechs Paar nach hinten gerichteter hellgrauer Borsten von vorn nach hinten frei. Das stumpfe Kopfende besitzt eine blaue kurze Tastbrücke und feine seitliche Eingänge.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt Lehmkörnchen um und nimmt organische Flocken auf. Bei zunehmendem Wasserdruck zieht er sich in saugfähige Seitenfugen zurück.
+- [Einzelbild: Lehmkeller-Borstenfalte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/lymara/Fauna/LYM-FA61_lehmkeller_borstenfalte.webp)

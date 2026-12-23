@@ -203,3 +203,339 @@
 - **Körperbau und Wuchs:** Eine geöffnete, violette Wurzelknolle verzweigt sich in kurze Hakenwurzeln. Aus ihrer längs verlaufenden offenen Rinne wachsen drei flache, eng liegende Assimilationszungen.
 - **Ökologische Rolle und Grenze:** Lore-Entwurf: mögliche Narethi-Kulturpflanze. Die Speicherknolle wäre abschnittsweise nutzbar; verbliebenes Wurzelgewebe kann unter guten Bedingungen neu austreiben. Ohne lockeren Boden bleiben die Hakenwurzeln kurz.
 - [Einzelbild: Sarn-Rinnenknolle](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL26_sarn_rinnenknolle.webp)
+
+
+## NAL-FL27 · Velar-Sonnenfädel
+
+- **Gruppe:** Blütenpflanze des Unterwuchses
+- **Lebensraum:** Wald; lichte Feuchtstellen unter Fächerbäumen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** stellenweise an Lichtlücken
+- **Größe und Nische:** Wuchshöhe 55–85 cm
+- **Körperbau und Wuchs:** Drei unterschiedlich hohe Stiele aus einem flachen Rhizom tragen hellrote breite Kronbänder. Die Bänder krümmen sich um einzeln sichtbare gelbe Pollenfäden; Flügelblätter am Fuß sammeln Restlicht.
+- **Ökologische Rolle und Grenze:** Lenkt Tropfen von den Pollenfäden weg; in dichtem Dauerschatten bildet sie fast nur Blätter.
+- [Einzelbild: Velar-Sonnenfädel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL27_velar_sonnenfaedel.webp)
+
+## NAL-FL28 · Dovar-Tonklappfrucht
+
+- **Gruppe:** fruchttragende Trockenpflanze
+- **Lebensraum:** Gebirge, Boden; flache Felstaschen am Rand salziger Dovar-Senken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** stellenweise nach feuchten Jahren
+- **Größe und Nische:** Wuchshöhe 0,7–1,15 m
+- **Körperbau und Wuchs:** Ein gegabelter biegsamer Stamm trägt zwei getrennt gestielte, violettbraune rautenförmige Früchte. In der reifen Frucht zieht sich die dünnere Seite auf und legt türkisfarbene Samenstege frei.
+- **Ökologische Rolle und Grenze:** Erträgt Trockenperioden über den fleischigen Stamm; nach ausbleibendem Regen bleiben die Früchte geschlossen.
+- [Einzelbild: Dovar-Tonklappfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL28_dovar_tonklappfrucht.webp)
+
+## NAL-FL29 · Elarin-Scharnierfang
+
+- **Gruppe:** fleischfressende amphibische Blütenpflanze
+- **Lebensraum:** Süßwasser, Moor; nährstoffarme Ränder alter Flussarme
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten außerhalb ruhiger Altarme
+- **Größe und Nische:** Wuchshöhe 26–42 cm
+- **Körperbau und Wuchs:** Am Grund stehen breite rosa Spaltfallen als geschlossene gefaltete Blattscheiden mit seitlichem Einlass. Über der Flutkante trägt ein separater dünner Stiel eine creme-gelbe Blütenkrone, die drei rote Pollenkissen umschließt.
+- **Ökologische Rolle und Grenze:** Kleintiere folgen Lockgewebe in die Spaltfallen; sie werden nicht am separaten Bestäubungsstiel gefangen. Starker Schluffeintrag versperrt die Einlässe.
+- [Einzelbild: Elarin-Scharnierfang](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL29_elarin_scharnierfang.webp)
+
+## NAL-FL30 · Kethrin-Bimsstern
+
+- **Gruppe:** moosartiger Sporenbildner
+- **Lebensraum:** Boden, Gebirge; erkaltete poröse Kethrin-Tuffflächen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig auf feuchtem altem Tuff
+- **Größe und Nische:** Polsterbreite 22–39 cm, Höhe 4–9 cm
+- **Körperbau und Wuchs:** Dichter violettgrüner Filz wächst sternförmig aus kleinen Tuffporen heraus. Flache, goldfarbene Sporenplättchen sitzen unregelmäßig auf den Enden der vier Hauptlappen.
+- **Ökologische Rolle und Grenze:** Bindet feinen Staub auf dem porösen Untergrund; frische heiße Asche zerstört den Wuchs.
+- [Einzelbild: Kethrin-Bimsstern](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL30_kethrin_bimsstern.webp)
+
+## NAL-FL31 · Nemor-Kielpurpur
+
+- **Gruppe:** marine, algenartige Makroflora
+- **Lebensraum:** Meer, Küste; sonnennahe Felskanten einer Nemor-Auftriebszone
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig auf scharf umströmtem Fels
+- **Größe und Nische:** Wuchshöhe 42–75 cm
+- **Körperbau und Wuchs:** Aus einer anliegenden Wurzelscheibe wachsen helle elastische Stiele mit langen purpurroten, asymmetrisch gekielten Flachbändern. Die Randstreifen rollen sich bei starkem Druck ein.
+- **Ökologische Rolle und Grenze:** Nutzt nährstoffreiche Auftriebsströmung in lichtdurchfluteter Tiefe; unterhalb der Lichtzone reicht der Ertrag nicht.
+- [Einzelbild: Nemor-Kielpurpur](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL31_nemor_kielpurpur.webp)
+
+
+## NAL-FL32 · Elarin-Spiegelkelch
+
+- **Gruppe:** Blütenpflanzen
+- **Lebensraum:** Süßwasser, Flussufer, feuchte Auen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an lichtoffenen Ufern oberhalb der mittleren Flutlinie
+- **Größe und Nische:** 55–85 cm hoch; hält mit kräftigen Wurzeln auf jungen Sedimentinseln
+- **Körperbau und Wuchs:** Ein kurzer fester indigo Stängel mit zwei ovalen glatten Bodenblättern trägt einen breit ausladenden türkisfarbenen Blütenkragen. Drei nierenförmige rote Pollenplatten liegen flach in der Mitte; ein blasser stumpfer Saum steht über dem Schlick.
+- **Ökologische Rolle und Grenze:** Die breite Krone bleibt im Uferwind niedrig. Statt langer Pollenfäden besitzen die Platten eine raue, bei Regen abgedeckte Oberseite.
+- [Einzelbild: Elarin-Spiegelkelch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL32_elarin_spiegelkelch.webp)
+
+## NAL-FL33 · Sarn-Spaltkernrispe
+
+- **Gruppe:** Samenpflanzen
+- **Lebensraum:** Grasland, Flussterrassen, Kulturland (möglicher Anbau)
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an sonnigen Stufen mittlerer Sarn-Zuflüsse
+- **Größe und Nische:** 0,8–1,3 m hoch; auf trockenfallenden Hochlandterrassen
+- **Körperbau und Wuchs:** Mehrere dünne gerade bernsteinfarbene Rispen auf einem sichtbaren Ring aus kräftigen Bodenwurzeln tragen außen rostviolette längliche Samenhüllen. An reifen Hüllen klafft die Unterseite und legt eine Reihe cremefarbener Kerne frei; kleine flache Blätter wachsen an eigenen Seitentrieben.
+- **Ökologische Rolle und Grenze:** Die Stängelfasern wären ein Kandidat für leichte Körbe; die Nutzung ist nicht als etabliert belegt.
+- [Einzelbild: Sarn-Spaltkernrispe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL33_sarn_spaltkernrispe.webp)
+
+## NAL-FL34 · Kethrin-Glasbruchflechte
+
+- **Gruppe:** flechtenähnliche Krusten
+- **Lebensraum:** Boden, Vulkanflanken, Gebirge
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** lokal auf ausgekühltem offenem Tuff nach Erosion
+- **Größe und Nische:** 18–40 cm Krustenbreite; nur kurz nach Regen aktiv
+- **Körperbau und Wuchs:** Eine niedrige dunkelorange mineralisch raue Kruste bildet ungleich große Schollen. Hellgrüne Gewebeschollen sammeln sich auf einer Seite an dünnen Sprüngen; wenige matte violette Sporentaschen liegen bündig in den Spalten.
+- **Ökologische Rolle und Grenze:** Hält verwitternde Tuffoberflächen feucht. Stark verschüttete Bestände können nicht mehr austreiben; kein Wuchs auf Lava.
+- [Einzelbild: Kethrin-Glasbruchflechte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL34_kethrin_glasbruchflechte.webp)
+
+## NAL-FL35 · Nemor-Kielschleier
+
+- **Gruppe:** Wasserpflanzen
+- **Lebensraum:** Meer, geschützte Buchten
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an löchrigen Hartsubstraten in klaren Nemorbuchten
+- **Größe und Nische:** 45–75 cm hoch; dauerhaft untergetaucht auf dämmerigen flachen Schelfen
+- **Körperbau und Wuchs:** Aus einem kurzen orangefarbenen Haftkiel wächst ein breiter, mehrfach längs gefalteter blaugrüner Schleier nach außen. Vier kurze knorpelige Träger spannen ihn seitwärts; scharlachrote Abwurfknospen hängen an hellen eigenen Ansätzen an der geschützten Unterkante.
+- **Ökologische Rolle und Grenze:** Siedelt ausschließlich auf durchströmtem Fels. Sedimente können den Schleier dauerhaft beschatten; ausgebreitete lebende Bereiche werden von Kleintieren genutzt.
+- [Einzelbild: Nemor-Kielschleier](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL35_nemor_kielschleier.webp)
+
+## NAL-FL36 · Ishkar-Silberringpilz
+
+- **Gruppe:** Pilzanaloga
+- **Lebensraum:** Wald, feuchte Hochland-Streu
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** häufig nach kühlen Regenphasen, in Trockenzeiten kaum sichtbar
+- **Größe und Nische:** 20–31 cm Durchmesser; auf verrottendem Rindengewebe
+- **Körperbau und Wuchs:** Ein einzelner auf einem kräftigen braunen Fuß sitzender flacher grauer Ringkörper hält die deutlich offene Mitte frei. Nur der Innenrand ist mit kurzen feinen cremegelben Sporenzungen bedeckt. Außen sitzen weiche grauweiße Schuppen.
+- **Ökologische Rolle und Grenze:** Baut verrottende Rinde ab und entlässt Sporen in den ruhigeren Innenraum. Keine leuchtenden oder beweglichen Teile.
+- [Einzelbild: Ishkar-Silberringpilz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL36_ishkar_silberringpilz.webp)
+
+
+## NAL-FL37 · Elarin-Korallfächerblüte
+
+- **Gruppe:** Blütenpflanze, einheimische Alien-Gruppe
+- **Lebensraum:** Süßwasser, Grasland; trockengefallene Elarin-Uferterrassen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** lokal nach dem Rückgang der Flut
+- **Größe und Nische:** Wuchshöhe 45–72 cm; Blütenfächer bis 30 cm.
+- **Körperbau und Wuchs:** Ein geneigter violetter Stiel trägt einen seitlich offenen Fächer langer korallenroter Petalen. Drei flache gelbe Staubleisten sind direkt auf der unteren Fächerseite befestigt. Das grüne Grundlaub sitzt flach am Boden.
+- **Ökologische Rolle und Grenze:** Fängt kurzlebige Bestäuber über der Flutmarke ab; wächst nicht in ganzjährig überstautem Boden.
+- [Einzelbild: Elarin-Korallfächerblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL37_elarin_korallfaecherbluete.webp)
+
+## NAL-FL38 · Sarn-Speckfrucht-Kronleiste
+
+- **Gruppe:** Samenpflanze; mögliche Nutzpflanze
+- **Lebensraum:** Grasland; kiesige Sarn-Hochlandzuflüsse
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig oberhalb der saisonalen Wasserlinie
+- **Größe und Nische:** Wuchshöhe 90–140 cm; fleischige Früchte 5–9 cm.
+- **Körperbau und Wuchs:** Ein fester hellgelber Strauchstamm teilt sich in drei kurze waagerechte Kronenäste mit ledernen Indigo-Blättern. Direkt an der Unterseite jedes Astes hängen mehrere rechteckige pinke Früchte an dicken Stielansätzen.
+- **Ökologische Rolle und Grenze:** Lässt Früchte bei niedrigem Wasserstand in Kiesbetten fallen. Der getrocknete Fruchtmantel wäre ein Vorratskandidat; Eignung und Anbau sind nicht belegt.
+- [Einzelbild: Sarn-Speckfrucht-Kronleiste](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL38_sarn_speckfrucht_kronleiste.webp)
+
+## NAL-FL39 · Kethrin-Rostgeweihflechte
+
+- **Gruppe:** flechtenartiger Erstbesiedler
+- **Lebensraum:** Gebirge, Boden; ausgekühlte Basaltplatten am Kethrin-Gürtel
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig in älteren erkalteten Rissen
+- **Größe und Nische:** Koloniebreite 17–31 cm, Wuchshöhe 4–8 cm.
+- **Körperbau und Wuchs:** Eine flache dunkelrote Haftkruste trägt seitlich geneigte, gabelig geteilte ockergelbe Faserleisten, die wie kleine Stimmgabeln aussehen. Jede Leiste bildet einen matten kantigen Stamm, keine Glasplatte.
+- **Ökologische Rolle und Grenze:** Bindet feinen mineralischen Abrieb. Besiedelt ausschließlich ausgekühlte, saisonal feuchte Lavaflächen.
+- [Einzelbild: Kethrin-Rostgeweihflechte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL39_kethrin_rostgeweihflechte.webp)
+
+## NAL-FL40 · Nemor-Schlingenblattsaum
+
+- **Gruppe:** wasserpflanzenähnliche Meeresflora
+- **Lebensraum:** Meer; lichtdurchflutete Nemor-Schelfkante
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten an dauerhaft freigespültem und klarem Festgrund
+- **Größe und Nische:** Wuchshöhe 45–68 cm; voll untergetaucht.
+- **Körperbau und Wuchs:** Ein knorriger blassgrüner Grundstiel trägt weinrote Blattbögen, deren Enden angewachsen sind und offene Schlingen bilden. Ockerfarbene Verstärkungen laufen entlang der Blattkanten.
+- **Ökologische Rolle und Grenze:** Die Lücken lassen Strömung durch; empfindliche Ansätze werden bei erhöhtem Sedimenteintrag begraben.
+- [Einzelbild: Nemor-Schlingenblattsaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL40_nemor_schlingenblattsaum.webp)
+
+## NAL-FL41 · Ishkar-Schneehaut-Schichtkappe
+
+- **Gruppe:** pilzähnlicher Steppenzersetzer
+- **Lebensraum:** Grasland; Ishkar-Kältesteppe unter windgeschützten Steinen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nach der Schneeschmelze stellenweise sichtbar, Verbreitung unklar
+- **Größe und Nische:** Fruchtkörperhöhe 10–18 cm; tritt über verfilzten Halmen hervor.
+- **Körperbau und Wuchs:** Ein flach wachsender dunkelblauer Sockel trägt eine gezackte elfenbeinweiße Kante über drei waagerechten grauvioletten Sporenterrassen. Die Unterseite ist seitlich einsehbar.
+- **Ökologische Rolle und Grenze:** Verwertet tote Steppenhalme unter dem schützenden Schneerand. Ohne winterliche Schneedecke trocknet die Pilzmatte aus.
+- [Einzelbild: Ishkar-Schneehaut-Schichtkappe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL41_ishkar_schneehaut_schichtkappe.webp)
+
+
+## NAL-FL42 · Elarin-Safranglockensteg
+
+- **Gruppe:** Blütenpflanze
+- **Lebensraum:** Wald, Süßwasser
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** selten auf trockenfallenden Elarin-Totholzstegen
+- **Größe und Nische:** Elarin-Auenreservat, saisonal überfluteter Feuchtwald
+- **Körperbau und Wuchs:** 0,9–1,3 m hoch; zwei verflochtene violettschwarze Stiele tragen eine waagerechte Leiste aus indigoblauen Hängeblüten mit safrangelben Innenfalten. Rote Blattgelenke und gegabelte Stützwurzeln.
+- **Ökologische Rolle und Grenze:** Hängende Blüten schützen trockene Pollenpolster vor Regen; das Ausräumen von Totholz nimmt der Art Keimplätze.
+- [Einzelbild: Elarin-Safranglockensteg](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL42_safranglockensteg.webp)
+
+## NAL-FL43 · Sarn-Kupferzopf-Korn
+
+- **Gruppe:** grasähnliche Blütenpflanze, mögliche Nutzpflanze
+- **Lebensraum:** Grasland, Gebirge
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** in lockeren Gruppen am Rand des Sarn-Hochlandkorridors
+- **Größe und Nische:** trockenes Hochland, windgeschützte Steinrippen
+- **Körperbau und Wuchs:** 45–75 cm hoch; drei flache flexible Stängel, bodennahe graublaue Sichelblätter, offene kupferrote Kornleisten mit einzeln sichtbaren elfenbeinfarbenen Körnern.
+- **Ökologische Rolle und Grenze:** Reife Leisten öffnen sich bei Trockenheit und streuen Körner in windgeschützte Rinnen; als Mehlrohstoff denkbar, kein etablierter Anbau.
+- [Einzelbild: Sarn-Kupferzopf-Korn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL43_kupferzopf_korn.webp)
+
+## NAL-FL44 · Kethrin-Bimsnadelstock
+
+- **Gruppe:** nadelholzähnlicher Pionier
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an verwitterten Bimskanten
+- **Größe und Nische:** Kethrin-Basaltrefugien, kühle ausgewaschene Tuffrinnen
+- **Körperbau und Wuchs:** 1,5–2,1 m hoch; drei gabelnde verkorkte Stämme mit hellen Längsnähten, endständige flache Bürsten aus petrolfarbenen Hartnadeln, offene orange Samenschuppen in den Astgabeln.
+- **Ökologische Rolle und Grenze:** Besiedelt verwitterten, feuchten Bims und hält lose Körner fest; auf frisch abgelagerter heißer Asche nicht lebensfähig.
+- [Einzelbild: Kethrin-Bimsnadelstock](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL44_bimsnadelstock.webp)
+
+## NAL-FL45 · Kaleth-Orgelblatt
+
+- **Gruppe:** marine Algenanalogie
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** örtlich häufig an strömungsreichen Felskanten
+- **Größe und Nische:** Kaleth, subtidale gemäßigte Steilfelsen
+- **Körperbau und Wuchs:** 0,8–1,4 m hoch; verzweigte rötliche Haftscheibe und goldgelbe breite Blattbahnen. Tiefe Längsschlitze trennen die einzelnen Bahnen bis kurz über den gemeinsamen Fuß.
+- **Ökologische Rolle und Grenze:** Durchströmte Schlitze entlasten die Verankerung bei Wellen und bieten Larven Deckung.
+- [Einzelbild: Kaleth-Orgelblatt](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL45_orgelblatt.webp)
+
+## NAL-FL46 · Ishkar-Obsidianfaden-Nest
+
+- **Gruppe:** pilzähnlicher Zersetzer
+- **Lebensraum:** Höhle, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** nur an wenigen feuchten Spalten nachgewiesen
+- **Größe und Nische:** kalte obere Ishkar-Blockhalden, geschützte Eingänge
+- **Körperbau und Wuchs:** 10–19 cm breit; hängendes Netz aus mattschwarzen, haarfeinen Pilzsträngen. Kleinere rosa Sporenkapseln sitzen an den Knoten, Fasern entspringen sichtbar in rissigem Holz.
+- **Ökologische Rolle und Grenze:** Verdaut verschüttetes Totholz in geschützten Spalten; bekannte Fruchtkörper nur nach Schmelzwasserperioden.
+- [Einzelbild: Ishkar-Obsidianfaden-Nest](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL46_obsidianfaden_nest.webp)
+
+
+## NAL-FL47 · Elarin-Scharlachfaden-Doppelkrone
+
+- **Gruppe:** Blütenpflanzen
+- **Lebensraum:** Wald, Süßwasser
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** In kleinen Gruppen an lichten, regelmäßig überfluteten Waldrändern.
+- **Größe und Nische:** 85–125 cm hoch | Feuchtwald am Elarin-Delta.
+- **Körperbau und Wuchs:** Aus einem violetten Blattkiel stehen zwei in entgegengesetzte Richtungen geöffnete cremefarbene Blütenkronen. Zwischen den breiten Kronenspitzen hängen kurze, rote Fadenbüschel.
+- **Ökologische Rolle und Grenze:** Die Blüten bleiben beim Hochwasser über der Strömung; bei längerem vollständigem Untertauchen bildet die Pflanze keine Samen.
+- [Einzelbild: Elarin-Scharlachfaden-Doppelkrone](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL47_elarin-scharlachfaden-doppelkrone.webp)
+
+## NAL-FL48 · Dovar-Lasurklammerfrucht
+
+- **Gruppe:** Blütenpflanzen · potenzielle Nutzpflanzen
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regional häufig in geschützten Rinnen oberhalb der Salzsenken.
+- **Größe und Nische:** 32–48 cm hoch | trockene Felsspalten im Dovar-Hochland.
+- **Körperbau und Wuchs:** Flach über dem Boden stehen drei flaschengrüne Blattschalen. An kräftigen Stielen darunter sitzen außen hellblaue, flache Klammerfrüchte mit trockener Ockerkante.
+- **Ökologische Rolle und Grenze:** Steinschatten verzögert das Austrocknen; die Kerne sind ein möglicher Nutzpflanzen-Vorschlag, kein etablierter Anbau.
+- [Einzelbild: Dovar-Lasurklammerfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL48_dovar-lasurklammerfrucht.webp)
+
+## NAL-FL49 · Tessal-Seidenscharnier
+
+- **Gruppe:** Wasserpflanzenähnliche Makroflora
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal dichte Bestände an lichtreichen Lagunenrändern.
+- **Größe und Nische:** 60–95 cm lang | flache Tessal-Lagunen.
+- **Körperbau und Wuchs:** Sandanker mit zwei biegsamen Seitenachsen. Daran sitzen paarweise versetzt blaugrüne, längsgefaltete Bänder, die durch halbtransparente gelbe Knickzonen unterteilt sind.
+- **Ökologische Rolle und Grenze:** Die Knickzonen geben unter Wellendruck nach; längere starke Verschattung begrenzt den Bewuchs.
+- [Einzelbild: Tessal-Seidenscharnier](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL49_tessal-seidenscharnier.webp)
+
+## NAL-FL50 · Kethrin-Porzellanbruchpolster
+
+- **Gruppe:** Moosähnliche Pflanzen
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich auf älteren feuchten Basaltschultern.
+- **Größe und Nische:** 18–36 cm breite Kolonien | kühle Basaltstufen im Kethrin-Gürtel.
+- **Körperbau und Wuchs:** Dunkelgrüne Sternröschen sitzen einzeln in rauen, hellen Schalen, die aneinanderstoßen und von rostbraunen Rhizoiden zusammengehalten werden.
+- **Ökologische Rolle und Grenze:** Sammelt im Relief Tau und Feinstaub; auf frischen heißen Lavaflächen fehlt die Art.
+- [Einzelbild: Kethrin-Porzellanbruchpolster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL50_kethrin-porzellanbruchpolster.webp)
+
+## NAL-FL51 · Velar-Indigo-Schiebefächer
+
+- **Gruppe:** Farnähnliche Sporenpflanzen
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig auf morschen Baumfüßen im Velar-Waldgürtel.
+- **Größe und Nische:** 40–65 cm hoch | schattige Wurzelmulden im Velar-Waldgürtel.
+- **Körperbau und Wuchs:** Schwarzer Blattstängel mit zwei seitlich versetzten Reihen indigoblauer, flacher Halbmonde; vom Bogen hängt je ein ockerfarbener Sporenstreifen.
+- **Ökologische Rolle und Grenze:** Verträgt kurze Lichtfenster im Kronendach, aber keine länger austrocknenden Waldschneisen.
+- [Einzelbild: Velar-Indigo-Schiebefächer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL51_velar-indigo-schiebefaecher.webp)
+
+
+## NAL-FL52 · Velar-Glasbogenblüte
+
+- **Gruppe:** Blütenpflanzenähnliche Aufsitzerpflanze
+- **Lebensraum:** Wald, Regenwald
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt an hellen Stammseiten älterer Velar-Fächerbäume.
+- **Größe und Nische:** 0,35–0,75 m Wuchslänge; feuchte Baumstämme oberhalb des Waldbodens.
+- **Körperbau und Wuchs:** Eine dunkelviolette, flach haftende Sprossachse mit ausgeprägten hellen Haftwurzeln trägt zwei ungleiche seitlich ausgreifende Blütenstiele. Jede Blüte besitzt vier breite glänzend orangerote, nach außen aufgerollte Blütenflügel. Ein durchscheinender blauweißer Ring trägt dicht stehende goldene Stauborgane im Inneren. Schmale dunkelgrüne Blattflächen stehen unterhalb der Blütenstiele.
+- **Ökologische Rolle und Grenze:** Lockt Flugbestäuber an kurze Lichtfenster im Velar-Wald. Benötigt feuchte Altrinde, keine Verwurzelung im freiliegenden trockenen Boden.
+- [Einzelbild: Velar-Glasbogenblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL52_velar-glasbogenbluete.webp)
+
+## NAL-FL53 · Ishkar-Milchperlenstock
+
+- **Gruppe:** Blütenpflanzenähnliches Fruchtgewächs, potenzielle Nutzpflanze
+- **Lebensraum:** Grasland, Kulturland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in geschützten trockenen Mulden; Anbaueignung wird untersucht.
+- **Größe und Nische:** 0,55–1,05 m breit; trockene Ishkar-Binnenräume mit gelegentlichen Regenphasen.
+- **Körperbau und Wuchs:** Ein stumpfer niedrig wachsender roter Knollenspross bildet drei grünviolette schräg aufgerichtete kräftige Blattwülste. Aus dem sichtbaren Spross verzweigen sich mehrere dünne dunkelrote Seitentriebe, an denen einzelne cremegrüne, fast perlmuttweiße flache Kugelfrüchte mit einer deutlich erkennbaren rubinroten Spiralnaht hängen. Die Früchte stehen knapp oberhalb des Schotters, jeder Fruchtstiel ist durchgehend verbunden.
+- **Ökologische Rolle und Grenze:** Speichert Wasser im Knollenspross und entwickelt Früchte nach kurzen Regenphasen. Fruchtmark als möglicher Nutzungsentwurf; Verträglichkeit und Erträge nicht belegt. Staunässe begrenzt Wuchs.
+- [Einzelbild: Ishkar-Milchperlenstock](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL53_ishkar-milchperlenstock.webp)
+
+## NAL-FL54 · Oris-Bronzebogenkelp
+
+- **Gruppe:** Makroalgenähnlicher Küstenwaldorganismus
+- **Lebensraum:** Meer, Küste
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal geschlossene Bestände in lichtdurchfluteten Oris-Kelpturm-Zonen.
+- **Größe und Nische:** 2,8–4,2 m Wuchshöhe; vollständig unter Wasser in Tessal-Küstenzonen.
+- **Körperbau und Wuchs:** Ein kräftiger braungrüner muskulös wirkender Haftfuß sitzt auf felsigem Meeresboden. Drei lange ungleiche röhrenartige Sprosse steigen in weit auseinanderlaufenden Bögen auf. An den Innenseiten sitzen matte olivgoldene schmale längsgeaderte Blattfahnen und einzelne seitlich versetzte bronzegetönte ovale Auftriebskammern. Alle Sprosse sind an der gemeinsamen Haftbasis sichtbar verbunden.
+- **Ökologische Rolle und Grenze:** Schafft Deckung und Nahrungssubstrat in lichten Küstenwäldern. Die elastischen Bögen halten Wellen aus, erfordern aber Felsanker und ausreichendes Licht.
+- [Einzelbild: Oris-Bronzebogenkelp](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL54_oris-bronzebogenkelp.webp)
+
+## NAL-FL55 · Velar-Rotstiftporling
+
+- **Gruppe:** Ständerpilzähnlicher Totholzzersetzer
+- **Lebensraum:** Wald, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Kleine Kolonien in ungestörten feuchten Altbeständen.
+- **Größe und Nische:** 18–35 cm langer Fruchtkörper; ältere liegende Stämme im Velar-Waldgürtel.
+- **Körperbau und Wuchs:** Ein dunkles geflochtenes Myzelbett bedeckt eine Mulde in morschem Holz. Daraus wachsen drei asymmetrische waagerechte dicke magentarote, keulenartige Fruchtkörper mit gehärteten hellen Faserleisten, die Unterseiten besitzen breite cremefarbene Felder mit feinen längsgezogenen Sporenöffnungen. Keine Schirmhüte; die dicken Keulen sind an kurzen festen Stielen am Holz verankert.
+- **Ökologische Rolle und Grenze:** Zersetzt morsches Holz; die Sporen entweichen an den Unterseiten. Trockenlegung und Entfernung alten Totholzes gefährden den Bestand.
+- [Einzelbild: Velar-Rotstiftporling](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL55_velar-rotstiftporling.webp)
+
+## NAL-FL56 · Kethrin-Türkisschlingenfarn
+
+- **Gruppe:** Farnähnliche Sporenpflanze
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Kleine Kolonien in den kühleren Basaltrefugien.
+- **Größe und Nische:** 0,45–0,82 m hoch; feuchte schattige Kethrin-Basaltritzen, nicht auf frischer Lava.
+- **Körperbau und Wuchs:** Ein sternartig verzweigter dunkler Rhizomfuß umgreift rauen Basalt. Drei lange, verschieden hohe blassblaue Blattachsen winden sich schräg aufsteigend in weiten offenen Schlaufen. An beiden Rändern stehen zahlreiche schmale kobalttürkise, faserartige kleine Blattlappen und einzelne matte rostgelbe Sporenklammern an den unteren Enden.
+- **Ökologische Rolle und Grenze:** Nimmt Tau und Sprühwasser auf und besiedelt ältere abgekühlte Gesteinsrisse. Die Art verträgt kein heißes Gestein; genaue Verbreitung unklar.
+- [Einzelbild: Kethrin-Türkisschlingenfarn](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nalvyr/Flora/NAL-FL56_kethrin-tuerkisschlingenfarn.webp)

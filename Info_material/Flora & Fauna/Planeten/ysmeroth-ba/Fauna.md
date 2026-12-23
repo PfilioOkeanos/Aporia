@@ -250,3 +250,339 @@ Gebundene Rotation: offener rötlicher Tagseitenozean, Dämmerung und Nachteis. 
 - **Körperbau und Fortbewegung:** Ein niedriger hellvioletter Kammrücken sitzt auf zwei tief nach vorn geführten Schrittschlaufen. Ein dicker stumpfer Fächer über der kurzen, kleinen Maulzone leitet Sediment vom Paar kleiner heller Leuchtpunkte am Kopf weg. Die letzte hintere Flanke hängt frei ohne Schwanz oder Bein.
 - **Nahrung, ökologische Rolle und Grenze:** Hebt lose Nahrungsreste zwischen den Schlaufen an; der Fächer hält grobe Teilchen vom Maul. Auf lockerem Feinschlamm sinken die Schlaufen ein.
 - [Einzelbild: Nachttiefen-Kammenker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA32_nachttiefen_kammenker.webp)
+
+
+## YSM-FA33 · Aelun-Stromwall
+
+- **Gruppe:** großer pelagischer Filtrierer
+- **Lebensraum:** Meer; freie Wassersäule an breiten Aelun-Nährstofffronten
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich; einzelne wandernde Tiere an stabilen Fronten
+- **Größe und Nische:** 9–15 m Länge
+- **Körperbau und Fortbewegung:** Ein lang gezogenes, seitlich tiefes Tier trägt zwei breite, tief angesetzte gerade Schwimmflossen mit erkennbaren Muskelansätzen. Vorne neigt sich eine ockerfarbene Stirnplatte über den breiten, horizontalen Filterspalt; darunter liegen drei getrennte, cremefarbene Siebleisten. Kleine Augen sitzen weit außen.
+- **Nahrung, ökologische Rolle und Grenze:** Filtriert dichte Kleintierschwärme. Der kräftige Rumpf legt lange Strecken zurück, wächst aber nur dort heran, wo die Nahrung wiederkehrend dicht ist.
+- [Einzelbild: Aelun-Stromwall](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA33_aelun_stromwall.webp)
+
+## YSM-FA34 · Nachteis-Klapprachen
+
+- **Gruppe:** großer räuberischer Tiefenschwimmer
+- **Lebensraum:** Meer; sauerstoffreiche Wassersäule unter dem Rand des Nachteises
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten; an wenigen verlässlichen Beutepassagen
+- **Größe und Nische:** 5–8 m Länge
+- **Körperbau und Fortbewegung:** Vor dem spindelförmigen Rumpf steht ein breiter, dreieckiger Kopf. Vier kurze, nach innen gerichtete Hornplatten schwenken im aufgeklappten Rachen nach vorn. Über dem Mund sitzen zwei helle, schmale Linsen; vier kleine Korrekturflossen liegen in einer Reihe entlang der Unterseite.
+- **Nahrung, ökologische Rolle und Grenze:** Wartet an abgedunkelten Übergängen und schnappt größere Schwarmtiere wie Tiefenkiele und Narbenschwimmer. Meidet den sauerstoffarmen Kern des Nachteisozeans.
+- [Einzelbild: Nachteis-Klapprachen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA34_nachteis_klapprachen.webp)
+
+## YSM-FA35 · Dämmersaum-Kielflügler
+
+- **Gruppe:** vogelähnlicher Tauchflieger
+- **Lebensraum:** Luft, Meer; freie Dämmerungsöffnungen und tragfähige Eisränder
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich; nur über offenen, hinreichend breiten Rinnen
+- **Größe und Nische:** 65–95 cm Körperlänge; 1,8–2,6 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei kräftige, in den Schultern sichtbare Flügel laufen in überlappenden wasserdichten Faserfahnen aus. Zwei kurze Schwimmfüße schieben sich unter den schlanken Rumpf. Die seitlich geteilte hornige Schnabellippe sitzt zwischen zwei dunklen, weit auseinanderstehenden Augen.
+- **Nahrung, ökologische Rolle und Grenze:** Startet vom Eis, nutzt kurze kräftige Flügelschläge und taucht nach kleinen Schwimmtieren. Benötigt offene Wasserstrecken und legt keine längeren Strecken über geschlossenem Nachteis zurück.
+- [Einzelbild: Dämmersaum-Kielflügler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA35_daemmersaum_kielfluegler.webp)
+
+## YSM-FA36 · Schlotkragen-Hartknacker
+
+- **Gruppe:** großer krebstierähnlicher Bodenräuber
+- **Lebensraum:** Meer; kühler Felsgrund zwischen mineralischen Schlotrippen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig an ausgedehnten kühlen Schloträndern
+- **Größe und Nische:** 1,4–2,2 m Spannweite
+- **Körperbau und Fortbewegung:** Ein hoch gewölbter, einseitig auskragender Schalenkragen hängt über sechs tief abgewinkelten Beinen. Zwei kurze Schalenbrecher öffnen seitlich unter der Frontkante. Drei helle Tastsensoren liegen niedrig an einer tiefgrünen Kopfspange.
+- **Nahrung, ökologische Rolle und Grenze:** Hebt harte Schalentiere aus Felsspalten und bricht sie mit den kurzen Hebeln. Die Beine erreichen die Beute zwischen festen Rippen; weiche Tiefseesedimente tragen die Füße schlecht.
+- [Einzelbild: Schlotkragen-Hartknacker](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA36_schlotkragen_hartknacker.webp)
+
+## YSM-FA37 · Geisterband-Impulsdrifter
+
+- **Gruppe:** biolumineszenter gallertiger Filtrierer
+- **Lebensraum:** Meer; lichtlose ruhige Zwischenströme über dem Nachteisgrund
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; bei Dunkelheit vor allem an kurzen Lichtfolgen nachweisbar
+- **Größe und Nische:** 55–90 cm
+- **Körperbau und Fortbewegung:** Ein durchscheinendes, seitlich zusammengedrücktes Körperband bildet eine flache Schleife, die an der Vorderseite offen bleibt. Unter einer klaren Haut liegen kurze violette Lichtfelder in nur einer hinteren Reihe. Zwei matte Fühlknöpfe stehen oberhalb eines schmalen Filtersaums.
+- **Nahrung, ökologische Rolle und Grenze:** Erzeugt bei Kontakt kurze wandernde Lichtpulse, bleibt aber ein körperliches Tier. Schlägt sich mit einem einzelnen breiten Saummuskel langsam vorwärts und filtert feine Partikel.
+- [Einzelbild: Geisterband-Impulsdrifter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA37_geisterband_impulsdrifter.webp)
+
+
+## YSM-FA38 · Eisschelf-Falzschleicher
+
+- **Gruppe:** großer räuberischer Untereisschwimmer
+- **Lebensraum:** Meer, Polargebiet; kühle seitliche Rinnen unter dem Eisschelf am Dämmerungsrand
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Vereinzelt in breiten Rinnen, in Engstellen und unruhigen Eisbrüchen selten
+- **Größe und Nische:** 4,8–7,5 m Körperlänge
+- **Körperbau und Fortbewegung:** Ein flacher aschvioletter Rumpf verbindet vier unabhängig abwinkelbare seitliche Antriebsflossen mit einem kurzen gespaltenen Steuerkeil. Zwei bernsteinfarbene Wärmelinsen und eine tiefe breite Maulnaht liegen an der Unterseite des abgerundeten Kopfes. Die Maulnaht zieht sich unter einem ziehharmonikaartig aufklappenden Wulst zusammen.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt weiche Kaltwasserschwimmer durch einen kurzen Sogstoß. Auf engem Raum können die breiten Schubflächen nicht gleichzeitig schwenken.
+- [Einzelbild: Eisschelf-Falzschleicher](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA38_eisschelf_falzschleicher.webp)
+
+## YSM-FA39 · Aelun-Korbkalmar
+
+- **Gruppe:** großer räuberischer Tentakelschwimmer
+- **Lebensraum:** Meer; obere Grenzschicht an Aelun-Nährstofffronten im Tagmeer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in breiten nährstoffreichen Strömungen; weicht dichtem Treibgut aus
+- **Größe und Nische:** 2,1–3,0 m Mantellänge; Fangarme zusätzlich 1,3–1,9 m
+- **Körperbau und Fortbewegung:** Hinter einem gerundeten tiefroten Mantel sitzen zwei schräg gesetzte kurze Mantelflossen. Vorn bilden sechs dünne getrennte Fangarme einen offenen ovalen Bogen. Zwei glänzende dunkle Augen sind an der Mantelvorderseite unter durchsichtigen Schutzlippen sichtbar.
+- **Nahrung, ökologische Rolle und Grenze:** Umschließt kleine Schwimmer im offenen Fangkorb, ohne die feinere Schwebfracht zu fressen. Kompaktes Treibgut blockiert die Armzwischenräume.
+- [Einzelbild: Aelun-Korbkalmar](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA39_aelun_korbkalmar.webp)
+
+## YSM-FA40 · Dämmerkragen-Tauchfieder
+
+- **Gruppe:** vogelartiger aktiver Tauchflieger
+- **Lebensraum:** Luft, Meer; offenes Wasser am Dämmerungssaum außerhalb geschlossener Eisflächen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Örtlich häufig über offenen Dämmerungsrinnen bei ruhigem Wind
+- **Größe und Nische:** 1,4–1,9 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei kurze kräftige Schlagflügel setzen hoch an und enden in dunklen dicht schließenden Federlamellen. Ein stumpfer silbergrauer Nackenkragen lenkt Spritzwasser von den zwei kleinen violetten Augen ab. Das schmale Maul öffnet zwischen zwei gegensinnig geschwungenen Lippen; unter dem Bauch liegen zwei lange Schwimmfüße.
+- **Nahrung, ökologische Rolle und Grenze:** Taucht nach kleinen Schwimmern direkt aus dem Flug. Nutzt keine geschlossene Eisfläche und ruht auf freiem Wasser.
+- [Einzelbild: Dämmerkragen-Tauchfieder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA40_daemmerkragen_tauchfieder.webp)
+
+## YSM-FA41 · Schlottiefen-Pulsweber
+
+- **Gruppe:** leuchtender Tiefseekriecher
+- **Lebensraum:** Meer; sauerstoffhaltige Felsflächen abseits heißer Schlotöffnungen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; Sichtungen beschränken sich auf einzelne abseits gelegene Mischströme
+- **Größe und Nische:** 48–76 cm Körperlänge
+- **Körperbau und Fortbewegung:** Ein massiger dunkelvioletter Rumpf ruht auf drei kurzen gegliederten Bodenkufen. Am breiten Hinterende liegen zwei eng begrenzte blassgrüne Leuchtstreifen unter einer geschlossenen Hautfalte. Drei Tastporen sitzen vorn über einer seitlich auslenkbaren Sammellippe.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt lockere Aufwüchse von festen Ablagerungen. Die Leuchtfelder bleiben auf das Körpergewebe begrenzt; ihre Funktion ist nicht bestätigt.
+- [Einzelbild: Schlottiefen-Pulsweber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA41_schlottiefen_pulsweber.webp)
+
+## YSM-FA42 · Eisriss-Randborster
+
+- **Gruppe:** borstenisolierter Oberflächenweider
+- **Lebensraum:** Meer, Polargebiet; offene Dämmerungsspalten zwischen beweglichen Eisschollen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Zerstreut an dünn vereisten offenen Spalten, fehlt im geschlossenen Nachteis
+- **Größe und Nische:** 1,2–1,8 m Körperlänge
+- **Körperbau und Fortbewegung:** Der graue Vorderleib trägt kurze dichte wasserabweisende Faserborsten nur entlang der oben aus dem Wasser ragenden Nackenleiste. Zwei dunkel gerandete Sinnesaugen liegen in einer hellkupfernen, fünfeckigen Stirnplatte über einem weichen Schabsaum. Zwei breite olivfarbene Seitenpaddel und ein glatter trapezförmiger Hautkeil stabilisieren den Rumpf.
+- **Nahrung, ökologische Rolle und Grenze:** Schabt Aufwuchs von frei liegenden dünnen Eisrändern und atmet an offenen Spalten. Vollständig geschlossenes Eis versperrt ihm den Zugang zur Oberfläche.
+- [Einzelbild: Eisriss-Randborster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA42_eisriss_randborster.webp)
+
+
+## YSM-FA43 · Aelun-Tiefenpflug
+
+- **Gruppe:** großer pelagischer Raubschwimmer
+- **Lebensraum:** Meer; tiefere sauerstoffreiche Flanken des Aelun-Stroms
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Selten einzeln am Randsaum wandernder Beuteschwärme.
+- **Größe und Nische:** 6,2–8,8 m Körperlänge; zieht aus kalter Tiefe an die Stromkante.
+- **Körperbau und Fortbewegung:** Der seitlich hoch gezogene dunkle Rumpf endet vorn in einem abwärts verlängerten elastischen Stirnkeil. Zwei große quer angesetzte sichelförmige Flossen lenken; ein langes, gerades Schwanzruder treibt an. An beiden Kopfseiten sitzen kleine bernsteinfarbene Augen. Ein kurzer kupferner Kieferbogen liegt im Keil; er schwingt nur seitwärts.
+- **Nahrung, ökologische Rolle und Grenze:** Kehrt kleine Schwärme gegen die Strömung um und erfasst einzelne größere Schwimmer an ihrer Außenseite. Revierwechsel sind an ausreichende Beutedichte gebunden.
+- [Einzelbild: Aelun-Tiefenpflug](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA43_aelun_tiefenpflug.webp)
+
+## YSM-FA44 · Eisunterhang-Knopfschweber
+
+- **Gruppe:** weichtierähnlicher Untereissammler
+- **Lebensraum:** Meer, Polargebiet; sauerstoffreiche Bereiche unter einer stabilen Eisdecke
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an Eistaschen mit geschützter Strömung.
+- **Größe und Nische:** 15–24 cm Körperbreite; schwebt knapp unter dem Eis.
+- **Körperbau und Fortbewegung:** Der blaue, gerundete Körper trägt zwei kleine rötliche Augen über einer kurzen weichen Sammellippe. Oben ragen zwei seitlich gesetzte stumpfe dicke Haftknöpfe ab. Der fast neutrale Auftrieb hält das Tier nahe dem Eis; drei schmale getrennte Flossensäume korrigieren seine Lage.
+- **Nahrung, ökologische Rolle und Grenze:** Sammelt Abrieb unter Eis. Haftknöpfe dienen nur zum Abstützen; kräftige, turbulent fließende Kanäle können ihn ablösen.
+- [Einzelbild: Eisunterhang-Knopfschweber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA44_eisunterhang_knopfschweber.webp)
+
+## YSM-FA45 · Grabenlicht-Stufenlot
+
+- **Gruppe:** biolumineszenter gallertiger Tiefseefiltrierer
+- **Lebensraum:** Meer; dunkle Stufen unterseeischer Gräben mit schwachem Aufstrom
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Nur in tiefen Probetrassen sicher beobachtet.
+- **Größe und Nische:** 42–68 cm Körperhöhe; hält sich beim Filtern frei in der Strömung.
+- **Körperbau und Fortbewegung:** Ein stehender, an den Seiten eingeschnürter graubrauner Gallertzylinder besitzt vier scharf getrennte, organisch blau leuchtende Querinseln an Vorder- und Rückseite. Der obere Rundsaum filtert durch kleine Fächerzungen; am tieferen Ende sitzt ein kurzer senkrecht wirkender Ruderflügel.
+- **Nahrung, ökologische Rolle und Grenze:** Nimmt kleine Schwebeteilchen auf und hält eine langsame vertikale Position. Licht stammt aus eng begrenztem Gewebe und macht den Körper nicht unsichtbar.
+- [Einzelbild: Grabenlicht-Stufenlot](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA45_grabenlicht_stufenlot.webp)
+
+## YSM-FA46 · Schlotwange-Kalkbeißer
+
+- **Gruppe:** krebstierähnlicher Schalenweider
+- **Lebensraum:** Meer; kühler Fels am Rand hydrothermaler Felder
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in geeigneten Nischen, außerhalb Mischwasser selten.
+- **Größe und Nische:** 38–61 cm Spannweite einschließlich Stemmbeinen; kriecht nur auf festem Untergrund.
+- **Körperbau und Fortbewegung:** Ein niedriger schmaler mauvefarbener Rumpf hat vier breite knorrige Stemmglieder mit je einer rauen Kontaktplatte. Zwei kleine helle Tastlinsen sitzen am stumpfen Kopf. An beiden Seiten des kleinen Saugmunds stehen nach innen gefaltete weiße Kauplatten, keine äußeren Fangscheren.
+- **Nahrung, ökologische Rolle und Grenze:** Kaut dünne Krusten vom Fels, verbreitet lose Partikel und meidet den heißesten Schlotstrom. Einbrüche mineralischer Bänke verlegen lokale Nahrungsgänge.
+- [Einzelbild: Schlotwange-Kalkbeißer](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA46_schlotwange_kalkbeisser.webp)
+
+## YSM-FA47 · Dämmergrat-Scheibenruder
+
+- **Gruppe:** fischähnlicher pelagischer Kleinschwimmer
+- **Lebensraum:** Meer; frei schwimmend knapp unter Dämmerungswellen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in kleinen Trupps an ruhigen Dämmerfronten.
+- **Größe und Nische:** 31–49 cm Körperlänge; Vortrieb aus einem seitlich hin und her schlagenden Schwanz.
+- **Körperbau und Fortbewegung:** Ein fein beschuppter, stumpf dreieckiger, rotbrauner Rumpf trägt zwei hoch angesetzte mintfarbene Scheibenflossen mit erkennbaren Ansatzgelenken. Unter ihrem Ansatz liegen zwei deutliche grüne Seitenaugen; die schmale Maulöffnung zeigt nach oben.
+- **Nahrung, ökologische Rolle und Grenze:** Fängt Schwebetiere direkt unter der Oberfläche; zieht sich bei wechselndem Eis tiefer zurück. Der flache Rumpf ist kein Filter.
+- [Einzelbild: Dämmergrat-Scheibenruder](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA47_daemmergrat_scheibenruder.webp)
+
+
+## YSM-FA48 · Nachtschelf-Scharniermaul
+
+- **Gruppe:** Fischähnlicher Tiefenseitenräuber
+- **Lebensraum:** Meer, Polargebiet; freie Schwimmkorridore unter hohen Nachteisdecken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzeln an sauerstoffreichen Schelfpassagen, selten in Seitenfugen.
+- **Größe und Nische:** 4,4–6,2 m Körperlänge.
+- **Körperbau und Fortbewegung:** Am vorn abgeflachten stahlblauen Rumpf sitzen zwei tiefe Ruderflossen und eine hohe, sichelförmige Steuerflosse am Schwanz. Schuppenartige Deckplatten laufen am Rücken bis zur Stirn. Unter einem Band grüner Sinnesgruben greifen zwei quer schließende Fangbacken aus seitlichen Gelenken vor die Mundspalte.
+- **Nahrung, ökologische Rolle und Grenze:** Drängt Schwarmtiere an die Eisunterseite und schließt die beiden Fangbacken seitlich, ohne an der Decke zu schleifen. Für das Ansetzen braucht der Räuber einen breiten Korridor.
+- [Einzelbild: Nachtschelf-Scharniermaul](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA48_nachtschelf_scharniermaul_seitenfang.webp)
+
+## YSM-FA49 · Rotstrom-Pelzdornwühler
+
+- **Gruppe:** Ringelwurmähnlicher Sedimentwühler
+- **Lebensraum:** Meer, Boden; sandige Leezonen zwischen flachen Tagseitenfelsen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig in kleinen geschützten Sandtaschen, meist nur im unteren Sand.
+- **Größe und Nische:** 29–53 cm Körperlänge.
+- **Körperbau und Fortbewegung:** Ein zylindrischer, von braunen Querringen gegliederter Leib trägt nach hinten gerichtete cremefarbene Gleitborsten. Vorne verbreitert er sich zu einem ockergelben Keil mit zwei kurzen Tastfortsätzen und einer kleinen dreistrahligen Fressspalte.
+- **Nahrung, ökologische Rolle und Grenze:** Schiebt Sand unter sich und nimmt Detritus zwischen den Körnern auf. Grobe Kiesbetten sind für den weichen Keil unpassierbar.
+- [Einzelbild: Rotstrom-Pelzdornwühler](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA49_rotstrom_pelzdornwuehler.webp)
+
+## YSM-FA50 · Dämmerbecken-Glasgesicht
+
+- **Gruppe:** Nesseltierähnlicher Schwebeglockenräuber
+- **Lebensraum:** Meer; strömungsarme Dämmerungsbecken oberhalb tiefer Gräben
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Vorkommen unbekannt; gelegentlich unter Planktonansammlungen gemeldet.
+- **Größe und Nische:** 15–30 cm durchsichtige Schirmbreite, unterhängende Fanglippen bis 24 cm.
+- **Körperbau und Fortbewegung:** Die abgeflachte Schwebeglocke besteht aus drei durchscheinenden Längswölbungen mit blassvioletten Rändern. Zwei einander zugewandte rosige Fangkämme hängen an kräftigen Gewebebrücken unter der Mitte. Lichtrezeptoren liegen im Randgewebe; sie sind keine Wirbeltieraugen.
+- **Nahrung, ökologische Rolle und Grenze:** Lehnt den flachen Schirm gegen schwachen Zug, klappt bei Kontakt beide Fanglippen gegen die Beute. In kräftigem Strom schließen die Kämme nicht sauber.
+- [Einzelbild: Dämmerbecken-Glasgesicht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA50_daemmerbecken_glasgesicht.webp)
+
+## YSM-FA51 · Aelun-Mantelträger
+
+- **Gruppe:** Weichtierähnlicher pelagischer Großfilterer
+- **Lebensraum:** Meer; nährstoffreiche Kanten zwischen offenen Meeren und Dämmerungszone
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig an wandernden Strömungskanten, fern davon selten.
+- **Größe und Nische:** 2,6–4,0 m Mantellänge ohne den kurzen Steuerfortsatz.
+- **Körperbau und Fortbewegung:** Der lang gestreckte Leib ist am vorderen Ende spitz und nach hinten flach ausgezogen. Ein perlmuttgraues Rückensegel wölbt sich über einen langen seitlichen Mantelschlitz mit orangefarbenen Filterfransen. Hinter dem auslaufenden Leib liegen zwei kurze Steuerlappen.
+- **Nahrung, ökologische Rolle und Grenze:** Nimmt Plankton über den langen seitlichen Mantelschlitz auf. Pumpbewegungen im Mantel halten die aufgenommene Wassermenge auch unterhalb oberflächlicher Wirbel stabil.
+- [Einzelbild: Aelun-Mantelträger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA51_aelun_manteltraeger.webp)
+
+## YSM-FA52 · Schlotfall-Achsenschreiter
+
+- **Gruppe:** Krebstierähnlicher Schlotrand-Aasverwerter
+- **Lebensraum:** Meer, Boden; kühle Schulter hydrothermaler Gräben
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten; die Art bleibt an steinigen Rändern beständiger Quellfelder.
+- **Größe und Nische:** 61–90 cm Körperlänge; sechs niedrige Stützläufe.
+- **Körperbau und Fortbewegung:** Der kupfermatte Rumpf hat hinten einen gebogenen seitlichen Schutzrand aus drei Schalenringen. Unter dem niedrigen Vorderkörper stehen drei Fußpaare breit; ein Paar kurzer gekrümmter Schabblätter sitzt vor dem Bodenkontakt, nicht als weitere Beine. Zwei flache Silbersinnesplatten ruhen auf der Kopfschräge.
+- **Nahrung, ökologische Rolle und Grenze:** Zerlegt angesammelte Mattenreste an der kühlen Innenseite der Felsstufen. Ohne das vom Schlot gestützte Nahrungsnetz kann er sich dort nicht behaupten.
+- [Einzelbild: Schlotfall-Achsenschreiter](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA52_schlotfall_achsenschreiter.webp)
+
+
+## YSM-FA53 · Aelun-Schlitznacken
+
+- **Gruppe:** Fischähnliche Meeresräuber
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** selten auf offenen Strömungskanten
+- **Größe und Nische:** 5,8–7,4 m Körperlänge, sauerstoffreiche Tiefenströmungen
+- **Körperbau und Fortbewegung:** Langgestreckter fast rechteckiger schieferfarbener Rumpf; der niedrige keilförmige Kopf endet in einem schrägen, zweigliedrigen Maul. Zwei schmale bernsteinfarbene Augensäume seitlich, zwei hohe schwarze Rückenstrahlen hinter geschlossenem Nackenkeil, kräftige senkrechte Schwanzflosse.
+- **Nahrung, ökologische Rolle und Grenze:** Verfolgt Schwärme längs von Strömungssprüngen. Der große Körper braucht tiefes, gut durchströmtes Wasser; flache Eisränder meidet er.
+- [Einzelbild: Aelun-Schlitznacken](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA53_schlitznacken.webp)
+
+## YSM-FA54 · Untereis-Rosettenflaum
+
+- **Gruppe:** Weichtierähnliche Kaltwasserweider
+- **Lebensraum:** Meer, Polargebiet
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** lokal häufig an kalten eisnahen Weideflächen
+- **Größe und Nische:** 24–41 cm, festes Untereis nahe Restlicht
+- **Körperbau und Fortbewegung:** Kompakter steil gewölbter cremefarbener Leib mit dichtem wasserbeweglichem Filamentflaum und vier braunroten Tastpolstern. Zwei große schwarze Augen flankieren eine blau gerandete, nach unten führende zentrale Schabfalte. Der Fuß haftet flächig unter dem Eis.
+- **Nahrung, ökologische Rolle und Grenze:** Die haarähnlichen Filamente vergrößern die Fläche und halten einen dünnen Partikelfilm, sind kein trocken isolierendes Fell. Bei Wegfall des lokalen Aufwuchses zieht das Tier entlang der Eiskante.
+- [Einzelbild: Untereis-Rosettenflaum](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA54_rosettenflaum.webp)
+
+## YSM-FA55 · Dämmerbogen-Federstorch
+
+- **Gruppe:** Fischähnliche Flossengleiter
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig knapp unter der Dämmerungsoberfläche
+- **Größe und Nische:** 1,7–2,3 m Flossenspannweite, über offenen Riffkämmen
+- **Körperbau und Fortbewegung:** Aufrechter schmaler Rumpf mit zweigliedrigem Hals, zwei mal drei dicht folgende smaragdgrüne Flossenfiedern und abgeflachtem festem, bernsteinfarbenem Siebschnabel. Keine Füße, langer schmaler Richtungsfaden.
+- **Nahrung, ökologische Rolle und Grenze:** Schlägt die Außenfiedern einzeln gegen Querströmungen und filtert größere Schwebtiere. Verlässt Wasser nicht.
+- [Einzelbild: Dämmerbogen-Federstorch](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA55_federstorch.webp)
+
+## YSM-FA56 · Schlotbruch-Hubkrabber
+
+- **Gruppe:** Krebstierähnliche Schlotwanderer
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig im Schlotbruch abseits heißer Quellen
+- **Größe und Nische:** 33–61 cm, stabile kalte Schuttflächen zwischen Schlöten
+- **Körperbau und Fortbewegung:** Kegelstumpfförmige dunkle Schalenhaube. Sechs hell geäderte Beine heben die Haube beim Gang; vorn reichen zwei flache kupferfarbene Sammellippen neben den paarigen kleinen gleich hoch sitzenden Augen hinaus.
+- **Nahrung, ökologische Rolle und Grenze:** Kehrt Bewuchs von Oberflächen und bleibt auf stabilen Steinen. Heiße Strömungsfahnen und weiche Schlämme begrenzen den Aktionsradius.
+- [Einzelbild: Schlotbruch-Hubkrabber](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA56_hubkrabber.webp)
+
+## YSM-FA57 · Tiefsaum-Leinenlot
+
+- **Gruppe:** Nesseltierähnliche Kolonietiere
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** einzelne Sichtungen über tiefen Strömungsfurchen
+- **Größe und Nische:** 1,4–2,5 m hoch, ruhiges Wasser oberhalb tiefer Gräben
+- **Körperbau und Fortbewegung:** Ein fast senkrechter kompakter gelblicher Querträger hält fünf durchsichtige Fangleinen zwischen zwei parallelen oben und unten sichtbaren Abschlussorganen. Kurze tulpenförmige Fangpolypen sitzen zur Innenseite.
+- **Nahrung, ökologische Rolle und Grenze:** Richtet sich mit schwachen Gegenschlägen auf. Starke Turbulenz zwingt alle Fangpolypen zum Einziehen; keine natürliche Lichtquelle notwendig.
+- [Einzelbild: Tiefsaum-Leinenlot](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA57_leinenlot.webp)
+
+
+## YSM-FA58 · Nachteiskante-Schaufelrachen
+
+- **Gruppe:** Fisch-Analoga; Raubtier
+- **Lebensraum:** Meer, Polargebiet
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Einzelgänger an mehreren größeren Eisüberhängen
+- **Größe und Nische:** 4,1–5,4 m Länge; Freiwasser unter der Nachteiskante
+- **Körperbau und Fortbewegung:** Steifer, dunkelblauer Schulterkörper mit flachem, schaufelförmigem Maul und äußerlich fühlbaren Kieferrippen. Zwei kurze Seitenflossen, dahinter eine abgeflachte senkrechte Schwanzflosse.
+- **Nahrung, ökologische Rolle und Grenze:** Verfolgt Schwärme gegen die Unterseite des Eises, kann ihrer Wendigkeit im offenen Wasser aber nicht folgen.
+- [Einzelbild: Nachteiskante-Schaufelrachen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA58_schaufelrachen.webp)
+
+## YSM-FA59 · Dämmerbecken-Flaumkrümel
+
+- **Gruppe:** Weichtier-Analoga; bodennaher Weider
+- **Lebensraum:** Meer, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Oft in kleinen Gruppen, aber im Bild ein Tier
+- **Größe und Nische:** 12–19 cm Länge; überströmte Felskanten im Dämmerungsozean
+- **Körperbau und Fortbewegung:** Kompakter schieferblauer Körper mit einer Decke aus samtigen hellen Borsten. Die nackte apricotfarbene Gesichtsscheibe zeigt zwei tief liegende Augen und einen kleinen schrägen Mund. Vier Fußlappen greifen auf Fels.
+- **Nahrung, ökologische Rolle und Grenze:** Schabt dünnen Aufwuchs ab und zieht seine Fußlappen bei starken Strömungsstößen dicht unter den Körper.
+- [Einzelbild: Dämmerbecken-Flaumkrümel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA59_flaumkruemel.webp)
+
+## YSM-FA60 · Aelun-Klappbogenflieger
+
+- **Gruppe:** Flugfisch-Analoga
+- **Lebensraum:** Meer, Luft
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich kurz über der offenen Dämmerungsoberfläche
+- **Größe und Nische:** 0,7–0,9 m Körperlänge; 1,4–1,8 m Spannweite
+- **Körperbau und Fortbewegung:** Zwei breite türkise Flossen tragen je einen gebogenen vorderen Steg und schmale kupferne Spitzen. Der gepunktete, spindelförmige Rumpf hat eine flach ausgezogene Unterlippe und einen schmalen Ruderschwanz.
+- **Nahrung, ökologische Rolle und Grenze:** Entzieht sich oberflächennahen Verfolgern mit kurzen Gleitphasen, nicht mit dauerhaftem Flug.
+- [Einzelbild: Aelun-Klappbogenflieger](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA60_klappbogenflieger.webp)
+
+## YSM-FA61 · Tiefsaum-Kieselklaue
+
+- **Gruppe:** Krebstier-Analoga
+- **Lebensraum:** Meer, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig auf kiesigen Druckstufen nahe kühler Schlotfelder
+- **Größe und Nische:** 26–41 cm Breite; kiesiger Tiefseeboden
+- **Körperbau und Fortbewegung:** Der kompakte fünfeckige graublaue Panzer sitzt niedrig über drei Paar kurzen Knickbeinen. Eine auffallend breite weiße Linksschere und die kleinere rechte reichen flach vor die Stirn.
+- **Nahrung, ökologische Rolle und Grenze:** Sortiert lockeres mineralisches Sediment nach verwertbarem Aufwuchs; auf harten glatten Flächen findet es wenig Nahrung.
+- [Einzelbild: Tiefsaum-Kieselklaue](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA61_kieselklaue.webp)
+
+## YSM-FA62 · Tagflut-Doppeltrommel
+
+- **Gruppe:** Nesseltier-Analoga; Freiwasserfiltrierer
+- **Lebensraum:** Meer
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Selten einzeln unter ruhigen Übergangswellen
+- **Größe und Nische:** 27–46 cm Gesamtlänge; mittleres Freiwasser unter dem rötlichen Taglicht
+- **Körperbau und Fortbewegung:** Zwei durchscheinende flachseitige Trommeln sitzen schräg versetzt an einem perlmuttfarbenen Brückensteg. Kurze dunkle Fangfäden liegen geschützt in den Trommelrändern.
+- **Nahrung, ökologische Rolle und Grenze:** Öffnet jeweils nur einen Rand in schwacher Strömung. Sitzt bei starken Turbulenzen nicht in Oberflächennähe.
+- [Einzelbild: Tagflut-Doppeltrommel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/ysmeroth-ba/Fauna/YSM-FA62_doppeltrommel.webp)

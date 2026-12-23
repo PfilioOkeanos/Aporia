@@ -220,3 +220,339 @@ Archiv etwa 18 °C, 1,6 bar, N₂ und viel CO₂; mineralisch dominierte Biosph�
 - **Körperbau und Wuchs:** Auf einem dunkelbraunen flachen haftenden Stock wachsen drei einzelne blanke Umkehrfalten aufwärts. Die Falten sind an der Außenkante scharf, innen aber rau; unter der höchsten Falte hängt ein durchscheinender kurzer Speichertropfen.
 - **Ökologische Rolle und Grenze:** Wildform. Gewebeflächen halten kurz etwas warme Flüssigkeit über dem Bodenniveau. Bei dauerhaft hohem Pegel überdeckt Sediment den hängenden Speicher und stoppt die Aufnahme.
 - [Einzelbild: Wärmetropfen-Dreifalz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL27_waermetropfen_dreifalz.webp)
+
+
+## NHE-FL28 · Karfunkel-Quellblüte
+
+- **Gruppe:** blütenähnlicher mineralischer Produzent
+- **Lebensraum:** Boden, Quellterrassen; periodisch nasser Rand einer Quellstufe
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Lokal regelmäßig an Quellstufen mit wiederkehrendem Überlauf
+- **Größe und Nische:** 32–54 cm
+- **Körperbau und Wuchs:** Ein verzahnter Basalfuß trägt einen gebogenen mineralisierten Stiel. Zwei kräftige rote Blütenflügel öffnen sich seitlich um eine goldene Keimleiste. Türkise Rinnen verbinden die Flügel sichtbar mit dem Stiel.
+- **Ökologische Rolle und Grenze:** Keimkörper härten erst nach wechselnder Benetzung aus. Ein ausbleibender Überlauf unterbricht die Fortpflanzung.
+- [Einzelbild: Karfunkel-Quellblüte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL28_karfunkel_quellbluete.webp)
+
+## NHE-FL29 · Silikat-Tauschflechte
+
+- **Gruppe:** mineralischer Flechtenverband
+- **Lebensraum:** Gebirge, Boden; taufeuchte Steinflanken im Kristallhochland
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an rauen Flanken mit Morgentau, fehlt auf blankem Glasstein
+- **Größe und Nische:** 8–22 cm breit
+- **Körperbau und Wuchs:** Ein schwarzblauer wachsender Belag verzahnt sich flach mit dem Fels. Von einer gemeinsamen Haftnaht führen korallenfarbene Schlaufen zu eckigen weißgrünen Reaktionsinseln.
+- **Ökologische Rolle und Grenze:** Die beiden Gewebe tauschen Reaktionsstoffe aus. Wenn längere Trockenphasen die Verbindung unterbrechen, bilden sie keine neuen Inseln.
+- [Einzelbild: Silikat-Tauschflechte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL29_silikat_tauschflechte.webp)
+
+## NHE-FL30 · Kupferfuge-Samenwaage
+
+- **Gruppe:** mineralischer Kapselträger
+- **Lebensraum:** Küste, Salzsenken; Uferrand eines mineralreichen Binnenmeers
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten; wenige ältere Uferbänke mit passender Salzschichtung
+- **Größe und Nische:** 65–95 cm
+- **Körperbau und Wuchs:** Ein breiter, verzweigter Sockel trägt eine tief gegabelte Gerüststrebe. Daran sitzen drei blauviolette Kapseln an kupferroten Einzelfasern; in der aufgesprungenen Kapsel hängen helle Keilkörper an einer Innenader.
+- **Ökologische Rolle und Grenze:** Kapseln öffnen sich nach dem Rückgang der Sole. Wird der Salzsaum immer wieder verlagert, fehlen benetzte Keimflächen nahe den Mutterbeständen.
+- [Einzelbild: Kupferfuge-Samenwaage](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL30_kupferfuge_samenwaage.webp)
+
+## NHE-FL31 · Schotterschaum-Geflecht
+
+- **Gruppe:** Mineralfilter (Kieselgeflechte)
+- **Lebensraum:** Höhle; dünn überrieselte Stufe am Eingang einer Tiefenkammer
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; nur an wenigen benetzten Höhlenstufen nachgewiesen
+- **Größe und Nische:** 22–45 cm
+- **Körperbau und Wuchs:** Ganz flache Arme aus weichem hellblauem Gewebe greifen um die Kante. Mehrere ockerfarbene Filterflächen liegen wie getrennte Traversen quer zwischen den Armen; die Zwischenräume bleiben offen.
+- **Ökologische Rolle und Grenze:** Sammelt gelöste Stoffe aus dem vorbeiziehenden Wasserfilm. Bekannte Einzelvorkommen reichen nicht, um die Verbreitung einzuschätzen.
+- [Einzelbild: Schotterschaum-Geflecht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL31_schotterschaum_geflecht.webp)
+
+## NHE-FL32 · Silikat-Mondkeimkragen
+
+- **Gruppe:** Mineralmatte mit Abwurfkeimen
+- **Lebensraum:** Boden, Silikatwüste; mineralische Nischen zwischen taufeuchten Geröllrippen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** In windgeschützten Geröllnischen zerstreut, dort wiederkehrend
+- **Größe und Nische:** 12–24 cm
+- **Körperbau und Wuchs:** Ein einziger ringunvollständiger, dunkelvioletter Flachkragen steigt über einer porösen Basis auf. An seiner Außenkante wachsen getrennte pfirsichfarbene Keimkörper, jeder mit eigener kurzer Gewebewurzel.
+- **Ökologische Rolle und Grenze:** Wind trägt die trocken gelösten Keimkörper in benachbarte Spalten. Auf offenem Sand trocknet der Keim vor der nächsten Tauphase aus.
+- [Einzelbild: Silikat-Mondkeimkragen](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL32_silikat_mondkeimkragen.webp)
+
+
+## NHE-FL33 · Barytspalt-Porenschirm
+
+- **Gruppe:** mineralischer Ausfällungsschirm
+- **Lebensraum:** Gebirge, Boden; feuchte Felsnähte des Kristallhochlands
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Regelmäßig in ruhigen beschatteten Spalten
+- **Größe und Nische:** 24–41 cm Spannweite
+- **Körperbau und Wuchs:** Ein gegabelter rauer Sockel trägt eine einzelne gekippte gelochte Platte. Die gelbweiße Platte hat stumpfe Poren mit violetten Innenringen.
+- **Ökologische Rolle und Grenze:** Bremst dünne Tropfströme und fällt daraus feste Ablagerungen am Rand aus. Im trockenen Hochland bleibt nur die alte Hülle.
+- [Einzelbild: Barytspalt-Porenschirm](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL33_barytspalt_porenschirm.webp)
+
+## NHE-FL34 · Terrassen-Kupferzacken
+
+- **Gruppe:** mineralischer Kammerkeimträger
+- **Lebensraum:** Quellterrassen; belüftete Seiten auf Spritzstufen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Zerstreut an geschützten Zwischenrinnen
+- **Größe und Nische:** 36–62 cm Wuchshöhe
+- **Körperbau und Wuchs:** Auf einem quer verankerten Kobaltsteg stehen schräg versetzte, massive rostkupferne Zacken. Kleine gelbe Keimkammern liegen außen in getrennten Vertiefungen.
+- **Ökologische Rolle und Grenze:** Gibt einzelne Keime nur in ruhigen Spritzphasen ab, starke Ströme unterspülen den Steg.
+- [Einzelbild: Terrassen-Kupferzacken](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL34_terrassen_kupferzacken.webp)
+
+## NHE-FL35 · Solegrund-Rillenbast
+
+- **Gruppe:** filmbildender Mineralwuchs
+- **Lebensraum:** Salzsenken, Boden; harte Kiesflächen unter flachen Elektrolytfilmen
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig kurz nach Auffüllen flacher Senken
+- **Größe und Nische:** 18–45 cm Belagbreite
+- **Körperbau und Wuchs:** Von einer einzigen kalkweißen Keilbasis laufen sechs breite ziegelrote Rillen parallel in einen dünnen Saum. In den Rillen liegen locker verteilte blaue Porenfelder.
+- **Ökologische Rolle und Grenze:** Verteilt Solenfilm über den Belag; beim Austrocknen lösen sich nur die äußeren Ränder.
+- [Einzelbild: Solegrund-Rillenbast](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL35_solegrund_rillenbast.webp)
+
+## NHE-FL36 · Kammerblei-Doppellot
+
+- **Gruppe:** höhlengebundener mineralischer Tropfenfänger
+- **Lebensraum:** Höhle; nasse Unterseiten tiefer Felsgänge
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Unbekannt; nur in zwei tiefen Kammern beobachtet
+- **Größe und Nische:** 20–31 cm Gesamtwuchshöhe
+- **Körperbau und Wuchs:** Zwei voneinander getrennte, dunkelgraue Hängekörper gehen aus einem flach verwurzelten oberen Hals hervor. Abgesetzte violette Schrägrinnen enden in gerundeten schweren Spitzen.
+- **Ökologische Rolle und Grenze:** Hält mineralische Tropfen in zwei gestaffelten Bahnen. Trockene Decken erlauben keine Anlagerung.
+- [Einzelbild: Kammerblei-Doppellot](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL36_kammerblei_doppellot.webp)
+
+## NHE-FL37 · Dünenbruch-Keimwippe
+
+- **Gruppe:** mineralischer Dünenrandsporer
+- **Lebensraum:** Silikatwüste, Boden; wiederholt taufeuchte Steinbrüche am Dünenrand
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an langfristig windgeschützten Steinen
+- **Größe und Nische:** 11–23 cm Wuchsbreite
+- **Körperbau und Wuchs:** Ein niedriger keilförmiger Sockel trägt eine einzelne waagerechte blassblaue Wippe. Zwei rostrote Keimplättchen sind über kurze biegsame Faserzapfen an ihrer Unterseite befestigt.
+- **Ökologische Rolle und Grenze:** Auf der trockenen Oberseite sammelt sich wenig Sand. Keimplatten werden bei wiederkehrender Feuchte zur Seite freigesetzt.
+- [Einzelbild: Dünenbruch-Keimwippe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL37_duenenbruch_keimwippe.webp)
+
+
+## NHE-FL38 · Quelltau-Glasfibel
+
+- **Gruppe:** sessiler mineralischer Keimträger
+- **Lebensraum:** Quellterrassen; periodisch benetzte kühle Seitenbecken
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** In Gruppen an den stabilen Seitenbecken
+- **Größe und Nische:** 26–42 cm hoch
+- **Körperbau und Wuchs:** Zwei kurze matte Basaltsockel tragen einen waagerechten gläsernen Bügel mit drei radial am Bügel verankerten kupferorangen Keimschalen. Eine schmale grüne Reaktionshaut kleidet nur die Schaleninnenseiten aus.
+- **Ökologische Rolle und Grenze:** Sammelt Tropfen im Bügel und verbreitet kleine Keimplatten durch Überlauf; bei zu starker Strömung brechen die Ansätze.
+- [Einzelbild: Quelltau-Glasfibel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL38_quelltau_glasfibel.webp)
+
+## NHE-FL39 · Senkenlicht-Schieferquaste
+
+- **Gruppe:** mineralischer Blütenanalog-Wuchs
+- **Lebensraum:** Salzsenken; flache Absetzstufen über dem Flüssigkeitsspiegel
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Streifenweise häufig an geeigneten Absetzstufen
+- **Größe und Nische:** 12–24 cm hoch
+- **Körperbau und Wuchs:** Fünf ungleich dicke schiefergraue Stängel sitzen in einer flachen Haftleiste; ihre blasslila hohlen Flügel enden jeweils in einer leuchtend korallroten, stumpfen Keimbürste.
+- **Ökologische Rolle und Grenze:** Die breiten Enden lösen sich nach dem Wasseranstieg und verkeilen sich anderswo. Trockenheit stoppt die Reifung.
+- [Einzelbild: Senkenlicht-Schieferquaste](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL39_senkenlicht_schieferquaste.webp)
+
+## NHE-FL40 · Kammtafel-Flusssiegel
+
+- **Gruppe:** mineralischer Belag; Nutzungsentwurf als Austauschmaterial
+- **Lebensraum:** Quellterrassen; überströmte rauhe Sinterplatten
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig bei beständigem Überlauf
+- **Größe und Nische:** 18–32 cm breites Feld
+- **Körperbau und Wuchs:** Dicht sitzende hellblaue Silikatplättchen stehen senkrecht ohne gemeinsames Fächergelenk auf einer orangebraunen Kontaktfolie. An jede Spitze ist eine zweite, kleinere schwarze Platte angewachsen.
+- **Ökologische Rolle und Grenze:** Sortiert feine Mineralpartikel im Überlauf. Abgestorbene Plättchen könnten als raue austauschbare Trittauflage dienen; keine bestätigte Kultivierung.
+- [Einzelbild: Kammtafel-Flusssiegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL40_kammtafel_flusssiegel.webp)
+
+## NHE-FL41 · Kurzspalt-Schwefellaterne
+
+- **Gruppe:** unterirdischer mineralischer Hohlwuchs
+- **Lebensraum:** Tiefenkammern; schmale trocknere Spalten über mineralischen Rinnsalen
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** In getrennten Kammern beobachtet; Gesamtverbreitung unbekannt
+- **Größe und Nische:** 8–16 cm hoch; an Felswänden
+- **Körperbau und Wuchs:** Ein cinabarroter gewundener Fuß stützt einen nach unten gerichteten porösen grauen Helm; darin stehen zwei dicke schwefelgelbe Lamellen fast senkrecht. Die Lamellen reflektieren Messlicht, leuchten nicht selbst.
+- **Ökologische Rolle und Grenze:** Trennt ablaufende mineralhaltige Filme; ein tragfähiger Fuß ist für die trockene Zwischenphase nötig.
+- [Einzelbild: Kurzspalt-Schwefellaterne](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL41_kurzspalt_schwefellaterne.webp)
+
+## NHE-FL42 · Tauplatte-Ringfrost
+
+- **Gruppe:** krustenbildender Feldwuchs
+- **Lebensraum:** Kristallhochland; taufeuchte Gesteinsrisse in geschützten Mulden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Dicht in wenigen bekannten windgeschützten Mulden
+- **Größe und Nische:** 30–48 cm Durchmesser, unter 2 cm dick
+- **Körperbau und Wuchs:** Ein dünner schief gerundeter silberner Belag wächst vom steinfesten Zentrum nach außen. Der Rand besteht aus kurzen Keimstegen, darunter liegen einzelne grünliche Stützen quer zur Wuchsrichtung.
+- **Ökologische Rolle und Grenze:** Nur regelmäßig betauter Fels erlaubt dauerhafte Neubildung. Bei mehrjährig ausbleibendem Tau zerfällt der eingeschnittene Rand zuerst.
+- [Einzelbild: Tauplatte-Ringfrost](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL42_tauplatte_ringfrost.webp)
+
+
+## NHE-FL43 · Quellstufen-Granatfenster
+
+- **Gruppe:** kristalliner Quellsaumwuchs
+- **Lebensraum:** Boden; benetzte Außenkante der Großen Quellterrassen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich nur an zwei übereinanderliegenden Fließsäumen.
+- **Größe und Nische:** 42–68 cm hoch, auf einer einzelnen Sinterstufe.
+- **Körperbau und Wuchs:** Ein senkrechter offener Granatrahmen sitzt mit zwei dicken Füßen im Sinter. Durch das senkrechte freie Fenster läuft ein blasser mineralischer Steg; oben am Rahmen sitzen zwei violette Endknospen.
+- **Ökologische Rolle und Grenze:** Leitet unterschiedliche Quellfilme getrennt über Rahmen und Steg. Der Organismus bleibt auf Stufen mit mehreren übereinanderliegenden Rinnsalen beschränkt.
+- [Einzelbild: Quellstufen-Granatfenster](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL43_quellstufen_granatfenster.webp)
+
+## NHE-FL44 · Kristallhang-Fächerkornfrucht
+
+- **Gruppe:** mineralischer Keimkörperträger; Nutzorganismusvorschlag
+- **Lebensraum:** Gebirge; Tauabläufe im Kristallhochland
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** Einzelne Funde; Vorkommen fern der Fundhänge unbekannt.
+- **Größe und Nische:** 30–55 cm Ausladung, flacher Gesteinsaufsitzer.
+- **Körperbau und Wuchs:** Aus einem kohlegrauen Schichtfuß wachsen drei flache azurblaue Keimschalen. In den offenen Schalen sitzen cremefarbene Körner fest auf einer feinen goldenen Rinnenstruktur.
+- **Ökologische Rolle und Grenze:** Kondenswasser bewegt Körner erst nach dem Ablösen entlang der Rinne. Die Körner sind ein möglicher mineralischer Kulturertrag, kein etablierter Anbau.
+- [Einzelbild: Kristallhang-Fächerkornfrucht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL44_kristallhang_faecherkornfrucht.webp)
+
+## NHE-FL45 · Salzsenken-Quergratstufe
+
+- **Gruppe:** elektrochemische Kristallmatte
+- **Lebensraum:** Küste; überspülte Salzsenkenränder
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Häufig an flachen salzhaltigen Uferstufen.
+- **Größe und Nische:** 50–95 cm Ausladung, 15–24 cm hoch.
+- **Körperbau und Wuchs:** Geometrisch gestaffelte Reihen aus schwarzen Quergraten sitzen in einer rostbraunen leitenden Grundmatte. Zwischen den Reihen liegen unregelmäßige schmale türkisfarbene Wassergassen.
+- **Ökologische Rolle und Grenze:** Bremst Überlaufwasser, dadurch bleiben feine Mineralpartikel im Rückstrom für kleinere Weider verfügbar.
+- [Einzelbild: Salzsenken-Quergratstufe](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL45_salzsenken_quergratstufe.webp)
+
+## NHE-FL46 · Tiefenporen-Amethystzweig
+
+- **Gruppe:** porenbewohnender Tiefenverband
+- **Lebensraum:** Höhle; dauerhaft tropfende Tiefenkammerdecken
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Nur vereinzelt an langsam nässenden Kammerdecken.
+- **Größe und Nische:** 22–40 cm von der sichtbaren Deckennaht abwärts.
+- **Körperbau und Wuchs:** Ein mattweißer Ansatz teilt sich unter der Decke in mehrere ungleiche dunkle Kristallzweige mit violetten, gegabelten Tropfspitzen. Die Porennähte bilden einen durchgehenden Zulauf vom Gestein.
+- **Ökologische Rolle und Grenze:** Sortiert gelöste Minerale an den Enden der Kristallzweige. Bewegt sich die Decke oder versiegt ihr Tropfwasser, wird der Verband unterbrochen.
+- [Einzelbild: Tiefenporen-Amethystzweig](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL46_tiefenporen_amethystzweig.webp)
+
+## NHE-FL47 · Silikatpfanne-Sonnenkachel
+
+- **Gruppe:** flechtenähnlicher Silikatkrustenwuchs
+- **Lebensraum:** Boden; windgeschützte Rinnen in den Silikatwüsten
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Gelegentlich am wiederholt benetzten Fuß von Sandrinnen.
+- **Größe und Nische:** 18–35 cm breit; wenige Zentimeter über dem Stein.
+- **Körperbau und Wuchs:** Auf der gewölbten Basalkruste stehen verschobene gelbe Keramikplättchen hochkant wie eng gereihte, abgestufte Schuppen. Orangefarbene Haftlinien bleiben zwischen den glatten Plättchen sichtbar.
+- **Ökologische Rolle und Grenze:** Hält kurze Feuchtephasen in abgedeckten Fugen länger fest; empfindlich gegen abriebintensive Sandströme.
+- [Einzelbild: Silikatpfanne-Sonnenkachel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL47_silikatpfanne_sonnenkachel.webp)
+
+
+## NHE-FL48 · Quellterrassen-Schrägsegel
+
+- **Gruppe:** sessiler Mineralfilter
+- **Lebensraum:** Boden, Quellterrassen
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** vereinzelt an langsam überströmten Absätzen
+- **Größe und Nische:** Die Poren arbeiten bei dünnem, gleichmäßigem Flüssigkeitsfilm. Der Faltbau hält Ablagerungen an der unteren Kante zurück.
+- **Körperbau und Wuchs:** 36–62 cm hoch. Ein gelbes, schräges Faltsegel mit gestaffelten silbrigen Poren wird von rotbraunen Röhren gestützt, die an einem gemeinsamen Haftfuß in den Fels greifen.
+- **Ökologische Rolle und Grenze:** Die glänzende Türkiskante zeigt aktiven Quellkontakt. Keine Blüte im botanischen Sinn.
+- [Einzelbild: Quellterrassen-Schrägsegel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL48_quellterrassen_schraegsegel.webp)
+
+## NHE-FL49 · Salzmulden-Markfädel
+
+- **Gruppe:** kapselbildender Mineralorganismus
+- **Lebensraum:** Boden, Salzsenken
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** örtlich häufig an Rändern periodisch feuchter Salzkrusten
+- **Größe und Nische:** Bei sinkendem Pegel bleiben die Kapseln länger feucht als der Untergrund. Erst beim Eintrocknen lösen sich die Kerne.
+- **Körperbau und Wuchs:** 12–27 cm hoch. Weiße aufrechte Träger führen je eine seitlich gestielte ovale blaue Kapsel. In einer geöffneten Kapsel hängen goldene Fortpflanzungskerne an schwarzen Fasern.
+- **Ökologische Rolle und Grenze:** Lose Kerne können als Rohstoff untersucht werden. Gefahrenfreier Verzehr oder Kultur sind nicht belegt.
+- [Einzelbild: Salzmulden-Markfädel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL49_salzmulden_markfaedel.webp)
+
+## NHE-FL50 · Hochland-Silikatwabennaht
+
+- **Gruppe:** kristallmattenbildender Mineralorganismus
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** regelmäßig an sprühnebelgeschützten Kanten des Kristallhochlands
+- **Größe und Nische:** Die schrägen Ränder lenken wenige Tropfen Tau zur Felsnaht. Nur die zum Fels hin offenen Kammern bleiben bei langen Trockenphasen aktiv.
+- **Körperbau und Wuchs:** 21–39 cm breite Bahn. Niedrige sechseckige Felder bilden ein unvollständiges Band in der Felsnaht. Die außen geschlossenen, innen dunklen Kammern besitzen umgeschlagene Zinnränder und violette Fugen.
+- **Ökologische Rolle und Grenze:** Die Matte ist ein lebender Bewuchs und keine freiliegende Rohstoffader.
+- [Einzelbild: Hochland-Silikatwabennaht](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL50_hochland_silikatwabennaht.webp)
+
+## NHE-FL51 · Kammergrund-Kobaltversatz
+
+- **Gruppe:** mineralischer Tiefenverband
+- **Lebensraum:** Höhle
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** bisher an wenigen feuchten Durchgängen in den Tiefenkammern
+- **Größe und Nische:** Das meiste Wachstum liegt in Gesteinsporen; nur bei langsamem Stoffzufluss bilden sich die breiten Außensegmente.
+- **Körperbau und Wuchs:** 16–32 cm breites sichtbares Wachstum. Drei kobaltblaue, ungleich breite Fächer liegen versetzt nebeneinander, verbunden durch eine einzige rotbraune Faserleiste dicht an der Wand.
+- **Ökologische Rolle und Grenze:** Eine gleichförmig blaue Felswand gilt nicht als Nachweis eines Tiefenverbandes.
+- [Einzelbild: Kammergrund-Kobaltversatz](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL51_kammergrund_kobaltversatz.webp)
+
+## NHE-FL52 · Wüstentau-Kreideklöppel
+
+- **Gruppe:** taugebundener Krustenorganismus
+- **Lebensraum:** Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** kleine Bestände ausschließlich in windgeschützten Silikatsenken
+- **Größe und Nische:** Eine Mulde am Fuß hält Tau zurück, wenn Wind die oberen Flächen schnell trocknet. Dauernde Überflutung verdrängt die Art.
+- **Körperbau und Wuchs:** 7–14 cm hoch. Kurze weiße Klöppel sitzen auf einem staubgrauen Ringfuß. Ihre matten Außenwände tragen schmale rubinrote Abtropfrinnen; die inneren Flächen sind glatt.
+- **Ökologische Rolle und Grenze:** Die charakteristischen Rinnen machen selbst kleine Bestände am Morgen auffindbar.
+- [Einzelbild: Wüstentau-Kreideklöppel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL52_wuestentau_kreidekloeppel.webp)
+
+
+## NHE-FL53 · Quellterrassen-Porzellanrad
+
+- **Gruppe:** Sessiler mineralischer Fächerbildner
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** potenziell gefährdet
+- **Häufigkeit im Spiel:** Einzelne Kolonien an konstant benetzten Quellstufen.
+- **Größe und Nische:** 0,7–1,15 m breit an flachen, warmen Quellstufenrändern.
+- **Körperbau und Wuchs:** Ein Bodensockel aus grauen Mineralfasern hält ein senkrechtes, schräg geneigtes Rad aus fünf sternförmig geordneten opaken Lappengruppen. Zitronengelbe Nähte trennen türkisfarbene äußere und cremefarbene innere Flächen.
+- **Ökologische Rolle und Grenze:** Benetzung speist die Mineralfront an den Nähten. Bei versiegendem Sprühwasser bleiben abgestorbene Scheiben stehen.
+- [Einzelbild: Quellterrassen-Porzellanrad](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL53_quellterrassen_porzellanrad.webp)
+
+## NHE-FL54 · Salzmulden-Kerbkernteppich
+
+- **Gruppe:** Brutkernbildender Mineralrasen
+- **Lebensraum:** Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Dichte Flecken in salzigen Rinnen mit wiederkehrendem Tau.
+- **Größe und Nische:** 30–65 cm breiter Fleck, Rubinkerne 2–5 cm.
+- **Körperbau und Wuchs:** Ein flaches Geflecht aus hellen geschlitzten Strängen läuft keilförmig entlang einer Tauader. Leuchtend rote, gegabelte Brutkerne sitzen sichtbar über kurzen blassgelben Stielen an den Seitensträngen.
+- **Ökologische Rolle und Grenze:** Wenn Sole abläuft, können sich reife Kerne ablösen. Salzkrusten fern der Tauader stellen keine Nische dar.
+- [Einzelbild: Salzmulden-Kerbkernteppich](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL54_salzmulden_kerbkernteppich.webp)
+
+## NHE-FL55 · Sinterufer-Treppenmantel
+
+- **Gruppe:** Untergetauchte mineralische Mantelkolonie
+- **Lebensraum:** Süßwasser, Boden
+- **Gefährdungsstufe:** nicht gefährdet
+- **Häufigkeit im Spiel:** Markante Flecken in stetig gefluteten mineralischen Nebenbecken.
+- **Größe und Nische:** 35–85 cm hoch auf festem Untergrund im vollständig gefluteten Becken.
+- **Körperbau und Wuchs:** Drei gegenläufig geneigte, zusammenhängende Lamellenschürzen bilden eine seitlich sichtbare Stufenspirale um einen stumpfen, violetten Zylinder. Die Unterseite besitzt leicht versetzte ockerfarbene Rillen.
+- **Ökologische Rolle und Grenze:** Die einzelnen Lamellen dämpfen langsame Strömung und halten feine Schwebstoffe fest. Stark sandführende Zuflüsse setzen die Rillen zu.
+- [Einzelbild: Sinterufer-Treppenmantel](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL55_sinterufer_treppenmantel.webp)
+
+## NHE-FL56 · Staubgrat-Seidenspalte
+
+- **Gruppe:** Faserige Tau-Kolonieschicht
+- **Lebensraum:** Gebirge, Boden
+- **Gefährdungsstufe:** gefährdet
+- **Häufigkeit im Spiel:** Selten an schattigen Hochlandgraten mit zuverlässig wiederkehrender Feuchte.
+- **Größe und Nische:** Band 0,4–1 m lang über einem kühlen Gesteinsbruch.
+- **Körperbau und Wuchs:** Dünne matte Manganfasern ziehen quer über den Spalt und bilden ein weiß-silbriges Taunetz. Flach anliegende rostviolette Lamellen wachsen aus beiden tragenden Kanten.
+- **Ökologische Rolle und Grenze:** Hält Tau bis in den Morgen. Zerbricht bei starken Staubsprüngen; auf besonnten Graten trocknet sie zu schnell.
+- [Einzelbild: Staubgrat-Seidenspalte](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL56_staubgrat_seidenspalte.webp)
+
+## NHE-FL57 · Kammerfalz-Orangefaltung
+
+- **Gruppe:** Chemoaktiver mineralischer Kammerbesiedler
+- **Lebensraum:** Höhle
+- **Gefährdungsstufe:** unzureichende Datenlage
+- **Häufigkeit im Spiel:** An warmen Felsfugen sichtbar; Tiefenausdehnung unbekannt.
+- **Größe und Nische:** 18–46 cm hoch an einer warmen, dunkel gelegenen Taufläche.
+- **Körperbau und Wuchs:** Ein aus der Wand wachsender harter Rand öffnet sich in dünnen unregelmäßigen Schichten wie ein zerknittertes Blatt. Bernsteinorange Außenhaut und blauviolette körnige Faltenrinnen bleiben scharf getrennt.
+- **Ökologische Rolle und Grenze:** Sammelt Filmwasser zwischen den Falten. Trockene Kluftluft schließt die kleinen Spalten bis zur nächsten Benetzung.
+- [Einzelbild: Kammerfalz-Orangefaltung](../../../../assets/bilder/Flora%20%26%20Fauna/Planeten/nhemara/Flora/NHE-FL57_kammerfalz_orangefaltung.webp)
