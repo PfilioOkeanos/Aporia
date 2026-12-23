@@ -63,8 +63,8 @@ jobs:
       # Ohne Secret bleiben die Bilder auf der Hauptseite (dort gilt die 1-GB-Grenze).
       - name: Webfassung bauen
         env:
-          FLORA_AUFTEILEN: ${{ secrets.FLORA_TOKEN != '' && 'ja' || 'nein' }}
-          HIMMEL_AUFTEILEN: ${{ secrets.HIMMEL_TOKEN != '' && 'ja' || 'nein' }}
+          FLORA_AUFTEILEN: ${{ secrets.APORIA_FLORA_FAUNA_TOKEN != '' && 'ja' || 'nein' }}
+          HIMMEL_AUFTEILEN: ${{ secrets.APORIA_PLANETEN_TOKEN != '' && 'ja' || 'nein' }}
         run: node scripts/web/webseite-bauen.mjs
 
       # Medienseiten der Spezies samt Bildern/Audio/Video (_medien) → Repo Aporia-Medien (eigene Pages-Seite, eigenes 1-GB-Kontingent)
@@ -85,16 +85,16 @@ jobs:
 
       # Zusatzseiten → eigene Repos (je eigene Pages-Seite, eigenes 1-GB-Kontingent). Repo-Namen setzt der Build (SOUNDS_REPO …).
       #   _sounds  → Aporia_Sounds          (Secret SOUNDS_TOKEN)  alle Audiodateien
-      #   _flora   → Aporia_flora__fauna    (Secret FLORA_TOKEN)   Bilder unter assets/bilder/Flora & Fauna/
-      #   _himmel  → Aporia_planeten        (Secret HIMMEL_TOKEN)  Bilder unter assets/bilder/Himmelskörper/
+      #   _flora   → Aporia_flora__fauna    (Secret APORIA_FLORA_FAUNA_TOKEN)   Bilder unter assets/bilder/Flora & Fauna/
+      #   _himmel  → Aporia_planeten        (Secret APORIA_PLANETEN_TOKEN)  Bilder unter assets/bilder/Himmelskörper/
       # Je ein Fine-grained Token mit „Contents: Read and write“ nur für das jeweilige Repo.
       # Einmalig in jedem Zielrepo Pages auf main /(root) als Veröffentlichungsquelle einstellen.
       # Jeder Lauf ersetzt den Inhalt der Repos vollständig (ein einzelner Commit, keine Altlasten).
       - name: Zusatzseiten in ihre Repos
         env:
           SOUNDS_TOKEN: ${{ secrets.SOUNDS_TOKEN }}
-          FLORA_TOKEN: ${{ secrets.FLORA_TOKEN }}
-          HIMMEL_TOKEN: ${{ secrets.HIMMEL_TOKEN }}
+          FLORA_TOKEN: ${{ secrets.APORIA_FLORA_FAUNA_TOKEN }}
+          HIMMEL_TOKEN: ${{ secrets.APORIA_PLANETEN_TOKEN }}
         run: |
           schieben() {   # Ordner, Repo, Token
             if [ ! -d "$1" ]; then echo "$1 fehlt – übersprungen"; return 0; fi
