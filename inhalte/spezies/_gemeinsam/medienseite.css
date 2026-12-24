@@ -45,8 +45,9 @@
 .ms.ms .kopf a { color: inherit; text-underline-offset: .35em; text-decoration-thickness: 1px; padding: .3rem 0; }
 .ms.ms .kopf a:hover { color: var(--akzent); }
 
-.ms.ms .buehne { --d: clamp(20rem, min(50cqi, 74vh), 50rem); position: relative; height: var(--d); margin-top: 1rem; }
-.ms.ms .platte { position: absolute; left: 0; top: 0; width: var(--d); height: var(--d); }
+/* --d Durchmesser der Platte, --x ihr linker Rand, --z Höhe einer Notizzeile, --grundlinie Lage der Linie in der Zeile */
+.ms.ms .buehne { --d: clamp(20rem, min(50cqi, 74vh), 50rem); --x: 0px; --z: 2rem; --grundlinie: 1.6rem; position: relative; height: var(--d); margin-top: 1rem; }
+.ms.ms .platte { position: absolute; left: var(--x); top: 0; width: var(--d); height: var(--d); }
 .ms.ms .platte > * { position: absolute; inset: 0; }
 .ms.ms .scheibe { border-radius: 50%; background: repeating-radial-gradient(circle, #ffffff09 0 1px, transparent 1px 3px), radial-gradient(circle, #1c1e20 0 26%, var(--vinyl) 27% 97%, #26292b 98.5%, #0008 100%); box-shadow: 0 1.6rem 3.5rem -.8rem #0009; cursor: pointer; }
 .ms.ms .dreher { will-change: transform; pointer-events: none; }
@@ -77,28 +78,26 @@
 .ms.ms .liedkopf { position: absolute; left: calc(var(--d) * 1.18); right: 0; top: 0; z-index: 1; pointer-events: none; }
 .ms.ms .liedkopf h2 { font-size: clamp(2.2rem, 4.4cqi, 4.6rem); line-height: 1.02; }
 .ms.ms .liedkopf p { max-width: 46ch; margin-top: .6rem; line-height: 1.35; }
-/* Altes Notizblatt. Eine Notizzeile ist 2rem hoch, alles im Liedtext steht in diesem Raster. */
+/* Altes Notizblatt. Eine Notizzeile ist --z hoch, alles im Liedtext steht in diesem Raster. */
 .ms.ms .papier { position: absolute; pointer-events: none; }
-.ms.ms .buehne .papier { left: calc(var(--d) * .5); right: calc(var(--rand) * -.4); top: calc(var(--oben, 31%) - 1rem); bottom: -.7rem; }
+.ms.ms .buehne .papier { left: calc(var(--x) + var(--d) * .5); right: calc(var(--rand) * -.4); top: calc(var(--oben, 31%) - 1rem); bottom: -.7rem; }
 .ms.ms .papier > svg { position: absolute; }
 .ms.ms .blatt { position: absolute; inset: 0; background: linear-gradient(transparent 53.4%, #6b451c40 53.7%, #fff6 54%, transparent 54.8%), linear-gradient(100deg, #fff3 10%, transparent 45%, #6b451c1f) var(--papier); filter: url(#ms-altpapier) drop-shadow(0 .7rem .9rem #0006); }
 .ms.ms .blatt.unten { --papier: #dcc48f; transform: rotate(1.3deg); transform-origin: 20% 60%; }
 /* Ohne Aufnahme ist die Platte durchsichtig: dort ist das Blatt rund ausgeschnitten. Der leere Rahmen lässt Platz für Schatten und Rand. */
-@container ms (min-width: 860.02px) {
-  .ms.ms .nurtext .papier { --kreis: radial-gradient(circle at 3rem calc(var(--d) * .5 - var(--oben, 31%) + 4rem), transparent calc(var(--d) * .5), #000 calc(var(--d) * .5 + 1px)) border-box; border: 3rem solid transparent; margin: -3rem; -webkit-mask: var(--kreis); mask: var(--kreis); }
-}
-.ms.ms .linien { position: absolute; inset: 14px 16px; background: linear-gradient(transparent calc(2rem - 1px), #3f5a6b59 0) 0 calc(1.6rem - 14px - var(--roll, 0px)) / 100% 2rem; }
+.ms.ms .nurtext .papier { --kreis: radial-gradient(circle at 3rem calc(var(--d) * .5 - var(--oben, 31%) + 4rem), transparent calc(var(--d) * .5), #000 calc(var(--d) * .5 + 1px)) border-box; border: 3rem solid transparent; margin: -3rem; -webkit-mask: var(--kreis); mask: var(--kreis); }
+.ms.ms .linien { position: absolute; inset: 14px 16px; background: linear-gradient(transparent calc(var(--z, 2rem) - 1px), #3f5a6b59 0) 0 calc(var(--grundlinie, 1.6rem) - 14px - var(--roll, 0px)) / 100% var(--z, 2rem); will-change: transform; }
 
-.ms.ms .text { position: absolute; left: calc(var(--d) * .5); right: 0; top: var(--oben, 31%); bottom: 0; overflow-y: auto; overscroll-behavior: contain; padding: 1rem 0 calc(var(--d) * .4); color: var(--tinte); scrollbar-width: thin; scrollbar-color: #20140a80 transparent; pointer-events: none; -webkit-mask: linear-gradient(transparent, #000 7%, #000 84%, transparent); mask: linear-gradient(transparent, #000 7%, #000 84%, transparent); }
+.ms.ms .text { position: absolute; line-height: var(--z); left: calc(var(--x) + var(--d) * .5); right: 0; top: var(--oben, 31%); bottom: 0; overflow-y: auto; overscroll-behavior: contain; padding: 1rem 0 calc(var(--d) * .4); color: var(--tinte); scrollbar-width: thin; scrollbar-color: #20140a80 transparent; pointer-events: none; -webkit-mask: linear-gradient(transparent, #000 7%, #000 84%, transparent); mask: linear-gradient(transparent, #000 7%, #000 84%, transparent); }
 .ms.ms .text > * { width: fit-content; max-width: calc(100% - var(--d) * .67); pointer-events: auto; will-change: transform; }
-.ms.ms .text h3 { padding-top: 2rem; font-size: 1.25rem; line-height: 2rem; color: color-mix(in srgb, var(--feld) 80%, var(--tinte)); }
+.ms.ms .text h3 { padding-top: var(--z); font-size: 1.25rem; line-height: var(--z); color: color-mix(in srgb, var(--feld) 80%, var(--tinte)); }
 .ms.ms .text h3 span { font-family: var(--fliess); font-size: 1rem; color: var(--tinte); margin-left: .7rem; }
-.ms.ms .text .zeile { display: block; margin-left: -.4rem; padding: 0 .4rem; font-size: 1.35rem; line-height: 2rem; text-align: left; }
+.ms.ms .text .zeile { display: block; margin-left: -.4rem; padding: 0 .4rem; font-size: 1.35rem; line-height: var(--z); text-align: left; }
 .ms.ms .text button.zeile:hover { background: #20140a1a; }
 /* Die gesungene Zeile ist wie mit dem Textmarker angestrichen. */
-.ms.ms .text .zeile.aktiv { font-weight: 700; background: linear-gradient(transparent .25rem, var(--etikett) .25rem 1.75rem, transparent 1.75rem) 0 0 / 100% 2rem; border-radius: .5rem .2rem .6rem .3rem; }
-.ms.ms .text .luft { height: 2rem; }
-.ms.ms .text .ohne { font-size: 1.35rem; line-height: 2rem; padding-top: 2rem; }
+.ms.ms .text .zeile.aktiv { font-weight: 700; background: linear-gradient(transparent .25rem, var(--etikett) .25rem calc(var(--z) - .25rem), transparent calc(var(--z) - .25rem)) 0 0 / 100% var(--z); border-radius: .5rem .2rem .6rem .3rem; }
+.ms.ms .text .luft { height: var(--z); }
+.ms.ms .text .ohne { font-size: 1.35rem; line-height: var(--z); padding-top: var(--z); }
 .ms.ms .text :focus-visible { outline-color: var(--tinte); outline-offset: -2px; }
 
 .ms.ms .pult { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.6rem; margin-top: 1.3rem; min-height: 4.4rem; }
@@ -260,15 +259,21 @@
 
 /* ---------- Tablet und Handy ---------- */
 @container ms (max-width: 860px) {
-  .ms.ms .buehne { --d: min(82cqi, 30rem); height: auto; display: grid; justify-items: start; gap: 1.2rem; }
-  .ms.ms .platte { position: relative; }
-  .ms.ms .liedkopf, .ms.ms .text, .ms.ms .buehne .papier { position: relative; inset: auto; }
-  .ms.ms .liedkopf { grid-area: 1 / 1; }
-  .ms.ms .platte { grid-area: 2 / 1; }
-  .ms.ms .text, .ms.ms .buehne .papier { grid-area: 3 / 1; }
-  .ms.ms .buehne .papier { justify-self: stretch; margin: -1rem calc(var(--rand) * -.5) -1rem; }
-  .ms.ms .text { width: 100%; max-height: 22rem; padding: 1rem .9rem 3rem; pointer-events: auto; }
-  .ms.ms .text > * { max-width: 100%; transform: none !important; }
+  /* Wie am PC: Der Liedtext läuft im Bogen neben der Platte. Hier ragt sie links aus dem Bild und lässt dem Text den Platz.
+     Titel in der ersten Reihe, darunter teilen sich Platte, Blatt und Text dieselbe Fläche. Tonarm und Etikett: MASSE in medienseite.js */
+  .ms.ms .buehne { --d: clamp(15rem, min(92cqi, 100svh - 7.5rem), 26rem); --z: 1.65rem; --grundlinie: .03rem; display: grid; grid-template: auto var(--d) / minmax(0, 1fr); gap: 1.1rem; height: auto; }
+  .ms.ms .liedkopf { position: relative; inset: auto; grid-area: 1 / 1; }
+  .ms.ms .liedkopf h2 { font-size: clamp(1.7rem, 8.6cqi, 2.4rem); line-height: 1.08; hyphens: auto; overflow-wrap: anywhere; }
+  .ms.ms .liedkopf p { margin-top: .35rem; }
+  .ms.ms .platte, .ms.ms .text, .ms.ms .buehne .papier { grid-area: 2 / 1; }
+  .ms.ms .platte { z-index: 1; pointer-events: none; }
+  .ms.ms .scheibe { pointer-events: auto; touch-action: pan-y; }
+  .ms.ms .text { overflow-x: hidden; overscroll-behavior: auto; pointer-events: auto; padding-bottom: calc(var(--d) * .45); scrollbar-width: none; }
+  .ms.ms .text > * { max-width: calc(100% - var(--d) * .545 - .2rem); will-change: auto; }
+  .ms.ms .text :is(.zeile, .ohne) { font-size: 1.125rem; overflow-wrap: break-word; }
+  .ms.ms .text h3 { font-size: 1.15rem; }
+  .ms.ms .pult { position: relative; z-index: 1; justify-content: space-between; margin-top: 1.6rem; gap: .2rem 1rem; }
+  .ms.ms .pult .hinweis { flex-basis: 12rem; }
   .ms.ms .pult .stelle { order: -1; flex-basis: 100%; }
   .ms.ms .auswahl { grid-template-columns: minmax(0, 1fr); }
   .ms.ms .suche { width: 100%; }
@@ -282,6 +287,13 @@
   .ms.ms .tabelle :is(th, td) { padding-inline: .6rem; }
   .ms.ms .schiene { margin-top: 0; }
   .ms.ms .karte { border-width: .25rem; }
+}
+@container ms (max-width: 560px) {
+  .ms.ms .buehne { --x: calc(var(--rand) * -1 - var(--d) * .65); }
+}
+/* Am Handy regeln die Gerätetasten die Lautstärke (iPhones lassen es auf Webseiten gar nicht anders zu). */
+@media (hover: none) and (pointer: coarse) {
+  .ms.ms .pult label { display: none; }
 }
 @media (max-width: 860px) {
   .ms.ms .kino .reihe { justify-content: center; }

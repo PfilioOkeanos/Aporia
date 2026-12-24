@@ -46,7 +46,13 @@ const stil = getComputedStyle(wurzel), farben = Object.fromEntries(["feld", "nac
 
 /* ==================== Musik ==================== */
 const audio = $("audio"), text = $("text"), platte = $("platte"), buehne = $("buehne"), pult = $("pult");
-const INNEN = 60, AUSSEN = 190, ETIKETT = 50, ARM = { x: 432, y: 52, laenge: 262, ruhe: 232 };
+// Schmal ragt die Platte links aus dem Bild: Dort liegen alle Rillen und ein Streifen vom Etikett im sichtbaren Rand, und der Tonarm steht über dem Text statt davor.
+const schmal = () => breit() <= 860;
+const AUSSEN = 190, MASSE = {
+  breit: { INNEN: 60, ETIKETT: 50, bahn: 36, ARM: { x: 432, y: 52, laenge: 262, ruhe: 232 } },
+  schmal: { INNEN: 94, ETIKETT: 84, bahn: 69, ARM: { x: 364, y: 34, laenge: 160, ruhe: 199 } },
+};
+let { INNEN, ETIKETT, bahn: SCHRIFTBAHN, ARM } = MASSE.breit, warSchmal;
 let lied, rillen = [], zeilen = [], teileLage = [], aktiv = -1, folgenAb = 0, drehung, arm = { w: 0 }, armG, start, stelle, zeit, zieht = false;
 
 const punkt = (r, w) => `${(200 + r * Math.sin(w)).toFixed(2)} ${(200 - r * Math.cos(w)).toFixed(2)}`;
@@ -67,6 +73,8 @@ function armWinkel(r) {
 const armAuf = (r, dauer) => gsap.to(arm, { w: armWinkel(r), duration: zeitlang(dauer), ease: "power2.inOut", overwrite: true, onUpdate: () => armG.setAttribute("transform", `rotate(${arm.w} ${ARM.x} ${ARM.y})`) });
 
 function platteZeichnen() {
+  warSchmal = schmal();
+  ({ INNEN, ETIKETT, bahn: SCHRIFTBAHN, ARM } = MASSE[warSchmal ? "schmal" : "breit"]);
   const alle = (lied.teile ?? []).flatMap((t) => t.strophen.flat());
   const laengste = Math.max(1, ...alle.map((z) => z.z.length));
   const bahnen = boegen(lied.src ? lied.pegel : alle.map((z) => z.z.length / laengste));
@@ -77,7 +85,7 @@ function platteZeichnen() {
   const dreher = el("div", "dreher"), scheibe = el("div", "scheibe"), armfeld = el("div", "arm");
   dreher.append(svg("svg", { viewBox: "0 0 400 400", "aria-hidden": "true" }, ...pfade,
     svg("circle", { cx: 200, cy: 200, r: ETIKETT, class: "etikett" }),
-    svg("path", { id: "ms-etikettbahn", d: "M200 236A36 36 0 1 1 200.1 236", fill: "none" }),
+    svg("path", { id: "ms-etikettbahn", d: `M200 ${200 + SCHRIFTBAHN}A${SCHRIFTBAHN} ${SCHRIFTBAHN} 0 1 1 200.1 ${200 + SCHRIFTBAHN}`, fill: "none" }),
     svg("text", { class: "etikett-schrift" }, schrift), svg("circle", { cx: 200, cy: 200, r: 5, class: "loch" })));
   const { x, y, laenge } = ARM;
   armG = svg("g", {}, svg("path", { d: `M${x} ${y - 34}V${y + laenge - 26}`, class: "rohr" }), svg("rect", { x: x - 10, y: y - 44, width: 20, height: 24, rx: 4, class: "gewicht" }), svg("path", { d: `M${x - 7} ${y + laenge - 32}h14v24l-4 8h-6l-4-8z`, class: "kopfstueck" }));
@@ -98,7 +106,7 @@ function platteZeichnen() {
   scheibe.addEventListener("pointerleave", () => lied.src && hell(-1));
   scheibe.addEventListener("click", (e) => {
     const t = treffer(e);
-    if (!lied.src) return;
+    if (!lied.src) return t === "mitte" || (folgenAb = 0, zeileAn(t, true));
     if (t === "mitte") return umschalten();
     springe(t / rillen.length * dauer());
   });
@@ -127,19 +135,24 @@ function textZeichnen() {
   text.scrollTop = 0;
   textMessen();
 }
-// Jede Zeile rückt so weit ein, dass sie dem Rand der Platte folgt.
+// Jede Zeile rückt so weit ein, dass sie dem Rand der Platte folgt. Gemessen wird hier, beim Scrollen wird nur noch gerechnet.
+let mass = {};
 function textMessen() {
-  buehne.style.setProperty("--oben", `${Math.max(buehne.clientHeight * .31, buehne.querySelector(".liedkopf").offsetHeight + 28)}px`);
-  teileLage = [...text.children].map((e) => ({ e, m: e.offsetTop + e.offsetHeight / 2 }));
+  const eng = schmal(), R = platte.offsetWidth / 2;
+  buehne.style.setProperty("--oben", `${eng ? R * .3 : Math.max(buehne.clientHeight * .31, buehne.querySelector(".liedkopf").offsetHeight + 28)}px`);
+  teileLage = [...text.children].map((e) => ({ e, o: e.offsetTop, h: e.offsetHeight }));
+  mass = { eng, R, oben: text.offsetTop - platte.offsetTop, zeile: parseFloat(getComputedStyle(text).lineHeight) };
   textBiegen();
 }
 function textBiegen() {
-  $("linien").style.setProperty("--roll", `${text.scrollTop % (parseFloat(getComputedStyle(document.documentElement).fontSize) * 2)}px`);   // Notizlinien laufen mit
-  if (breit() <= 860) return;
-  const R = platte.offsetWidth / 2, oben = text.offsetTop - text.scrollTop;
-  for (const { e, m } of teileLage) {
-    const y = m + oben - R;
-    if (Math.abs(y) < R * 1.6) e.style.transform = `translateX(${(Math.sqrt(Math.max(0, R * R - y * y)) + R * .27).toFixed(1)}px)`;
+  const { eng, R, zeile } = mass, rollt = text.scrollTop, oben = mass.oben - rollt - R;
+  $("linien").style.setProperty("--roll", `${rollt % zeile}px`);   // Notizlinien laufen mit
+  for (const { e, o, h } of teileLage) {
+    const m = o + h / 2 + oben;
+    if (Math.abs(m) >= R * 1.6) continue;
+    // Schmal brechen viele Zeilen um: Dort zählt die Stelle, die der Plattenmitte am nächsten ist, damit keine Reihe auf die Platte ragt.
+    const y = eng ? klemme(0, o + oben, o + h + oben) : m, rand = Math.sqrt(Math.max(0, R * R - y * y));
+    e.style.transform = `translateX(${(eng ? R * 1.09 - (R - rand) * .6 : rand + R * .27).toFixed(1)}px)`;
   }
 }
 text.addEventListener("scroll", textBiegen, { passive: true });
@@ -188,7 +201,7 @@ function pultZeichnen() {
   reihe.append(taste("weiter", "Nächstes Lied", "", schritt(1)));
   if (!lied.src) {
     stelle = null;
-    return pult.replaceChildren(reihe, el("p", "hinweis", "Von diesem Lied gibt es bisher nur den Text. Fahr über die Platte: Jede Rille ist eine Zeile."));
+    return pult.replaceChildren(reihe, el("p", "hinweis", `Von diesem Lied gibt es bisher nur den Text. ${matchMedia("(hover: none)").matches ? "Streich" : "Fahr"} über die Platte: Jede Rille ist eine Zeile.`));
   }
   stelle = el("input", "stelle"); Object.assign(stelle, { type: "range", min: 0, max: 1000, value: 0 }); stelle.setAttribute("aria-label", "Stelle im Lied");
   stelle.addEventListener("input", () => { zieht = true; stelle.style.setProperty("--stand", `${stelle.value / 10}%`); zeit.textContent = `${minuten(stelle.value / 1000 * dauer())} / ${minuten(dauer())}`; });
@@ -226,6 +239,12 @@ function pressung(l) {
   return b;
 }
 
+// Schmal führt der Weg direkt zu Titel, Platte und Text, im Querformat zur Platte. Manche Speziesseiten halten den Platz für die Kopfleiste schon selbst frei.
+function zurPlatte() {
+  const ziel = !schmal() ? $("musik") : innerHeight < 500 ? platte : buehne;
+  if (ziel !== $("musik")) ziel.style.scrollMarginTop = `${Math.max(0, 112 - (parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0))}px`;
+  ziel.scrollIntoView({ behavior: bewegungReduziert.matches ? "auto" : "smooth" });
+}
 function auswahlZeichnen() {
   genre = ""; suche.value = ""; ordnung = { nach: "", ab: false };
   const namen = [...new Set(spezies.lieder.map((l) => l.genre))].sort((a, b) => a.localeCompare(b, "de"));
@@ -247,7 +266,7 @@ function auswahlZeichnen() {
     l.zeilen = (l.teile ?? []).flatMap((t) => t.strophen.flat()).length;
     b.type = "button"; b.append(svg("svg", { viewBox: "0 0 24 24", class: "notiz", "aria-hidden": "true" }, svg("path", { d: "M5 2.5h10l4.5 4.5v14.5H5zM15 2.5V7h4.5M8.5 11.5h7.5M8.5 14.7h7.5M8.5 17.9h4.5" })));
     titel.append(b); tr.append(titel, el("td", "", l.genre), el("td", "", l.zeilen));
-    tr.addEventListener("click", () => { liedWaehlen(l); $("musik").scrollIntoView({ behavior: bewegungReduziert.matches ? "auto" : "smooth" }); });   // der Text steht oben neben der Platte
+    tr.addEventListener("click", () => { liedWaehlen(l); zurPlatte(); });   // der Text steht oben neben der Platte
     tr.addEventListener("pointerenter", () => gleiten(l));
     b.addEventListener("focus", () => gleiten(l));
     Object.assign(l, { knopf: b, tr, lage: { y: 0, o: 1 } });
@@ -911,6 +930,7 @@ if (anker.startsWith("klang-") && (!archiv || archiv.dataset.ohne?.split(" ").in
 
 let breite = breit();
 new ResizeObserver(() => {
+  if (schmal() !== warSchmal) { platteZeichnen(); if (!audio.paused && !bewegungReduziert.matches) drehung.play(); stand(); }   // Handy gedreht: Platte und Tonarm im anderen Maß
   textMessen();
   if (breit() === breite) return;
   breite = breit(); film?.messen(); stapel.messen(); vorne = null; kisteLegen(); gleiten(null); tabelleBiegen();
