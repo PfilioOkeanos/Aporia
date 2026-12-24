@@ -42,6 +42,9 @@ const dekodiere = (s) => { try { return decodeURIComponent(s); } catch { return 
 
 // Zeichenketten, die wie Pfade aussehen: in Anführungszeichen (HTML, CSS, JS, JSON) und url(...) ohne Anführungszeichen
 const ZEICHENKETTE = /(["'`])([^"'`\n<>]{0,4000}?)\1/g;   // auch leere (alt=""), sonst verrutschen die Paare
+// JSON kennt nur doppelte Anführungszeichen: Ein Apostroph in einem Dateinamen („Bloober's …“) darf die Paare nicht verschieben
+const JSON_KETTE = /(")((?:[^"\\\n]|\\.)*)\1/g;
+const ketten = (datei) => /\.json$/i.test(datei) ? JSON_KETTE : ZEICHENKETTE;
 const URL_OHNE = /url\(\s*([^"'()\s][^()\s]*)\s*\)/g;
 const URL_MIT = /url\(\s*(["'])([^"'\n]+?)\1\s*\)/g;   // zuerst prüfen: steckt oft in einem style="…"-Attribut
 
@@ -74,7 +77,7 @@ export function medienAufteilen({ ziel, medienZiel, basis, medienBasis, zusatz =
         const liste = [];
         const katalog = WURZELRELATIV.test(datei);   // Pfade im Katalog gelten ab der Projektwurzel
         for (const m of text.matchAll(URL_MIT)) { const v = aufloesen(m[2], datei); if (v) liste.push(v); }
-        for (const m of text.matchAll(ZEICHENKETTE)) { const v = aufloesen(m[2], datei, katalog); if (v) liste.push(v); }
+        for (const m of text.matchAll(ketten(datei))) { const v = aufloesen(m[2], datei, katalog); if (v) liste.push(v); }
         for (const m of text.matchAll(URL_OHNE)) { const v = aufloesen(m[1], datei); if (v) liste.push(v); }
         return liste;
     };
@@ -128,7 +131,7 @@ export function medienAufteilen({ ziel, medienZiel, basis, medienBasis, zusatz =
                 return null;
             };
             let neu = alt.replace(URL_MIT, (m, q, roh) => { const n = ersetze(roh, false); return n ? `url(${q}${n}${q})` : m; });
-            neu = neu.replace(ZEICHENKETTE, (m, q, roh) => { const n = ersetze(roh, katalog); return n ? q + n + q : m; });
+            neu = neu.replace(ketten(datei), (m, q, roh) => { const n = ersetze(roh, katalog); return n ? q + n + q : m; });
             neu = neu.replace(URL_OHNE, (m, roh) => { const n = ersetze(roh, false); return n ? `url(${n})` : m; });
             if (neu !== alt) { fs.writeFileSync(p, neu); geaendert++; }
         }

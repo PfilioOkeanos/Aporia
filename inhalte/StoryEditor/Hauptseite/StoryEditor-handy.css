@@ -1,0 +1,120 @@
+/* StoryEditor am Handy. Eingebunden mit derselben Bedingung wie HANDY_MEDIA (aporia-handy.js), der PC-Editor sieht davon nichts.
+   Farben kommen aus StoryEditor.css. Alles Eigene beginnt mit .sh- (StoryEditor-handy.js). */
+:root { --sh-leiste: 3.9rem; --sh-fuss: env(safe-area-inset-bottom, 0px); }
+[class*="sh-"][hidden], .sh-leiste [hidden] { display: none !important; }
+
+/* Blatt statt Arbeitsfläche */
+.story-header, .story-library, .story-inspector, .format-toolbar, .chapter-move-buttons, .editor-footer,
+.story-media-controls, .story-group-move-handle, .story-selection-marquee, .aporia-free-text-grip { display: none !important; }
+.story-editor-main { padding: 0; }
+.story-workspace { display: block; min-height: 0; margin: 0; border: 0; border-radius: 0; overflow: visible; background: none; box-shadow: none; }
+.story-editor-panel { min-height: 80vh; padding-bottom: calc(var(--sh-leiste) + var(--sh-fuss) + var(--sh-tastatur, 0px) + 2rem); background: none; }
+.document-toolbar { border: 0; }
+.document-title-fields { gap: 0; padding: 1rem 1.15rem 0; }
+.story-title-input, .chapter-title-input { padding: 0; }
+.story-title-input { min-height: 2.75rem; font-size: 1.05rem; color: var(--story-muted); }
+.chapter-title-row { display: block; }
+.chapter-title-input { min-height: 3rem; color: var(--story-text); font: 500 1.75rem/1.2 Georgia, serif; }
+.sh-stand { margin: 0; padding: 0 1.15rem; color: var(--story-muted); font-size: .9rem; }
+.sh-stand[data-state="error"] { color: var(--story-danger); }
+.story-editor { flex: none; min-height: 42vh !important; padding: 1rem 1.15rem 2rem; font-size: 1.15rem; line-height: 1.7; scroll-margin-top: 5rem; }
+.story-editor > :first-child { margin-top: 0; }
+.story-editor p { margin: 0 0 1em; }
+.story-editor:has(> p:only-child > br:only-child)::before { content: attr(data-placeholder); position: absolute; color: #7f93a3; pointer-events: none; }
+.editor-empty { min-height: 42vh; }
+/* Am PC frei verteilte Textfelder und Bilder stehen am Handy untereinander, ihre Lage am PC bleibt gespeichert. */
+.story-editor > [data-aporia-free="true"] { position: relative !important; left: auto !important; top: auto !important; width: auto !important; max-width: 100%; min-width: 0; margin: 0 0 1em !important; padding: 0; border: 0; background: none; }
+.story-editor figure { margin: 1.4rem auto !important; }
+.story-editor figure figcaption { font-size: .95rem; }
+.story-editor .sh-gewaehlt { outline: 3px solid var(--story-accent); outline-offset: 4px; border-radius: .45rem; }
+
+/* Zweige unter dem Text: eine Linie, von der die Wege abgehen */
+.sh-weiter { margin: 0 1.15rem; padding: .2rem 0 .2rem 1.1rem; border-left: 3px solid var(--story-accent-strong); }
+.sh-weiter p { margin: .4rem 0 .5rem; font: 1.15rem/1.4 Georgia, serif; }
+.sh-weg { position: relative; display: block; width: 100%; min-height: 3rem; margin-bottom: .5rem; padding: .55rem .9rem; border: 1px solid var(--story-line); border-radius: .5rem; color: var(--story-text); background: var(--story-panel); font-size: 1rem; text-align: left; }
+.sh-weg::before { content: ""; position: absolute; right: 100%; top: 50%; width: 1.1rem; height: 3px; margin-top: -1.5px; background: var(--story-accent-strong); }
+.sh-weg small { display: block; margin-top: .15rem; color: var(--story-accent); font-size: .9rem; }
+
+/* Leiste am Daumen */
+.sh-leiste { position: fixed; z-index: 900; left: 0; right: 0; bottom: var(--sh-tastatur, 0px); padding-bottom: var(--sh-fuss); border-top: 1px solid var(--story-line); background: var(--story-panel); color: var(--story-text); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.sh-leiste button { border: 0; color: inherit; background: none; font: 500 .8rem/1.2 "Inter", "Segoe UI", sans-serif; cursor: pointer; }
+.sh-leiste svg, .sh-bogen svg, .sh-weiter svg { flex: none; width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sh-reiter { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); max-width: 40rem; margin: auto; }
+.sh-reiter button { display: grid; justify-items: center; align-content: center; gap: .25rem; min-height: var(--sh-leiste); padding: .3rem .1rem; }
+.sh-schreiben { display: flex; max-width: 40rem; margin: auto; }
+.sh-schreiben button { flex: 1; display: grid; place-items: center; min-width: 0; min-height: 3.1rem; padding: 0; }
+.sh-schreiben button:is([aria-pressed="true"], [aria-expanded="true"], .an) { color: var(--story-accent); box-shadow: inset 0 -3px var(--story-accent); }
+.sh-schreiben .sh-fertig { background: var(--story-accent); color: #06222b; }
+.sh-wahlzeile { display: flex; gap: .4rem; padding: .5rem .6rem; border-bottom: 1px solid var(--story-line); overflow-x: auto; scrollbar-width: none; }
+.sh-wahlzeile button { flex: none; min-height: 2.75rem; padding: 0 .9rem; border-radius: .5rem; background: var(--story-panel-raised); font-size: .95rem; }
+.sh-wahlzeile button[aria-pressed="true"] { background: var(--story-accent); color: #06222b; }
+
+/* Bögen */
+.sh-bogen { position: fixed; inset: auto 0 var(--sh-tastatur, 0px); width: 100%; max-width: 40rem; max-height: calc(var(--sh-sicht, 100dvh) - 3.5rem); margin: 0 auto; padding: 0; border: 0; border-radius: 1.1rem 1.1rem 0 0; overflow: hidden auto; overscroll-behavior: contain; scroll-padding-top: 4.4rem; color: var(--story-text); background: var(--story-panel); font: 1rem/1.45 "Inter", "Segoe UI", sans-serif; animation: sh-auf .22s ease-out; }
+@keyframes sh-auf { from { transform: translateY(3rem); opacity: 0; } }
+.sh-bogen::backdrop { background: #02070ccc; }
+.sh-bogen > header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem .7rem .6rem 1.15rem; background: var(--story-panel); }
+.sh-bogen h2 { margin: 0; font: 500 1.35rem/1.25 Georgia, serif; outline: 0; overflow-wrap: anywhere; }
+.sh-bogen h3 { margin: 1.4rem 0 .4rem; font: 500 1.15rem/1.3 Georgia, serif; color: var(--story-warm); }
+.sh-inhalt { padding: 0 1.15rem calc(1.4rem + var(--sh-fuss)); }
+form.sh-inhalt { padding-top: 1.2rem; }
+.sh-inhalt > h3:first-child { margin-top: .2rem; }
+.sh-bogen button { font: inherit; cursor: pointer; }
+.sh-bogen button:disabled { opacity: .4; }
+.sh-rund { flex: none; display: grid; place-items: center; width: 2.9rem; height: 2.9rem; padding: 0; border: 0; border-radius: 50%; color: var(--story-muted); background: none; }
+.sh-hinweis { margin: .3rem 0 1rem; color: var(--story-muted); }
+.sh-zeile { position: relative; display: flex; align-items: center; gap: .9rem; width: 100%; min-height: 3.4rem; padding: .5rem 0; border: 0; border-bottom: 1px solid var(--story-line-soft); color: inherit; background: none; text-align: left; cursor: pointer; }
+.sh-zeile > svg { color: var(--story-accent); }
+.sh-zeile > span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.sh-zeile small { color: var(--story-muted); font-size: .92rem; }
+.sh-zeile input[type="file"] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; font-size: 1rem; }
+.sh-angebot { display: grid; grid-template-columns: auto 1fr; gap: 0 .9rem; padding: .8rem 0; }
+.sh-angebot > span { font-weight: 600; }
+.sh-angebot small { grid-column: 2; }
+.sh-knopf, .sh-text { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.9rem; padding: .4rem .9rem; border: 1px solid var(--story-line); border-radius: .5rem; color: var(--story-text); background: var(--story-panel-raised); }
+.sh-bogen .sh-knopf svg, .sh-bogen .sh-text svg, .sh-weiter .sh-text svg { width: 1.15rem; height: 1.15rem; }
+.sh-text { padding-inline: 0; border: 0; color: var(--story-accent); background: none; font: inherit; }
+.sh-haupt { border-color: transparent; color: #06222b; background: var(--story-accent); font-weight: 600 !important; }
+.sh-gefahr { color: var(--story-danger); }
+.sh-inhalt > .sh-knopf, .sh-inhalt > div > .sh-knopf { width: 100%; margin: .8rem 0; }
+.sh-paar { display: flex; flex-wrap: wrap; gap: .5rem; padding: .3rem 0 .6rem; }
+.sh-paar .sh-knopf { flex: 1 1 auto; }
+.sh-paar .sh-text { margin-right: 1rem; }
+.sh-feld { display: block; }
+.sh-feld > span { display: block; margin: .5rem 0 .3rem; color: var(--story-muted); font-size: .95rem; }
+.sh-bogen :is(.sh-feld, .sh-suche) :is(input, textarea, select) { width: 100%; min-height: 2.9rem; padding: .55rem .8rem; border: 1px solid var(--story-line); border-radius: .5rem; color: var(--story-text); background: var(--story-bg); font-size: 1.05rem; font-family: inherit; }
+.sh-bogen textarea { resize: none; field-sizing: content; }
+.sh-suche { margin-bottom: .6rem; }
+.sh-bogen ul, .sh-bogen ol { margin: 0; padding: 0; list-style: none; }
+.sh-reihe { display: flex; align-items: center; }
+.sh-eintrag { flex: 1; min-width: 0; min-height: 3.1rem; padding: .45rem .8rem; border: 0; border-radius: .5rem; color: inherit; background: none; text-align: left; overflow-wrap: anywhere; }
+.sh-eintrag small { display: block; color: var(--story-muted); font-size: .9rem; }
+.sh-eintrag[aria-current] { background: #173044; }
+.sh-liste > li > .sh-reihe .sh-eintrag > span { font: 1.12rem/1.3 Georgia, serif; }
+.sh-kapitel { margin-left: .8rem !important; padding-left: .5rem !important; border-left: 1px solid var(--story-line); }
+.sh-kapitel + .sh-text { margin-left: 2.1rem; }
+.sh-frage { margin-bottom: 1rem; }
+.sh-antwort { position: relative; margin: .8rem 0 0 .2rem; padding: 0 0 .2rem 1.1rem; border-left: 3px solid var(--story-accent-strong); }
+.sh-karte > li { padding-bottom: .3rem; }
+.sh-karte ul { margin: 0 0 .4rem .9rem; border-left: 3px solid var(--story-accent-strong); }
+.sh-karte ul li { padding: .3rem 0 .3rem .9rem; }
+.sh-karte small { display: block; color: var(--story-accent); font-size: .92rem; }
+.sh-korb p { margin: .8rem 0 0; overflow-wrap: anywhere; }
+.sh-korb small { display: block; color: var(--story-muted); font-size: .9rem; }
+.sh-gitter { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; margin-top: .8rem; }
+.sh-gitter button { aspect-ratio: 1; padding: 0; border: 0; border-radius: .4rem; overflow: hidden; background: var(--story-panel-raised); }
+.sh-gitter img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.sh-lesen { height: calc(var(--sh-sicht, 100dvh) - 1rem); max-height: none; overflow: hidden; }
+.sh-lesen .sh-inhalt { height: calc(100% - 4.2rem); padding: 0; }
+.sh-lesen iframe { display: block; width: 100%; height: 100%; border: 0; background: #0c151e; }
+.sh-meldung { pointer-events: none; position: fixed; z-index: 950; left: 1rem; right: 1rem; bottom: calc(var(--sh-tastatur, 0px) + var(--sh-leiste) + var(--sh-fuss) + .8rem); width: fit-content; max-width: 30rem; margin: auto; padding: .7rem 1rem; border-radius: .6rem; color: #06222b; background: var(--story-accent); font: 500 1rem/1.35 "Inter", "Segoe UI", sans-serif; opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s; }
+.sh-meldung.da { opacity: 1; visibility: visible; }
+:is(.sh-leiste, .sh-bogen, .sh-weiter) :focus-visible:not(h2) { outline: 3px solid var(--story-accent); outline-offset: -3px; }
+
+/* Vorhandener Dialog „Versionen“ */
+.story-dialog { width: calc(100vw - 1rem); }
+.story-dialog .icon-button { width: 2.75rem; height: 2.75rem; }
+.version-entry { grid-template-columns: 1fr; font-size: 1rem; }
+.version-entry small { font-size: .9rem; }
+.version-actions button { flex: 1; min-height: 2.75rem; font-size: 1rem; }
+@media (prefers-reduced-motion: reduce) { .sh-bogen { animation: none; } .sh-meldung { transition: none; } }

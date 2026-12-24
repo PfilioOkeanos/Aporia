@@ -1,5 +1,7 @@
 import "../../../Menüs/TopBar/Top_bar.js";
 import { getAporiaAssetCatalog } from "../../../Menüs/adapter/aporia-media.js";
+import { HANDY_MEDIA } from "../../../Menüs/adapter/aporia-handy.js";
+import { BILD_KENNUNG, bilderEinsetzen, bilderSammeln, bilderEinlesen } from "./StoryEditor-bilder.js";
 
 const STORAGE_KEY = "aporia.story-editor.v1";
 const SAVE_DELAY = 850;
@@ -102,6 +104,8 @@ function scheduleSave() {
 }
 
 function saveNow() {
+    window.clearTimeout(saveTimer);
+    saveTimer = 0;
     const story = getStory();
     const chapter = getChapter(story);
     const timestamp = new Date().toISOString();
@@ -115,7 +119,12 @@ function saveNow() {
         }
     }
     try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch {   // Speicher voll: ältere Versionen freigeben, der aktuelle Text geht vor
+            state.stories.forEach(item => item.chapters.forEach(entry => { entry.versions = entry.versions.slice(-3); }));
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        }
         setSaveStatus("Lokal gespeichert");
     } catch (error) {
         console.error("Lokales Speichern fehlgeschlagen.", error);
@@ -157,7 +166,8 @@ function sanitizeHtml(markup) {
                 else element.removeAttribute("class");
                 continue;
             }
-            const isMediaData = ["data-aporia-media-key","data-aporia-media-frame","data-aporia-x","data-aporia-y","data-aporia-free","data-aporia-layout-x","data-aporia-layout-y","data-aporia-layout-w"].includes(name);
+            const isMediaData = ["data-aporia-media-key","data-aporia-media-frame","data-aporia-x","data-aporia-y","data-aporia-free","data-aporia-layout-x","data-aporia-layout-y","data-aporia-layout-w"].includes(name)
+                || (name === "data-aporia-bild" && element.tagName === "IMG" && BILD_KENNUNG.test(attribute.value));
             const isKnownClass = name === "class" && ["aporia-media-frame","aporia-media-note","aporia-free-text"].includes(attribute.value);
             const isNoteEditable = name === "contenteditable" && ((element.tagName === "SPAN" && element.classList.contains("aporia-media-note")) || (element.tagName === "DIV" && element.classList.contains("aporia-free-text"))) && attribute.value === "true";
             const isAllowed = ["href","src","alt","title","controls","width","height"].includes(name) || isMediaData || isKnownClass || isNoteEditable;
@@ -271,12 +281,14 @@ function renderCurrentChapter() {
     elements.editorEmpty.hidden = hasChapter;
     editor.contentEditable = String(hasChapter);
     editor.innerHTML = chapter ? sanitizeHtml(chapter.content) : "";
+    bilderEinsetzen(editor);
     editor.querySelectorAll("img, video").forEach(media => { media.draggable = false; });
     positionMediaAnnotations(editor);
     positionFreeElements(editor);
     setSelectedObjects([]);
     hideMediaControls();
     updateWordCount();
+    editor.dispatchEvent(new CustomEvent("story:gezeichnet"));
 }
 
 function renderAll() {
@@ -334,6 +346,37 @@ function sendEditorContentToTrash(type, title, data, storyId = state.activeStory
     renderTrash();
     saveEditorContent();
 }
+
+function restoreTrashItem(item) {
+    if (item.type === "story") {
+        state.stories.push(item.data);
+        state.activeStoryId = item.data.id;
+        state.activeChapterId = item.data.chapters[0]?.id ?? null;
+    } else if (item.type === "chapter") {
+        let parent = state.stories.find(story => story.id === item.storyId);
+        if (!parent) {
+            parent = createStory("Wiederhergestellte Geschichte");
+            parent.chapters = [];
+            state.stories.push(parent);
+        }
+        parent.chapters.push(item.data);
+        state.activeStoryId = parent.id;
+        state.activeChapterId = item.data.id;
+    } else {
+        let parent = state.stories.find(story => story.id === item.storyId);
+        if (!parent) { parent = createStory("Wiederhergestellte Geschichte"); state.stories.push(parent); }
+        let chapter = parent.chapters.find(ch => ch.id === item.chapterId);
+        if (!chapter) { chapter = createChapter("Wiederhergestellter Inhalt"); parent.chapters.push(chapter); }
+        if (item.type === "media") chapter.content += item.data.html || "";
+        else chapter.content += item.data.freeElement ? (item.data.html || "") : "<p>" + (item.data.html || escapeHtml(item.data.text || "")) + "</p>";
+        state.activeStoryId = parent.id;
+        state.activeChapterId = chapter.id;
+    }
+    state.trash = state.trash.filter(candidate => candidate.id !== item.id);
+    renderAll();
+    scheduleSave();
+}
+
 function renderTrash() {
     elements.trashList.replaceChildren();
     elements.trashCount.textContent = String(state.trash.length);
@@ -356,35 +399,7 @@ function renderTrash() {
         const restore = document.createElement("button");
         restore.type = "button";
         restore.textContent = "Wiederherstellen";
-        restore.addEventListener("click", () => {
-            if (item.type === "story") {
-                state.stories.push(item.data);
-                state.activeStoryId = item.data.id;
-                state.activeChapterId = item.data.chapters[0]?.id ?? null;
-            } else if (item.type === "chapter") {
-                let parent = state.stories.find(story => story.id === item.storyId);
-                if (!parent) {
-                    parent = createStory("Wiederhergestellte Geschichte");
-                    parent.chapters = [];
-                    state.stories.push(parent);
-                }
-                parent.chapters.push(item.data);
-                state.activeStoryId = parent.id;
-                state.activeChapterId = item.data.id;
-            } else {
-                let parent = state.stories.find(story => story.id === item.storyId);
-                if (!parent) { parent = createStory("Wiederhergestellte Geschichte"); state.stories.push(parent); }
-                let chapter = parent.chapters.find(ch => ch.id === item.chapterId);
-                if (!chapter) { chapter = createChapter("Wiederhergestellter Inhalt"); parent.chapters.push(chapter); }
-                if (item.type === "media") chapter.content += item.data.html || "";
-                else chapter.content += item.data.freeElement ? (item.data.html || "") : "<p>" + (item.data.html || escapeHtml(item.data.text || "")) + "</p>";
-                state.activeStoryId = parent.id;
-                state.activeChapterId = chapter.id;
-            }
-            state.trash = state.trash.filter(candidate => candidate.id !== item.id);
-            renderAll();
-            scheduleSave();
-        });
+        restore.addEventListener("click", () => restoreTrashItem(item));
         const remove = document.createElement("button");
         remove.type = "button";
         remove.textContent = "Endgültig löschen";
@@ -457,6 +472,7 @@ function openVersions() {
             preview.textContent = "Vorschau";
             preview.addEventListener("click", () => {
                 editor.innerHTML = sanitizeHtml(version.content);
+                bilderEinsetzen(editor);
                 updateWordCount();
             });
             const restore = document.createElement("button");
@@ -492,9 +508,11 @@ function nodeToMarkdown(node) {
         case "STRONG": case "B": return "**" + children + "**";
         case "EM": case "I": return "*" + children + "*";
         case "BLOCKQUOTE": return children.trim().split("\n").map(line => "> " + line).join("\n") + "\n\n";
-        case "LI": return "- " + children.trim() + "\n";
+        case "LI": return (node.parentElement?.tagName === "OL" ? [...node.parentElement.children].indexOf(node) + 1 + ". " : "- ") + children.trim() + "\n";
+        case "UL": case "OL": return children + "\n";
+        case "FIGCAPTION": return children.trim() ? "*" + children.trim() + "*\n\n" : "";
         case "BR": return "\n";
-        case "IMG": return "![" + (node.alt || "") + "](" + node.src + ")\n\n";
+        case "IMG": if (node.dataset.aporiaBild) return "[Bild: " + (node.alt || "eigenes Bild") + "]\n\n"; return "![" + (node.alt || "") + "](" + node.src + ")\n\n";
         case "VIDEO": return "[Video](" + node.src + ")\n\n";
         default: return children;
     }
@@ -505,12 +523,25 @@ function downloadFile(name, data, type) {
     const link = document.createElement("a");
     link.href = url;
     link.download = name;
+    document.body.append(link);
     link.click();
-    URL.revokeObjectURL(url);
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60_000);   // Handys holen die Datei erst nach der Rückfrage ab
 }
 
-function exportJson() {
-    downloadFile("aporia-geschichten.json", JSON.stringify({ version: 1, stories: state.stories, trash: state.trash }, null, 2), "application/json");
+async function exportJson() {
+    const bilder = await bilderSammeln(JSON.stringify([state.stories, state.trash]));
+    downloadFile("aporia-geschichten.json", JSON.stringify({ version: 1, stories: state.stories, trash: state.trash, bilder }, null, 2), "application/json");
+}
+
+function fileName(story) {
+    return (story.title || "geschichte").replace(/[^\p{L}\p{N}-]+/gu, "_");
+}
+
+function decisionsToMarkdown(story, chapter) {
+    return story.decisions.filter(decision => decision.chapterId === chapter.id).map(decision =>
+        "\n\n**Entscheidung:** " + (decision.prompt || "") + "\n\n" + decision.choices.map(choice =>
+            "- " + (choice.text || "Weiter") + " → " + (story.chapters.find(target => target.id === choice.nextChapterId)?.title || "Ende")).join("\n")).join("");
 }
 
 function exportMarkdown() {
@@ -519,10 +550,10 @@ function exportMarkdown() {
     const chapters = story.chapters.map((chapter, index) => {
         const markup = new DOMParser().parseFromString(chapter.content || "", "text/html").body;
         return "## " + (chapter.title || "Kapitel " + (index + 1)) + "\n\n" +
-            [...markup.childNodes].map(nodeToMarkdown).join("").trim();
+            [...markup.childNodes].map(nodeToMarkdown).join("").trim() + decisionsToMarkdown(story, chapter);
     }).join("\n\n");
     const markdown = "# " + (story.title || "Unbenannte Geschichte") + "\n\n" + chapters;
-    downloadFile((story.title || "geschichte").replace(/[^\p{L}\p{N}-]+/gu, "_") + ".md", markdown, "text/markdown;charset=utf-8");
+    downloadFile(fileName(story) + ".md", markdown, "text/markdown;charset=utf-8");
 }
 
 function markdownToHtml(markdown) {
@@ -579,6 +610,7 @@ async function importFile(file) {
     if (/\.json$/i.test(file.name)) {
         const parsed = JSON.parse(text);
         importedStories = Array.isArray(parsed.stories) ? parsed.stories : [parsed];
+        await bilderEinlesen(parsed.bilder);
     } else {
         importedStories = [importMarkdown(text)];
     }
@@ -587,15 +619,25 @@ async function importFile(file) {
         const story = {
             ...createStory(imported.title || "Importierte Geschichte"),
             ...imported,
-            id: createId(),
-            decisions: Array.isArray(imported.decisions) ? imported.decisions : []
+            id: createId()
         };
-        story.chapters = imported.chapters.map(chapter => ({
-            ...createChapter(chapter.title || "Kapitel"),
-            ...chapter,
+        const newIds = new Map();   // Kapitel bekommen neue Kennungen, die Zweige müssen ihnen folgen
+        story.chapters = imported.chapters.map(chapter => {
+            const id = createId();
+            if (chapter.id) newIds.set(chapter.id, id);
+            return {
+                ...createChapter(chapter.title || "Kapitel"),
+                ...chapter,
+                id,
+                content: sanitizeHtml(chapter.content || ""),
+                versions: Array.isArray(chapter.versions) ? chapter.versions : []
+            };
+        });
+        story.decisions = (Array.isArray(imported.decisions) ? imported.decisions : []).filter(decision => newIds.has(decision.chapterId)).map(decision => ({
             id: createId(),
-            content: sanitizeHtml(chapter.content || ""),
-            versions: Array.isArray(chapter.versions) ? chapter.versions : []
+            chapterId: newIds.get(decision.chapterId),
+            prompt: String(decision.prompt ?? ""),
+            choices: (Array.isArray(decision.choices) ? decision.choices : []).map(choice => ({ id: createId(), text: String(choice.text ?? ""), nextChapterId: newIds.get(choice.nextChapterId) ?? "" }))
         }));
         state.stories.push(story);
         state.activeStoryId = story.id;
@@ -1579,3 +1621,21 @@ elements.importFile.addEventListener("change", async () => {
 });
 
 renderAll();
+
+// Beim Wechsel in eine andere App kann der Browser die Seite jederzeit beenden: Offenes sofort sichern.
+document.addEventListener("visibilitychange", () => { if (document.hidden && saveTimer) saveNow(); });
+
+// Handy: eigene Steuerung, wird nur dort geladen (Aussehen: StoryEditor-handy.css)
+const handyView = matchMedia(HANDY_MEDIA);
+let handyLoaded = false;
+function loadHandyControls() {
+    if (!handyView.matches || handyLoaded) return;
+    handyLoaded = true;
+    import("./StoryEditor-handy.js").then(module => module.handySteuerung({
+        editor, statusLabel, elements, handyView, getStory, getChapter, renderAll, renderChapterList, renderDecisions, scheduleSave, saveEditorContent,
+        createId, createChapter, createStory, moveToTrash, restoreTrashItem, moveSelectedObjectsToTrash, openVersions, exportJson, exportMarkdown,
+        importFile, sanitizeHtml, contentText, downloadFile, fileName, loadAssetCatalog, get state() { return state; }
+    })).catch(error => { handyLoaded = false; console.error("Handy-Steuerung konnte nicht geladen werden.", error); });
+}
+handyView.addEventListener("change", loadHandyControls);
+loadHandyControls();
