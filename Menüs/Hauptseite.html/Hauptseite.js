@@ -1,5 +1,5 @@
 import { applyAporiaRoutes, getAporiaRoute } from "../adapter/aporia-routes.js";
-import { getCelestialDetailUrl, loadCelestialCatalog } from "../adapter/aporia-celestial.js";
+import { loadCelestialCatalog } from "../adapter/aporia-celestial.js";
 import { getAporiaMedia } from "../adapter/aporia-media.js";
 import { loadVisibleLoop } from "../adapter/aporia-media-visibility.js";
 import { starteArchivsuche } from "../adapter/aporia-archivsuche.js";
@@ -12,9 +12,6 @@ const ruhig = bewegungReduziert.matches;
 const zahlFormat = new Intl.NumberFormat("de-DE");
 
 applyAporiaRoutes(document);
-for (const link of document.querySelectorAll("a[data-planet-dossier]")) {
-    link.href = getCelestialDetailUrl("planeten", link.dataset.planetDossier);
-}
 
 // ---------- Archivsuche im Kopf (gemeinsamer Adapter wie in der Topbar) ----------
 const suche = document.querySelector(".home-suche");

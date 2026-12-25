@@ -179,9 +179,7 @@ body.home-page {
     position: relative;
     isolation: isolate;
     display: grid;
-    grid-template: "left emblem right" auto / minmax(0, 1fr) minmax(0, 2.65fr) minmax(0, 1fr);
-    align-items: center;
-    gap: clamp(.65rem, 1.5cqw, 1.6rem);
+    grid-template-columns: minmax(0, 1fr);
     padding: clamp(.8rem, 2cqw, 2rem);
     background: radial-gradient(ellipse 48% 54% at center, #222a52, #1c1531 55%, transparent), var(--home-dark);
 }
@@ -203,7 +201,6 @@ body.home-page {
 }
 
 .home-universe-art {
-    grid-area: emblem;
     display: grid;
     place-items: center;
     margin: 0;
@@ -219,82 +216,9 @@ body.home-page {
     mask-composite: intersect;
 }
 
-.home-worlds {
-    display: grid;
-    min-width: 0;
-    gap: clamp(.7rem, 1.4cqw, 1.45rem);
-    width: min(100%, 21rem);
-}
-
-.home-worlds--left { grid-area: left; justify-self: end; }
-.home-worlds--right { grid-area: right; justify-self: start; }
-
-.home-world {
-    --world-accent: #a8d5fa;
-    display: grid;
-    min-width: 0;
-    color: var(--home-cream);
-    text-decoration: none;
-}
-
-.home-world--ocean { --world-accent: #73ddcd; }
-.home-world--volcanic { --world-accent: #ff9674; }
-.home-world--desert { --world-accent: #edbe78; }
-
-.home-world-art {
-    position: relative;
-    aspect-ratio: 1;
-    background: radial-gradient(ellipse at center, color-mix(in srgb, var(--world-accent) 18%, #14132a), transparent 68%);
-}
-
-.home-world-art img {
-    position: absolute;
-    inset: 9% auto auto 50%;
-    display: block;
-    width: auto;
-    height: 82%;
-    object-fit: contain;
-    transform: translateX(-50%);
-    mask-image:
-        linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent),
-        linear-gradient(180deg, transparent, #000 13%, #000 83%, transparent);
-    mask-composite: intersect;
-}
-
-.home-world-art::after {
-    position: absolute;
-    inset: 0;
-    background: url("../../assets/bilder/hauptseite/Design%20ohne%20Titel(4).png") center / contain no-repeat;
-    pointer-events: none;
-    content: "";
-    transition: filter .2s ease;
-}
-
-.home-worlds--right .home-world-art::after { transform: scaleX(-1); }
-
-.home-world-copy { padding: .35rem clamp(.25rem, 1.15cqw, .9rem) .65rem; text-align: center; }
-.home-world-copy p {
-    margin: 0 0 .25rem;
-    color: var(--world-accent);
-    font: 600 .65rem/1.2 system-ui, sans-serif;
-    letter-spacing: .13em;
-    text-transform: uppercase;
-}
-.home-world-copy h2 { margin: 0; font-size: clamp(.95rem, 1.45cqw, 1.45rem); font-weight: 400; }
-.home-world:is(:hover, :focus-visible) .home-world-art::after {
-    filter: drop-shadow(0 0 .35rem var(--world-accent));
-}
-.home-world:focus-visible { outline: 2px solid var(--world-accent); outline-offset: 3px; }
-
 @container (max-width: 760px) {
-    .home-universe { grid-template: "emblem emblem" auto "left right" auto / repeat(2, minmax(0, 1fr)); }
     .home-universe-galaxy { object-position: center; }
     .home-universe-art img { width: min(100%, 34rem); }
-    .home-worlds { align-self: stretch; grid-template-rows: repeat(2, 1fr); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .home-world-art::after { transition: none; }
 }
 
 /* =========================================================
@@ -359,17 +283,6 @@ body.home-page {
 .home-emblem-ring { position: absolute; z-index: -1; width: min(70%, 34rem); aspect-ratio: 1; border-radius: 50%; background: conic-gradient(from 0deg, transparent, #dbb47755, transparent 30%, #7fb0ff44, transparent 60%, #dbb47744, transparent); filter: blur(18px); animation: home-drehen 24s linear infinite; }
 @keyframes home-drehen { to { transform: rotate(360deg); } }
 
-/* Welten schweben leicht und zeigen beim Darüberfahren den Link */
-.home-world-art img { animation: home-schwebe-welt 6s ease-in-out infinite; }
-.home-world--ocean .home-world-art img { animation-delay: -1.5s; }
-.home-world--volcanic .home-world-art img { animation-delay: -3s; }
-.home-world--desert .home-world-art img { animation-delay: -4.5s; }
-@keyframes home-schwebe-welt { 50% { transform: translate(-50%, -5px); } }
-.home-world { transition: transform .3s cubic-bezier(.2, .7, .2, 1); }
-.home-world:is(:hover, :focus-visible) { transform: scale(1.04); }
-.home-world-mehr { display: block; margin-top: .3rem; color: var(--world-accent); font: 500 .76rem/1.2 system-ui, sans-serif; opacity: 0; transform: translateY(-4px); transition: opacity .25s, transform .25s; }
-.home-world:is(:hover, :focus-visible) .home-world-mehr { opacity: 1; transform: none; }
-
 /* Abschnittsköpfe */
 .home-abschnitt-kopf { display: flex; flex-wrap: wrap; align-items: end; gap: .3rem 1rem; margin-bottom: 1rem; }
 .home-abschnitt-kopf h2 { flex: 1 1 auto; margin: 0; font-size: clamp(1.5rem, 3cqw, 2.6rem); font-weight: 400; line-height: 1.1; }
@@ -419,14 +332,13 @@ body.home-page {
 
 .home-universe { overflow-x: clip; }
 @container (max-width: 760px) {
-    .home-worlds, .home-worlds--left, .home-worlds--right { width: 100%; justify-self: stretch; }
     .home-zahlen { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .home-welt-zufall { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
     .home-welt-bild { width: min(100%, 18rem); }
     .home-welt-knoepfe { justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) {
-    .home-hero-copy > *, .home-weiter, .home-emblem-ring, .home-world-art img { animation: none !important; }
+    .home-hero-copy > *, .home-weiter, .home-emblem-ring { animation: none !important; }
     .home-einblenden { opacity: 1; transform: none; transition: none; }
     .home-universe-art img, .home-spezies-karte, .home-spezies-karte img, .home-scene img, .home-welt-bild img { transition: none; }
 }
